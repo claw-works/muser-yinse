@@ -1,0 +1,22 @@
+{
+  "name": "drums",
+  "owner": "virtuosity",
+  "zh": "Virtuosity 爵士套鼓",
+  "family": "kit",
+  "description": "Contemporary jazz kit played with sticks (kick, snare with several strokes, two toms, hi-hat, crash, ride, flat ride) plus GM percussion; default mix of the kick, snare and overhead microphones. Extracted automatically: every piece has three velocity layers (velocity 0.2, 0.6 and 0.95), each its own measured resonances and band noise.",
+  "source": {
+    "title": "Virtuosity Drums (SFZ, 02-full-kit)",
+    "url": "https://github.com/sfzinstruments/virtuosity_drums",
+    "author": "Versilian Studios / Karoryfer Samples, drummer Austin McMahon",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-15",
+    "recordings": 205,
+    "compare_db": 2.52,
+    "kit_version": 1,
+    "command": "muser yinse extract --kit --from sfz:Programs/02-full-kit.sfz --keys 35-84 --velocities 0.2,0.4,0.6,0.8,0.95 --hold 6 --fallback drums.acoustic",
+    "notes": "Key 42 of the SFZ is the hi-hat at the opening its CC4 pedal sets: the closed hat (42) was played with cc4=127, the open hat (46) with cc4=0. Sustained or rattling pieces (vibraslap, whistles, guiro, cuica, bell tree) are left to the fallback kit."
+  }
+}

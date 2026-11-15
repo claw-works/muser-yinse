@@ -1,6 +1,472 @@
 {
   "instruments": [
     {
+      "spec": "yinse:blow/karoryfer/bear-sax",
+      "owner": "karoryfer",
+      "name": "bear-sax",
+      "zh": "上低音萨克斯",
+      "description": "1926 Conn baritone saxophone, sustained notes at two dynamics (soft and loud) on every semitone from C#2 to G#4; a solo instrument: overlapping notes are slurred. Dynamics move the timbre between the two layers (velocity, or the `dynamics` parameter within a note).",
+      "license": "CC0-1.0",
+      "range": [
+        37,
+        68
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.24,
+        1.0
+      ],
+      "kb": 92
+    },
+    {
+      "spec": "yinse:kit/cloudbeer/acoustic-drums",
+      "owner": "cloudbeer",
+      "name": "acoustic-drums",
+      "zh": "原声套鼓",
+      "description": "Acoustic drum kit (formerly muser's built-in yinse.strike.drums): kick, snare, rimshot, side stick, clap, six toms, hi-hats, crash, splash, sizzle crash, ride and bell, flat ride, tambourine, cowbell, vibraslap; kick, snare and toms in body and stick/wires layers with measured velocity tables; keys it does not have are played by drums.acoustic. Fitted by hand, piece by piece.",
+      "license": "unverified",
+      "range": [
+        35,
+        59
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          37,
+          "side_stick",
+          "边击"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          39,
+          "clap",
+          "拍手"
+        ],
+        [
+          40,
+          "rimshot",
+          "军鼓 rimshot"
+        ],
+        [
+          41,
+          "tom_floor_low",
+          "落地通鼓（低）"
+        ],
+        [
+          42,
+          "closed_hat",
+          "闭镲"
+        ],
+        [
+          43,
+          "tom_floor_high",
+          "落地通鼓（高）"
+        ],
+        [
+          44,
+          "pedal_hat",
+          "踩镲"
+        ],
+        [
+          45,
+          "tom_low",
+          "低音通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          47,
+          "tom_low_mid",
+          "中低音通鼓"
+        ],
+        [
+          48,
+          "tom_high_mid",
+          "中高音通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "吊镲"
+        ],
+        [
+          50,
+          "tom_high",
+          "高音通鼓"
+        ],
+        [
+          51,
+          "ride",
+          "叮叮镲"
+        ],
+        [
+          53,
+          "ride_bell",
+          "钟面"
+        ],
+        [
+          54,
+          "tambourine",
+          "铃鼓"
+        ],
+        [
+          55,
+          "splash",
+          "水镲"
+        ],
+        [
+          56,
+          "cowbell",
+          "牛铃"
+        ],
+        [
+          57,
+          "crash2",
+          "吊镲二"
+        ],
+        [
+          58,
+          "vibraslap",
+          "振音器"
+        ],
+        [
+          59,
+          "ride2",
+          "平叮叮镲"
+        ]
+      ],
+      "kb": 66
+    },
+    {
+      "spec": "yinse:kit/cloudbeer/jingju-luogu",
+      "owner": "cloudbeer",
+      "name": "jingju-luogu",
+      "zh": "京剧锣鼓",
+      "description": "Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 大钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.",
+      "license": "unverified",
+      "range": [
+        36,
+        81
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "dagu",
+          "大鼓"
+        ],
+        [
+          37,
+          "gubian",
+          "鼓边"
+        ],
+        [
+          38,
+          "tanggu",
+          "堂鼓"
+        ],
+        [
+          39,
+          "ban",
+          "拍板"
+        ],
+        [
+          40,
+          "bangu",
+          "板鼓"
+        ],
+        [
+          49,
+          "daluo",
+          "大锣"
+        ],
+        [
+          51,
+          "chaoluo",
+          "大抄锣"
+        ],
+        [
+          52,
+          "xiaoluo",
+          "小锣"
+        ],
+        [
+          55,
+          "xiaobo",
+          "小钹"
+        ],
+        [
+          56,
+          "zhongbo",
+          "中钹"
+        ],
+        [
+          57,
+          "naobo",
+          "大钹"
+        ],
+        [
+          58,
+          "naobo_mute",
+          "大钹闷击"
+        ],
+        [
+          75,
+          "bangzi",
+          "梆子"
+        ],
+        [
+          76,
+          "muyu",
+          "木鱼（高）"
+        ],
+        [
+          77,
+          "muyu_low",
+          "木鱼（低）"
+        ],
+        [
+          81,
+          "pengling",
+          "碰铃"
+        ]
+      ],
+      "kb": 22
+    },
+    {
+      "spec": "yinse:kit/virtuosity/drums",
+      "owner": "virtuosity",
+      "name": "drums",
+      "zh": "Virtuosity 爵士套鼓",
+      "description": "Contemporary jazz kit played with sticks (kick, snare with several strokes, two toms, hi-hat, crash, ride, flat ride) plus GM percussion; default mix of the kick, snare and overhead microphones. Extracted automatically: every piece has three velocity layers (velocity 0.2, 0.6 and 0.95), each its own measured resonances and band noise.",
+      "license": "CC0-1.0",
+      "range": [
+        35,
+        83
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "kick2",
+          "底鼓（响弦松开）"
+        ],
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          37,
+          "stick_shot",
+          "军鼓 stick shot"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          39,
+          "snare_offcenter",
+          "军鼓（偏心）"
+        ],
+        [
+          40,
+          "rimshot",
+          "军鼓 rimshot"
+        ],
+        [
+          41,
+          "tom_low",
+          "低通鼓"
+        ],
+        [
+          42,
+          "closed_hat",
+          "闭镲"
+        ],
+        [
+          43,
+          "tom_low_offcenter",
+          "低通鼓（偏心）"
+        ],
+        [
+          44,
+          "pedal_hat",
+          "踩镲"
+        ],
+        [
+          45,
+          "tom_low_rimshot",
+          "低通鼓 rimshot"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          47,
+          "tom_low_cross_stick",
+          "低通鼓 cross stick"
+        ],
+        [
+          48,
+          "tom_high",
+          "高通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "吊镲"
+        ],
+        [
+          50,
+          "tom_high_offcenter",
+          "高通鼓（偏心）"
+        ],
+        [
+          51,
+          "ride",
+          "叮叮镲"
+        ],
+        [
+          53,
+          "ride_bell",
+          "钟面"
+        ],
+        [
+          54,
+          "tambourine",
+          "铃鼓"
+        ],
+        [
+          55,
+          "ride2_crash",
+          "平叮叮镲（crash 打法）"
+        ],
+        [
+          56,
+          "cowbell",
+          "牛铃"
+        ],
+        [
+          57,
+          "crash_sizzle",
+          "吊镲（sizzle）"
+        ],
+        [
+          59,
+          "ride2",
+          "平叮叮镲"
+        ],
+        [
+          60,
+          "bongo_high",
+          "高音邦戈"
+        ],
+        [
+          61,
+          "bongo_low",
+          "低音邦戈"
+        ],
+        [
+          62,
+          "conga_mute",
+          "康加（闷）"
+        ],
+        [
+          63,
+          "conga_high",
+          "康加（高）"
+        ],
+        [
+          64,
+          "conga_low",
+          "康加（低）"
+        ],
+        [
+          65,
+          "timbale_high",
+          "高音天巴鼓"
+        ],
+        [
+          66,
+          "timbale_low",
+          "低音天巴鼓"
+        ],
+        [
+          67,
+          "agogo_high",
+          "高音阿哥哥"
+        ],
+        [
+          68,
+          "agogo_low",
+          "低音阿哥哥"
+        ],
+        [
+          69,
+          "cabasa",
+          "卡巴萨"
+        ],
+        [
+          70,
+          "shaker",
+          "沙锤"
+        ],
+        [
+          75,
+          "claves",
+          "响棒"
+        ],
+        [
+          76,
+          "woodblock_high",
+          "高音木鱼"
+        ],
+        [
+          77,
+          "woodblock_low",
+          "低音木鱼"
+        ],
+        [
+          80,
+          "triangle_mute",
+          "三角铁（闷）"
+        ],
+        [
+          81,
+          "triangle_open",
+          "三角铁"
+        ],
+        [
+          82,
+          "shaker2",
+          "沙筒"
+        ],
+        [
+          83,
+          "jingle_bell",
+          "雪铃"
+        ]
+      ],
+      "kb": 251
+    },
+    {
       "spec": "yinse:strike/grand-piano",
       "name": "grand-piano",
       "zh": "三角钢琴",

@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的模态乐器（`*.yinse.json`）。
+[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的模态乐器、打击乐套件和拖长音的乐器（吹的、拉的）（`*.yinse.json`）。
 每件乐器只是一张张分音表（频率、两段衰减、一组弦之间的拍、左右声道、起音的相位、分频段的起音噪声、演奏法），没有音频，几十到几百 KB。
 
 ## 用法
@@ -26,6 +26,10 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | 写法 | 乐器 | 音域 | 录音来源 · 许可证 |
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [三角钢琴](instruments/strike/grand-piano/)（雅马哈 C5，有制音器） | A0-C8 | Alexander Holm 的 Salamander Grand Piano · CC BY 3.0 |
+| `yinse:blow/karoryfer/bear-sax` | [上低音萨克斯](instruments/blow/karoryfer/bear-sax/)（1926 年的 Conn）：长音，轻重两层，连奏 | C#2-G#4 | Karoryfer Samples 的 Bear Sax · CC0 |
+| `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
+| `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · 许可证还没核实 |
+| `yinse:kit/cloudbeer/jingju-luogu` | [京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.luogu`） | 键 36-81 | 京剧与鼓乐的录音 · 许可证还没核实 |
 
 带演奏法的完整清单在 [index.json](index.json)。
 
@@ -35,6 +39,9 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 instruments/
   strike/            敲击：扬琴、钢琴、钟、马林巴……
   pluck/             拨弦：古筝、琵琶、竖琴、吉他……
+  kit/               打击乐套件：很多件，各占鼓键（另一种文件格式 `muser-yinse-kit`）
+  blow/ bow/         拖长音的乐器：管乐、簧管、风琴 / 拉弦（每个音高、每种力度一张泛音表，`muser-yinse-held`）
+  <类>/<作者>/<名>/      中间可以多一级作者（个人或组织）：yinse:kit/virtuosity/drums
   <类>/<名>/
     <名>.yinse.json  muser yinse extract 的输出
     meta.json        名字、录音来源与许可证、提取信息（见下）

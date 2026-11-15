@@ -81,3 +81,18 @@ muser yinse compare --between my.yinse.json recordings/
 - The first milliseconds of very high notes: the top piano notes come out 2-6 dB quieter over the first 2 s.
 - Release noises (a piano key coming up) and the resonance of all strings under a sustain pedal.
 - Timbre that follows a slide or a press: bends change the pitch, not the sound.
+
+## Percussion kits
+
+A kit is sampled differently: there are no pitches to cover, every piece is one "note". Record each piece alone, three to
+five velocities from a light tap to a full stroke, one hit per file, with the same microphones and gain throughout, and
+let every hit ring out (a crash takes six seconds). More velocities help more than more takes: the softest, the
+loudest and the middle one become velocity layers, each measured as its own timbre, and the levels of all of them place the
+loudness in between. See
+[CONTRIBUTING.md](../CONTRIBUTING.md#adding-a-percussion-kit) for file names and commands.
+
+## Held instruments (blown, bowed)
+
+Long notes instead of single strokes: one per file, 2-3 s of steady tone without vibrato, every 2-3 semitones (every semitone
+if you can), two or three dynamics each. Keep each note's natural start and end. See
+[CONTRIBUTING.md](../CONTRIBUTING.md#adding-a-held-instrument-blown-or-bowed).

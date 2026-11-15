@@ -76,3 +76,70 @@ How many notes to record and how to check it is enough: [docs/sampling.md](docs/
 5. **Listen**: play a phrase with it in muser (`MUSER_YINSE_PATH=<this repository>`, `"instrument": "yinse:strike/grand-piano"`).
 
 6. `uv run python scripts/index.py` checks every `meta.json` and regenerates `index.json`; then open a pull request.
+
+## Adding a percussion kit
+
+A kit goes in `instruments/kit/<owner>/<name>/` (the owner is you or your organisation: one folder for everything you add) and is played as `yinse:kit/<owner>/<name>`. It is extracted from single hits:
+
+- Every piece struck alone, one hit per file, left to ring out; three to five velocities per piece, all with the same
+  microphones and gain. The softest, the loudest and the middle one become velocity layers (each its own timbre); the levels
+  of all of them place the loudness in between. Dry and quiet, like any other
+  instrument here.
+- File names: `<piece>_v<velocity>.wav` (`kick_v100.wav`, `snare_v60.wav`, `open_hat_mf.wav`). A GM piece name gives the
+  key (kick, snare, side_stick, clap, closed_hat, pedal_hat, open_hat, tom_low, tom_mid, tom_high, crash, ride, ride_bell,
+  tambourine, cowbell ...); for anything else start the name with the key (`49_big_gong_ff.wav`) or list it in a `kit.json`
+  in the folder: `{ "name": "My kit", "pieces": { "big_gong": { "key": 49, "zh": "大锣", "chokes": [49] } } }`.
+
+```bash
+muser yinse extract --kit ~/recordings/my-kit -o instruments/kit/<you>/my-kit/my-kit.yinse.json --name "My kit"
+muser yinse compare instruments/kit/<you>/my-kit/my-kit.yinse.json ~/recordings/my-kit
+```
+
+From an SFZ drum library with a suitable license, muser plays the hits itself (this is how `kit/virtuosity/drums` was made):
+
+```bash
+muser yinse extract --kit --from "sfz:/path/Programs/02-full-kit.sfz" --keys 35-84 \
+  --velocities 0.2,0.4,0.6,0.8,0.95 --hold 6 --fallback drums.acoustic --notes-dir /tmp/hits \
+  -o instruments/kit/virtuosity/drums/drums.yinse.json
+muser yinse compare instruments/kit/virtuosity/drums/drums.yinse.json /tmp/hits
+```
+
+Drums and short percussion come out close (1-3 dB on `compare`); cymbals are band noise around a few dozen resonances
+(5-7 dB; noise-like sounds cannot score much lower on this measure). Rattles and sustained sounds (vibraslap, guiro,
+whistles, rolls) do not suit: leave them out and give the kit a `--fallback`. A kit can also be fitted by hand and saved
+in the same format (pieces with several parts, their own velocity curves, EQ, a kit compressor): `kit/cloudbeer/acoustic-drums` and
+`kit/cloudbeer/jingju-luogu` are.
+
+Write `meta.json` as for any instrument (`"family": "kit"`, `"owner": "<owner>"`); `scripts/index.py` writes the kit's README.md (the table of
+pieces, from the `about` fields in the kit file) unless you wrote one yourself.
+
+## Adding a held instrument (blown or bowed)
+
+Winds, reeds, organs and bowed strings go in `instruments/blow/<owner>/<name>/` or `instruments/bow/<owner>/<name>/`. They are
+extracted from long notes:
+
+- One note per file, held 2 s or more (3 s is better), as steady as you can, without vibrato; every 2-3 semitones over the
+  range (every semitone is best: the body's resonances change the timbre from note to note), each at two or three dynamics
+  with the same microphone and gain. Dry.
+- File names: pitch and dynamic, `A2_p.wav`, `A2_f.wav`, `C4_v100.wav` (`pp` ... `ff`, or `v0`-`v127`).
+- Leave the natural start and end of each note in the file: how fast a note speaks, how much louder its first moment is
+  and how fast it stops are measured from them.
+
+```bash
+muser yinse extract --held ~/recordings/my-sax -o instruments/blow/<you>/my-sax/my-sax.yinse.json --name "My sax"
+muser yinse compare instruments/blow/<you>/my-sax/my-sax.yinse.json ~/recordings/my-sax
+```
+
+From an SFZ library muser plays the notes itself. When the library's dynamics are a controller instead of velocity, name
+the layers (this is how `blow/karoryfer/bear-sax` was made):
+
+```bash
+muser yinse extract --held --from "sfz:/path/Programs/2-solo-poly.sfz" --pitches 37-68 --hold 3 \
+  --layers '[{"at": 0.24, "params": {"cc": {"1": 30}}}, {"at": 1.0, "params": {"cc": {"1": 127}}}]' \
+  --notes-dir /tmp/notes -o instruments/blow/karoryfer/bear-sax/bear-sax.yinse.json
+```
+
+`--poly` for instruments that play chords (organ, ensembles; the default is a solo instrument whose overlapping notes are
+slurred), `--glide 0.05` for strings (how fast a slur reaches the next pitch; winds change at once). The held part comes out
+within 1-2 dB of the recordings. Not measured yet: slurs and note transitions (a rule), vibrato's change of timbre, and
+other articulations (staccato, flutter, harmonics) - only the sustained tone.
