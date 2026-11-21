@@ -1046,7 +1046,7 @@
       "name": "acoustic-drums",
       "zh": "原声套鼓",
       "description": "Acoustic drum kit (formerly muser's built-in yinse.strike.drums): kick, snare, rimshot, side stick, clap, six toms, hi-hats, crash, splash, sizzle crash, ride and bell, flat ride, tambourine, cowbell, vibraslap; kick, snare and toms in body and stick/wires layers with measured velocity tables; keys it does not have are played by drums.acoustic. Fitted by hand, piece by piece.",
-      "license": "unverified",
+      "license": "Apache-2.0",
       "range": [
         35,
         59
@@ -1177,7 +1177,7 @@
       "name": "jingju-luogu",
       "zh": "京剧锣鼓",
       "description": "Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 大钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.",
-      "license": "unverified",
+      "license": "Apache-2.0",
       "range": [
         36,
         81

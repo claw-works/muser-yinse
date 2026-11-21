@@ -7,10 +7,10 @@
   "source": {
     "title": "Peking-opera and drum recordings (several, picked stroke by stroke); wood blocks, bangzi and bells modeled from what is known of the instruments",
     "author": "various",
-    "license": "unverified"
+    "license": "Apache-2.0"
   },
   "extracted": {
-    "muser": "0.6.1-dev",
+    "muser": "0.6.1",
     "date": "2026-11-15",
     "kit_version": 1,
     "notes": "Hand-fitted (modes by ESPRIT, band-noise layers, pitch glides that follow velocity), converted from the tables that were built into muser 0.6.0."

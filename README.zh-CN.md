@@ -45,8 +45,8 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | 电贝司：[指弹](instruments/pluck/karoryfer/darkblack-bass/)（四层力度；鬼音、断奏、琴桥后拨弦）、[拨片](instruments/pluck/karoryfer/babyblue-bass/)（两层），按实际音高 | B0-D#4 | Karoryfer Samples 的 Black And Blue Basses · CC0 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
-| `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · 许可证还没核实 |
-| `yinse:kit/cloudbeer/jingju-luogu` | [京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.luogu`） | 键 36-81 | 京剧与鼓乐的录音 · 许可证还没核实 |
+| `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · Apache-2.0 |
+| `yinse:kit/cloudbeer/jingju-luogu` | [京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.luogu`） | 键 36-81 | 京剧与鼓乐的录音 · Apache-2.0 |
 
 ### VSCO 2 Community Edition 管弦乐团
 

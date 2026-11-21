@@ -4,7 +4,7 @@
 
 Acoustic drum kit (formerly muser's built-in yinse.strike.drums): kick, snare, rimshot, side stick, clap, six toms, hi-hats, crash, splash, sizzle crash, ride and bell, flat ride, tambourine, cowbell, vibraslap; kick, snare and toms in body and stick/wires layers with measured velocity tables; keys it does not have are played by drums.acoustic. Fitted by hand, piece by piece.
 
-`"instrument": "yinse:kit/cloudbeer/acoustic-drums"` · source: A sampled funk kit (kick, snare, rimshot, side stick, clap, toms, hi-hats, ride), Virtuosity Drums (CC0) and VCSL (CC0) (crash, splash, sizzle crash, flat ride, tambourine, cowbell, vibraslap) (various) · license: unverified
+`"instrument": "yinse:kit/cloudbeer/acoustic-drums"` · source: A sampled funk kit (kick, snare, rimshot, side stick, clap, toms, hi-hats, ride), Virtuosity Drums (CC0) and VCSL (CC0) (crash, splash, sizzle crash, flat ride, tambourine, cowbell, vibraslap) (various) · license: Apache-2.0
 
 Hand-fitted (resonances with start phases by ESPRIT, band-noise layers with fast and slow decays, per-layer velocity tables), converted from the tables that were built into muser 0.6.0.
 

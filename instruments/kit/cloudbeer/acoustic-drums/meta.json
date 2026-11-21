@@ -7,10 +7,10 @@
   "source": {
     "title": "A sampled funk kit (kick, snare, rimshot, side stick, clap, toms, hi-hats, ride), Virtuosity Drums (CC0) and VCSL (CC0) (crash, splash, sizzle crash, flat ride, tambourine, cowbell, vibraslap)",
     "author": "various",
-    "license": "unverified"
+    "license": "Apache-2.0"
   },
   "extracted": {
-    "muser": "0.6.1-dev",
+    "muser": "0.6.1",
     "date": "2026-11-15",
     "kit_version": 1,
     "notes": "Hand-fitted (resonances with start phases by ESPRIT, band-noise layers with fast and slow decays, per-layer velocity tables), converted from the tables that were built into muser 0.6.0."

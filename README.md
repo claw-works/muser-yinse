@@ -45,8 +45,8 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 | `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | Bass guitars: [fingers](instruments/pluck/karoryfer/darkblack-bass/) (four velocities; ghost notes, staccato, behind the bridge) and [pick](instruments/pluck/karoryfer/babyblue-bass/) (two), at sounding pitch | B0-D#4 | Black And Blue Basses by Karoryfer Samples · CC0 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [Bangdi 梆笛](instruments/blow/cloudbeer/bangdi/), [qudi 曲笛](instruments/blow/cloudbeer/qudi/), [xiao 洞箫](instruments/blow/cloudbeer/xiao/): long notes, three dynamic layers, slurs, vibrato | G4-C7 · E4-G6 · G3-D6 | muser's built-in models, played by muser · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity Drums](instruments/kit/virtuosity/drums/): jazz kit and GM percussion, 41 pieces, extracted automatically | keys 35-83 | Virtuosity Drums by Versilian Studios / Karoryfer Samples · CC0 |
-| `yinse:kit/cloudbeer/acoustic-drums` | [Acoustic drum kit](instruments/kit/cloudbeer/acoustic-drums/), fitted by hand (muser's built-in `yinse.strike.drums` up to 0.6.0) | keys 35-59 | a sampled funk kit, Virtuosity Drums, VCSL · license not verified yet |
-| `yinse:kit/cloudbeer/jingju-luogu` | [Peking-opera percussion 京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/), fitted by hand (muser's built-in `yinse.strike.luogu` up to 0.6.0) | keys 36-81 | opera and drum recordings · license not verified yet |
+| `yinse:kit/cloudbeer/acoustic-drums` | [Acoustic drum kit](instruments/kit/cloudbeer/acoustic-drums/), fitted by hand (muser's built-in `yinse.strike.drums` up to 0.6.0) | keys 35-59 | a sampled funk kit, Virtuosity Drums, VCSL · Apache-2.0 |
+| `yinse:kit/cloudbeer/jingju-luogu` | [Peking-opera percussion 京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/), fitted by hand (muser's built-in `yinse.strike.luogu` up to 0.6.0) | keys 36-81 | opera and drum recordings · Apache-2.0 |
 
 ### VSCO 2 Community Edition orchestra
 

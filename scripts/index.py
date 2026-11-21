@@ -67,7 +67,7 @@ def main() -> int:
                 errors.append(f"{where}: {table.name} is not a {FORMATS.get(family_dir.name)} file (struck and plucked instruments go in strike/ and pluck/, kits in kit/, held ones in blow/ and bow/)")
             lic = meta.get("source", {}).get("license")
             if lic == "unverified":
-                # 来源的许可证还没核实（从 muser 内置搬过来的两套）：先收着，提醒，核实以后改成 SPDX。
+                # 来源的许可证还没核实：先收着，提醒，核实以后改成 SPDX。
                 warnings.append(f"{where}: source.license is unverified")
             elif lic not in LICENSES:
                 errors.append(f"{where}: source.license '{lic}' is not one that allows redistribution ({sorted(LICENSES)})")

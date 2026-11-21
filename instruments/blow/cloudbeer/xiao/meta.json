@@ -11,7 +11,7 @@
     "license": "CC0-1.0"
   },
   "extracted": {
-    "muser": "0.6.1-dev",
+    "muser": "0.6.1",
     "date": "2026-11-15",
     "recordings": 96,
     "compare_db": 1.42,
