@@ -1,0 +1,22 @@
+{
+  "name": "xylophone",
+  "owner": "vsco",
+  "zh": "木琴",
+  "family": "strike",
+  "description": "Xylophone: 8 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (Xylophone.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 8,
+    "compare_db": 1.84,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py xylophone  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "meatbass-pizz",
+  "owner": "karoryfer",
+  "zh": "低音提琴拨弦",
+  "family": "pluck",
+  "description": "Double bass (1958 Otto Rubner), pizzicato, four velocities every minor third from A0 to C4.",
+  "source": {
+    "title": "Meatbass (SFZ, pizz samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.meatbass",
+    "author": "Karoryfer Samples (bass: Drogomir Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 56,
+    "compare_db": 1.67,
+    "table_version": 2,
+    "command": "muser yinse extract <the first round-robin pizz samples>",
+    "notes": ""
+  }
+}

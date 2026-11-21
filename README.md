@@ -2,9 +2,16 @@
 
 English | [简体中文](README.zh-CN.md)
 
-The sound library of [muser](https://github.com/claw-works/muser): modal instruments, percussion kits and held (blown, bowed) instruments extracted from recordings (`*.yinse.json`).
-An instrument is only partial tables (frequencies, two-stage decays, beating between the strings of a course, left/right,
-start phases, attack noise in octave bands, articulations), no audio: tens to a few hundred KB.
+The sound library of [muser](https://github.com/claw-works/muser): instruments extracted from recordings (`*.yinse.json`). An instrument is only measured numbers:
+tables of partials for struck and plucked sounds (frequency, decay, attack noise); harmonics, noise, attack and vibrato per pitch and dynamic for blown and bowed ones;
+resonances and band noise per piece for percussion. No audio: ten to a few hundred KB.
+
+| To | Read |
+|---|---|
+| use the instruments here | [Use](#use) and [Instruments](#instruments) below |
+| make an instrument from your own recordings | [docs/extracting.md](docs/extracting.md): what to record, how, the commands, how to check |
+| make a whole set from a sample library, or fix an extraction that sounds wrong | [docs/refining.md](docs/refining.md) |
+| put an instrument into this library | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## Use
 
@@ -27,10 +34,29 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 | spec | instrument | range | source · license |
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [Grand piano](instruments/strike/grand-piano/) (Yamaha C5, dampers) | A0-C8 | Salamander Grand Piano by Alexander Holm · CC BY 3.0 |
+| `yinse:blow/ixox/flute` | [Concert flute](instruments/blow/ixox/flute/): long notes, three dynamic layers, slurs | C4-A6 | Ixox Flute by Xavier Hosxe · CC BY 4.0 |
 | `yinse:blow/karoryfer/bear-sax` | [Baritone saxophone](instruments/blow/karoryfer/bear-sax/) (1926 Conn): long notes, two dynamic layers, slurs | C#2-G#4 | Bear Sax by Karoryfer Samples · CC0 |
+| `yinse:blow/mtg/soprano-sax` · `alto-sax` · `tenor-sax` · `baritone-sax` | [Soprano](instruments/blow/mtg/soprano-sax/), [alto](instruments/blow/mtg/alto-sax/), [tenor](instruments/blow/mtg/tenor-sax/) and [baritone](instruments/blow/mtg/baritone-sax/) saxophone: long notes, two dynamic layers (baritone three), slurs | G#3-E6 · C#3-A5 · G#2-E5 · C2-A4 | MTG Solo Saxophones (MTG-UPF, SFZ by kinwie) · CC BY 4.0 |
+| `yinse:blow/karoryfer/weresax` | [Alto saxophone](instruments/blow/karoryfer/weresax/): long notes, two dynamic layers, slurs | C#3-G#5 | Weresax by Karoryfer Samples · CC0 |
+| `yinse:blow/karoryfer/war-tuba` | [Tuba](instruments/blow/karoryfer/war-tuba/): long notes, one dynamic layer, slurs | F1-G3 | War Tuba by Karoryfer Samples · CC0 |
+| `yinse:bow/karoryfer/cello` · `cello-staccato` | [Cello](instruments/bow/karoryfer/cello/), bowed: long notes, four dynamic layers, vibrato; [staccato](instruments/bow/karoryfer/cello-staccato/) (every note one short stroke) | C2-C6 | Karoryfer x bigcat cello · CC0 |
+| `yinse:bow/karoryfer/meatbass` | [Double bass](instruments/bow/karoryfer/meatbass/), bowed: long notes, five dynamic layers | A0-A4 | Meatbass by Karoryfer Samples · CC0 |
+| `yinse:pluck/karoryfer/cello-pizz` · `meatbass-pizz` | [Cello](instruments/pluck/karoryfer/cello-pizz/) and [double bass](instruments/pluck/karoryfer/meatbass-pizz/) pizzicato | C2-C5 · A0-C4 | Karoryfer x bigcat cello, Meatbass · CC0 |
+| `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | Bass guitars: [fingers](instruments/pluck/karoryfer/darkblack-bass/) (four velocities; ghost notes, staccato, behind the bridge) and [pick](instruments/pluck/karoryfer/babyblue-bass/) (two), at sounding pitch | B0-D#4 | Black And Blue Basses by Karoryfer Samples · CC0 |
+| `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [Bangdi 梆笛](instruments/blow/cloudbeer/bangdi/), [qudi 曲笛](instruments/blow/cloudbeer/qudi/), [xiao 洞箫](instruments/blow/cloudbeer/xiao/): long notes, three dynamic layers, slurs, vibrato | G4-C7 · E4-G6 · G3-D6 | muser's built-in models, played by muser · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity Drums](instruments/kit/virtuosity/drums/): jazz kit and GM percussion, 41 pieces, extracted automatically | keys 35-83 | Virtuosity Drums by Versilian Studios / Karoryfer Samples · CC0 |
 | `yinse:kit/cloudbeer/acoustic-drums` | [Acoustic drum kit](instruments/kit/cloudbeer/acoustic-drums/), fitted by hand (muser's built-in `yinse.strike.drums` up to 0.6.0) | keys 35-59 | a sampled funk kit, Virtuosity Drums, VCSL · license not verified yet |
 | `yinse:kit/cloudbeer/jingju-luogu` | [Peking-opera percussion 京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/), fitted by hand (muser's built-in `yinse.strike.luogu` up to 0.6.0) | keys 36-81 | opera and drum recordings · license not verified yet |
+
+### VSCO 2 Community Edition orchestra
+
+50 instruments extracted from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios (CC0), all under the owner `vsco`, made by one command, [`scripts/vsco.py`](scripts/vsco.py):
+
+- **Strings, bowed (sections are four voices per note; `-spiccato` and `-tremolo` are instruments of their own)** (`yinse:bow/vsco/…`): [`cellos`](instruments/bow/vsco/cellos/), [`cellos-spiccato`](instruments/bow/vsco/cellos-spiccato/), [`cellos-tremolo`](instruments/bow/vsco/cellos-tremolo/), [`contrabass`](instruments/bow/vsco/contrabass/), [`contrabass-spiccato`](instruments/bow/vsco/contrabass-spiccato/), [`contrabass-tremolo`](instruments/bow/vsco/contrabass-tremolo/), [`contrabass-vib`](instruments/bow/vsco/contrabass-vib/), [`violas`](instruments/bow/vsco/violas/), [`violas-spiccato`](instruments/bow/vsco/violas-spiccato/), [`violas-tremolo`](instruments/bow/vsco/violas-tremolo/), [`violin`](instruments/bow/vsco/violin/), [`violin-spiccato`](instruments/bow/vsco/violin-spiccato/), [`violin-tremolo`](instruments/bow/vsco/violin-tremolo/), [`violins`](instruments/bow/vsco/violins/), [`violins-spiccato`](instruments/bow/vsco/violins-spiccato/), [`violins-tremolo`](instruments/bow/vsco/violins-tremolo/)
+- **Woodwinds, brass, organ** (`yinse:blow/vsco/…`): [`bassoon`](instruments/blow/vsco/bassoon/), [`bassoon-vib`](instruments/blow/vsco/bassoon-vib/), [`clarinet`](instruments/blow/vsco/clarinet/), [`flute`](instruments/blow/vsco/flute/), [`flute-exp`](instruments/blow/vsco/flute-exp/), [`flute-vib`](instruments/blow/vsco/flute-vib/), [`horn`](instruments/blow/vsco/horn/), [`horn-mute`](instruments/blow/vsco/horn-mute/), [`oboe`](instruments/blow/vsco/oboe/), [`oboe-vib`](instruments/blow/vsco/oboe-vib/), [`organ-loud`](instruments/blow/vsco/organ-loud/), [`organ-loud-pedal`](instruments/blow/vsco/organ-loud-pedal/), [`organ-quiet`](instruments/blow/vsco/organ-quiet/), [`organ-quiet-pedal`](instruments/blow/vsco/organ-quiet-pedal/), [`piccolo`](instruments/blow/vsco/piccolo/), [`trombone`](instruments/blow/vsco/trombone/), [`trombone-vib`](instruments/blow/vsco/trombone-vib/), [`trumpet`](instruments/blow/vsco/trumpet/), [`trumpet-harmon`](instruments/blow/vsco/trumpet-harmon/), [`trumpet-straight`](instruments/blow/vsco/trumpet-straight/), [`trumpet-vib`](instruments/blow/vsco/trumpet-vib/), [`tuba`](instruments/blow/vsco/tuba/)
+- **Harp and pizzicato** (`yinse:pluck/vsco/…`): [`cellos-pizz`](instruments/pluck/vsco/cellos-pizz/), [`contrabass-pizz`](instruments/pluck/vsco/contrabass-pizz/), [`harp`](instruments/pluck/vsco/harp/), [`violas-pizz`](instruments/pluck/vsco/violas-pizz/), [`violin-pizz`](instruments/pluck/vsco/violin-pizz/), [`violins-pizz`](instruments/pluck/vsco/violins-pizz/)
+- **Mallets and timpani** (`yinse:strike/vsco/…`): [`glockenspiel`](instruments/strike/vsco/glockenspiel/), [`marimba`](instruments/strike/vsco/marimba/), [`timpani`](instruments/strike/vsco/timpani/), [`tubular-bells`](instruments/strike/vsco/tubular-bells/), [`xylophone`](instruments/strike/vsco/xylophone/)
+- **Percussion** (`yinse:kit/vsco/…`): [`percussion`](instruments/kit/vsco/percussion/)
 
 The full list with articulations is in [index.json](index.json).
 
@@ -38,51 +64,22 @@ The full list with articulations is in [index.json](index.json).
 
 ```
 instruments/
-  strike/            struck: yangqin, piano, bells, marimba ...
-  pluck/             plucked: guzheng, pipa, harp, guitar ...
-  kit/               percussion kits: many pieces on drum keys (a different file format, `muser-yinse-kit`)
-  blow/ bow/         held instruments: winds, reeds, organs / bowed strings (harmonic tables per pitch and dynamic, `muser-yinse-held`)
-  <family>/<owner>/<name>/   the same with an owner level (a person or an organisation): yinse:kit/virtuosity/drums
-  <family>/<name>/
-    <name>.yinse.json  output of muser yinse extract
-    meta.json          name, recording source and license, extraction info (below)
-    README.md          (optional) recording notes, articulations, comparison
-index.json             list of all instruments (generated by scripts/index.py)
-docs/sampling.md       what and how much to record, how to check it
+  strike/ pluck/     struck and plucked: piano, harp, pizzicato, xylophone, bells, timpani ... (format muser-yinse-modal)
+  blow/ bow/         held: winds, reeds, organ / bowed strings (muser-yinse-held)
+  kit/               percussion kits: many pieces, each on its drum key (muser-yinse-kit)
+  <family>/<owner>/<name>/
+    <name>.yinse.json  the output of muser yinse extract
+    meta.json          name, source and license of the recordings, how it was extracted
+    README.md          (optional)
+docs/                extracting, refining
+scripts/index.py     checks every meta.json, writes index.json
+scripts/vsco.py      makes everything under instruments/*/vsco/ from VSCO 2 CE
+scripts/cello.py     makes bow/karoryfer/cello and cello-staccato from Karoryfer x bigcat cello
+index.json           the list of all instruments
+local/               intermediate recordings, working notes (not committed)
 ```
 
-Three kinds of sound, three extractions: struck or plucked sounds that ring away by themselves (`strike/`, `pluck/`; their partials need not be harmonics: bells, bars and drums work), percussion kits (`kit/`), and held sounds that are blown or bowed (`blow/`, `bow/`: long notes at a few dynamics).
-
-## meta.json
-
-```json
-{
-  "name": "grand-piano",
-  "zh": "三角钢琴",
-  "family": "strike",
-  "description": "Yamaha C5 grand piano, two AKG C414 in AB about 12 cm above the strings; dampers",
-  "source": {
-    "title": "Salamander Grand Piano V3 (FreePats SFZ+FLAC 20200602)",
-    "url": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
-    "author": "Alexander Holm",
-    "license": "CC-BY-3.0"
-  },
-  "extracted": { "muser": "0.6.0", "date": "2026-11-11", "recordings": 90, "compare_db": 2.66, "table_version": 2, "command": "muser yinse extract --from sfz:… --pitches 21-108/3 …" }
-}
-```
-
-`source.license` is an [SPDX](https://spdx.org/licenses/) id. `compare_db` is the mean spectral difference on the last line of `muser yinse compare`.
-
-## What can go in
-
-- **The recordings' license must allow redistribution and derivatives** (CC0, CC-BY, CC-BY-SA, public domain, or your own
-  recordings). Partial tables are derived from the recordings: commercial libraries (Kontakt and others), even free ones,
-  cannot be extracted into this repository.
-- For CC-BY / CC-BY-SA recordings, credit them in `meta.json` and the README; an instrument from CC-BY-SA recordings is CC-BY-SA too.
-- No recordings themselves (`.gitignore` keeps the common audio formats out).
-- Run `muser yinse compare` before submitting and put its mean spectral difference in `meta.json`.
-
-How to add an instrument: [CONTRIBUTING.md](CONTRIBUTING.md). What and how much to record: [docs/sampling.md](docs/sampling.md).
+`yinse:<family>/<owner>/<name>` (the owner level is optional) is looked up in this machine's library and in every library on `MUSER_YINSE_PATH`.
 
 ## License
 

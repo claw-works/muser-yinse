@@ -1,0 +1,22 @@
+{
+  "name": "percussion",
+  "owner": "vsco",
+  "zh": "交响打击乐",
+  "family": "kit",
+  "description": "Orchestral and Latin percussion: bass drum, snare (snares on and off, taps), gong, crash and suspended cymbals, tambourine, cowbell, congas, anvil, brake drum, guiro, claves, log drums, triangles, sleigh bells, bell tree, vibra ring. Up to three velocity layers.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (GM-StylePerc.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 84,
+    "compare_db": 3.92,
+    "kit_version": 1,
+    "command": "python3 scripts/vsco.py percussion  # muser yinse extract --kit",
+    "notes": "Sounds that are not single hits are left out: rolls, shakes, the bass-drum rubs, gong scrape, cymbal crescendos and bowed cymbal, ratchets. Cymbals and gong ring as long as the samples but are the least close in timbre."
+  }
+}

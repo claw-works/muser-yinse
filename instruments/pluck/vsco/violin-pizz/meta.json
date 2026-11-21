@@ -1,0 +1,22 @@
+{
+  "name": "violin-pizz",
+  "owner": "vsco",
+  "zh": "独奏小提琴拨弦",
+  "family": "pluck",
+  "description": "Solo violin, pizzicato: 23 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (SViolinPizz.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 23,
+    "compare_db": 2.33,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py violin-pizz  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "flute",
+  "owner": "ixox",
+  "zh": "长笛",
+  "family": "blow",
+  "description": "Concert flute, sustained notes at three dynamics (p, m, f) every minor third from C4 to A6; a solo instrument: overlapping notes are slurred. Plays straight by default, as the library does: add vibrato with `vibrato_depth` (the library's is 5.4 Hz).",
+  "source": {
+    "title": "Ixox Flute (SFZ version, the 'normal' samples of flute 1)",
+    "url": "https://github.com/sfzinstruments/Ixox.Flute",
+    "author": "Xavier Hosxe (SFZ conversion by kinwie)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-15",
+    "recordings": 36,
+    "compare_db": 3.26,
+    "table_version": 1,
+    "command": "muser yinse extract --held <the 36 nor_* samples, level-matched> --vibrato 0,5.4,0.3",
+    "notes": "The library does not make loud notes louder (velocity only picks the sample, and the samples are at uneven levels), so the samples were level-matched first: every pitch equally loud within a dynamic, p / m / f 7 dB apart. Several samples are unsteady in themselves (the level of a note drifts by a few dB), which is most of the 3.4 dB. Staccato, percussive and the second (harmony) flute are not extracted."
+  }
+}

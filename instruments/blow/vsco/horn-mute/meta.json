@@ -1,0 +1,22 @@
+{
+  "name": "horn-mute",
+  "owner": "vsco",
+  "zh": "圆号（阻塞音）",
+  "family": "blow",
+  "description": "French horn (stopped): sustained notes, 9 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (FHornMute.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 34,
+    "compare_db": 2.28,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py horn-mute  # muser yinse extract --held ",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

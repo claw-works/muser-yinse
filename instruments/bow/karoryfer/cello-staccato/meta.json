@@ -1,0 +1,22 @@
+{
+  "name": "cello-staccato",
+  "owner": "karoryfer",
+  "zh": "大提琴（断奏）",
+  "family": "bow",
+  "description": "Cello, staccato: every note is one short bow stroke, whatever its written length.",
+  "source": {
+    "title": "Karoryfer x bigcat cello (SFZ)",
+    "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello",
+    "author": "Karoryfer Samples / bigcat instruments (cello: Kamila Borowiak)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 56,
+    "compare_db": 3.74,
+    "table_version": 1,
+    "command": "CELLO_DIR=<Karoryfer x bigcat cello> python3 scripts/cello.py",
+    "notes": "The layers keep the recordings' own loudness (about 15 dB from p to f); within a layer half of each pitch's deviation from the layer's median is kept. The samples are named an octave below what they sound (C1 is the open C string, 65 Hz): the instrument plays at sounding pitch. Mono recordings. The timbre is the sustained samples' (a stroke is too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the first round robin of the staccato samples. The comparison figure is the sustained instrument's."
+  }
+}

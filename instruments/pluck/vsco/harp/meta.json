@@ -1,0 +1,22 @@
+{
+  "name": "harp",
+  "owner": "vsco",
+  "zh": "竖琴",
+  "family": "pluck",
+  "description": "Harp: 23 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (Harp.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 23,
+    "compare_db": 1.65,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py harp  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

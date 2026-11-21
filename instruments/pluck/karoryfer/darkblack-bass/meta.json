@@ -1,0 +1,22 @@
+{
+  "name": "darkblack-bass",
+  "owner": "karoryfer",
+  "zh": "电贝司（指弹）",
+  "family": "pluck",
+  "description": "Five-string bass guitar (Washburn AB-95, neck pickup) played with the fingers, four velocities every whole tone from B0 to D#4, at sounding pitch (bass parts are written an octave higher). Articulations: `mute` (ghost / dead notes, two velocities), `staccato`, `bridge` (plucked behind the bridge). Notes stop when they end.",
+  "source": {
+    "title": "Black And Blue Basses (SFZ, dark black bass, regular plucks)",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses",
+    "author": "Karoryfer Samples",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 128,
+    "compare_db": 1.64,
+    "table_version": 2,
+    "command": "muser yinse extract <first round robin: plucks on every other semitone; ghost_p / ghost_f as _mute, stac as _staccato, btb as _art-bridge on every fourth> --release 0.2",
+    "notes": "The library maps the samples an octave above what they sound; this instrument plays at sounding pitch (the low B string is key 23). The release noises (no pitch, nothing for the extractor to hold on to) and the open-string behind-the-bridge set are not extracted."
+  }
+}

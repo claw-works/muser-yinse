@@ -1,0 +1,22 @@
+{
+  "name": "babyblue-bass",
+  "owner": "karoryfer",
+  "zh": "电贝司（拨片）",
+  "family": "pluck",
+  "description": "Five-string bass guitar (Thunderbird-shaped, bridge pickup) played with a pick, two velocities every whole tone from B0 to D#4, at sounding pitch. Notes stop when they end.",
+  "source": {
+    "title": "Black And Blue Basses (SFZ, baby blue bass, regular plucks)",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses",
+    "author": "Karoryfer Samples",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 42,
+    "compare_db": 1.42,
+    "table_version": 2,
+    "command": "muser yinse extract <first round robin of every other semitone> --release 0.2",
+    "notes": "The library maps the samples an octave above what they sound; this instrument plays at sounding pitch (the low B string is key 23)."
+  }
+}

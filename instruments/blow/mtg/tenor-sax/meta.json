@@ -1,0 +1,22 @@
+{
+  "name": "tenor-sax",
+  "owner": "mtg",
+  "zh": "次中音萨克斯",
+  "family": "blow",
+  "description": "Tenor saxophone, sustained notes at two dynamics on every semitone (G#2-E5). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+  "source": {
+    "title": "MTG Solo Saxophones (SFZ by kinwie; single notes from the MTG packs on Freesound)",
+    "url": "https://github.com/sfzinstruments/MTG.SoloSax",
+    "author": "Music Technology Group, Universitat Pompeu Fabra (SFZ by kinwie)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 66,
+    "compare_db": 1.5,
+    "table_version": 1,
+    "command": "muser yinse extract --held <the first round-robin samples, level-matched> --vibrato 0,5,0.3",
+    "notes": "The library plays every dynamic layer equally loud (velocity only picks the sample), so the samples were level-matched first: every pitch equally loud within a layer, the layers 8 dB apart. Breath and key-click noises and the other round robins are not extracted."
+  }
+}

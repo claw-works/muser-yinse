@@ -1,0 +1,22 @@
+{
+  "name": "meatbass",
+  "owner": "karoryfer",
+  "zh": "低音提琴",
+  "family": "bow",
+  "description": "Double bass (1958 Otto Rubner, tuned in fifths), bowed long notes at five dynamics every minor third from A0 to A4, down-bows. Every note is a new bow stroke (overlapping notes sound together, as double stops); plays straight by default (`vibrato_depth`).",
+  "source": {
+    "title": "Meatbass (SFZ, arco samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.meatbass",
+    "author": "Karoryfer Samples (bass: Drogomir Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 85,
+    "compare_db": 3.27,
+    "table_version": 1,
+    "command": "muser yinse extract --held <the *_down arco samples> --vibrato 0,5,0.4 --poly",
+    "notes": "The layers keep the recordings' own loudness (16 dB from the softest to the loudest); within a layer half of each pitch's deviation from the layer's median is kept. Pizzicato is pluck/karoryfer/meatbass-pizz."
+  }
+}

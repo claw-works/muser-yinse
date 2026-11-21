@@ -1,0 +1,22 @@
+{
+  "name": "marimba",
+  "owner": "vsco",
+  "zh": "马林巴",
+  "family": "strike",
+  "description": "Marimba: 10 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (Marimba.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 10,
+    "compare_db": 1.12,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py marimba  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

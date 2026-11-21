@@ -1,0 +1,22 @@
+{
+  "name": "violins-tremolo",
+  "owner": "vsco",
+  "zh": "小提琴组震音",
+  "family": "bow",
+  "description": "Violin section, tremolo: sustained notes, 11 sampled pitches; every note is played tremolo, the bow going back and forth about 11 times a second, uneven as measured.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ViolinEnsTrem.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 42,
+    "compare_db": 4.88,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py violins-tremolo  # muser yinse extract --held --ensemble 4 --tremolo",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

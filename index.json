@@ -1,6 +1,82 @@
 {
   "instruments": [
     {
+      "spec": "yinse:blow/cloudbeer/bangdi",
+      "owner": "cloudbeer",
+      "name": "bangdi",
+      "zh": "梆笛",
+      "description": "Bangdi (梆笛), the northern dizi: high bamboo flute with a buzzing membrane, bright and lively; long notes at three dynamics on every semitone, a solo instrument (overlapping notes are slurred), with its usual vibrato as the default. The sustained tone of muser's built-in physical model as a table; flutter tongue, slides and trills as on any held instrument.",
+      "license": "CC0-1.0",
+      "range": [
+        67,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "kb": 43
+    },
+    {
+      "spec": "yinse:blow/cloudbeer/qudi",
+      "owner": "cloudbeer",
+      "name": "qudi",
+      "zh": "曲笛",
+      "description": "Qudi (曲笛), the southern dizi: larger and lower, round and mellow, a lighter membrane; long notes at three dynamics on every semitone, a solo instrument (overlapping notes are slurred), with its usual vibrato as the default. The sustained tone of muser's built-in physical model as a table; flutter tongue, slides and trills as on any held instrument.",
+      "license": "CC0-1.0",
+      "range": [
+        64,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "kb": 49
+    },
+    {
+      "spec": "yinse:blow/cloudbeer/xiao",
+      "owner": "cloudbeer",
+      "name": "xiao",
+      "zh": "洞箫",
+      "description": "Xiao (洞箫): end-blown bamboo flute, low, dark and nearly pure, a soft attack; long notes at three dynamics on every semitone, a solo instrument (overlapping notes are slurred), with its usual vibrato as the default. The sustained tone of muser's built-in physical model as a table; flutter tongue, slides and trills as on any held instrument.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "kb": 62
+    },
+    {
+      "spec": "yinse:blow/ixox/flute",
+      "owner": "ixox",
+      "name": "flute",
+      "zh": "长笛",
+      "description": "Concert flute, sustained notes at three dynamics (p, m, f) every minor third from C4 to A6; a solo instrument: overlapping notes are slurred. Plays straight by default, as the library does: add vibrato with `vibrato_depth` (the library's is 5.4 Hz).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        93
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "kb": 20
+    },
+    {
       "spec": "yinse:blow/karoryfer/bear-sax",
       "owner": "karoryfer",
       "name": "bear-sax",
@@ -16,7 +92,953 @@
         0.24,
         1.0
       ],
+      "kb": 96
+    },
+    {
+      "spec": "yinse:blow/karoryfer/war-tuba",
+      "owner": "karoryfer",
+      "name": "war-tuba",
+      "zh": "大号",
+      "description": "Tuba, sustained notes on every semitone (F1-G3), condenser microphone; one dynamic layer (the library has one too and fakes dynamics with an EQ). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        29,
+        55
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 40
+    },
+    {
+      "spec": "yinse:blow/karoryfer/weresax",
+      "owner": "karoryfer",
+      "name": "weresax",
+      "zh": "中音萨克斯",
+      "description": "Alto saxophone, sustained notes soft and loud on every semitone (C#3-G#5), condenser microphone. A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        49,
+        80
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.45,
+        0.95
+      ],
+      "kb": 90
+    },
+    {
+      "spec": "yinse:blow/mtg/alto-sax",
+      "owner": "mtg",
+      "name": "alto-sax",
+      "zh": "中音萨克斯",
+      "description": "Alto saxophone, sustained notes at two dynamics on every semitone (C#3-A5). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC-BY-4.0",
+      "range": [
+        49,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.5,
+        0.95
+      ],
+      "kb": 63
+    },
+    {
+      "spec": "yinse:blow/mtg/baritone-sax",
+      "owner": "mtg",
+      "name": "baritone-sax",
+      "zh": "上低音萨克斯",
+      "description": "Baritone saxophone, sustained notes at three dynamics on every semitone (C2-A4). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC-BY-4.0",
+      "range": [
+        36,
+        69
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "kb": 146
+    },
+    {
+      "spec": "yinse:blow/mtg/soprano-sax",
+      "owner": "mtg",
+      "name": "soprano-sax",
+      "zh": "高音萨克斯",
+      "description": "Soprano saxophone, sustained notes at two dynamics on every semitone (G#3-E6). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC-BY-4.0",
+      "range": [
+        56,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.5,
+        0.95
+      ],
+      "kb": 51
+    },
+    {
+      "spec": "yinse:blow/mtg/tenor-sax",
+      "owner": "mtg",
+      "name": "tenor-sax",
+      "zh": "次中音萨克斯",
+      "description": "Tenor saxophone, sustained notes at two dynamics on every semitone (G#2-E5). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+      "license": "CC-BY-4.0",
+      "range": [
+        44,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.5,
+        0.95
+      ],
+      "kb": 82
+    },
+    {
+      "spec": "yinse:blow/vsco/bassoon",
+      "owner": "vsco",
+      "name": "bassoon",
+      "zh": "大管",
+      "description": "Bassoon: sustained notes, 13 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        34,
+        75
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 82
+    },
+    {
+      "spec": "yinse:blow/vsco/bassoon-vib",
+      "owner": "vsco",
+      "name": "bassoon-vib",
+      "zh": "大管（揉音）",
+      "description": "Bassoon (vibrato): sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        43,
+        72
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 59
+    },
+    {
+      "spec": "yinse:blow/vsco/clarinet",
+      "owner": "vsco",
+      "name": "clarinet",
+      "zh": "单簧管",
+      "description": "Clarinet: sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        50,
+        89
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 90
+    },
+    {
+      "spec": "yinse:blow/vsco/flute",
+      "owner": "vsco",
+      "name": "flute",
+      "zh": "长笛（不揉）",
+      "description": "Flute (no vibrato): sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 33
+    },
+    {
+      "spec": "yinse:blow/vsco/flute-exp",
+      "owner": "vsco",
+      "name": "flute-exp",
+      "zh": "长笛（表情揉音）",
+      "description": "Flute (expressive vibrato): sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (5.4 cents, 4.8 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 28
+    },
+    {
+      "spec": "yinse:blow/vsco/flute-vib",
+      "owner": "vsco",
+      "name": "flute-vib",
+      "zh": "长笛（揉音）",
+      "description": "Flute (vibrato): sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (9.2 cents, 5.3 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 37
+    },
+    {
+      "spec": "yinse:blow/vsco/horn",
+      "owner": "vsco",
+      "name": "horn",
+      "zh": "圆号",
+      "description": "French horn: sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        33,
+        77
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.24,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        0.65,
+        0.66,
+        0.74,
+        0.75,
+        1.0
+      ],
+      "kb": 71
+    },
+    {
+      "spec": "yinse:blow/vsco/horn-mute",
+      "owner": "vsco",
+      "name": "horn-mute",
+      "zh": "圆号（阻塞音）",
+      "description": "French horn (stopped): sustained notes, 9 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        46,
+        77
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 42
+    },
+    {
+      "spec": "yinse:blow/vsco/oboe",
+      "owner": "vsco",
+      "name": "oboe",
+      "zh": "双簧管（不揉）",
+      "description": "Oboe (no vibrato): sustained notes, 9 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        89
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 49
+    },
+    {
+      "spec": "yinse:blow/vsco/oboe-vib",
+      "owner": "vsco",
+      "name": "oboe-vib",
+      "zh": "双簧管（揉音）",
+      "description": "Oboe (vibrato): sustained notes, 9 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (8 cents, 4.8 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        89
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 56
+    },
+    {
+      "spec": "yinse:blow/vsco/organ-loud",
+      "owner": "vsco",
+      "name": "organ-loud",
+      "zh": "管风琴（强）",
+      "description": "Organ (loud): sustained notes, 21 sampled pitches; plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 59
+    },
+    {
+      "spec": "yinse:blow/vsco/organ-loud-pedal",
+      "owner": "vsco",
+      "name": "organ-loud-pedal",
+      "zh": "管风琴脚键盘（强）",
+      "description": "Organ pedal (loud): sustained notes, 11 sampled pitches; plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 47
+    },
+    {
+      "spec": "yinse:blow/vsco/organ-quiet",
+      "owner": "vsco",
+      "name": "organ-quiet",
+      "zh": "管风琴（弱）",
+      "description": "Organ (quiet): sustained notes, 21 sampled pitches; plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 39
+    },
+    {
+      "spec": "yinse:blow/vsco/organ-quiet-pedal",
+      "owner": "vsco",
+      "name": "organ-quiet-pedal",
+      "zh": "管风琴脚键盘（弱）",
+      "description": "Organ pedal (quiet): sustained notes, 11 sampled pitches; plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 21
+    },
+    {
+      "spec": "yinse:blow/vsco/piccolo",
+      "owner": "vsco",
+      "name": "piccolo",
+      "zh": "短笛",
+      "description": "Piccolo: sustained notes, 5 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (11 cents, 5.5 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        67,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 14
+    },
+    {
+      "spec": "yinse:blow/vsco/trombone",
+      "owner": "vsco",
+      "name": "trombone",
+      "zh": "长号",
+      "description": "Trombone: sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        34,
+        65
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 108
+    },
+    {
+      "spec": "yinse:blow/vsco/trombone-vib",
+      "owner": "vsco",
+      "name": "trombone-vib",
+      "zh": "长号（揉音）",
+      "description": "Trombone (vibrato): sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (7.5 cents, 4.8 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        41,
+        63
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 50
+    },
+    {
+      "spec": "yinse:blow/vsco/trumpet",
+      "owner": "vsco",
+      "name": "trumpet",
+      "zh": "小号",
+      "description": "Trumpet: sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 52
+    },
+    {
+      "spec": "yinse:blow/vsco/trumpet-harmon",
+      "owner": "vsco",
+      "name": "trumpet-harmon",
+      "zh": "小号（哈蒙弱音器）",
+      "description": "Trumpet (harmon mute): sustained notes, 8 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 50
+    },
+    {
+      "spec": "yinse:blow/vsco/trumpet-straight",
+      "owner": "vsco",
+      "name": "trumpet-straight",
+      "zh": "小号（直式弱音器）",
+      "description": "Trumpet (straight mute): sustained notes, 8 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 48
+    },
+    {
+      "spec": "yinse:blow/vsco/trumpet-vib",
+      "owner": "vsco",
+      "name": "trumpet-vib",
+      "zh": "小号（揉音）",
+      "description": "Trumpet (vibrato): sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (12 cents, 5.7 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 81
+    },
+    {
+      "spec": "yinse:blow/vsco/tuba",
+      "owner": "vsco",
+      "name": "tuba",
+      "zh": "大号",
+      "description": "Tuba: sustained notes, 9 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        29,
+        62
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 58
+    },
+    {
+      "spec": "yinse:bow/karoryfer/cello",
+      "owner": "karoryfer",
+      "name": "cello",
+      "zh": "大提琴",
+      "description": "Cello, bowed long notes at four dynamics (p, mp, mf, f) every minor third from C2 to C6, down-bows. Every note is a new bow stroke (overlapping notes sound together, as double stops); vibrato by default (`vibrato_depth`).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.3,
+        0.5,
+        0.7,
+        0.95
+      ],
+      "kb": 100
+    },
+    {
+      "spec": "yinse:bow/karoryfer/cello-staccato",
+      "owner": "karoryfer",
+      "name": "cello-staccato",
+      "zh": "大提琴（断奏）",
+      "description": "Cello, staccato: every note is one short bow stroke, whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.3,
+        0.5,
+        0.7,
+        0.95
+      ],
+      "kb": 100
+    },
+    {
+      "spec": "yinse:bow/karoryfer/meatbass",
+      "owner": "karoryfer",
+      "name": "meatbass",
+      "zh": "低音提琴",
+      "description": "Double bass (1958 Otto Rubner, tuned in fifths), bowed long notes at five dynamics every minor third from A0 to A4, down-bows. Every note is a new bow stroke (overlapping notes sound together, as double stops); plays straight by default (`vibrato_depth`).",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        69
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        0.97
+      ],
+      "kb": 135
+    },
+    {
+      "spec": "yinse:bow/vsco/cellos",
+      "owner": "vsco",
+      "name": "cellos",
+      "zh": "大提琴组",
+      "description": "Cello section: sustained notes, 13 sampled pitches; every note is played by four voices slightly apart in pitch (a section). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        77
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        1.0
+      ],
       "kb": 92
+    },
+    {
+      "spec": "yinse:bow/vsco/cellos-spiccato",
+      "owner": "vsco",
+      "name": "cellos-spiccato",
+      "zh": "大提琴组跳弓",
+      "description": "Cello section, spiccato: every note is one short bounced stroke (90 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        77
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.32,
+        0.33,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 92
+    },
+    {
+      "spec": "yinse:bow/vsco/cellos-tremolo",
+      "owner": "vsco",
+      "name": "cellos-tremolo",
+      "zh": "大提琴组震音",
+      "description": "Cello section, tremolo: sustained notes, 14 sampled pitches; every note is played tremolo, the bow going back and forth about 12 times a second, uneven as measured.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        77
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 106
+    },
+    {
+      "spec": "yinse:bow/vsco/contrabass",
+      "owner": "vsco",
+      "name": "contrabass",
+      "zh": "独奏低音提琴（不揉）",
+      "description": "Solo contrabass (no vibrato): sustained notes, 14 sampled pitches; every note is a new bow stroke; overlapping notes sound together. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        59
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 124
+    },
+    {
+      "spec": "yinse:bow/vsco/contrabass-spiccato",
+      "owner": "vsco",
+      "name": "contrabass-spiccato",
+      "zh": "独奏低音提琴跳弓",
+      "description": "Solo contrabass, spiccato: every note is one short bounced stroke (150 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        59
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 124
+    },
+    {
+      "spec": "yinse:bow/vsco/contrabass-tremolo",
+      "owner": "vsco",
+      "name": "contrabass-tremolo",
+      "zh": "独奏低音提琴震音",
+      "description": "Solo contrabass, tremolo: sustained notes, 8 sampled pitches; every note is played tremolo, the bow going back and forth about 15 times a second, uneven as measured.",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        59
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 81
+    },
+    {
+      "spec": "yinse:bow/vsco/contrabass-vib",
+      "owner": "vsco",
+      "name": "contrabass-vib",
+      "zh": "独奏低音提琴（揉弦）",
+      "description": "Solo contrabass (vibrato): sustained notes, 13 sampled pitches; every note is a new bow stroke; overlapping notes sound together. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        30,
+        59
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 113
+    },
+    {
+      "spec": "yinse:bow/vsco/violas",
+      "owner": "vsco",
+      "name": "violas",
+      "zh": "中提琴组",
+      "description": "Viola section: sustained notes, 13 sampled pitches; every note is played by four voices slightly apart in pitch (a section). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 74
+    },
+    {
+      "spec": "yinse:bow/vsco/violas-spiccato",
+      "owner": "vsco",
+      "name": "violas-spiccato",
+      "zh": "中提琴组跳弓",
+      "description": "Viola section, spiccato: every note is one short bounced stroke (85 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 73
+    },
+    {
+      "spec": "yinse:bow/vsco/violas-tremolo",
+      "owner": "vsco",
+      "name": "violas-tremolo",
+      "zh": "中提琴组震音",
+      "description": "Viola section, tremolo: sustained notes, 12 sampled pitches; every note is played tremolo, the bow going back and forth about 10 times a second, uneven as measured.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 80
+    },
+    {
+      "spec": "yinse:bow/vsco/violin",
+      "owner": "vsco",
+      "name": "violin",
+      "zh": "独奏小提琴（揉弦）",
+      "description": "Solo violin (vibrato): sustained notes, 15 sampled pitches; every note is a new bow stroke; overlapping notes sound together. Vibrato as measured in the samples by default (13 cents, 5.3 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 95
+    },
+    {
+      "spec": "yinse:bow/vsco/violin-spiccato",
+      "owner": "vsco",
+      "name": "violin-spiccato",
+      "zh": "独奏小提琴跳弓",
+      "description": "Solo violin, spiccato: every note is one short bounced stroke (55 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 73
+    },
+    {
+      "spec": "yinse:bow/vsco/violin-tremolo",
+      "owner": "vsco",
+      "name": "violin-tremolo",
+      "zh": "独奏小提琴震音",
+      "description": "Solo violin, tremolo: sustained notes, 14 sampled pitches; every note is played tremolo, the bow going back and forth about 12 times a second, uneven as measured.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 75
+    },
+    {
+      "spec": "yinse:bow/vsco/violins",
+      "owner": "vsco",
+      "name": "violins",
+      "zh": "小提琴组",
+      "description": "Violin section: sustained notes, 11 sampled pitches; every note is played by four voices slightly apart in pitch (a section). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 54
+    },
+    {
+      "spec": "yinse:bow/vsco/violins-spiccato",
+      "owner": "vsco",
+      "name": "violins-spiccato",
+      "zh": "小提琴组跳弓",
+      "description": "Violin section, spiccato: every note is one short bounced stroke (140 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 54
+    },
+    {
+      "spec": "yinse:bow/vsco/violins-tremolo",
+      "owner": "vsco",
+      "name": "violins-tremolo",
+      "zh": "小提琴组震音",
+      "description": "Violin section, tremolo: sustained notes, 11 sampled pitches; every note is played tremolo, the bow going back and forth about 11 times a second, uneven as measured.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.49,
+        0.5,
+        1.0
+      ],
+      "kb": 64
     },
     {
       "spec": "yinse:kit/cloudbeer/acoustic-drums",
@@ -147,7 +1169,7 @@
           "平叮叮镲"
         ]
       ],
-      "kb": 66
+      "kb": 61
     },
     {
       "spec": "yinse:kit/cloudbeer/jingju-luogu",
@@ -243,7 +1265,7 @@
           "碰铃"
         ]
       ],
-      "kb": 22
+      "kb": 17
     },
     {
       "spec": "yinse:kit/virtuosity/drums",
@@ -467,6 +1489,326 @@
       "kb": 251
     },
     {
+      "spec": "yinse:kit/vsco/percussion",
+      "owner": "vsco",
+      "name": "percussion",
+      "zh": "交响打击乐",
+      "description": "Orchestral and Latin percussion: bass drum, snare (snares on and off, taps), gong, crash and suspended cymbals, tambourine, cowbell, congas, anvil, brake drum, guiro, claves, log drums, triangles, sleigh bells, bell tree, vibra ring. Up to three velocity layers.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        94
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "bass_drum",
+          "大鼓"
+        ],
+        [
+          37,
+          "snare_taps",
+          "小军鼓轻点"
+        ],
+        [
+          38,
+          "snare",
+          "小军鼓"
+        ],
+        [
+          40,
+          "snare_off",
+          "小军鼓（松开响弦）"
+        ],
+        [
+          46,
+          "gong",
+          "大锣"
+        ],
+        [
+          49,
+          "crash",
+          "对镲"
+        ],
+        [
+          51,
+          "sus_cymbal",
+          "吊镲（槌）"
+        ],
+        [
+          54,
+          "tambourine",
+          "铃鼓"
+        ],
+        [
+          56,
+          "cowbell",
+          "牛铃"
+        ],
+        [
+          59,
+          "sus_cymbal_stick",
+          "吊镲（鼓棒）"
+        ],
+        [
+          60,
+          "quinto_tap",
+          "高音康加轻拍"
+        ],
+        [
+          61,
+          "quinto",
+          "高音康加"
+        ],
+        [
+          62,
+          "conga_tap",
+          "康加轻拍"
+        ],
+        [
+          63,
+          "conga",
+          "康加"
+        ],
+        [
+          64,
+          "tumba_tap",
+          "低音康加轻拍"
+        ],
+        [
+          65,
+          "tumba",
+          "低音康加"
+        ],
+        [
+          67,
+          "anvil",
+          "铁砧"
+        ],
+        [
+          68,
+          "brake_drum",
+          "刹车鼓"
+        ],
+        [
+          72,
+          "guiro",
+          "刮瓜"
+        ],
+        [
+          75,
+          "claves",
+          "响棒"
+        ],
+        [
+          76,
+          "log_drum_high",
+          "木鼓（高）"
+        ],
+        [
+          77,
+          "log_drum_low",
+          "木鼓（低）"
+        ],
+        [
+          78,
+          "triangle_small_muted",
+          "小三角铁（捂住）"
+        ],
+        [
+          79,
+          "triangle_small",
+          "小三角铁"
+        ],
+        [
+          80,
+          "triangle_large_muted",
+          "大三角铁（捂住）"
+        ],
+        [
+          81,
+          "triangle_large",
+          "大三角铁"
+        ],
+        [
+          82,
+          "sleigh_bells",
+          "雪橇铃"
+        ],
+        [
+          83,
+          "bell_tree_1",
+          "音树 1"
+        ],
+        [
+          84,
+          "bell_tree_2",
+          "音树 2"
+        ],
+        [
+          85,
+          "bell_tree_3",
+          "音树 3"
+        ],
+        [
+          86,
+          "bell_tree_4",
+          "音树 4"
+        ],
+        [
+          94,
+          "vibra_ring",
+          "振铃"
+        ]
+      ],
+      "kb": 144
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/babyblue-bass",
+      "owner": "karoryfer",
+      "name": "babyblue-bass",
+      "zh": "电贝司（拨片）",
+      "description": "Five-string bass guitar (Thunderbird-shaped, bridge pickup) played with a pick, two velocities every whole tone from B0 to D#4, at sounding pitch. Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        23,
+        63
+      ],
+      "articulations": [],
+      "kb": 315
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/cello-pizz",
+      "owner": "karoryfer",
+      "name": "cello-pizz",
+      "zh": "大提琴拨弦",
+      "description": "Cello, pizzicato, one velocity every minor third from C2 to C5.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        72
+      ],
+      "articulations": [],
+      "kb": 80
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/darkblack-bass",
+      "owner": "karoryfer",
+      "name": "darkblack-bass",
+      "zh": "电贝司（指弹）",
+      "description": "Five-string bass guitar (Washburn AB-95, neck pickup) played with the fingers, four velocities every whole tone from B0 to D#4, at sounding pitch (bass parts are written an octave higher). Articulations: `mute` (ghost / dead notes, two velocities), `staccato`, `bridge` (plucked behind the bridge). Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        23,
+        63
+      ],
+      "articulations": [
+        "bridge",
+        "mute",
+        "staccato"
+      ],
+      "kb": 715
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/meatbass-pizz",
+      "owner": "karoryfer",
+      "name": "meatbass-pizz",
+      "zh": "低音提琴拨弦",
+      "description": "Double bass (1958 Otto Rubner), pizzicato, four velocities every minor third from A0 to C4.",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        60
+      ],
+      "articulations": [],
+      "kb": 364
+    },
+    {
+      "spec": "yinse:pluck/vsco/cellos-pizz",
+      "owner": "vsco",
+      "name": "cellos-pizz",
+      "zh": "大提琴组拨弦",
+      "description": "Cello section, pizzicato: 26 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        77
+      ],
+      "articulations": [],
+      "kb": 87
+    },
+    {
+      "spec": "yinse:pluck/vsco/contrabass-pizz",
+      "owner": "vsco",
+      "name": "contrabass-pizz",
+      "zh": "独奏低音提琴拨弦",
+      "description": "Solo contrabass, pizzicato: 20 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        59
+      ],
+      "articulations": [],
+      "kb": 87
+    },
+    {
+      "spec": "yinse:pluck/vsco/harp",
+      "owner": "vsco",
+      "name": "harp",
+      "zh": "竖琴",
+      "description": "Harp: 23 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        101
+      ],
+      "articulations": [],
+      "kb": 75
+    },
+    {
+      "spec": "yinse:pluck/vsco/violas-pizz",
+      "owner": "vsco",
+      "name": "violas-pizz",
+      "zh": "中提琴组拨弦",
+      "description": "Viola section, pizzicato: 23 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        86
+      ],
+      "articulations": [],
+      "kb": 70
+    },
+    {
+      "spec": "yinse:pluck/vsco/violin-pizz",
+      "owner": "vsco",
+      "name": "violin-pizz",
+      "zh": "独奏小提琴拨弦",
+      "description": "Solo violin, pizzicato: 23 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "kb": 62
+    },
+    {
+      "spec": "yinse:pluck/vsco/violins-pizz",
+      "owner": "vsco",
+      "name": "violins-pizz",
+      "zh": "小提琴组拨弦",
+      "description": "Violin section, pizzicato: 22 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        86
+      ],
+      "articulations": [],
+      "kb": 76
+    },
+    {
       "spec": "yinse:strike/grand-piano",
       "name": "grand-piano",
       "zh": "三角钢琴",
@@ -478,6 +1820,76 @@
       ],
       "articulations": [],
       "kb": 602
+    },
+    {
+      "spec": "yinse:strike/vsco/glockenspiel",
+      "owner": "vsco",
+      "name": "glockenspiel",
+      "zh": "钟琴",
+      "description": "Glockenspiel: 6 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        67,
+        96
+      ],
+      "articulations": [],
+      "kb": 14
+    },
+    {
+      "spec": "yinse:strike/vsco/marimba",
+      "owner": "vsco",
+      "name": "marimba",
+      "zh": "马林巴",
+      "description": "Marimba: 10 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        41,
+        96
+      ],
+      "articulations": [],
+      "kb": 24
+    },
+    {
+      "spec": "yinse:strike/vsco/timpani",
+      "owner": "vsco",
+      "name": "timpani",
+      "zh": "定音鼓",
+      "description": "Timpani: 14 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        42,
+        54
+      ],
+      "articulations": [],
+      "kb": 69
+    },
+    {
+      "spec": "yinse:strike/vsco/tubular-bells",
+      "owner": "vsco",
+      "name": "tubular-bells",
+      "zh": "管钟",
+      "description": "Tubular bells: 4 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        77
+      ],
+      "articulations": [],
+      "kb": 28
+    },
+    {
+      "spec": "yinse:strike/vsco/xylophone",
+      "owner": "vsco",
+      "name": "xylophone",
+      "zh": "木琴",
+      "description": "Xylophone: 8 recordings; notes ring on after they end.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "kb": 22
     }
   ]
 }

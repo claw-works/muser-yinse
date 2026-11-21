@@ -1,0 +1,22 @@
+{
+  "name": "trombone-vib",
+  "owner": "vsco",
+  "zh": "长号（揉音）",
+  "family": "blow",
+  "description": "Trombone (vibrato): sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (7.5 cents, 4.8 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (TromboneVib.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 24,
+    "compare_db": 3.53,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py trombone-vib  # muser yinse extract --held ",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

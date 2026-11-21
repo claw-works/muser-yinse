@@ -1,0 +1,22 @@
+{
+  "name": "contrabass-vib",
+  "owner": "vsco",
+  "zh": "独奏低音提琴（揉弦）",
+  "family": "bow",
+  "description": "Solo contrabass (vibrato): sustained notes, 13 sampled pitches; every note is a new bow stroke; overlapping notes sound together. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ContrabassSusVB.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 52,
+    "compare_db": 3.05,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py contrabass-vib  # muser yinse extract --held --poly",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

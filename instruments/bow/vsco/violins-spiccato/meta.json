@@ -1,0 +1,22 @@
+{
+  "name": "violins-spiccato",
+  "owner": "vsco",
+  "zh": "小提琴组跳弓",
+  "family": "bow",
+  "description": "Violin section, spiccato: every note is one short bounced stroke (140 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ViolinEnsSpic.sfz, timbre from ViolinEnsSusVib.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 66,
+    "compare_db": 3.52,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py violins-spiccato  # muser yinse extract --held <long> --strokes <spiccato> --ensemble 4",
+    "notes": "The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the spiccato samples. The comparison figure is the sustained instrument's: a stroke cannot be compared with a long note."
+  }
+}

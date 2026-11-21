@@ -1,0 +1,22 @@
+{
+  "name": "weresax",
+  "owner": "karoryfer",
+  "zh": "中音萨克斯",
+  "family": "blow",
+  "description": "Alto saxophone, sustained notes soft and loud on every semitone (C#3-G#5), condenser microphone. A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+  "source": {
+    "title": "Weresax (SFZ, the sax instrument's piano and forte samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.weresax",
+    "author": "Karoryfer Samples",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 64,
+    "compare_db": 3.74,
+    "table_version": 1,
+    "command": "muser yinse extract --held <first round robin, condenser mic> --vibrato 0,5,0.3",
+    "notes": "Within a layer the pitches keep the recordings' own relative levels; the two layers are set 8 dB apart (3 dB in the recordings, the rest is the library's velocity tracking). The averaged spectrum of every note is within 1 dB of the sample; the frame-by-frame figure is higher and not understood yet."
+  }
+}

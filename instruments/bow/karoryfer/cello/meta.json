@@ -1,0 +1,22 @@
+{
+  "name": "cello",
+  "owner": "karoryfer",
+  "zh": "大提琴",
+  "family": "bow",
+  "description": "Cello, bowed long notes at four dynamics (p, mp, mf, f) every minor third from C2 to C6, down-bows. Every note is a new bow stroke (overlapping notes sound together, as double stops); vibrato by default (`vibrato_depth`).",
+  "source": {
+    "title": "Karoryfer x bigcat cello (SFZ)",
+    "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello",
+    "author": "Karoryfer Samples / bigcat instruments (cello: Kamila Borowiak)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 68,
+    "compare_db": 3.74,
+    "table_version": 1,
+    "command": "CELLO_DIR=<Karoryfer x bigcat cello> python3 scripts/cello.py",
+    "notes": "The layers keep the recordings' own loudness (about 15 dB from p to f); within a layer half of each pitch's deviation from the layer's median is kept. The samples are named an octave below what they sound (C1 is the open C string, 65 Hz): the instrument plays at sounding pitch. Mono recordings. The long notes were recorded without vibrato; the default vibrato (15 cents, 5.5 Hz) is a choice, and it moves all harmonics together (a real cello's body resonances stay put). Up-bows and the scripted marcato are not extracted; staccato is bow/karoryfer/cello-staccato, pizzicato is pluck/karoryfer/cello-pizz."
+  }
+}

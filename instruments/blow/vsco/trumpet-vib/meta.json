@@ -1,0 +1,22 @@
+{
+  "name": "trumpet-vib",
+  "owner": "vsco",
+  "zh": "小号（揉音）",
+  "family": "blow",
+  "description": "Trumpet (vibrato): sustained notes, 11 sampled pitches; a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (12 cents, 5.7 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (TrumpetSusVib.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 44,
+    "compare_db": 4.74,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py trumpet-vib  # muser yinse extract --held ",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "contrabass-tremolo",
+  "owner": "vsco",
+  "zh": "独奏低音提琴震音",
+  "family": "bow",
+  "description": "Solo contrabass, tremolo: sustained notes, 8 sampled pitches; every note is played tremolo, the bow going back and forth about 15 times a second, uneven as measured.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ContrabassTrem.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 32,
+    "compare_db": 6.17,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py contrabass-tremolo  # muser yinse extract --held --poly --tremolo",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

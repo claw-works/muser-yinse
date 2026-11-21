@@ -1,0 +1,22 @@
+{
+  "name": "glockenspiel",
+  "owner": "vsco",
+  "zh": "钟琴",
+  "family": "strike",
+  "description": "Glockenspiel: 6 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (Glockenspiel.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 6,
+    "compare_db": 0.81,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py glockenspiel  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

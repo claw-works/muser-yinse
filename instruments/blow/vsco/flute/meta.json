@@ -1,0 +1,22 @@
+{
+  "name": "flute",
+  "owner": "vsco",
+  "zh": "长笛（不揉）",
+  "family": "blow",
+  "description": "Flute (no vibrato): sustained notes, 10 sampled pitches; a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (FluteSusNV.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 38,
+    "compare_db": 2.41,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py flute  # muser yinse extract --held ",
+    "notes": "Levels are what the library plays: its per-sample volume and velocity tracking are applied, every sample entered at the bottom and the top of its velocity range. Only the first four seconds of each (long) sample are measured."
+  }
+}

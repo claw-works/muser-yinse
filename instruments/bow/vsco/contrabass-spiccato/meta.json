@@ -1,0 +1,22 @@
+{
+  "name": "contrabass-spiccato",
+  "owner": "vsco",
+  "zh": "独奏低音提琴跳弓",
+  "family": "bow",
+  "description": "Solo contrabass, spiccato: every note is one short bounced stroke (150 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ContrabassSpic.sfz, timbre from ContrabassSusNV.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 77,
+    "compare_db": 2.91,
+    "table_version": 1,
+    "command": "python3 scripts/vsco.py contrabass-spiccato  # muser yinse extract --held <long> --strokes <spiccato> --poly",
+    "notes": "The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the spiccato samples. The comparison figure is the sustained instrument's: a stroke cannot be compared with a long note."
+  }
+}

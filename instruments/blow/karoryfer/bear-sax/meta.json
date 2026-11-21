@@ -14,7 +14,7 @@
     "muser": "0.6.1-dev",
     "date": "2026-11-15",
     "recordings": 64,
-    "compare_db": 1.67,
+    "compare_db": 1.57,
     "table_version": 1,
     "command": "muser yinse extract --held --from sfz:Programs/2-solo-poly.sfz --pitches 37-68 --layers '[{\"at\":0.24,\"params\":{\"cc\":{\"1\":30}}},{\"at\":1.0,\"params\":{\"cc\":{\"1\":127}}}]' --hold 3",
     "notes": "The library's dynamics are on controller 1: the soft layer is the sample it plays at cc1=30, the loud one at cc1=127. Only the sustain articulation; staccato, subtone and growl are not extracted."

@@ -1,0 +1,22 @@
+{
+  "name": "violas-pizz",
+  "owner": "vsco",
+  "zh": "中提琴组拨弦",
+  "family": "pluck",
+  "description": "Viola section, pizzicato: 23 recordings; notes ring on after they end.",
+  "source": {
+    "title": "VSCO 2: Community Edition 1.1.0 (ViolaEnsPizz.sfz)",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1",
+    "date": "2026-11-21",
+    "recordings": 23,
+    "compare_db": 3.68,
+    "table_version": 2,
+    "command": "python3 scripts/vsco.py violas-pizz  # muser yinse extract",
+    "notes": "Levels are what the library plays at the middle of each velocity layer."
+  }
+}

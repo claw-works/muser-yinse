@@ -1,0 +1,22 @@
+{
+  "name": "cello-pizz",
+  "owner": "karoryfer",
+  "zh": "大提琴拨弦",
+  "family": "pluck",
+  "description": "Cello, pizzicato, one velocity every minor third from C2 to C5.",
+  "source": {
+    "title": "Karoryfer x bigcat cello (SFZ, pizzicato samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello",
+    "author": "Karoryfer Samples / bigcat instruments (cello: Kamila Borowiak)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 13,
+    "compare_db": 2.17,
+    "table_version": 2,
+    "command": "muser yinse extract <the first round-robin pizzicato samples>",
+    "notes": "The samples are named an octave below what they sound; the instrument plays at sounding pitch. The recordings carry a low rumble (about 32 Hz)."
+  }
+}

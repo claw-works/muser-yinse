@@ -2,8 +2,16 @@
 
 [English](README.md) | 简体中文
 
-[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的模态乐器、打击乐套件和拖长音的乐器（吹的、拉的）（`*.yinse.json`）。
-每件乐器只是一张张分音表（频率、两段衰减、一组弦之间的拍、左右声道、起音的相位、分频段的起音噪声、演奏法），没有音频，几十到几百 KB。
+[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的乐器（`*.yinse.json`）。每件乐器只是一组量出来的数——
+敲的拨的是分音表（频率、衰减、起音噪声），吹的拉的是每个音高每层力度的泛音、噪声、起音和揉音，打击乐是每件的共振和分频带噪声——
+没有音频，十几到几百 KB。
+
+| 想做什么 | 看 |
+|---|---|
+| 用这里的乐器 | 下面的[用法](#用法)和[乐器](#乐器) |
+| 把自己的录音做成乐器 | [docs/extracting.zh-CN.md](docs/extracting.zh-CN.md)：录什么、怎么录、命令、怎么检查 |
+| 拿采样库做一整套，或者提取出来听着不对 | [docs/refining.zh-CN.md](docs/refining.zh-CN.md)：精修 |
+| 把乐器放进这个库 | [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) |
 
 ## 用法
 
@@ -26,10 +34,29 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | 写法 | 乐器 | 音域 | 录音来源 · 许可证 |
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [三角钢琴](instruments/strike/grand-piano/)（雅马哈 C5，有制音器） | A0-C8 | Alexander Holm 的 Salamander Grand Piano · CC BY 3.0 |
+| `yinse:blow/ixox/flute` | [长笛](instruments/blow/ixox/flute/)：长音，轻中重三层，连奏 | C4-A6 | Xavier Hosxe 的 Ixox Flute · CC BY 4.0 |
 | `yinse:blow/karoryfer/bear-sax` | [上低音萨克斯](instruments/blow/karoryfer/bear-sax/)（1926 年的 Conn）：长音，轻重两层，连奏 | C#2-G#4 | Karoryfer Samples 的 Bear Sax · CC0 |
+| `yinse:blow/mtg/soprano-sax` · `alto-sax` · `tenor-sax` · `baritone-sax` | [高音](instruments/blow/mtg/soprano-sax/)、[中音](instruments/blow/mtg/alto-sax/)、[次中音](instruments/blow/mtg/tenor-sax/)、[上低音](instruments/blow/mtg/baritone-sax/)萨克斯：长音，轻重两层（上低音三层），连奏 | G#3-E6 · C#3-A5 · G#2-E5 · C2-A4 | MTG Solo Saxophones（MTG-UPF，kinwie 做的 SFZ）· CC BY 4.0 |
+| `yinse:blow/karoryfer/weresax` | [中音萨克斯](instruments/blow/karoryfer/weresax/)：长音，轻重两层，连奏 | C#3-G#5 | Karoryfer Samples 的 Weresax · CC0 |
+| `yinse:blow/karoryfer/war-tuba` | [大号](instruments/blow/karoryfer/war-tuba/)：长音，一层，连奏 | F1-G3 | Karoryfer Samples 的 War Tuba · CC0 |
+| `yinse:bow/karoryfer/cello` · `cello-staccato` | [大提琴](instruments/bow/karoryfer/cello/)（拉奏）：长音，四层力度，揉弦；[断奏](instruments/bow/karoryfer/cello-staccato/)（每个音是一下短弓） | C2-C6 | Karoryfer x bigcat cello · CC0 |
+| `yinse:bow/karoryfer/meatbass` | [低音提琴](instruments/bow/karoryfer/meatbass/)（拉奏）：长音，五层力度 | A0-A4 | Karoryfer Samples 的 Meatbass · CC0 |
+| `yinse:pluck/karoryfer/cello-pizz` · `meatbass-pizz` | [大提琴](instruments/pluck/karoryfer/cello-pizz/)、[低音提琴](instruments/pluck/karoryfer/meatbass-pizz/)拨弦 | C2-C5 · A0-C4 | Karoryfer x bigcat cello、Meatbass · CC0 |
+| `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | 电贝司：[指弹](instruments/pluck/karoryfer/darkblack-bass/)（四层力度；鬼音、断奏、琴桥后拨弦）、[拨片](instruments/pluck/karoryfer/babyblue-bass/)（两层），按实际音高 | B0-D#4 | Karoryfer Samples 的 Black And Blue Basses · CC0 |
+| `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
 | `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · 许可证还没核实 |
 | `yinse:kit/cloudbeer/jingju-luogu` | [京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.luogu`） | 键 36-81 | 京剧与鼓乐的录音 · 许可证还没核实 |
+
+### VSCO 2 Community Edition 管弦乐团
+
+从 Versilian Studios 的 [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE)（CC0）提取的 50 件乐器，都在 `vsco` 名下，由 [`scripts/vsco.py`](scripts/vsco.py) 一条命令做出来：
+
+- **拉弦（声部每个音四个人；`-spiccato` 跳弓、`-tremolo` 震音各是一件）**（`yinse:bow/vsco/…`）：[`cellos`](instruments/bow/vsco/cellos/)、[`cellos-spiccato`](instruments/bow/vsco/cellos-spiccato/)、[`cellos-tremolo`](instruments/bow/vsco/cellos-tremolo/)、[`contrabass`](instruments/bow/vsco/contrabass/)、[`contrabass-spiccato`](instruments/bow/vsco/contrabass-spiccato/)、[`contrabass-tremolo`](instruments/bow/vsco/contrabass-tremolo/)、[`contrabass-vib`](instruments/bow/vsco/contrabass-vib/)、[`violas`](instruments/bow/vsco/violas/)、[`violas-spiccato`](instruments/bow/vsco/violas-spiccato/)、[`violas-tremolo`](instruments/bow/vsco/violas-tremolo/)、[`violin`](instruments/bow/vsco/violin/)、[`violin-spiccato`](instruments/bow/vsco/violin-spiccato/)、[`violin-tremolo`](instruments/bow/vsco/violin-tremolo/)、[`violins`](instruments/bow/vsco/violins/)、[`violins-spiccato`](instruments/bow/vsco/violins-spiccato/)、[`violins-tremolo`](instruments/bow/vsco/violins-tremolo/)
+- **木管、铜管、管风琴**（`yinse:blow/vsco/…`）：[`bassoon`](instruments/blow/vsco/bassoon/)、[`bassoon-vib`](instruments/blow/vsco/bassoon-vib/)、[`clarinet`](instruments/blow/vsco/clarinet/)、[`flute`](instruments/blow/vsco/flute/)、[`flute-exp`](instruments/blow/vsco/flute-exp/)、[`flute-vib`](instruments/blow/vsco/flute-vib/)、[`horn`](instruments/blow/vsco/horn/)、[`horn-mute`](instruments/blow/vsco/horn-mute/)、[`oboe`](instruments/blow/vsco/oboe/)、[`oboe-vib`](instruments/blow/vsco/oboe-vib/)、[`organ-loud`](instruments/blow/vsco/organ-loud/)、[`organ-loud-pedal`](instruments/blow/vsco/organ-loud-pedal/)、[`organ-quiet`](instruments/blow/vsco/organ-quiet/)、[`organ-quiet-pedal`](instruments/blow/vsco/organ-quiet-pedal/)、[`piccolo`](instruments/blow/vsco/piccolo/)、[`trombone`](instruments/blow/vsco/trombone/)、[`trombone-vib`](instruments/blow/vsco/trombone-vib/)、[`trumpet`](instruments/blow/vsco/trumpet/)、[`trumpet-harmon`](instruments/blow/vsco/trumpet-harmon/)、[`trumpet-straight`](instruments/blow/vsco/trumpet-straight/)、[`trumpet-vib`](instruments/blow/vsco/trumpet-vib/)、[`tuba`](instruments/blow/vsco/tuba/)
+- **竖琴与拨弦**（`yinse:pluck/vsco/…`）：[`cellos-pizz`](instruments/pluck/vsco/cellos-pizz/)、[`contrabass-pizz`](instruments/pluck/vsco/contrabass-pizz/)、[`harp`](instruments/pluck/vsco/harp/)、[`violas-pizz`](instruments/pluck/vsco/violas-pizz/)、[`violin-pizz`](instruments/pluck/vsco/violin-pizz/)、[`violins-pizz`](instruments/pluck/vsco/violins-pizz/)
+- **键盘打击乐与定音鼓**（`yinse:strike/vsco/…`）：[`glockenspiel`](instruments/strike/vsco/glockenspiel/)、[`marimba`](instruments/strike/vsco/marimba/)、[`timpani`](instruments/strike/vsco/timpani/)、[`tubular-bells`](instruments/strike/vsco/tubular-bells/)、[`xylophone`](instruments/strike/vsco/xylophone/)
+- **打击乐**（`yinse:kit/vsco/…`）：[`percussion`](instruments/kit/vsco/percussion/)
 
 带演奏法的完整清单在 [index.json](index.json)。
 
@@ -37,49 +64,22 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 
 ```
 instruments/
-  strike/            敲击：扬琴、钢琴、钟、马林巴……
-  pluck/             拨弦：古筝、琵琶、竖琴、吉他……
-  kit/               打击乐套件：很多件，各占鼓键（另一种文件格式 `muser-yinse-kit`）
-  blow/ bow/         拖长音的乐器：管乐、簧管、风琴 / 拉弦（每个音高、每种力度一张泛音表，`muser-yinse-held`）
-  <类>/<作者>/<名>/      中间可以多一级作者（个人或组织）：yinse:kit/virtuosity/drums
-  <类>/<名>/
+  strike/ pluck/     敲的、拨的：钢琴、竖琴、拨弦、木琴、钟、定音鼓……（格式 muser-yinse-modal）
+  blow/ bow/         拖长音的：管乐、簧管、风琴 / 拉弦（muser-yinse-held）
+  kit/               打击乐套件：很多件，各占鼓键（muser-yinse-kit）
+  <类>/<作者>/<名>/
     <名>.yinse.json  muser yinse extract 的输出
-    meta.json        名字、录音来源与许可证、提取信息（见下）
-    README.md        （可选）录音说明、演奏法、对比结果
-index.json           全部乐器的清单（scripts/index.py 生成）
+    meta.json        名字、录音来源与许可证、怎么提取的
+    README.md        （可选）
+docs/                提取、精修
+scripts/index.py     检查 meta.json，生成 index.json
+scripts/vsco.py      从 VSCO 2 CE 做出 instruments/*/vsco/ 的全部乐器
+scripts/cello.py     从 Karoryfer x bigcat cello 做出 bow/karoryfer/cello、cello-staccato
+index.json           全部乐器的清单
+local/               中间的录音、处理记录（不进仓库）
 ```
 
-只收敲一下、拨一下就自己衰减的乐器（分音不必成整数倍：钟、木琴、鼓也可以）：提取方法不适合吹管、拉弦这类持续发声的声音。
-
-## meta.json
-
-```json
-{
-  "name": "grand-piano",
-  "zh": "三角钢琴",
-  "family": "strike",
-  "description": "Yamaha C5 grand piano, two AKG C414 in AB about 12 cm above the strings; dampers",
-  "source": {
-    "title": "Salamander Grand Piano V3 (FreePats SFZ+FLAC 20200602)",
-    "url": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
-    "author": "Alexander Holm",
-    "license": "CC-BY-3.0"
-  },
-  "extracted": { "muser": "0.6.0", "date": "2026-11-11", "recordings": 90, "compare_db": 2.66, "table_version": 2, "command": "muser yinse extract --from sfz:… --pitches 21-108/3 …" }
-}
-```
-
-`source.license` 用 [SPDX](https://spdx.org/licenses/) 写法。`compare_db` 是 `muser yinse compare` 最后一行的平均频谱差。
-
-## 收录规则
-
-- **录音的许可证必须允许再分发和衍生作品**（CC0、CC-BY、CC-BY-SA、公有领域，或你自己录的）。分音表是录音的衍生数据：
-  商业音源（Kontakt 等）即使免费下载，也不能拿来提取后放进这里。
-- CC-BY / CC-BY-SA 的录音，在 `meta.json` 和 README 里写清署名；CC-BY-SA 的乐器同样以 CC-BY-SA 发布。
-- 不放录音本身（`.gitignore` 挡掉了常见的音频格式）。
-- 提交前跑一遍 `muser yinse compare`，把平均频谱差写进 `meta.json`。
-
-添加乐器的步骤见 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。该录什么、录多少：[docs/sampling.zh-CN.md](docs/sampling.zh-CN.md)。
+`yinse:<类>/<作者>/<名>`（作者那一级可以没有）在本机的音色库和 `MUSER_YINSE_PATH` 的每个库里找。
 
 ## 许可证
 

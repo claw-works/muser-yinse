@@ -1,0 +1,21 @@
+{
+  "name": "bangdi",
+  "owner": "cloudbeer",
+  "zh": "梆笛",
+  "family": "blow",
+  "description": "Bangdi (梆笛), the northern dizi: high bamboo flute with a buzzing membrane, bright and lively; long notes at three dynamics on every semitone, a solo instrument (overlapping notes are slurred), with its usual vibrato as the default. The sustained tone of muser's built-in physical model as a table; flutter tongue, slides and trills as on any held instrument.",
+  "source": {
+    "title": "muser's built-in yinse.blow.bangdi (a physical model fitted to solo recordings), played by muser",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer (claw-works)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-15",
+    "recordings": 90,
+    "compare_db": 1.63,
+    "table_version": 1,
+    "command": "muser yinse extract --held --from yinse.blow.bangdi --params '{\"vibrato_depth\":0,\"breath_vibrato\":0}' --pitches 67-96 --velocities 0.35,0.65,0.95 --hold 3 --vibrato 12,5.5,0.2"
+  }
+}

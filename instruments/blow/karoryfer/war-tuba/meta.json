@@ -1,0 +1,22 @@
+{
+  "name": "war-tuba",
+  "owner": "karoryfer",
+  "zh": "大号",
+  "family": "blow",
+  "description": "Tuba, sustained notes on every semitone (F1-G3), condenser microphone; one dynamic layer (the library has one too and fakes dynamics with an EQ). A solo instrument: overlapping notes are slurred. Plays straight by default: add vibrato with `vibrato_depth`.",
+  "source": {
+    "title": "War Tuba (SFZ, sustain samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.war-tuba",
+    "author": "Karoryfer Samples (tuba: Jakub Lewicki)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.6.1-dev",
+    "date": "2026-11-16",
+    "recordings": 27,
+    "compare_db": 2.21,
+    "table_version": 1,
+    "command": "muser yinse extract --held <the sustain samples, condenser mic> --vibrato 0,4,0.4",
+    "notes": "Staccato, staccatissimo, breaths and yells are not extracted."
+  }
+}
