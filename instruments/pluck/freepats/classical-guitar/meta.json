@@ -1,0 +1,22 @@
+{
+  "name": "classical-guitar",
+  "owner": "freepats",
+  "zh": "古典吉他（尼龙弦）",
+  "family": "pluck",
+  "description": "Spanish classical guitar with nylon strings, one microphone, every semitone from E2 to C6 at one dynamic. Notes stop when they end.",
+  "source": {
+    "title": "Spanish classical guitar (FreePats, SFZ+FLAC 2019-06-18)",
+    "url": "https://github.com/freepats/spanish-classical-guitar",
+    "author": "roberto@zenvoid.org (FreePats project)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.7.1",
+    "date": "2026-12-01",
+    "recordings": 39,
+    "compare_db": 1.3,
+    "table_version": 2,
+    "command": "muser yinse extract <samples/E2.flac … C6.flac> --release 0.3",
+    "notes": "The library's notes below E2 (G1 to D#2) are the low strings pitched down, not a guitar's notes: left out. One dynamic only: loud and soft differ in level and in the brightness the engine gives, not in a measured timbre. The recordings were noise-reduced by their author; the release time (0.3 s) is a choice, not a measurement. Level: calibrated by -8.7 dB so the reference phrase is at -20 LUFS."
+  }
+}

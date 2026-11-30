@@ -1,0 +1,22 @@
+{
+  "name": "emily-guitar-di",
+  "owner": "karoryfer",
+  "zh": "电吉他（直录，双拾音器，平卷弦）",
+  "family": "pluck",
+  "description": "Epiphone electric guitar with flatwound strings, both pickups, recorded direct (no amplifier): 18 pitches from C#2 to D6 at four dynamics (p, mp, mf, f). Darker and rounder than a bridge pickup; put an amp after it. Notes stop when they end.",
+  "source": {
+    "title": "Emilyguitar (SFZ)",
+    "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.7.1",
+    "date": "2026-12-01",
+    "recordings": 72,
+    "compare_db": 1.04,
+    "table_version": 2,
+    "command": "muser yinse extract <first of three round robins of every note: p, mp, mf, f as _v40, _v65, _v90, _v115> --release 0.12",
+    "notes": "The recordings are 4.2 s long: longer notes continue the decay measured in that time. The library's string-muting noises on release, finger noises and chord samples were not extracted. The release time is a choice. Level: calibrated by +4.1 dB so the reference phrase is at -20 LUFS."
+  }
+}

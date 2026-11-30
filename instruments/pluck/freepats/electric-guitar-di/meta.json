@@ -1,0 +1,22 @@
+{
+  "name": "electric-guitar-di",
+  "owner": "freepats",
+  "zh": "电吉他（直录，桥位拾音器）",
+  "family": "pluck",
+  "description": "Fender-style electric guitar, bridge pickup, recorded direct (no amplifier): 19 pitches from C2 to C#6 across the six strings, a soft and a normal pick stroke on the lower five. The bare pickup signal: put an amp after it. Notes stop when they end.",
+  "source": {
+    "title": "Electric Guitar FSBS (direct), 2022-09-11",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.7.1",
+    "date": "2026-12-01",
+    "recordings": 32,
+    "compare_db": 0.82,
+    "table_version": 2,
+    "command": "muser yinse extract <first of four round robins of every pitch: <pitch>_v100.wav, the soft strokes as <pitch>_v50.wav> --release 0.12",
+    "notes": "Every recording in the library is normalised to full scale, so how much quieter the soft stroke is was not measured: the two layers differ in timbre, the level follows the velocity as the engine scales it. The highest string has no soft strokes. One of four round robins used. The release time is a choice. Level: calibrated by -7.4 dB so the reference phrase is at -20 LUFS."
+  }
+}

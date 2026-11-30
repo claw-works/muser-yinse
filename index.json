@@ -1665,6 +1665,34 @@
       "kb": 144
     },
     {
+      "spec": "yinse:pluck/freepats/classical-guitar",
+      "owner": "freepats",
+      "name": "classical-guitar",
+      "zh": "古典吉他（尼龙弦）",
+      "description": "Spanish classical guitar with nylon strings, one microphone, every semitone from E2 to C6 at one dynamic. Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        40,
+        84
+      ],
+      "articulations": [],
+      "kb": 233
+    },
+    {
+      "spec": "yinse:pluck/freepats/electric-guitar-di",
+      "owner": "freepats",
+      "name": "electric-guitar-di",
+      "zh": "电吉他（直录，桥位拾音器）",
+      "description": "Fender-style electric guitar, bridge pickup, recorded direct (no amplifier): 19 pitches from C2 to C#6 across the six strings, a soft and a normal pick stroke on the lower five. The bare pickup signal: put an amp after it. Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        85
+      ],
+      "articulations": [],
+      "kb": 222
+    },
+    {
       "spec": "yinse:pluck/karoryfer/babyblue-bass",
       "owner": "karoryfer",
       "name": "babyblue-bass",
@@ -1709,6 +1737,20 @@
         "staccato"
       ],
       "kb": 715
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/emily-guitar-di",
+      "owner": "karoryfer",
+      "name": "emily-guitar-di",
+      "zh": "电吉他（直录，双拾音器，平卷弦）",
+      "description": "Epiphone electric guitar with flatwound strings, both pickups, recorded direct (no amplifier): 18 pitches from C#2 to D6 at four dynamics (p, mp, mf, f). Darker and rounder than a bridge pickup; put an amp after it. Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        37,
+        86
+      ],
+      "articulations": [],
+      "kb": 323
     },
     {
       "spec": "yinse:pluck/karoryfer/meatbass-pizz",
