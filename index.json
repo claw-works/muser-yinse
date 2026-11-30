@@ -1268,6 +1268,107 @@
       "kb": 17
     },
     {
+      "spec": "yinse:kit/muldjord/rock-kit",
+      "owner": "muldjord",
+      "name": "rock-kit",
+      "zh": "摇滚 / 金属套鼓",
+      "description": "Rock and metal drum kit: two kick drums, snare (two strokes) and side stick, four toms, hi-hat, two crashes, china, two rides and a ride bell; three dynamics each. Keys it does not have are played by the built-in drums.acoustic.",
+      "license": "CC-BY-4.0",
+      "range": [
+        35,
+        59
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "kick2",
+          "底鼓（左）"
+        ],
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          37,
+          "side_stick",
+          "军鼓边击"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          40,
+          "snare2",
+          "军鼓（另一下）"
+        ],
+        [
+          41,
+          "tom_floor",
+          "落地通鼓"
+        ],
+        [
+          42,
+          "closed_hat",
+          "闭镲"
+        ],
+        [
+          45,
+          "tom_mid",
+          "中通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          48,
+          "tom_mid_high",
+          "中高通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "吊镲（左）"
+        ],
+        [
+          50,
+          "tom_high",
+          "高通鼓"
+        ],
+        [
+          51,
+          "ride",
+          "叮叮镲"
+        ],
+        [
+          52,
+          "china",
+          "中国镲"
+        ],
+        [
+          53,
+          "ride_bell",
+          "叮叮镲钟面"
+        ],
+        [
+          57,
+          "crash2",
+          "吊镲（右）"
+        ],
+        [
+          59,
+          "ride2",
+          "叮叮镲（右）"
+        ]
+      ],
+      "kb": 111
+    },
+    {
       "spec": "yinse:kit/virtuosity/drums",
       "owner": "virtuosity",
       "name": "drums",

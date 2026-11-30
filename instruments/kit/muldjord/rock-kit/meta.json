@@ -1,0 +1,22 @@
+{
+  "name": "rock-kit",
+  "owner": "muldjord",
+  "zh": "摇滚 / 金属套鼓",
+  "family": "kit",
+  "description": "Rock and metal drum kit: two kick drums, snare (two strokes) and side stick, four toms, hi-hat, two crashes, china, two rides and a ride bell; three dynamics each. Keys it does not have are played by the built-in drums.acoustic.",
+  "source": {
+    "title": "MuldjordKit 3 (FreePats version 2020-10-18, the stereo mix of the DrumGizmo kit)",
+    "url": "https://github.com/freepats/muldjordkit",
+    "author": "Lars Muldjord (DrumGizmo.org); FreePats version by roberto@zenvoid.org",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.7.1",
+    "date": "2026-12-01",
+    "recordings": 52,
+    "compare_db": 3.50,
+    "kit_version": 1,
+    "command": "muser yinse extract --kit <three hits of every piece: a soft one, a middle one and one of the loudest, named <key>_<piece>_v<velocity>.wav, with kit.json> --fallback drums.acoustic",
+    "notes": "Attribution required by the source: \"Drum samples provided by DrumGizmo.org\" in the credits of music made with it. Three of each piece's 3 to 56 hits were used; the velocity of each layer follows how much quieter that hit is than the loudest (4 velocity steps a dB). Drums are close to the recordings (kick 1.3 dB, snare 1.0 dB, toms 2 to 4 dB); the cymbals are not (hi-hats 3.5 dB, china 5 dB, crashes 5 to 9 dB): a cymbal here is some dozens of resonances and band noise. For a finished song play the library's own samples for the cymbals."
+  }
+}
