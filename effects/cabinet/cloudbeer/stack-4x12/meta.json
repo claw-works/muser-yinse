@@ -1,0 +1,15 @@
+{
+  "name": "stack-4x12",
+  "owner": "cloudbeer",
+  "zh": "封闭式 4x12 箱体",
+  "family": "cabinet",
+  "description": "A closed 4x12 cabinet: a lower, tighter bump than the combo, a little given away at 500 Hz, a roll-off above 6 kHz.",
+  "measured": false,
+  "basis": "Not measured: the usual shape of a closed 4x12.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

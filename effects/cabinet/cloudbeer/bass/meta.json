@@ -1,0 +1,15 @@
+{
+  "name": "bass",
+  "owner": "cloudbeer",
+  "zh": "贝斯箱体",
+  "family": "cabinet",
+  "description": "A bass cabinet: down to 30 Hz, a 3 dB bump at 80 Hz, a roll-off above 3.5 kHz.",
+  "measured": false,
+  "basis": "Not measured: the usual shape of a bass cabinet.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lead",
+  "owner": "cloudbeer",
+  "zh": "主音音箱",
+  "family": "amp",
+  "description": "A lead amp: three stages, a thick middle and a rounded top for single-note lines. Gain 5 is already saturated.",
+  "measured": true,
+  "basis": "The voicing (the five fixed bands) is fitted to the median spectrum of nine lead guitar recordings on Wikimedia Commons (solos, tapping, tone demonstrations, from overdrive to high gain), to 1.5 dB; only their long-term spectra were used. The gain structure is the usual one, not measured.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

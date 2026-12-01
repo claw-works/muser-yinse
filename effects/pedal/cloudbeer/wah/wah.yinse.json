@@ -1,0 +1,8 @@
+{
+  "format": "muser-yinse-wah",
+  "version": 1,
+  "name": "Classic wah",
+  "low_hz": 400,
+  "high_hz": 2200,
+  "peak_db": 12
+}

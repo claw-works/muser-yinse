@@ -1,0 +1,15 @@
+{
+  "name": "crunch",
+  "owner": "cloudbeer",
+  "zh": "过载音箱（经典摇滚）",
+  "family": "amp",
+  "description": "A crunch amp for rock rhythm: two stages. Gain 3 is the edge of breakup, 7 classic rock.",
+  "measured": false,
+  "basis": "Not measured: the usual figures for this kind of amp (the low end given away before the preamp, a mid push, a small mid scoop in the tone circuit).",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

@@ -2,13 +2,14 @@
 
 [English](README.md) | 简体中文
 
-[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的乐器（`*.yinse.json`）。每件乐器只是一组量出来的数——
+[muser](https://github.com/claw-works/muser) 的音色库：从录音里提取出来的乐器，和音箱、箱体、踏板的数据（`*.yinse.json`）。每件乐器只是一组量出来的数——
 敲的拨的是分音表（频率、衰减、起音噪声），吹的拉的是每个音高每层力度的泛音、噪声、起音和揉音，打击乐是每件的共振和分频带噪声——
 没有音频，十几到几百 KB。
 
 | 想做什么 | 看 |
 |---|---|
 | 用这里的乐器 | 下面的[用法](#用法)和[乐器](#乐器) |
+| 用这里的音箱、箱体、踏板 | [效果器的数据](#效果器的数据)；格式见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md) |
 | 把自己的录音做成乐器 | [docs/extracting.zh-CN.md](docs/extracting.zh-CN.md)：录什么、怎么录、命令、怎么检查 |
 | 拿采样库做一整套，或者提取出来听着不对 | [docs/refining.zh-CN.md](docs/refining.zh-CN.md)：精修 |
 | 把乐器放进这个库 | [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) |
@@ -62,6 +63,33 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 
 带演奏法的完整清单在 [index.json](index.json)。
 
+## 效果器的数据
+
+音箱、箱体、踏板的数据也在这个库里（`effects/`），写法和乐器一样是 `yinse:…`。muser 里是算法，这里是每一台设备的数；格式和怎么加一件见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md)。
+
+```bash
+muser yinse search amp                  # 看有哪些
+muser yinse install amp/freepats/clean  # 装一台音箱（它的箱体一起装）
+```
+
+```json
+{ "type": "amp", "model": "yinse:amp/freepats/clean", "gain": 5 }
+```
+
+| 写法 | 是什么 | 依据 | 许可证 |
+|---|---|---|---|
+| `yinse:amp/cloudbeer/bass` | [贝斯音箱](effects/amp/cloudbeer/bass/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:amp/cloudbeer/crunch` | [过载音箱（经典摇滚）](effects/amp/cloudbeer/crunch/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:amp/cloudbeer/lead` | [主音音箱](effects/amp/cloudbeer/lead/) | 量出来的 | Apache-2.0 |
+| `yinse:amp/freepats/clean` | [清音音箱](effects/amp/freepats/clean/) | 量出来的 | CC0-1.0 |
+| `yinse:amp/freepats/metal` | [金属音箱（高增益）](effects/amp/freepats/metal/) | 量出来的 | CC0-1.0 |
+| `yinse:cabinet/cloudbeer/bass` | [贝斯箱体](effects/cabinet/cloudbeer/bass/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:cabinet/cloudbeer/stack-4x12` | [封闭式 4x12 箱体](effects/cabinet/cloudbeer/stack-4x12/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:cabinet/freepats/combo-1x12` | [开放式 1x12 箱体](effects/cabinet/freepats/combo-1x12/) | 量出来的 | CC0-1.0 |
+| `yinse:pedal/cloudbeer/wah` | [哇音踏板](effects/pedal/cloudbeer/wah/) | 通常的做法，没量过 | Apache-2.0 |
+
+每一件旁边的 `meta.json` 里写着依据（`basis`）：对着哪些录音量的、差多少，或者是照这类设备通常的做法定的。
+
 ## 目录
 
 ```
@@ -73,11 +101,16 @@ instruments/
     <名>.yinse.json  muser yinse extract 的输出
     meta.json        名字、录音来源与许可证、怎么提取的
     README.md        （可选）
-docs/                提取、精修
+effects/
+  amp/ cabinet/ pedal/   音箱、箱体、踏板的数据（muser-yinse-amp / -cabinet / -wah）
+  <类>/<作者>/<名>/
+    <名>.yinse.json  这一台设备的数
+    meta.json        名字、是不是量出来的（measured）、依据（basis）、来源与许可证
+docs/                提取、精修、效果器数据的格式
 scripts/index.py     检查 meta.json，生成 index.json
 scripts/vsco.py      从 VSCO 2 CE 做出 instruments/*/vsco/ 的全部乐器
 scripts/cello.py     从 Karoryfer x bigcat cello 做出 bow/karoryfer/cello、cello-staccato
-index.json           全部乐器的清单
+index.json           全部乐器和效果器数据的清单
 local/               中间的录音、处理记录（不进仓库）
 ```
 

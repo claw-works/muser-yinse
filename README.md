@@ -2,12 +2,13 @@
 
 English | [简体中文](README.zh-CN.md)
 
-The sound library of [muser](https://github.com/claw-works/muser): instruments extracted from recordings (`*.yinse.json`). An instrument is only measured numbers:
+The sound library of [muser](https://github.com/claw-works/muser): instruments extracted from recordings, and the data of amps, cabinets and pedals (`*.yinse.json`). An instrument is only measured numbers:
 tables of partials for struck and plucked sounds (frequency, decay, attack noise); harmonics, noise, attack and vibrato per pitch and dynamic for blown and bowed ones;
 resonances and band noise per piece for percussion. No audio: ten to a few hundred KB.
 
 | To | Read |
 |---|---|
+| use the amps, cabinets and pedals here | [Effect models](#effect-models); formats in [docs/effects.md](docs/effects.md) |
 | use the instruments here | [Use](#use) and [Instruments](#instruments) below |
 | make an instrument from your own recordings | [docs/extracting.md](docs/extracting.md): what to record, how, the commands, how to check |
 | make a whole set from a sample library, or fix an extraction that sounds wrong | [docs/refining.md](docs/refining.md) |
@@ -62,6 +63,33 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 
 The full list with articulations is in [index.json](index.json).
 
+## Effect models
+
+The data of amps, speaker cabinets and pedals is in this library too (`effects/`), written `yinse:…` like the instruments. muser has the algorithm, a model here is the numbers of one piece of gear; the formats and how to add one are in [docs/effects.md](docs/effects.md).
+
+```bash
+muser yinse search amp                  # what is here
+muser yinse install amp/freepats/clean  # install an amp (its cabinet comes with it)
+```
+
+```json
+{ "type": "amp", "model": "yinse:amp/freepats/clean", "gain": 5 }
+```
+
+| Spec | What | Basis | License |
+|---|---|---|---|
+| `yinse:amp/cloudbeer/bass` | [Bass amp](effects/amp/cloudbeer/bass/) | the usual figures, not measured | Apache-2.0 |
+| `yinse:amp/cloudbeer/crunch` | [Crunch](effects/amp/cloudbeer/crunch/) | the usual figures, not measured | Apache-2.0 |
+| `yinse:amp/cloudbeer/lead` | [Lead](effects/amp/cloudbeer/lead/) | measured | Apache-2.0 |
+| `yinse:amp/freepats/clean` | [Clean combo](effects/amp/freepats/clean/) | measured | CC0-1.0 |
+| `yinse:amp/freepats/metal` | [High-gain stack](effects/amp/freepats/metal/) | measured | CC0-1.0 |
+| `yinse:cabinet/cloudbeer/bass` | [Bass cabinet](effects/cabinet/cloudbeer/bass/) | the usual figures, not measured | Apache-2.0 |
+| `yinse:cabinet/cloudbeer/stack-4x12` | [Closed 4x12](effects/cabinet/cloudbeer/stack-4x12/) | the usual figures, not measured | Apache-2.0 |
+| `yinse:cabinet/freepats/combo-1x12` | [Open 1x12 combo](effects/cabinet/freepats/combo-1x12/) | measured | CC0-1.0 |
+| `yinse:pedal/cloudbeer/wah` | [Classic wah](effects/pedal/cloudbeer/wah/) | the usual figures, not measured | Apache-2.0 |
+
+The `meta.json` beside each one gives its basis: which recordings it was measured against and how closely, or that it is the usual figures for that kind of gear.
+
 ## Layout
 
 ```
@@ -73,6 +101,11 @@ instruments/
     <name>.yinse.json  the output of muser yinse extract
     meta.json          name, source and license of the recordings, how it was extracted
     README.md          (optional)
+effects/
+  amp/ cabinet/ pedal/   the data of amps, cabinets and pedals (muser-yinse-amp / -cabinet / -wah)
+  <kind>/<owner>/<name>/
+    <name>.yinse.json  the numbers of that piece of gear
+    meta.json          name, whether it was measured, its basis, source and licence
 docs/                extracting, refining
 scripts/index.py     checks every meta.json, writes index.json
 scripts/vsco.py      makes everything under instruments/*/vsco/ from VSCO 2 CE

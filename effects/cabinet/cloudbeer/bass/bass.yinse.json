@@ -1,0 +1,28 @@
+{
+  "format": "muser-yinse-cabinet",
+  "version": 1,
+  "name": "Bass cabinet",
+  "filters": [
+    {
+      "shape": "highpass",
+      "hz": 30,
+      "q": 0.7
+    },
+    {
+      "shape": "peak",
+      "hz": 80,
+      "q": 1.0,
+      "gain_db": 3
+    },
+    {
+      "shape": "lowpass",
+      "hz": 3500,
+      "q": 0.7
+    },
+    {
+      "shape": "lowpass",
+      "hz": 3500,
+      "q": 0.7
+    }
+  ]
+}

@@ -2034,5 +2034,111 @@
       "articulations": [],
       "kb": 22
     }
+  ],
+  "effects": [
+    {
+      "spec": "yinse:amp/cloudbeer/bass",
+      "kind": "amp",
+      "owner": "cloudbeer",
+      "name": "bass",
+      "zh": "贝斯音箱",
+      "description": "A bass amp: the lows kept down to 30 Hz (the low E of a four-string bass is 41 Hz), a slightly scooped middle; more gain adds a little grit.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "cabinet": "yinse:cabinet/cloudbeer/bass",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:amp/cloudbeer/crunch",
+      "kind": "amp",
+      "owner": "cloudbeer",
+      "name": "crunch",
+      "zh": "过载音箱（经典摇滚）",
+      "description": "A crunch amp for rock rhythm: two stages. Gain 3 is the edge of breakup, 7 classic rock.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "cabinet": "yinse:cabinet/cloudbeer/stack-4x12",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:amp/cloudbeer/lead",
+      "kind": "amp",
+      "owner": "cloudbeer",
+      "name": "lead",
+      "zh": "主音音箱",
+      "description": "A lead amp: three stages, a thick middle and a rounded top for single-note lines. Gain 5 is already saturated.",
+      "measured": true,
+      "license": "Apache-2.0",
+      "cabinet": "yinse:cabinet/cloudbeer/stack-4x12",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:amp/freepats/clean",
+      "kind": "amp",
+      "owner": "freepats",
+      "name": "clean",
+      "zh": "清音音箱",
+      "description": "A clean combo amp: one gentle stage, a scooped tone circuit (8 dB down at 1.1 kHz) and a presence lift of 2-5 dB from 2.2 to 4.5 kHz. Gain 0-5 is clean, 8 and up breaks up on hard strokes.",
+      "measured": true,
+      "license": "CC0-1.0",
+      "cabinet": "yinse:cabinet/freepats/combo-1x12",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:amp/freepats/metal",
+      "kind": "amp",
+      "owner": "freepats",
+      "name": "metal",
+      "zh": "金属音箱（高增益）",
+      "description": "A high-gain stack for metal rhythm: four stages, the lows cut before every stage so palm mutes stay tight, a scooped middle. Gain 5 is already saturated.",
+      "measured": true,
+      "license": "CC0-1.0",
+      "cabinet": "yinse:cabinet/cloudbeer/stack-4x12",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:cabinet/cloudbeer/bass",
+      "kind": "cabinet",
+      "owner": "cloudbeer",
+      "name": "bass",
+      "zh": "贝斯箱体",
+      "description": "A bass cabinet: down to 30 Hz, a 3 dB bump at 80 Hz, a roll-off above 3.5 kHz.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:cabinet/cloudbeer/stack-4x12",
+      "kind": "cabinet",
+      "owner": "cloudbeer",
+      "name": "stack-4x12",
+      "zh": "封闭式 4x12 箱体",
+      "description": "A closed 4x12 cabinet: a lower, tighter bump than the combo, a little given away at 500 Hz, a roll-off above 6 kHz.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:cabinet/freepats/combo-1x12",
+      "kind": "cabinet",
+      "owner": "freepats",
+      "name": "combo-1x12",
+      "zh": "开放式 1x12 箱体",
+      "description": "The speaker of a clean combo: nothing under 80 Hz, a 6 dB bump at 110-140 Hz, a fourth-order roll-off above 5.5 kHz.",
+      "measured": true,
+      "license": "CC0-1.0",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:pedal/cloudbeer/wah",
+      "kind": "pedal",
+      "owner": "cloudbeer",
+      "name": "wah",
+      "zh": "哇音踏板",
+      "description": "A classic wah pedal: the peak sweeps from 400 Hz (heel) to 2.2 kHz (toe), 12 dB above the signal.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    }
   ]
 }

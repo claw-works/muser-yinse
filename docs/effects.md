@@ -1,0 +1,83 @@
+# Effect models
+
+Besides instruments, the library holds the data of amps, speaker cabinets and pedals. muser has the algorithm (how a preamp, a tone
+circuit, a power amp, a cabinet or a wah filter is computed); a model here is the numbers of one piece of gear. They live in
+`effects/<kind>/<owner>/<name>/<name>.yinse.json` with a `meta.json` beside it, and are written in a project as `yinse:<kind>/<owner>/<name>`.
+
+| kind | used as | format |
+|---|---|---|
+| `amp` | `{ "type": "amp", "model": "yinse:amp/freepats/clean" }` | `muser-yinse-amp` |
+| `cabinet` | `"cabinet": "yinse:cabinet/freepats/combo-1x12"` on an amp, or `{ "type": "cabinet", "ir": "yinse:cabinet/…" }` | `muser-yinse-cabinet` |
+| `pedal` | `{ "type": "wah", "model": "yinse:pedal/cloudbeer/wah" }` | `muser-yinse-wah` |
+
+```bash
+muser yinse search amp                 # what is here
+muser yinse install amp/freepats/clean # an amp brings its cabinet
+muser yinse list                       # what is on this machine
+```
+
+A model that is not installed does not stop a render: muser plays its plain built-in amp, cabinet or wah sweep and prints a warning with the install command.
+
+## An amp (`muser-yinse-amp`)
+
+```json
+{
+  "format": "muser-yinse-amp", "version": 1, "name": "Lead",
+  "stages": ["soft", "tanh", "tanh"],
+  "drive_db": [12, 46],
+  "bias": 0.08,
+  "input": { "low_cut_hz": 110, "low_shelf_db": -8, "mid_push": [1000, 6] },
+  "tone": { "mid": [700, 1], "presence": [3000, 3] },
+  "voice": [[200, -3, 1.0], [500, 7, 0.8], [1300, -5, 1.0], [2700, 2, 0.8], [7500, -5, 0.7]],
+  "cabinet": "yinse:cabinet/cloudbeer/stack-4x12"
+}
+```
+
+- `stages`: the preamp's clipping stages in order, `soft` (soft clip) or `tanh`; 1 to 6.
+- `drive_db`: how many dB the whole preamp pushes with the gain knob at 0 and at 10 (shared equally by the stages). Negative is headroom: a clean amp stays clean below noon.
+- `bias`: DC offset into the first stage (asymmetry, even harmonics).
+- `input`: before the preamp - a high-pass, a low shelf at 450 Hz (negative: lows given away so heavy drive does not turn to mud) and a mid peak `[Hz, dB]`. The tone circuit gives 80% of the shelf back.
+- `tone`: the tone circuit at noon - the mid band `[Hz, dB]` the mid knob moves, and the presence band `[Hz, dB]` in the power amp. The knobs are 2 dB a step around these.
+- `voice`: fixed bands after the preamp `[Hz, dB, Q]` that the knobs do not move: the amp's own character. This is where a fit to recordings goes.
+- `cabinet`: the cabinet used when the project says `"cabinet": "auto"`. It must be in the same library.
+
+Loudness is compensated by muser for every gain setting, so levels do not need to be matched here.
+
+## A cabinet (`muser-yinse-cabinet`)
+
+```json
+{ "format": "muser-yinse-cabinet", "version": 1, "name": "Open 1x12 combo",
+  "filters": [ { "shape": "highpass", "hz": 80, "q": 0.9 }, { "shape": "peak", "hz": 125, "q": 1.3, "gain_db": 6 },
+               { "shape": "lowpass", "hz": 5500, "q": 0.8 }, { "shape": "lowpass", "hz": 5500, "q": 0.8 } ] }
+```
+
+A list of up to 16 filters applied in order: `highpass`, `lowpass`, `peak`, `low_shelf`, `high_shelf`. A few filters give the broad shape of a
+speaker, not its fine peaks and dips; a measured response as a table is planned.
+
+## A wah pedal (`muser-yinse-wah`)
+
+```json
+{ "format": "muser-yinse-wah", "version": 1, "name": "Classic wah", "low_hz": 400, "high_hz": 2200, "peak_db": 12 }
+```
+
+Where the peak is with the pedal at the heel and at the toe, and how far it stands above the signal.
+
+## meta.json
+
+```json
+{
+  "name": "clean", "owner": "freepats", "zh": "清音音箱", "family": "amp",
+  "description": "A clean combo amp: …",
+  "measured": true,
+  "basis": "Measured: the same takes of … recorded direct and through a clean amp, compared in third-octave bands; …",
+  "source": { "title": "…", "url": "…", "author": "…", "license": "CC0-1.0" }
+}
+```
+
+`measured` and `basis` are required: say plainly whether the numbers were fitted to recordings (and which, and how closely) or are the usual
+figures for that kind of gear. `source.license` is the licence of the recordings a measured model was fitted to, or of the figures themselves.
+
+## Adding one
+
+Write the two files, run `uv run python scripts/index.py` (it checks them and rewrites `index.json`), try it with
+`MUSER_YINSE_PATH=<this repo>` or `muser yinse install <file> --as amp/<you>/<name>`, and open a pull request.

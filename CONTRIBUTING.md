@@ -70,3 +70,8 @@ velocity curves, EQ, a compressor for the kit): `kit/cloudbeer/acoustic-drums` a
 
 `scripts/vsco.py` is the example (`scripts/cello.py` is a short one for a library without velocity tracking): it reads the SFZ files, takes the samples, extracts by articulation, writes meta.json and runs index.py: one command rebuilds the 50 VSCO instruments.
 For another library write a `scripts/<library>.py` after it; the method is in [docs/refining.md](docs/refining.md).
+
+## Effect models (amps, cabinets, pedals)
+
+They go in `effects/<kind>/<owner>/<name>/`; the formats and what `meta.json` must say are in [docs/effects.md](docs/effects.md).
+One rule instruments do not have: `meta.json` must say `measured` (whether the numbers were fitted to recordings) and `basis` (what against and how closely, or that they are the usual figures). Unmeasured ones are accepted, but must say so.

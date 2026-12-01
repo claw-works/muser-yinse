@@ -1,0 +1,15 @@
+{
+  "name": "clean",
+  "owner": "freepats",
+  "zh": "清音音箱",
+  "family": "amp",
+  "description": "A clean combo amp: one gentle stage, a scooped tone circuit (8 dB down at 1.1 kHz) and a presence lift of 2-5 dB from 2.2 to 4.5 kHz. Gain 0-5 is clean, 8 and up breaks up on hard strokes.",
+  "measured": true,
+  "basis": "Measured: the same takes of FreePats' Electric Guitar FSBS recorded direct and through a clean amp, compared in third-octave bands; the response at the attack and two or three seconds later is the same (linear). The drive range and bias are choices.",
+  "source": {
+    "title": "Electric Guitar FSBS (direct and clean)",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  }
+}

@@ -68,3 +68,8 @@
 
 `scripts/vsco.py` 是例子（`scripts/cello.py` 是个短的，库里没有力度响应的情况）：读 SFZ、拿采样、按奏法提取、写 meta.json、跑 index.py，一条命令重做 VSCO 的 50 件。
 新的库照它写一个 `scripts/<库>.py`，做法见 [docs/refining.zh-CN.md](docs/refining.zh-CN.md)。
+
+## 效果器的数据（音箱、箱体、踏板）
+
+放在 `effects/<类>/<作者>/<名>/`，格式和 `meta.json` 要写什么见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md)。
+和乐器不同的一条：`meta.json` 里必须写 `measured`（是不是对着录音量出来的）和 `basis`（对着什么量的、差多少；或者说明是照通常的做法定的）。没量过的也收，但要直说。

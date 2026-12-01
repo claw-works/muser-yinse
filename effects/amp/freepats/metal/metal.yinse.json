@@ -1,0 +1,52 @@
+{
+  "format": "muser-yinse-amp",
+  "version": 1,
+  "name": "High-gain stack",
+  "stages": [
+    "tanh",
+    "tanh",
+    "tanh",
+    "tanh"
+  ],
+  "drive_db": [
+    22,
+    58
+  ],
+  "bias": 0.04,
+  "input": {
+    "low_cut_hz": 140,
+    "low_shelf_db": -9,
+    "mid_push": [
+      1300,
+      5
+    ]
+  },
+  "tone": {
+    "mid": [
+      600,
+      -6
+    ],
+    "presence": [
+      3400,
+      4
+    ]
+  },
+  "voice": [
+    [
+      95,
+      5,
+      1.0
+    ],
+    [
+      195,
+      -4,
+      1.0
+    ],
+    [
+      1550,
+      -6,
+      1.1
+    ]
+  ],
+  "cabinet": "yinse:cabinet/cloudbeer/stack-4x12"
+}

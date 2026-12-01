@@ -1,0 +1,15 @@
+{
+  "name": "bass",
+  "owner": "cloudbeer",
+  "zh": "贝斯音箱",
+  "family": "amp",
+  "description": "A bass amp: the lows kept down to 30 Hz (the low E of a four-string bass is 41 Hz), a slightly scooped middle; more gain adds a little grit.",
+  "measured": false,
+  "basis": "Not measured: the usual figures for a bass amp.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

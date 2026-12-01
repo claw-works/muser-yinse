@@ -1,0 +1,61 @@
+{
+  "format": "muser-yinse-amp",
+  "version": 1,
+  "name": "Lead",
+  "stages": [
+    "soft",
+    "tanh",
+    "tanh"
+  ],
+  "drive_db": [
+    12,
+    46
+  ],
+  "bias": 0.08,
+  "input": {
+    "low_cut_hz": 110,
+    "low_shelf_db": -8,
+    "mid_push": [
+      1000,
+      6
+    ]
+  },
+  "tone": {
+    "mid": [
+      700,
+      1
+    ],
+    "presence": [
+      3000,
+      3
+    ]
+  },
+  "voice": [
+    [
+      200,
+      -3,
+      1.0
+    ],
+    [
+      500,
+      7,
+      0.8
+    ],
+    [
+      1300,
+      -5,
+      1.0
+    ],
+    [
+      2700,
+      2,
+      0.8
+    ],
+    [
+      7500,
+      -5,
+      0.7
+    ]
+  ],
+  "cabinet": "yinse:cabinet/cloudbeer/stack-4x12"
+}

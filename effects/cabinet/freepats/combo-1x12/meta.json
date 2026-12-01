@@ -1,0 +1,15 @@
+{
+  "name": "combo-1x12",
+  "owner": "freepats",
+  "zh": "开放式 1x12 箱体",
+  "family": "cabinet",
+  "description": "The speaker of a clean combo: nothing under 80 Hz, a 6 dB bump at 110-140 Hz, a fourth-order roll-off above 5.5 kHz.",
+  "measured": true,
+  "basis": "Measured together with yinse:amp/freepats/clean (the same takes direct and through the amp); four filters fitted to the measured response, so the fine peaks and dips of the real speaker are not in it.",
+  "source": {
+    "title": "Electric Guitar FSBS (direct and clean)",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  }
+}

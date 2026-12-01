@@ -1,0 +1,15 @@
+{
+  "name": "metal",
+  "owner": "freepats",
+  "zh": "金属音箱（高增益）",
+  "family": "amp",
+  "description": "A high-gain stack for metal rhythm: four stages, the lows cut before every stage so palm mutes stay tight, a scooped middle. Gain 5 is already saturated.",
+  "measured": true,
+  "basis": "The voicing (the three fixed bands) is fitted note by note against FreePats' FSBS recorded through a real distortion amp (dist2), the same takes as the direct set, to 1.8 dB. The gain structure (stages, drive range, low cuts) is the usual one for this kind of amp, not measured.",
+  "source": {
+    "title": "Electric Guitar FSBS (direct and dist2)",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  }
+}

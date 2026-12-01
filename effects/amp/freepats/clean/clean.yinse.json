@@ -1,0 +1,33 @@
+{
+  "format": "muser-yinse-amp",
+  "version": 1,
+  "name": "Clean combo",
+  "stages": [
+    "soft"
+  ],
+  "drive_db": [
+    -16,
+    8
+  ],
+  "bias": 0.02,
+  "input": {
+    "low_cut_hz": 60,
+    "low_shelf_db": 0,
+    "mid_push": [
+      1000,
+      0
+    ]
+  },
+  "tone": {
+    "mid": [
+      1050,
+      -8
+    ],
+    "presence": [
+      3600,
+      4.5
+    ]
+  },
+  "voice": [],
+  "cabinet": "yinse:cabinet/freepats/combo-1x12"
+}

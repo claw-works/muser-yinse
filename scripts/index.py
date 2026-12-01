@@ -37,6 +37,59 @@ def readme(d, rel, meta, kit):
     path.write_text("\n".join(lines) + "\n")
 
 
+# 效果器的数据：effects/<kind>/<owner>/<name>/<name>.yinse.json 和 meta.json。amp：一台音箱；cabinet：一只箱体；pedal：一块踏板。
+EFFECT_FORMATS = {"amp": {"muser-yinse-amp"}, "cabinet": {"muser-yinse-cabinet"}, "pedal": {"muser-yinse-wah"}}
+
+
+def effect_entries(errors, warnings):
+    out = []
+    root = ROOT / "effects"
+    if not root.is_dir():
+        return out
+    for kind_dir in sorted(p for p in root.iterdir() if p.is_dir()):
+        kind = kind_dir.name
+        if kind not in EFFECT_FORMATS:
+            errors.append(f"{kind_dir.relative_to(ROOT)}: kind must be one of {sorted(EFFECT_FORMATS)}")
+            continue
+        for owner_dir in sorted(p for p in kind_dir.iterdir() if p.is_dir()):
+            for d in sorted(p for p in owner_dir.iterdir() if p.is_dir()):
+                where, rel = d.relative_to(ROOT), f"{kind}/{owner_dir.name}/{d.name}"
+                table, meta_file = d / f"{d.name}.yinse.json", d / "meta.json"
+                if not table.is_file() or not meta_file.is_file():
+                    errors.append(f"{where}: needs {table.name} and meta.json")
+                    continue
+                t, meta = json.loads(table.read_text()), json.loads(meta_file.read_text())
+                if t.get("format") not in EFFECT_FORMATS[kind]:
+                    errors.append(f"{where}: {table.name} has format {t.get('format')}, expected one of {sorted(EFFECT_FORMATS[kind])}")
+                lic = meta.get("source", {}).get("license")
+                if lic == "unverified":
+                    warnings.append(f"{where}: source.license is unverified")
+                elif lic not in LICENSES:
+                    errors.append(f"{where}: source.license '{lic}' is not one that allows redistribution ({sorted(LICENSES)})")
+                if meta.get("name") != d.name or meta.get("family") != kind or meta.get("owner") != owner_dir.name:
+                    errors.append(f"{where}: meta.json name / family / owner must match the folder ({rel})")
+                # 这些数是量出来的还是照通常的做法定的，必须写明，依据也要写
+                if not isinstance(meta.get("measured"), bool) or not meta.get("basis"):
+                    errors.append(f"{where}: meta.json must say \"measured\": true / false and give its \"basis\" (what it was measured against, or that it is the usual figures)")
+                # 音箱指的箱体要在库里
+                cab = t.get("cabinet") if kind == "amp" else None
+                if cab and not (ROOT / "effects" / cab.removeprefix("yinse:") / (cab.rsplit("/", 1)[-1] + ".yinse.json")).is_file():
+                    errors.append(f"{where}: its cabinet {cab} is not in this library")
+                out.append({
+                    "spec": f"yinse:{rel}",
+                    "kind": kind,
+                    "owner": owner_dir.name,
+                    "name": meta.get("name"),
+                    "zh": meta.get("zh"),
+                    "description": meta.get("description"),
+                    "measured": meta.get("measured"),
+                    "license": lic,
+                    **({"cabinet": cab} if cab else {}),
+                    "kb": max(1, round(table.stat().st_size / 1024)),
+                })
+    return out
+
+
 def main() -> int:
     errors, warnings, entries = [], [], []
     for family_dir in sorted((ROOT / "instruments").iterdir()):
@@ -95,12 +148,13 @@ def main() -> int:
                 **({"dynamics": sorted({l["at"] for n in t.get("notes", []) for l in n.get("layers", [])})} if family_dir.name in ("blow", "bow") else {}),
                 "kb": round(table.stat().st_size / 1024),
             })
+    effects = effect_entries(errors, warnings)
     for e in warnings:
         print("warning:", e, file=sys.stderr)
     for e in errors:
         print("error:", e, file=sys.stderr)
-    (ROOT / "index.json").write_text(json.dumps({"instruments": entries}, ensure_ascii=False, indent=2) + "\n")
-    print(f"{len(entries)} instruments, {len(errors)} errors -> index.json")
+    (ROOT / "index.json").write_text(json.dumps({"instruments": entries, "effects": effects}, ensure_ascii=False, indent=2) + "\n")
+    print(f"{len(entries)} instruments, {len(effects)} effects, {len(errors)} errors -> index.json")
     return 1 if errors else 0
 
 

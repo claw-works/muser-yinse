@@ -1,0 +1,15 @@
+{
+  "name": "wah",
+  "owner": "cloudbeer",
+  "zh": "哇音踏板",
+  "family": "pedal",
+  "description": "A classic wah pedal: the peak sweeps from 400 Hz (heel) to 2.2 kHz (toe), 12 dB above the signal.",
+  "measured": false,
+  "basis": "Not measured: the figures usually given for the classic pedals (centre from a little over 400 Hz to about 2 kHz, a peak of ten-odd dB).",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}
