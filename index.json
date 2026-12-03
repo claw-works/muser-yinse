@@ -2130,6 +2130,28 @@
       "kb": 1
     },
     {
+      "spec": "yinse:pedal/cloudbeer/rotary-speaker",
+      "kind": "pedal",
+      "owner": "cloudbeer",
+      "name": "rotary-speaker",
+      "zh": "旋转音箱",
+      "description": "A two-way rotary speaker cabinet: a rotating horn above 800 Hz (the mouth swings 10 cm towards and away from the microphone, 8 dB quieter facing away), a rotating drum below it (4.4 dB), the drum at 0.85 of the horn's speed.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:pedal/cloudbeer/spring-tank",
+      "kind": "pedal",
+      "owner": "cloudbeer",
+      "name": "spring-tank",
+      "zh": "三根弹簧的混响箱",
+      "description": "A three-spring reverb tank as found in a guitar combo: round trips of 37, 43 and 51 ms, nothing below 120 Hz goes in.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    },
+    {
       "spec": "yinse:pedal/cloudbeer/wah",
       "kind": "pedal",
       "owner": "cloudbeer",

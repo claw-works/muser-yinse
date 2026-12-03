@@ -1,0 +1,10 @@
+{
+  "format": "muser-yinse-rotary",
+  "version": 1,
+  "name": "Rotary speaker",
+  "crossover_hz": 800,
+  "horn_travel_ms": 0.3,
+  "horn_depth_db": 7.96,
+  "drum_depth_db": 4.44,
+  "drum_ratio": 0.85
+}

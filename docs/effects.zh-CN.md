@@ -8,6 +8,10 @@
 | `amp` 音箱 | `{ "type": "amp", "model": "yinse:amp/freepats/clean" }` | `muser-yinse-amp` |
 | `cabinet` 箱体 | 音箱上写 `"cabinet": "yinse:cabinet/freepats/combo-1x12"`，或单独一个 `{ "type": "cabinet", "ir": "yinse:cabinet/…" }` | `muser-yinse-cabinet` |
 | `pedal` 踏板 | `{ "type": "wah", "model": "yinse:pedal/cloudbeer/wah" }` | `muser-yinse-wah` |
+| `pedal` 弹簧混响箱 | `{ "type": "spring_reverb", "model": "yinse:pedal/cloudbeer/spring-tank" }` | `muser-yinse-spring` |
+| `pedal` 旋转音箱 | `{ "type": "rotary", "model": "yinse:pedal/cloudbeer/rotary-speaker" }` | `muser-yinse-rotary` |
+
+什么放在这里：muser 里是算法、再加上"某一台设备的数"的效果器。只有算法和旋钮的（延迟、移调、图示均衡、音量渐入、回授……）没有可放的东西，只在 muser 里。
 
 ```bash
 muser yinse search amp                 # 库里有哪些
@@ -60,6 +64,33 @@ muser yinse list                       # 本机有哪些
 ```
 
 踏板在脚跟、脚尖时峰各在哪儿，峰比原来的声音高多少。
+
+## 弹簧混响箱（`muser-yinse-spring`）
+
+```json
+{ "format": "muser-yinse-spring", "version": 1, "name": "Three-spring tank",
+  "springs_ms": [37, 43, 51], "allpass": 0.6, "low_cut_hz": 120, "loop_tone_hz": 6100, "stereo_offset": 0.07 }
+```
+
+- `springs_ms`：一到六根弹簧，每根绕一圈多少毫秒（10 – 150）。长短不一的几根，尾巴更密。
+- `allpass`（0.3 – 0.8）：频散滤波器的系数；越大，一下脆响被拉成的那声"啾"越长。
+- `low_cut_hz`：换能器带不动的低频，这以下进不了弹簧。
+- `loop_tone_hz`：声音每绕一圈过一次的低通；越低尾巴暗得越快。
+- `stereo_offset`（0 – 0.3）：右声道的弹簧长多少；0 是单声道的弹簧箱。
+
+响多久、最高到哪儿、滴水多少是效果器的旋钮（`decay_seconds`、`tone_hz`、`drip`），不是弹簧箱的数据。
+
+## 旋转音箱（`muser-yinse-rotary`）
+
+```json
+{ "format": "muser-yinse-rotary", "version": 1, "name": "Rotary speaker",
+  "crossover_hz": 800, "horn_travel_ms": 0.3, "horn_depth_db": 7.96, "drum_depth_db": 4.44, "drum_ratio": 0.85 }
+```
+
+- `crossover_hz`：这以上给号角，以下给鼓。
+- `horn_travel_ms`：号角口朝话筒来回摆多远，按声音走的时间算（单边；0.3 ms 是十厘米）：音高摆动的深浅。
+- `horn_depth_db`、`drum_depth_db`：背着话筒时各轻多少（效果器的 `depth` 开到 1 的时候）。
+- `drum_ratio`：鼓的转速是号角的几分之几。
 
 ## meta.json
 

@@ -1,0 +1,14 @@
+{
+  "format": "muser-yinse-spring",
+  "version": 1,
+  "name": "Three-spring tank",
+  "springs_ms": [
+    37,
+    43,
+    51
+  ],
+  "allpass": 0.6,
+  "low_cut_hz": 120,
+  "loop_tone_hz": 6100,
+  "stereo_offset": 0.07
+}

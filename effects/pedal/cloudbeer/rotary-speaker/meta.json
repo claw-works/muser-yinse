@@ -1,0 +1,15 @@
+{
+  "name": "rotary-speaker",
+  "owner": "cloudbeer",
+  "zh": "旋转音箱",
+  "family": "pedal",
+  "description": "A two-way rotary speaker cabinet: a rotating horn above 800 Hz (the mouth swings 10 cm towards and away from the microphone, 8 dB quieter facing away), a rotating drum below it (4.4 dB), the drum at 0.85 of the horn's speed.",
+  "measured": false,
+  "basis": "Not measured: the crossover, the horn's travel, the depths and the speed ratio are the figures usually given for cabinets of this kind, not taken from one cabinet.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}

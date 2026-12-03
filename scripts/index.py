@@ -37,8 +37,8 @@ def readme(d, rel, meta, kit):
     path.write_text("\n".join(lines) + "\n")
 
 
-# 效果器的数据：effects/<kind>/<owner>/<name>/<name>.yinse.json 和 meta.json。amp：一台音箱；cabinet：一只箱体；pedal：一块踏板。
-EFFECT_FORMATS = {"amp": {"muser-yinse-amp"}, "cabinet": {"muser-yinse-cabinet"}, "pedal": {"muser-yinse-wah"}}
+# 效果器的数据：effects/<kind>/<owner>/<name>/<name>.yinse.json 和 meta.json。amp：一台音箱；cabinet：一只箱体；pedal：一块踏板（哇音）、一只弹簧混响箱、一台旋转音箱。
+EFFECT_FORMATS = {"amp": {"muser-yinse-amp"}, "cabinet": {"muser-yinse-cabinet"}, "pedal": {"muser-yinse-wah", "muser-yinse-spring", "muser-yinse-rotary"}}
 
 
 def effect_entries(errors, warnings):

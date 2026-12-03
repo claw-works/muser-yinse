@@ -87,6 +87,8 @@ muser yinse install amp/freepats/clean  # 装一台音箱（它的箱体一起�
 | `yinse:cabinet/cloudbeer/stack-4x12` | [封闭式 4x12 箱体](effects/cabinet/cloudbeer/stack-4x12/) | 通常的做法，没量过 | Apache-2.0 |
 | `yinse:cabinet/freepats/combo-1x12` | [开放式 1x12 箱体](effects/cabinet/freepats/combo-1x12/) | 量出来的 | CC0-1.0 |
 | `yinse:pedal/cloudbeer/wah` | [哇音踏板](effects/pedal/cloudbeer/wah/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:pedal/cloudbeer/spring-tank` | [三根弹簧的混响箱](effects/pedal/cloudbeer/spring-tank/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:pedal/cloudbeer/rotary-speaker` | [旋转音箱](effects/pedal/cloudbeer/rotary-speaker/) | 通常的做法，没量过 | Apache-2.0 |
 
 每一件旁边的 `meta.json` 里写着依据（`basis`）：对着哪些录音量的、差多少，或者是照这类设备通常的做法定的。
 
@@ -102,7 +104,7 @@ instruments/
     meta.json        名字、录音来源与许可证、怎么提取的
     README.md        （可选）
 effects/
-  amp/ cabinet/ pedal/   音箱、箱体、踏板的数据（muser-yinse-amp / -cabinet / -wah）
+  amp/ cabinet/ pedal/   音箱、箱体、踏板的数据（muser-yinse-amp / -cabinet / -wah / -spring / -rotary）
   <类>/<作者>/<名>/
     <名>.yinse.json  这一台设备的数
     meta.json        名字、是不是量出来的（measured）、依据（basis）、来源与许可证

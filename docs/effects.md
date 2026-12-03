@@ -9,6 +9,11 @@ circuit, a power amp, a cabinet or a wah filter is computed); a model here is th
 | `amp` | `{ "type": "amp", "model": "yinse:amp/freepats/clean" }` | `muser-yinse-amp` |
 | `cabinet` | `"cabinet": "yinse:cabinet/freepats/combo-1x12"` on an amp, or `{ "type": "cabinet", "ir": "yinse:cabinet/…" }` | `muser-yinse-cabinet` |
 | `pedal` | `{ "type": "wah", "model": "yinse:pedal/cloudbeer/wah" }` | `muser-yinse-wah` |
+| `pedal` | `{ "type": "spring_reverb", "model": "yinse:pedal/cloudbeer/spring-tank" }` | `muser-yinse-spring` |
+| `pedal` | `{ "type": "rotary", "model": "yinse:pedal/cloudbeer/rotary-speaker" }` | `muser-yinse-rotary` |
+
+What belongs here: an effect that is an algorithm in muser plus the numbers of one piece of gear. An effect that is only an algorithm with
+knobs (delay, pitch shifter, graphic EQ, swell, feedback …) has nothing to put here and lives in muser alone.
 
 ```bash
 muser yinse search amp                 # what is here
@@ -16,7 +21,7 @@ muser yinse install amp/freepats/clean # an amp brings its cabinet
 muser yinse list                       # what is on this machine
 ```
 
-A model that is not installed does not stop a render: muser plays its plain built-in amp, cabinet or wah sweep and prints a warning with the install command.
+A model that is not installed does not stop a render: muser plays its plain built-in amp, cabinet, wah sweep, spring tank or rotary speaker and prints a warning with the install command.
 
 ## An amp (`muser-yinse-amp`)
 
@@ -61,6 +66,33 @@ speaker, not its fine peaks and dips; a measured response as a table is planned.
 ```
 
 Where the peak is with the pedal at the heel and at the toe, and how far it stands above the signal.
+
+## A spring reverb tank (`muser-yinse-spring`)
+
+```json
+{ "format": "muser-yinse-spring", "version": 1, "name": "Three-spring tank",
+  "springs_ms": [37, 43, 51], "allpass": 0.6, "low_cut_hz": 120, "loop_tone_hz": 6100, "stereo_offset": 0.07 }
+```
+
+- `springs_ms`: one to six springs, the time of one round trip of each (10 - 150 ms). Springs of different lengths give a denser tail.
+- `allpass` (0.3 - 0.8): the coefficient of the dispersion filters; higher smears a sharp attack into a longer chirp.
+- `low_cut_hz`: the transducer passes nothing below this into the springs.
+- `loop_tone_hz`: a lowpass the sound passes on every round trip; lower makes the tail go dark sooner.
+- `stereo_offset` (0 - 0.3): how much longer the right channel's springs are; 0 is a mono tank.
+
+How long it rings, the top of the tank and the amount of drip are knobs of the effect (`decay_seconds`, `tone_hz`, `drip`), not of the tank.
+
+## A rotary speaker (`muser-yinse-rotary`)
+
+```json
+{ "format": "muser-yinse-rotary", "version": 1, "name": "Rotary speaker",
+  "crossover_hz": 800, "horn_travel_ms": 0.3, "horn_depth_db": 7.96, "drum_depth_db": 4.44, "drum_ratio": 0.85 }
+```
+
+- `crossover_hz`: above it the horn, below it the drum.
+- `horn_travel_ms`: how far the horn's mouth swings towards and away from the microphone, as sound travel time each way (0.3 ms is 10 cm): the depth of the pitch wobble.
+- `horn_depth_db`, `drum_depth_db`: how much quieter each is when it faces away, with the effect's `depth` at 1.
+- `drum_ratio`: the drum's speed as a fraction of the horn's.
 
 ## meta.json
 

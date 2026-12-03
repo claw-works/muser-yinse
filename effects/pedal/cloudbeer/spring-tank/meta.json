@@ -1,0 +1,15 @@
+{
+  "name": "spring-tank",
+  "owner": "cloudbeer",
+  "zh": "三根弹簧的混响箱",
+  "family": "pedal",
+  "description": "A three-spring reverb tank as found in a guitar combo: round trips of 37, 43 and 51 ms, nothing below 120 Hz goes in.",
+  "measured": false,
+  "basis": "Not measured: the round-trip times, the allpass coefficient and the cut-offs are the figures usually used in spring reverb models of this kind (stretched allpass filters in a feedback loop), not taken from one amplifier's tank.",
+  "source": {
+    "title": "muser's own figures",
+    "url": "https://github.com/claw-works/muser",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  }
+}
