@@ -1794,6 +1794,20 @@
       "kb": 222
     },
     {
+      "spec": "yinse:pluck/freepats/steel-string-guitar",
+      "owner": "freepats",
+      "name": "steel-string-guitar",
+      "zh": "钢弦木吉他（民谣吉他）",
+      "description": "Steel-string acoustic guitar (a Seagull), one microphone, mono; every semitone from E2 to C6, with a loud and a medium take on about a third of the notes. Notes stop when they end.",
+      "license": "GPL-3.0-or-later",
+      "range": [
+        40,
+        84
+      ],
+      "articulations": [],
+      "kb": 670
+    },
+    {
       "spec": "yinse:pluck/karoryfer/babyblue-bass",
       "owner": "karoryfer",
       "name": "babyblue-bass",
@@ -1866,6 +1880,20 @@
       ],
       "articulations": [],
       "kb": 364
+    },
+    {
+      "spec": "yinse:pluck/meta/steel-guitar",
+      "owner": "meta",
+      "name": "steel-guitar",
+      "zh": "钢弦木吉他（民谣吉他）",
+      "description": "Steel-string acoustic guitar in stereo, every semitone from E2 to C6 at three dynamics (soft and medium differ mostly in the brightness of the pick, loud is also 6 dB louder). Warm and woody low down, bright at the top. Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        40,
+        84
+      ],
+      "articulations": [],
+      "kb": 1008
     },
     {
       "spec": "yinse:pluck/vsco/cellos-pizz",

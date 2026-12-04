@@ -46,6 +46,8 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | 电贝司：[指弹](instruments/pluck/karoryfer/darkblack-bass/)（四层力度；鬼音、断奏、琴桥后拨弦）、[拨片](instruments/pluck/karoryfer/babyblue-bass/)（两层），按实际音高 | B0-D#4 | Karoryfer Samples 的 Black And Blue Basses · CC0 |
 | `yinse:pluck/freepats/electric-guitar-di` · `yinse:pluck/karoryfer/emily-guitar-di` | 直录的电吉他，后面接音箱（muser 的 `amp` 效果器）：[Fender 一类，桥位拾音器](instruments/pluck/freepats/electric-guitar-di/)（轻拨、正常拨两层）、[Epiphone 平卷弦，双拾音器](instruments/pluck/karoryfer/emily-guitar-di/)（四层力度）。闷音、哑音、泛音由 muser 算出来 | C2-C#6 · C#2-D6 | FreePats Electric Guitar FSBS (direct) · Karoryfer Emilyguitar · CC0 |
 | `yinse:pluck/freepats/classical-guitar` | [古典吉他](instruments/pluck/freepats/classical-guitar/)，尼龙弦，一层力度 | E2-C6 | FreePats Spanish classical guitar · CC0 |
+| `yinse:pluck/meta/steel-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/meta/steel-guitar/)，立体声，三层力度 | E2-C6 | Meta Steel Guitar（Meta Open Sound）· CC0 |
+| `yinse:pluck/freepats/steel-string-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/freepats/steel-string-guitar/)（一把 Seagull），单声道，部分音有两层力度 | E2-C6 | FreePats FSS Steel-String Guitar（FlameStudios）· GPL-3.0-or-later 加 FreePats 的例外条款：用它做的音乐不受 GPL 约束 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
 | `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · Apache-2.0 |
@@ -120,4 +122,4 @@ local/               中间的录音、处理记录（不进仓库）
 
 ## 许可证
 
-仓库里的脚本和文档：MIT 或 Apache-2.0（任选）。每件乐器的许可证跟随它的录音，写在各自的 `meta.json` 里。
+仓库里的脚本和文档：MIT 或 Apache-2.0（任选）。每件乐器的许可证跟随它的录音，写在各自的 `meta.json` 里。大多数是 CC0 或 CC BY。GPL 的那件带着一条例外：用它做的音乐不受 GPL 约束；条款全文在它旁边的 `LICENSE.txt`。

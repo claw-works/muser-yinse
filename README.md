@@ -46,6 +46,8 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 | `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | Bass guitars: [fingers](instruments/pluck/karoryfer/darkblack-bass/) (four velocities; ghost notes, staccato, behind the bridge) and [pick](instruments/pluck/karoryfer/babyblue-bass/) (two), at sounding pitch | B0-D#4 | Black And Blue Basses by Karoryfer Samples · CC0 |
 | `yinse:pluck/freepats/electric-guitar-di` · `yinse:pluck/karoryfer/emily-guitar-di` | Electric guitars recorded direct, for an amp after them (muser's `amp` effect): [Fender-style, bridge pickup](instruments/pluck/freepats/electric-guitar-di/) (a soft and a normal stroke) and [Epiphone with flatwounds, both pickups](instruments/pluck/karoryfer/emily-guitar-di/) (four dynamics). Palm mute, dead notes and harmonics are computed by muser | C2-C#6 · C#2-D6 | FreePats Electric Guitar FSBS (direct) · Karoryfer Emilyguitar · CC0 |
 | `yinse:pluck/freepats/classical-guitar` | [Classical guitar](instruments/pluck/freepats/classical-guitar/), nylon strings, one dynamic | E2-C6 | FreePats Spanish classical guitar · CC0 |
+| `yinse:pluck/meta/steel-guitar` | [Steel-string acoustic guitar](instruments/pluck/meta/steel-guitar/), stereo, three dynamics | E2-C6 | Meta Steel Guitar (Meta Open Sound) · CC0 |
+| `yinse:pluck/freepats/steel-string-guitar` | [Steel-string acoustic guitar](instruments/pluck/freepats/steel-string-guitar/) (a Seagull), mono, two dynamics on part of the notes | E2-C6 | FreePats FSS Steel-String Guitar (FlameStudios) · GPL-3.0-or-later with the FreePats exception: music made with it is not covered by the GPL |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [Bangdi 梆笛](instruments/blow/cloudbeer/bangdi/), [qudi 曲笛](instruments/blow/cloudbeer/qudi/), [xiao 洞箫](instruments/blow/cloudbeer/xiao/): long notes, three dynamic layers, slurs, vibrato | G4-C7 · E4-G6 · G3-D6 | muser's built-in models, played by muser · CC0 |
 | `yinse:kit/virtuosity/drums` | [Virtuosity Drums](instruments/kit/virtuosity/drums/): jazz kit and GM percussion, 41 pieces, extracted automatically | keys 35-83 | Virtuosity Drums by Versilian Studios / Karoryfer Samples · CC0 |
 | `yinse:kit/cloudbeer/acoustic-drums` | [Acoustic drum kit](instruments/kit/cloudbeer/acoustic-drums/), fitted by hand (muser's built-in `yinse.strike.drums` up to 0.6.0) | keys 35-59 | a sampled funk kit, Virtuosity Drums, VCSL · Apache-2.0 |
@@ -121,4 +123,5 @@ local/               intermediate recordings, working notes (not committed)
 ## License
 
 Scripts and documents in this repository: MIT or Apache-2.0, at your option. Each instrument carries the license of its
-recordings, stated in its `meta.json`.
+recordings, stated in its `meta.json`. Most are CC0 or CC BY. An instrument under the GPL comes with an exception that keeps music made with it
+free of the GPL; its terms are in a `LICENSE.txt` beside it.

@@ -12,7 +12,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FAMILIES = {"strike", "pluck", "kit", "blow", "bow"}
 FORMATS = {"strike": "muser-yinse-modal", "pluck": "muser-yinse-modal", "kit": "muser-yinse-kit", "blow": "muser-yinse-held", "bow": "muser-yinse-held"}
 # 允许再分发与衍生作品的录音许可证（SPDX）。
-LICENSES = {"CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "MIT", "Apache-2.0", "PDDL-1.0", "public-domain"}
+# GPL-3.0-or-later：只收带着"用它做的音乐不受 GPL 约束"这类例外条款的（FreePats 的），meta.json 里要有 license_note 说明，条款全文放在乐器旁边的 LICENSE.txt。
+LICENSES = {"CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "MIT", "Apache-2.0", "PDDL-1.0", "public-domain", "GPL-3.0-or-later"}
 
 
 def readme(d, rel, meta, kit):
@@ -124,6 +125,8 @@ def main() -> int:
                 warnings.append(f"{where}: source.license is unverified")
             elif lic not in LICENSES:
                 errors.append(f"{where}: source.license '{lic}' is not one that allows redistribution ({sorted(LICENSES)})")
+            if lic and lic.startswith("GPL") and (not meta["source"].get("license_note") or not (d / "LICENSE.txt").is_file()):
+                errors.append(f"{where}: a GPL source needs source.license_note (the exception that lets music made with it stay free of the GPL) and the full terms in LICENSE.txt")
             for key in ("name", "family", "source"):
                 if key not in meta:
                     errors.append(f"{where}: meta.json lacks '{key}'")

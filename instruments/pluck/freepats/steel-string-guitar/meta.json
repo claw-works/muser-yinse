@@ -1,0 +1,23 @@
+{
+  "name": "steel-string-guitar",
+  "owner": "freepats",
+  "zh": "钢弦木吉他（民谣吉他）",
+  "family": "pluck",
+  "description": "Steel-string acoustic guitar (a Seagull), one microphone, mono; every semitone from E2 to C6, with a loud and a medium take on about a third of the notes. Notes stop when they end.",
+  "source": {
+    "title": "FSS Steel-String Acoustic Guitar (FreePats, SFZ 2020-05-21), from the FS Seagull Steel String Acoustic Guitar by FlameStudios",
+    "url": "https://freepats.zenvoid.org/Guitar/steel-acoustic-guitar.html",
+    "author": "Gary Campion (FlameStudios); edited by roberto@zenvoid.org for the FreePats project",
+    "license": "GPL-3.0-or-later",
+    "license_note": "With the FreePats special exception: a composition that uses these sounds is not covered by the GPL because of them. The full text is in LICENSE.txt beside this file. This table is a modified form of the sounds and is distributed under the same terms, exception included."
+  },
+  "extracted": {
+    "muser": "0.8.0-dev",
+    "date": "2026-12-04",
+    "recordings": 59,
+    "compare_db": 1.89,
+    "table_version": 2,
+    "command": "muser yinse extract <samples: HV_40.wav … MV_84.wav, renamed to <key>_ff / <key>_mf> --release 0.3",
+    "notes": "HV and MV in the file names are the loud and the medium take. The recordings were noise-reduced and trimmed by FreePats. The release time (0.3 s) is a choice, not a measurement. In a mix the extracted guitar has about 3 dB less above 6 kHz than the samples played directly (the airy string noise is only partly kept). Level: calibrated by -8.0 dB so the reference phrase is at -20 LUFS."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "steel-guitar",
+  "owner": "meta",
+  "zh": "钢弦木吉他（民谣吉他）",
+  "family": "pluck",
+  "description": "Steel-string acoustic guitar in stereo, every semitone from E2 to C6 at three dynamics (soft and medium differ mostly in the brightness of the pick, loud is also 6 dB louder). Warm and woody low down, bright at the top. Notes stop when they end.",
+  "source": {
+    "title": "Meta Steel Guitar (Meta Open Sound, 24-bit / 48 kHz WAV release)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-steel-guitar",
+    "author": "Meta Creative Audio team",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.8.0-dev",
+    "date": "2026-12-04",
+    "recordings": 135,
+    "compare_db": 2.12,
+    "table_version": 2,
+    "command": "muser yinse extract <135 of the 375 samples, renamed to <key>_v40 / _v75 / _v115> --release 0.3",
+    "notes": "The library records every string from its open note to the 21st fret, so most pitches exist on several strings. This table holds one string per pitch: the one with the lowest fret (the open-position fingering) - E2 to G#2 on the low E string, A2 to C#3 on A, D3 to F#3 on D, G3 to A#3 on G, B3 to D#4 on B, E4 and up on the high E string. The other 240 samples (the same pitches higher up the neck on lower strings, darker and fuller) are not used. Vel01 / 02 / 03 are named v40 / v75 / v115. The release time (0.3 s) is a choice, not a measurement. Level: calibrated by +8.3 dB so the reference phrase is at -20 LUFS."
+  }
+}
