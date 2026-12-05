@@ -1369,6 +1369,122 @@
       "kb": 111
     },
     {
+      "spec": "yinse:kit/tchackpoum/tchimera",
+      "owner": "tchackpoum",
+      "name": "tchimera",
+      "zh": "Tchimera 套鼓",
+      "description": "Acoustic drum kit for rock and pop: two kick strokes (damped and open), snare and side stick, four toms, hi-hat (closed, half open, open, pedal), two crashes (edge and bow each), a trash cymbal, ride (bow, bell, edge); three dynamics each. The keys are the kit's own, not General MIDI throughout: the crashes are on 55 and 52 (edge) and 49 and 57 (bow), the trash cymbal on 32, the half-open hi-hat on 23, the lowest tom on 31. Keys it does not have are played by the built-in drums.acoustic.",
+      "license": "CC-BY-SA-4.0",
+      "range": [
+        23,
+        59
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          23,
+          "half_hat",
+          "半开踩镲"
+        ],
+        [
+          31,
+          "tom_floor_low",
+          "低落地通鼓"
+        ],
+        [
+          32,
+          "trash",
+          "叠镲（镲边）"
+        ],
+        [
+          35,
+          "kick2",
+          "底鼓（放开的）"
+        ],
+        [
+          36,
+          "kick",
+          "底鼓（闷的）"
+        ],
+        [
+          37,
+          "side_stick",
+          "军鼓边击"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          41,
+          "tom_floor",
+          "落地通鼓"
+        ],
+        [
+          42,
+          "closed_hat",
+          "闭镲"
+        ],
+        [
+          44,
+          "pedal_hat",
+          "脚踩镲"
+        ],
+        [
+          45,
+          "tom_mid",
+          "中通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          48,
+          "tom_high",
+          "高通鼓"
+        ],
+        [
+          49,
+          "crash_bow",
+          "吊镲一（镲面）"
+        ],
+        [
+          51,
+          "ride",
+          "叮叮镲"
+        ],
+        [
+          52,
+          "crash2",
+          "吊镲二（镲边）"
+        ],
+        [
+          53,
+          "ride_bell",
+          "叮叮镲钟面"
+        ],
+        [
+          55,
+          "crash",
+          "吊镲一（镲边）"
+        ],
+        [
+          57,
+          "crash2_bow",
+          "吊镲二（镲面）"
+        ],
+        [
+          59,
+          "ride_edge",
+          "叮叮镲（镲边）"
+        ]
+      ],
+      "kb": 129
+    },
+    {
       "spec": "yinse:kit/virtuosity/drums",
       "owner": "virtuosity",
       "name": "drums",

@@ -1,0 +1,23 @@
+{
+  "name": "tchimera",
+  "owner": "tchackpoum",
+  "zh": "Tchimera 套鼓",
+  "family": "kit",
+  "description": "Acoustic drum kit for rock and pop: two kick strokes (damped and open), snare and side stick, four toms, hi-hat (closed, half open, open, pedal), two crashes (edge and bow each), a trash cymbal, ride (bow, bell, edge); three dynamics each. The keys are the kit's own, not General MIDI throughout: the crashes are on 55 and 52 (edge) and 49 and 57 (bow), the trash cymbal on 32, the half-open hi-hat on 23, the lowest tom on 31. Keys it does not have are played by the built-in drums.acoustic.",
+  "source": {
+    "title": "Tchimera Drum Kit (SFZ by Michael Willis)",
+    "url": "https://github.com/michaelwillis/tchimera-drum-kit",
+    "author": "samples recorded by Vincent \"Tchackpoum\" Sermone; SFZ kit by Michael Willis",
+    "license": "CC-BY-SA-4.0",
+    "license_note": "The source allows making music with the kit under CC0 and derivative virtual drum kits under CC BY-SA 4.0, crediting Vincent Sermone as having recorded the samples. This table is such a derivative kit: CC BY-SA 4.0, samples originally recorded by Vincent Sermone. Music made with it needs no credit."
+  },
+  "extracted": {
+    "muser": "0.8.0-dev",
+    "date": "2026-12-05",
+    "recordings": 60,
+    "compare_db": 3.31,
+    "kit_version": 1,
+    "command": "muser yinse extract --kit --from sfz:full_kit_muser.sfz --keys 23,31,32,35,36,37,38,41,42,44,45,46,48,49,51,52,53,55,57,59 --velocities 0.35,0.65,0.95 --fallback drums.acoustic",
+    "notes": "Licence: this kit is a derivative of the Tchimera Drum Kit and is under CC BY-SA 4.0 - samples originally recorded by Vincent Sermone. Music made with it is free of that (the source puts making music under CC0): no credit needed. Played from the kit's SFZ (full_kit_muser.sfz: the kit's own files with one key for each hi-hat opening) at three velocities and extracted from those hits. Drums are close to the samples (kick 1.1 to 1.7 dB, snare 1.5 dB, side stick 0.7 dB, toms 1.6 to 2.6 dB, closed hi-hat 1.2 dB); the cymbals less so (rides 4 to 4.6 dB, crashes 4.9 to 6.6 dB, open hi-hat 6.3 dB, crash 2 edge 8.5 dB): a cymbal here is some dozens of resonances and band noise. Cymbal hits were held 5 s. Level: calibrated by +1.1 dB."
+  }
+}

@@ -51,6 +51,8 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | `yinse:pluck/meta/steel-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/meta/steel-guitar/)，立体声，三层力度 | E2-C6 | Meta Steel Guitar（Meta Open Sound）· CC0 |
 | `yinse:pluck/freepats/steel-string-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/freepats/steel-string-guitar/)（一把 Seagull），单声道，部分音有两层力度 | E2-C6 | FreePats FSS Steel-String Guitar（FlameStudios）· GPL-3.0-or-later 加 FreePats 的例外条款：用它做的音乐不受 GPL 约束 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |
+| `yinse:kit/muldjord/rock-kit` | [MuldjordKit 摇滚 / 金属套鼓](instruments/kit/muldjord/rock-kit/)：两个底鼓、中国镲，17 件，三层力度 | 键 35-59 | MuldjordKit 3（DrumGizmo.org）· CC BY 4.0 |
+| `yinse:kit/tchackpoum/tchimera` | [Tchimera 套鼓](instruments/kit/tchackpoum/tchimera/)：摇滚 / 流行套鼓，20 件，三层力度；键位是它自己的（见它的页面） | 键 23-59 | Tchimera Drum Kit，Vincent Sermone 录的采样 · CC BY-SA 4.0（用它做的音乐不用署名） |
 | `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
 | `yinse:kit/cloudbeer/acoustic-drums` | [原声套鼓](instruments/kit/cloudbeer/acoustic-drums/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.drums`） | 键 35-59 | 一套采样放克鼓、Virtuosity Drums、VCSL · Apache-2.0 |
 | `yinse:kit/cloudbeer/jingju-luogu` | [京剧锣鼓](instruments/kit/cloudbeer/jingju-luogu/)，手工拟合（0.6.0 及以前 muser 内置的 `yinse.strike.luogu`） | 键 36-81 | 京剧与鼓乐的录音 · Apache-2.0 |
