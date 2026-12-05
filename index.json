@@ -1882,6 +1882,20 @@
       "kb": 364
     },
     {
+      "spec": "yinse:pluck/meta/nylon-guitar",
+      "owner": "meta",
+      "name": "nylon-guitar",
+      "zh": "古典吉他（尼龙弦）",
+      "description": "Nylon-string classical guitar in stereo, every semitone from E2 to B5. Three layers that are a change of touch as much as of level: soft notes are played with the fingers (warm, round, little string noise), medium and loud ones with a pick (brighter, more attack). Notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        40,
+        83
+      ],
+      "articulations": [],
+      "kb": 770
+    },
+    {
       "spec": "yinse:pluck/meta/steel-guitar",
       "owner": "meta",
       "name": "steel-guitar",
@@ -1991,6 +2005,20 @@
       ],
       "articulations": [],
       "kb": 602
+    },
+    {
+      "spec": "yinse:strike/meta/upright-piano",
+      "owner": "meta",
+      "name": "upright-piano",
+      "zh": "立式钢琴",
+      "description": "Upright piano, all 88 keys (A0-C8) at four dynamics, in stereo: full and warm, medium sustain. Dampers: notes stop on release, the sustain pedal holds them.",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 2390
     },
     {
       "spec": "yinse:strike/vsco/glockenspiel",

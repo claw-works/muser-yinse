@@ -1,0 +1,22 @@
+{
+  "name": "nylon-guitar",
+  "owner": "meta",
+  "zh": "古典吉他（尼龙弦）",
+  "family": "pluck",
+  "description": "Nylon-string classical guitar in stereo, every semitone from E2 to B5. Three layers that are a change of touch as much as of level: soft notes are played with the fingers (warm, round, little string noise), medium and loud ones with a pick (brighter, more attack). Notes stop when they end.",
+  "source": {
+    "title": "Meta Nylon Guitar (Meta Open Sound, 24-bit / 48 kHz WAV release)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-nylon-guitar",
+    "author": "Meta Creative Audio team",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.8.0-dev",
+    "date": "2026-12-05",
+    "recordings": 132,
+    "compare_db": 2.27,
+    "table_version": 2,
+    "command": "muser yinse extract <132 of the 348 samples, renamed to <key>_v40 (Vel01Finger) / _v75 (Vel02Pick) / _v115 (Vel03Pick)> --release 0.3",
+    "notes": "The library records every string over its own span, so most pitches exist on several strings. This table holds one string per pitch: the one with the lowest fret (the open-position fingering) - E2 to G#2 on the low E string, A2 to C#3 on A, D3 to F#3 on D, G3 to A#3 on G, B3 to D#4 on B, E4 and up on the high E string. The other 216 samples are not used. For a fingerstyle piece keep velocities at 0.5 or below: above that the table moves towards the picked layers. The release time (0.3 s) is a choice, not a measurement."
+  }
+}

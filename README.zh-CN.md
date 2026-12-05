@@ -35,6 +35,7 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | 写法 | 乐器 | 音域 | 录音来源 · 许可证 |
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [三角钢琴](instruments/strike/grand-piano/)（雅马哈 C5，有制音器） | A0-C8 | Alexander Holm 的 Salamander Grand Piano · CC BY 3.0 |
+| `yinse:strike/meta/upright-piano` | [立式钢琴](instruments/strike/meta/upright-piano/)，88 键全，四层力度，立体声 | A0-C8 | Meta Piano（Meta Open Sound）· CC0 |
 | `yinse:blow/ixox/flute` | [长笛](instruments/blow/ixox/flute/)：长音，轻中重三层，连奏 | C4-A6 | Xavier Hosxe 的 Ixox Flute · CC BY 4.0 |
 | `yinse:blow/karoryfer/bear-sax` | [上低音萨克斯](instruments/blow/karoryfer/bear-sax/)（1926 年的 Conn）：长音，轻重两层，连奏 | C#2-G#4 | Karoryfer Samples 的 Bear Sax · CC0 |
 | `yinse:blow/mtg/soprano-sax` · `alto-sax` · `tenor-sax` · `baritone-sax` | [高音](instruments/blow/mtg/soprano-sax/)、[中音](instruments/blow/mtg/alto-sax/)、[次中音](instruments/blow/mtg/tenor-sax/)、[上低音](instruments/blow/mtg/baritone-sax/)萨克斯：长音，轻重两层（上低音三层），连奏 | G#3-E6 · C#3-A5 · G#2-E5 · C2-A4 | MTG Solo Saxophones（MTG-UPF，kinwie 做的 SFZ）· CC BY 4.0 |
@@ -46,6 +47,7 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | `yinse:pluck/karoryfer/darkblack-bass` · `babyblue-bass` | 电贝司：[指弹](instruments/pluck/karoryfer/darkblack-bass/)（四层力度；鬼音、断奏、琴桥后拨弦）、[拨片](instruments/pluck/karoryfer/babyblue-bass/)（两层），按实际音高 | B0-D#4 | Karoryfer Samples 的 Black And Blue Basses · CC0 |
 | `yinse:pluck/freepats/electric-guitar-di` · `yinse:pluck/karoryfer/emily-guitar-di` | 直录的电吉他，后面接音箱（muser 的 `amp` 效果器）：[Fender 一类，桥位拾音器](instruments/pluck/freepats/electric-guitar-di/)（轻拨、正常拨两层）、[Epiphone 平卷弦，双拾音器](instruments/pluck/karoryfer/emily-guitar-di/)（四层力度）。闷音、哑音、泛音由 muser 算出来 | C2-C#6 · C#2-D6 | FreePats Electric Guitar FSBS (direct) · Karoryfer Emilyguitar · CC0 |
 | `yinse:pluck/freepats/classical-guitar` | [古典吉他](instruments/pluck/freepats/classical-guitar/)，尼龙弦，一层力度 | E2-C6 | FreePats Spanish classical guitar · CC0 |
+| `yinse:pluck/meta/nylon-guitar` | [古典吉他](instruments/pluck/meta/nylon-guitar/)，尼龙弦，立体声；轻的音是指弹，响的是拨片 | E2-B5 | Meta Nylon Guitar（Meta Open Sound）· CC0 |
 | `yinse:pluck/meta/steel-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/meta/steel-guitar/)，立体声，三层力度 | E2-C6 | Meta Steel Guitar（Meta Open Sound）· CC0 |
 | `yinse:pluck/freepats/steel-string-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/freepats/steel-string-guitar/)（一把 Seagull），单声道，部分音有两层力度 | E2-C6 | FreePats FSS Steel-String Guitar（FlameStudios）· GPL-3.0-or-later 加 FreePats 的例外条款：用它做的音乐不受 GPL 约束 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |

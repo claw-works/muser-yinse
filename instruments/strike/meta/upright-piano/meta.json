@@ -1,0 +1,22 @@
+{
+  "name": "upright-piano",
+  "owner": "meta",
+  "zh": "立式钢琴",
+  "family": "strike",
+  "description": "Upright piano, all 88 keys (A0-C8) at four dynamics, in stereo: full and warm, medium sustain. Dampers: notes stop on release, the sustain pedal holds them.",
+  "source": {
+    "title": "Meta Piano (Meta Open Sound, 24-bit / 48 kHz WAV release)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-piano",
+    "author": "Meta Creative Audio team",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.8.0-dev",
+    "date": "2026-12-05",
+    "recordings": 352,
+    "compare_db": 4.09,
+    "table_version": 2,
+    "command": "muser yinse extract <all 352 samples, renamed to <key>_v30 / _v60 / _v90 / _v120> --release 0.32",
+    "notes": "Every key is its own recording (no pitch is stretched from a neighbour). Vel01-04 (pp, mp, mf, ff) are named v30, v60, v90, v120. Two thirds of the low partials carry a beat (the two or three strings of a key, slightly apart): measured on single notes, the envelopes of the first eight partials wobble by 2.0-2.6 dB against 2.6-4.0 dB in the recordings; an extraction without them (0.7-1.3 dB) sounded dead on loud held chords. The beats are not at the same moments as in the recordings, which the frame-by-frame comparison counts as a difference: 4.09 dB with them, 3.48 dB without. As recorded the layers are close in level: a soft passage is about 7 dB below a loud one (13 dB on the library's grand piano). The two channels of the recordings are nearly unrelated (correlation about -0.2): wide in stereo, thinner when summed to mono. The release time (0.32 s) is the one measured on the grand piano of this library, not on this piano (its samples have no releases; the library's own guidance, an 800 ms fade, is for sample players). Level: calibrated by -1.1 dB so the reference phrase is at -20 LUFS."
+  }
+}
