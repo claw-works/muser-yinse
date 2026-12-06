@@ -2,11 +2,11 @@
 
 # Peking-opera percussion (京剧锣鼓)
 
-Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 大钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.
+Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 铙钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.
 
 `"instrument": "yinse:kit/cloudbeer/jingju-luogu"` · source: Peking-opera and drum recordings (several, picked stroke by stroke); wood blocks, bangzi and bells modeled from what is known of the instruments (various) · license: Apache-2.0
 
-Hand-fitted (modes by ESPRIT, band-noise layers, pitch glides that follow velocity), converted from the tables that were built into muser 0.6.0.
+Hand-fitted (modes by ESPRIT, band-noise layers, pitch glides that follow velocity), converted from the tables that were built into muser 0.6.0. The cymbals (naobo, naobo_mute) were redone for muser 0.9: 512 partials taken from one stroke of a pair of Peking-opera cymbals with band noise between them, tuned two semitones down to where the cymbals of two opera ensembles were measured, damped to about 2.5 s; they need muser 0.9 (earlier versions play the first 64 partials only).
 
 | key | piece | 中文 | velocity layers |
 |---|---|---|---|

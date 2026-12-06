@@ -1176,7 +1176,7 @@
       "owner": "cloudbeer",
       "name": "jingju-luogu",
       "zh": "京剧锣鼓",
-      "description": "Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 大钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.",
+      "description": "Peking-opera percussion (formerly muser's built-in yinse.strike.luogu): big drum 大鼓 and its rim, tanggu 堂鼓, bangu 板鼓, clapper 拍板, big gong 大锣 (sinks in pitch when hit hard), big flat gong 大抄锣, small gong 小锣 (slides up), cymbals 铙钹 (and muted), 中钹, 小钹, wood blocks 木鱼, bangzi 梆子, bells 碰铃. Fitted by hand, piece by piece.",
       "license": "Apache-2.0",
       "range": [
         36,
@@ -1265,7 +1265,7 @@
           "碰铃"
         ]
       ],
-      "kb": 17
+      "kb": 51
     },
     {
       "spec": "yinse:kit/muldjord/rock-kit",
