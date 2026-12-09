@@ -1,0 +1,20 @@
+{
+  "name": "cornet",
+  "owner": "cloudbeer",
+  "zh": "短号",
+  "family": "blow",
+  "description": "Cornet (B-flat): rounder and darker than a trumpet, its upper harmonics much weaker. 11 pitches from G3 to A#5; a solo instrument: overlapping notes are slurred. A light vibrato by default (7 cents, 6.5 Hz): change it with `vibrato_depth`. One dynamic; no breath noise.",
+  "source": {
+    "title": "Fitted by hand: harmonic levels and vibrato measured in a recorded cornet performance; attack, release and unsteadiness from this library's blow/vsco/trumpet",
+    "author": "cloudbeer",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-09",
+    "recordings": 11,
+    "table_version": 1,
+    "command": "muser yinse extract --held <11 passages, one per pitch> --glide 0.005 --vibrato 7,6.5,0.25, then edited by hand (see notes)",
+    "notes": "Not extracted from single-note samples: no openly licensed cornet samples were found. Measured: from a concert recording of a cornet with piano, the passages where the cornet sounds alone were cut out (harmonics carry at least 93% of the energy between 150 and 6000 Hz, pitch steady within 60 cents, 0.6 s or longer), the longest one per pitch; each was brought to the same loudness (how loud a passage is played belongs to the performance, not the instrument) and its harmonic levels were measured; vibrato is the median of ten long notes. Not measurable in a recording with accompaniment, and therefore taken from this library's VSCO trumpet: attack and release times, the attack accent, the course of a note's first seconds, the slow unsteadiness of a held note. Breath noise: what lies between the harmonics in such a recording is the piano, not the player's breath; the trumpet's breath noise was tried and was too audible against the cornet's weak upper harmonics, so the instrument has none (chosen by ear; `breath` has nothing to scale). Against the library's trumpet at the same pitches the sixth harmonic is 8 to 27 dB weaker and the energy above 2 kHz 7 to 17 dB lower; some of that is how softly the passages were played. One dynamic layer: loud notes do not get brighter. No audio is included."
+  }
+}

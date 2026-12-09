@@ -1,0 +1,22 @@
+{
+  "name": "alto-recorder",
+  "owner": "vcsl",
+  "zh": "中音竖笛（巴洛克）",
+  "family": "blow",
+  "description": "Alto recorder (baroque): sustained notes, 12 sampled pitches (F4-E6); a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Versilian Community Sample Library: Baroque Alto Recorder - Sustain.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 12,
+    "compare_db": 2.34,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> alto-recorder  # muser yinse extract --held --glide 0.005",
+    "notes": "Keys and levels follow the library's own SFZ (Baroque Alto Recorder - Sustain.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (11.5 to 20.3 dB here; the raw samples differ by up to 30 dB). The level differences between the notes are kept at 0.5 of what the library plays (in dB, around the median note): as the library plays them the low notes are some 25 dB below the high ones and cannot be heard in an ensemble; chosen by ear among 1, 0.5 and 0."
+  }
+}

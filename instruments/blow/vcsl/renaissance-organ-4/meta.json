@@ -1,0 +1,22 @@
+{
+  "name": "renaissance-organ-4",
+  "owner": "vcsl",
+  "zh": "文艺复兴管风琴（4 尺音栓，比键高八度）",
+  "family": "blow",
+  "description": "Renaissance organ, 4' stop (sounds an octave above the key): sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Versilian Community Sample Library: Renaissance Organ - 4'.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 27,
+    "compare_db": 1.98,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> renaissance-organ-4  # muser yinse extract --held --poly",
+    "notes": "Keys and levels follow the library's own SFZ (Renaissance Organ - 4'.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (6.1 to 18.3 dB here; the raw samples differ by up to 30 dB). A 4' stop sounds an octave above the key: the instrument is laid out by key, so it plays an octave above the written note. Level: raised by 1.5 dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is 20 dB below the highest, as the library plays them)."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "french-harpsichord",
+  "owner": "vcsl",
+  "zh": "羽管键琴（法式）",
+  "family": "pluck",
+  "description": "Harpsichord, French, one 8' register: 28 recordings (D1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+  "source": {
+    "title": "Versilian Community Sample Library: Harpsichord, French.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 28,
+    "compare_db": 3.42,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> french-harpsichord  # muser yinse extract --fixed-velocity --release 0.51",
+    "notes": "Keys and levels follow the library's own SFZ (Harpsichord, French.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (-3.4 to 5.3 dB here; the raw samples differ by up to 30 dB). Release time: the library's 28 release samples fall 20 dB in 0.17 s (median); three times that is taken as the time to -60 dB. The release samples themselves (the quill passing back over the string) are not reproduced."
+  }
+}

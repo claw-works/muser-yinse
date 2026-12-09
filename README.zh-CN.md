@@ -36,6 +36,7 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [三角钢琴](instruments/strike/grand-piano/)（雅马哈 C5，有制音器） | A0-C8 | Alexander Holm 的 Salamander Grand Piano · CC BY 3.0 |
 | `yinse:strike/meta/upright-piano` | [立式钢琴](instruments/strike/meta/upright-piano/)，88 键全，四层力度，立体声 | A0-C8 | Meta Piano（Meta Open Sound）· CC0 |
+| `yinse:blow/commons/soprano-sheng` | [笙](instruments/blow/commons/soprano-sheng/)（三十六簧高音笙）：能同时吹几个音 | G3-F#6 | Wikimedia Commons 上 S099001 的录音 · CC0 |
 | `yinse:blow/ixox/flute` | [长笛](instruments/blow/ixox/flute/)：长音，轻中重三层，连奏 | C4-A6 | Xavier Hosxe 的 Ixox Flute · CC BY 4.0 |
 | `yinse:blow/karoryfer/bear-sax` | [上低音萨克斯](instruments/blow/karoryfer/bear-sax/)（1926 年的 Conn）：长音，轻重两层，连奏 | C#2-G#4 | Karoryfer Samples 的 Bear Sax · CC0 |
 | `yinse:blow/mtg/soprano-sax` · `alto-sax` · `tenor-sax` · `baritone-sax` | [高音](instruments/blow/mtg/soprano-sax/)、[中音](instruments/blow/mtg/alto-sax/)、[次中音](instruments/blow/mtg/tenor-sax/)、[上低音](instruments/blow/mtg/baritone-sax/)萨克斯：长音，轻重两层（上低音三层），连奏 | G#3-E6 · C#3-A5 · G#2-E5 · C2-A4 | MTG Solo Saxophones（MTG-UPF，kinwie 做的 SFZ）· CC BY 4.0 |
@@ -51,6 +52,7 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 | `yinse:pluck/meta/steel-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/meta/steel-guitar/)，立体声，三层力度 | E2-C6 | Meta Steel Guitar（Meta Open Sound）· CC0 |
 | `yinse:pluck/freepats/steel-string-guitar` | [钢弦木吉他（民谣吉他）](instruments/pluck/freepats/steel-string-guitar/)（一把 Seagull），单声道，部分音有两层力度 | E2-C6 | FreePats FSS Steel-String Guitar（FlameStudios）· GPL-3.0-or-later 加 FreePats 的例外条款：用它做的音乐不受 GPL 约束 |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [梆笛](instruments/blow/cloudbeer/bangdi/)、[曲笛](instruments/blow/cloudbeer/qudi/)、[洞箫](instruments/blow/cloudbeer/xiao/)：长音，轻中重三层，连奏，揉音 | G4-C7 · E4-G6 · G3-D6 | muser 内置的模型，由 muser 演奏 · CC0 |
+| `yinse:blow/cloudbeer/cornet` | [短号](instruments/blow/cloudbeer/cornet/)：比小号圆、暗；照一段演奏录音手工做的（泛音和揉音是量的，其余借 VSCO 小号），一层力度，没有气声 | G3-A#5 | 手工拟合 · CC0 |
 | `yinse:kit/muldjord/rock-kit` | [MuldjordKit 摇滚 / 金属套鼓](instruments/kit/muldjord/rock-kit/)：两个底鼓、中国镲，17 件，三层力度 | 键 35-59 | MuldjordKit 3（DrumGizmo.org）· CC BY 4.0 |
 | `yinse:kit/tchackpoum/tchimera` | [Tchimera 套鼓](instruments/kit/tchackpoum/tchimera/)：摇滚 / 流行套鼓，20 件，三层力度；键位是它自己的（见它的页面） | 键 23-59 | Tchimera Drum Kit，Vincent Sermone 录的采样 · CC BY-SA 4.0（用它做的音乐不用署名） |
 | `yinse:kit/virtuosity/drums` | [Virtuosity 爵士套鼓](instruments/kit/virtuosity/drums/)：套鼓加 GM 打击乐，41 件，自动提取 | 键 35-83 | Versilian Studios / Karoryfer Samples 的 Virtuosity Drums · CC0 |
@@ -68,6 +70,13 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 - **打击乐**（`yinse:kit/vsco/…`）：[`percussion`](instruments/kit/vsco/percussion/)
 
 带演奏法的完整清单在 [index.json](index.json)。
+
+### Versilian Community Sample Library：古键盘和竖笛
+
+从 [Versilian Community Sample Library](https://github.com/sgossner/VCSL)（CC0）提取的 16 件乐器，owner 都是 `vcsl`，由一条命令做出来：[`scripts/vcsl.py`](scripts/vcsl.py)。
+
+- **羽管键琴**（`yinse:pluck/vcsl/…`；没有强弱，松键止音；`-4` 是 4 尺弦，比按的键高八度：另开一轨写同样的音就是"联键"）：[`english-harpsichord`](instruments/pluck/vcsl/english-harpsichord/)、[`english-harpsichord-lute`](instruments/pluck/vcsl/english-harpsichord-lute/)、[`flemish-harpsichord`](instruments/pluck/vcsl/flemish-harpsichord/)、[`flemish-harpsichord-4`](instruments/pluck/vcsl/flemish-harpsichord-4/)、[`french-harpsichord`](instruments/pluck/vcsl/french-harpsichord/)、[`italian-harpsichord`](instruments/pluck/vcsl/italian-harpsichord/)
+- **巴洛克竖笛和文艺复兴管风琴**（`yinse:blow/vcsl/…`；`-vib` 带采样里量到的气颤；管风琴的音栓 `-8`、`-4`、`-full` 能弹和弦）：[`alto-recorder`](instruments/blow/vcsl/alto-recorder/)、[`alto-recorder-vib`](instruments/blow/vcsl/alto-recorder-vib/)、[`bass-recorder`](instruments/blow/vcsl/bass-recorder/)、[`bass-recorder-vib`](instruments/blow/vcsl/bass-recorder-vib/)、[`renaissance-organ-4`](instruments/blow/vcsl/renaissance-organ-4/)、[`renaissance-organ-8`](instruments/blow/vcsl/renaissance-organ-8/)、[`renaissance-organ-full`](instruments/blow/vcsl/renaissance-organ-full/)、[`soprano-recorder`](instruments/blow/vcsl/soprano-recorder/)、[`tenor-recorder`](instruments/blow/vcsl/tenor-recorder/)、[`tenor-recorder-vib`](instruments/blow/vcsl/tenor-recorder-vib/)
 
 ## 效果器的数据
 

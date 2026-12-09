@@ -20,6 +20,23 @@
       "kb": 43
     },
     {
+      "spec": "yinse:blow/cloudbeer/cornet",
+      "owner": "cloudbeer",
+      "name": "cornet",
+      "zh": "短号",
+      "description": "Cornet (B-flat): rounder and darker than a trumpet, its upper harmonics much weaker. 11 pitches from G3 to A#5; a solo instrument: overlapping notes are slurred. A light vibrato by default (7 cents, 6.5 Hz): change it with `vibrato_depth`. One dynamic; no breath noise.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        82
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 7
+    },
+    {
       "spec": "yinse:blow/cloudbeer/qudi",
       "owner": "cloudbeer",
       "name": "qudi",
@@ -56,6 +73,23 @@
         0.95
       ],
       "kb": 62
+    },
+    {
+      "spec": "yinse:blow/commons/soprano-sheng",
+      "owner": "commons",
+      "name": "soprano-sheng",
+      "zh": "高音笙",
+      "description": "Sheng (笙), the Chinese free-reed mouth organ: a 36-reed soprano sheng, every semitone from G3 to F#6, one dynamic. It plays several notes at once, as a sheng does (a melody note with the fifth and the octave above it is the traditional way). Bright and reedy with a quick, clean start; under a bamboo flute it is the sound of kunqu accompaniment.",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        90
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.85
+      ],
+      "kb": 23
     },
     {
       "spec": "yinse:blow/ixox/flute",
@@ -201,6 +235,176 @@
         0.95
       ],
       "kb": 82
+    },
+    {
+      "spec": "yinse:blow/vcsl/alto-recorder",
+      "owner": "vcsl",
+      "name": "alto-recorder",
+      "zh": "中音竖笛（巴洛克）",
+      "description": "Alto recorder (baroque): sustained notes, 12 sampled pitches (F4-E6); a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 11
+    },
+    {
+      "spec": "yinse:blow/vcsl/alto-recorder-vib",
+      "owner": "vcsl",
+      "name": "alto-recorder-vib",
+      "zh": "中音竖笛（巴洛克，带气颤）",
+      "description": "Alto recorder (baroque), with vibrato: sustained notes, 12 sampled pitches (F4-E6); a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (6.5 cents, 5.3 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 15
+    },
+    {
+      "spec": "yinse:blow/vcsl/bass-recorder",
+      "owner": "vcsl",
+      "name": "bass-recorder",
+      "zh": "低音竖笛（巴洛克）",
+      "description": "Bass recorder (baroque): sustained notes, 12 sampled pitches (F#3-E5); a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        54,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 13
+    },
+    {
+      "spec": "yinse:blow/vcsl/bass-recorder-vib",
+      "owner": "vcsl",
+      "name": "bass-recorder-vib",
+      "zh": "低音竖笛（巴洛克，带气颤）",
+      "description": "Bass recorder (baroque), with vibrato: sustained notes, 14 sampled pitches (F3-E5); a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (12 cents, 5.4 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 25
+    },
+    {
+      "spec": "yinse:blow/vcsl/renaissance-organ-4",
+      "owner": "vcsl",
+      "name": "renaissance-organ-4",
+      "zh": "文艺复兴管风琴（4 尺音栓，比键高八度）",
+      "description": "Renaissance organ, 4' stop (sounds an octave above the key): sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 27
+    },
+    {
+      "spec": "yinse:blow/vcsl/renaissance-organ-8",
+      "owner": "vcsl",
+      "name": "renaissance-organ-8",
+      "zh": "文艺复兴管风琴（8 尺音栓）",
+      "description": "Renaissance organ, 8' stop: sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 20
+    },
+    {
+      "spec": "yinse:blow/vcsl/renaissance-organ-full",
+      "owner": "vcsl",
+      "name": "renaissance-organ-full",
+      "zh": "文艺复兴管风琴（全开）",
+      "description": "Renaissance organ, full (8' and 4' together): sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 38
+    },
+    {
+      "spec": "yinse:blow/vcsl/soprano-recorder",
+      "owner": "vcsl",
+      "name": "soprano-recorder",
+      "zh": "高音竖笛（巴洛克）",
+      "description": "Soprano recorder (baroque): sustained notes, 13 sampled pitches (C5-C7); a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        72,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 11
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-recorder",
+      "owner": "vcsl",
+      "name": "tenor-recorder",
+      "zh": "次中音竖笛（巴洛克）",
+      "description": "Tenor recorder (baroque): sustained notes, 13 sampled pitches (C4-C6); a solo instrument: overlapping notes are slurred. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 13
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-recorder-vib",
+      "owner": "vcsl",
+      "name": "tenor-recorder-vib",
+      "zh": "次中音竖笛（巴洛克，带气颤）",
+      "description": "Tenor recorder (baroque), with vibrato: sustained notes, 14 sampled pitches (C4-B5); a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (8.2 cents, 5.5 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        83
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 20
     },
     {
       "spec": "yinse:blow/vsco/bassoon",
@@ -2024,6 +2228,90 @@
       ],
       "articulations": [],
       "kb": 1008
+    },
+    {
+      "spec": "yinse:pluck/vcsl/english-harpsichord",
+      "owner": "vcsl",
+      "name": "english-harpsichord",
+      "zh": "羽管键琴（英式）",
+      "description": "Harpsichord, English (a Zuckermann kit instrument): 28 recordings (A#1-E6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        34,
+        88
+      ],
+      "articulations": [],
+      "kb": 385
+    },
+    {
+      "spec": "yinse:pluck/vcsl/english-harpsichord-lute",
+      "owner": "vcsl",
+      "name": "english-harpsichord-lute",
+      "zh": "羽管键琴（英式，琉特音栓）",
+      "description": "Harpsichord, English, the stop the library calls 'Lute': 27 recordings (A#1-E6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        34,
+        88
+      ],
+      "articulations": [],
+      "kb": 262
+    },
+    {
+      "spec": "yinse:pluck/vcsl/flemish-harpsichord",
+      "owner": "vcsl",
+      "name": "flemish-harpsichord",
+      "zh": "羽管键琴（佛兰德式）",
+      "description": "Harpsichord, Flemish, 8' register: 28 recordings (F#1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        30,
+        84
+      ],
+      "articulations": [],
+      "kb": 443
+    },
+    {
+      "spec": "yinse:pluck/vcsl/flemish-harpsichord-4",
+      "owner": "vcsl",
+      "name": "flemish-harpsichord-4",
+      "zh": "羽管键琴（佛兰德式，4 尺弦，比键高八度）",
+      "description": "Harpsichord, Flemish, 4' register (sounds an octave above the key): 26 recordings (F#1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        30,
+        84
+      ],
+      "articulations": [],
+      "kb": 364
+    },
+    {
+      "spec": "yinse:pluck/vcsl/french-harpsichord",
+      "owner": "vcsl",
+      "name": "french-harpsichord",
+      "zh": "羽管键琴（法式）",
+      "description": "Harpsichord, French, one 8' register: 28 recordings (D1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        26,
+        84
+      ],
+      "articulations": [],
+      "kb": 433
+    },
+    {
+      "spec": "yinse:pluck/vcsl/italian-harpsichord",
+      "owner": "vcsl",
+      "name": "italian-harpsichord",
+      "zh": "羽管键琴（意大利式）",
+      "description": "Harpsichord, Italian, one register: 32 recordings (F#1-B5). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        30,
+        83
+      ],
+      "articulations": [],
+      "kb": 483
     },
     {
       "spec": "yinse:pluck/vsco/cellos-pizz",

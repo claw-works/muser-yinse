@@ -1,0 +1,22 @@
+{
+  "name": "renaissance-organ-full",
+  "owner": "vcsl",
+  "zh": "文艺复兴管风琴（全开）",
+  "family": "blow",
+  "description": "Renaissance organ, full (8' and 4' together): sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Versilian Community Sample Library: Renaissance Organ - Full.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 27,
+    "compare_db": 2.33,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> renaissance-organ-full  # muser yinse extract --held --poly",
+    "notes": "Keys and levels follow the library's own SFZ (Renaissance Organ - Full.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (1.8 to 10.2 dB here; the raw samples differ by up to 30 dB)."
+  }
+}

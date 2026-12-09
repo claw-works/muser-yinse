@@ -1,0 +1,22 @@
+{
+  "name": "tenor-recorder-vib",
+  "owner": "vcsl",
+  "zh": "次中音竖笛（巴洛克，带气颤）",
+  "family": "blow",
+  "description": "Tenor recorder (baroque), with vibrato: sustained notes, 14 sampled pitches (C4-B5); a solo instrument: overlapping notes are slurred. Vibrato as measured in the samples by default (8.2 cents, 5.5 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "Versilian Community Sample Library: Baroque Tenor Recorder - SusVib.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 14,
+    "compare_db": 2.48,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tenor-recorder-vib  # muser yinse extract --held --glide 0.005",
+    "notes": "Keys and levels follow the library's own SFZ (Baroque Tenor Recorder - SusVib.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (4.4 to 16.2 dB here; the raw samples differ by up to 30 dB). The level differences between the notes are kept at 0.5 of what the library plays (in dB, around the median note): as the library plays them the low notes are some 25 dB below the high ones and cannot be heard in an ensemble; chosen by ear among 1, 0.5 and 0."
+  }
+}

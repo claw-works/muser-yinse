@@ -1,0 +1,22 @@
+{
+  "name": "flemish-harpsichord-4",
+  "owner": "vcsl",
+  "zh": "羽管键琴（佛兰德式，4 尺弦，比键高八度）",
+  "family": "pluck",
+  "description": "Harpsichord, Flemish, 4' register (sounds an octave above the key): 26 recordings (F#1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+  "source": {
+    "title": "Versilian Community Sample Library: Harpsichord, Flemish - 4'.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 26,
+    "compare_db": 4.35,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> flemish-harpsichord-4  # muser yinse extract --fixed-velocity --release 0.61",
+    "notes": "Keys and levels follow the library's own SFZ (Harpsichord, Flemish - 4'.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (-5.4 to 3.2 dB here; the raw samples differ by up to 30 dB). A 4' stop sounds an octave above the key: the instrument is laid out by key, so it plays an octave above the written note. Release time: the library's 26 release samples fall 20 dB in 0.20 s (median); three times that is taken as the time to -60 dB. The release samples themselves (the quill passing back over the string) are not reproduced."
+  }
+}

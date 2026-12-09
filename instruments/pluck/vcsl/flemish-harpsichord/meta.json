@@ -1,0 +1,22 @@
+{
+  "name": "flemish-harpsichord",
+  "owner": "vcsl",
+  "zh": "羽管键琴（佛兰德式）",
+  "family": "pluck",
+  "description": "Harpsichord, Flemish, 8' register: 28 recordings (F#1-C6). No dynamics: every note is equally loud whatever the velocity, as on the instrument; notes stop when they end.",
+  "source": {
+    "title": "Versilian Community Sample Library: Harpsichord, Flemish - 8'.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-08",
+    "recordings": 28,
+    "compare_db": 3.09,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> flemish-harpsichord  # muser yinse extract --fixed-velocity --release 0.69",
+    "notes": "Keys and levels follow the library's own SFZ (Harpsichord, Flemish - 8'.sfz, tag v1.2.2-RC): each sample sits on its pitch_keycenter (the file names are an octave below scientific pitch) and gets its `volume` (-3.5 to 1.6 dB here; the raw samples differ by up to 30 dB). Release time: the library's 28 release samples fall 20 dB in 0.23 s (median); three times that is taken as the time to -60 dB. The release samples themselves (the quill passing back over the string) are not reproduced."
+  }
+}

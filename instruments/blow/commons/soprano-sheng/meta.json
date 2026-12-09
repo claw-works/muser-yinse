@@ -1,0 +1,22 @@
+{
+  "name": "soprano-sheng",
+  "owner": "commons",
+  "zh": "高音笙",
+  "family": "blow",
+  "description": "Sheng (笙), the Chinese free-reed mouth organ: a 36-reed soprano sheng, every semitone from G3 to F#6, one dynamic. It plays several notes at once, as a sheng does (a melody note with the fifth and the octave above it is the traditional way). Bright and reedy with a quick, clean start; under a bamboo flute it is the sound of kunqu accompaniment.",
+  "source": {
+    "title": "Soprano Sheng Chromatic Scale.ogg (三十六簧高音笙吹奏半音階), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Soprano_Sheng_Chromatic_Scale.ogg",
+    "author": "S099001",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-06",
+    "recordings": 36,
+    "compare_db": 2.82,
+    "table_version": 1,
+    "command": "muser yinse extract --held <the 36 notes of the scale, cut apart> --poly",
+    "notes": "The recording is one chromatic scale, about 0.4 s a note: the notes were cut apart where the pitch changes, and the timbre of each comes from about 0.25 s of steady sound (enough for a reed, whose tone does not change while it sounds). One dynamic only: velocity changes the loudness, not the tone. The source is a 66 kbit/s Ogg file."
+  }
+}

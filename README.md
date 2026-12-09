@@ -36,6 +36,7 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 |---|---|---|---|
 | `yinse:strike/grand-piano` | [Grand piano](instruments/strike/grand-piano/) (Yamaha C5, dampers) | A0-C8 | Salamander Grand Piano by Alexander Holm · CC BY 3.0 |
 | `yinse:strike/meta/upright-piano` | [Upright piano](instruments/strike/meta/upright-piano/), all 88 keys, four dynamics, stereo | A0-C8 | Meta Piano (Meta Open Sound) · CC0 |
+| `yinse:blow/commons/soprano-sheng` | [Sheng 笙](instruments/blow/commons/soprano-sheng/) (36-reed soprano): the Chinese mouth organ, plays chords | G3-F#6 | S099001 on Wikimedia Commons · CC0 |
 | `yinse:blow/ixox/flute` | [Concert flute](instruments/blow/ixox/flute/): long notes, three dynamic layers, slurs | C4-A6 | Ixox Flute by Xavier Hosxe · CC BY 4.0 |
 | `yinse:blow/karoryfer/bear-sax` | [Baritone saxophone](instruments/blow/karoryfer/bear-sax/) (1926 Conn): long notes, two dynamic layers, slurs | C#2-G#4 | Bear Sax by Karoryfer Samples · CC0 |
 | `yinse:blow/mtg/soprano-sax` · `alto-sax` · `tenor-sax` · `baritone-sax` | [Soprano](instruments/blow/mtg/soprano-sax/), [alto](instruments/blow/mtg/alto-sax/), [tenor](instruments/blow/mtg/tenor-sax/) and [baritone](instruments/blow/mtg/baritone-sax/) saxophone: long notes, two dynamic layers (baritone three), slurs | G#3-E6 · C#3-A5 · G#2-E5 · C2-A4 | MTG Solo Saxophones (MTG-UPF, SFZ by kinwie) · CC BY 4.0 |
@@ -51,6 +52,7 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 | `yinse:pluck/meta/steel-guitar` | [Steel-string acoustic guitar](instruments/pluck/meta/steel-guitar/), stereo, three dynamics | E2-C6 | Meta Steel Guitar (Meta Open Sound) · CC0 |
 | `yinse:pluck/freepats/steel-string-guitar` | [Steel-string acoustic guitar](instruments/pluck/freepats/steel-string-guitar/) (a Seagull), mono, two dynamics on part of the notes | E2-C6 | FreePats FSS Steel-String Guitar (FlameStudios) · GPL-3.0-or-later with the FreePats exception: music made with it is not covered by the GPL |
 | `yinse:blow/cloudbeer/bangdi` · `qudi` · `xiao` | [Bangdi 梆笛](instruments/blow/cloudbeer/bangdi/), [qudi 曲笛](instruments/blow/cloudbeer/qudi/), [xiao 洞箫](instruments/blow/cloudbeer/xiao/): long notes, three dynamic layers, slurs, vibrato | G4-C7 · E4-G6 · G3-D6 | muser's built-in models, played by muser · CC0 |
+| `yinse:blow/cloudbeer/cornet` | [Cornet 短号](instruments/blow/cloudbeer/cornet/): rounder and darker than a trumpet; fitted by hand from a recorded performance (harmonics and vibrato measured, the rest from the VSCO trumpet), one dynamic, no breath noise | G3-A#5 | fitted by hand · CC0 |
 | `yinse:kit/muldjord/rock-kit` | [MuldjordKit](instruments/kit/muldjord/rock-kit/): rock and metal kit, two kicks, china, 17 pieces, three dynamics | keys 35-59 | MuldjordKit 3 (DrumGizmo.org) · CC BY 4.0 |
 | `yinse:kit/tchackpoum/tchimera` | [Tchimera Drum Kit](instruments/kit/tchackpoum/tchimera/): rock / pop kit, 20 pieces, three dynamics; its own key map (see its page) | keys 23-59 | Tchimera Drum Kit, samples by Vincent Sermone · CC BY-SA 4.0 (music made with it: no credit needed) |
 | `yinse:kit/virtuosity/drums` | [Virtuosity Drums](instruments/kit/virtuosity/drums/): jazz kit and GM percussion, 41 pieces, extracted automatically | keys 35-83 | Virtuosity Drums by Versilian Studios / Karoryfer Samples · CC0 |
@@ -68,6 +70,13 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 - **Percussion** (`yinse:kit/vsco/…`): [`percussion`](instruments/kit/vsco/percussion/)
 
 The full list with articulations is in [index.json](index.json).
+
+### Versilian Community Sample Library: early keyboards and recorders
+
+16 instruments extracted from the [Versilian Community Sample Library](https://github.com/sgossner/VCSL) (CC0), all under the owner `vcsl`, made by one command, [`scripts/vcsl.py`](scripts/vcsl.py):
+
+- **Harpsichords** (`yinse:pluck/vcsl/…`; no dynamics, notes stop on release; `-4` is a 4' register, an octave above the key: put it on a second track with the same notes to couple it): [`english-harpsichord`](instruments/pluck/vcsl/english-harpsichord/), [`english-harpsichord-lute`](instruments/pluck/vcsl/english-harpsichord-lute/), [`flemish-harpsichord`](instruments/pluck/vcsl/flemish-harpsichord/), [`flemish-harpsichord-4`](instruments/pluck/vcsl/flemish-harpsichord-4/), [`french-harpsichord`](instruments/pluck/vcsl/french-harpsichord/), [`italian-harpsichord`](instruments/pluck/vcsl/italian-harpsichord/)
+- **Baroque recorders and a Renaissance organ** (`yinse:blow/vcsl/…`; `-vib` plays with the vibrato measured in the samples; the organ stops `-8`, `-4`, `-full` play chords): [`alto-recorder`](instruments/blow/vcsl/alto-recorder/), [`alto-recorder-vib`](instruments/blow/vcsl/alto-recorder-vib/), [`bass-recorder`](instruments/blow/vcsl/bass-recorder/), [`bass-recorder-vib`](instruments/blow/vcsl/bass-recorder-vib/), [`renaissance-organ-4`](instruments/blow/vcsl/renaissance-organ-4/), [`renaissance-organ-8`](instruments/blow/vcsl/renaissance-organ-8/), [`renaissance-organ-full`](instruments/blow/vcsl/renaissance-organ-full/), [`soprano-recorder`](instruments/blow/vcsl/soprano-recorder/), [`tenor-recorder`](instruments/blow/vcsl/tenor-recorder/), [`tenor-recorder-vib`](instruments/blow/vcsl/tenor-recorder-vib/)
 
 ## Effect models
 
