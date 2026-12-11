@@ -1,0 +1,22 @@
+{
+  "name": "strumstick",
+  "owner": "vcsl",
+  "zh": "Strumstick（三弦自然音阶拨弦琴，指弹）",
+  "family": "pluck",
+  "description": "Strumstick (a three-string diatonic fretted instrument, fingerpicked): 57 recordings, 19 pitches (D3-A5), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Strumstick.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 57,
+    "compare_db": 1.86,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> strumstick  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Strumstick.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-10.2 to 23.7 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer."
+  }
+}

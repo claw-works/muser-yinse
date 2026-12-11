@@ -1,0 +1,22 @@
+{
+  "name": "guitar-banjo",
+  "owner": "itsclipping",
+  "zh": "吉他班卓（六弦班卓）",
+  "family": "pluck",
+  "description": "Guitar banjo (an SX six-string banjo: a banjo's head and body, a guitar's six strings and tuning): 27 recordings, one per key (D#2-B4), one dynamic; notes stop when they end.",
+  "source": {
+    "title": "ganjo (SFZ by itsclipping)",
+    "url": "https://github.com/sfzinstruments/ganjo",
+    "author": "itsclipping",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-11",
+    "recordings": 27,
+    "compare_db": 2.04,
+    "table_version": 2,
+    "command": "python3 scripts/ganjo.py <ganjo>  # muser yinse extract --release 0.25",
+    "notes": "Keys follow the library's ganjo.sfz (the file names are an octave above the key), the first of each key's round robins; release 0.25 s as in the SFZ. Tuning: the banjo was recorded +5 to +66 cents sharp (median +37) and the SFZ has no correction; every sample is retuned to its key by its measured fundamental. Levels: every sample in the library is normalised to the same peak, so the instrument has no measured difference in loudness from note to note, and only one dynamic: louder and softer come from muser's velocity response, not from recordings. No fifth (drone) string, no rolls or slides: it is a guitar tuned instrument with a banjo's sound."
+  }
+}

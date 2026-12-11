@@ -1,0 +1,22 @@
+{
+  "name": "harmonica",
+  "owner": "vcsl",
+  "zh": "十孔口琴（C 调，Hohner Special 20）",
+  "family": "blow",
+  "description": "Diatonic harmonica in C (Hohner Special 20): sustained notes, 10 sampled pitches (C4-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Versilian Community Sample Library: Harmonica-Hohner-Special20-C - Soft.sfz, Harmonica-Hohner-Special20-C - Normal.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 38,
+    "compare_db": 2.0,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> harmonica  # muser yinse extract --held",
+    "notes": "Keys and levels follow the library's own SFZ (Harmonica-Hohner-Special20-C - Soft.sfz, Harmonica-Hohner-Special20-C - Normal.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-1.7 to 12.2 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. The library's Soft and Normal samples are two articulations; here they are the two velocity layers of one instrument (Soft below velocity 64, Normal above), each at the level the library plays it. 10 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Level: raised by 2.0 dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is 18 dB below the highest, as the library plays them)."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "tubular-glockenspiel",
+  "owner": "vcsl",
+  "zh": "管状钟琴",
+  "family": "strike",
+  "description": "Tubular glockenspiel (a small set of tuned tubes): 25 recordings, 9 pitches (G5-A6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Tubular Glockenspiel.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 25,
+    "compare_db": 6.38,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tubular-glockenspiel  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Tubular Glockenspiel.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (0.8 to 39.9 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 10 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does; except where it moves the note further from its key, which is left as recorded: G6 (-38, the sample is -75). Laid out at written pitch, as the library maps it (and as these instruments are written): it sounds an octave above the key."
+  }
+}

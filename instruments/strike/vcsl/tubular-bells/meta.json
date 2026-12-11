@@ -1,0 +1,22 @@
+{
+  "name": "tubular-bells",
+  "owner": "vcsl",
+  "zh": "管钟（一）",
+  "family": "strike",
+  "description": "Tubular bells (set 1): 18 recordings, 9 pitches (C4-E5), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Tubular Bells 1.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 18,
+    "compare_db": 7.13,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tubular-bells  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Tubular Bells 1.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-4.3 to 25.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. The soft layer is the least close (6-17 dB per note against 3-7 dB for the loud one): the softly struck tubes hardly decay in the first two seconds and the extracted ones fall faster."
+  }
+}

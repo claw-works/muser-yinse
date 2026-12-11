@@ -1,0 +1,22 @@
+{
+  "name": "saxello-vib",
+  "owner": "vcsl",
+  "zh": "萨克塞洛（揉音）",
+  "family": "blow",
+  "description": "Saxello (a curved soprano saxophone), vibrato: sustained notes, 8 sampled pitches (A#3-D#6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (14 cents, 5.3 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "Versilian Community Sample Library: Saxello - Vibrato.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 16,
+    "compare_db": 3.51,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> saxello-vib  # muser yinse extract --held",
+    "notes": "Keys and levels follow the library's own SFZ (Saxello - Vibrato.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (7.3 to 12.6 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. 10 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does."
+  }
+}

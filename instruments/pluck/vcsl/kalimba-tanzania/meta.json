@@ -1,0 +1,22 @@
+{
+  "name": "kalimba-tanzania",
+  "owner": "vcsl",
+  "zh": "卡林巴（坦桑尼亚）",
+  "family": "pluck",
+  "description": "Kalimba (Tanzania): 25 recordings, 25 pitches (G2-C#7), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Kalimba, Tanzania.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 25,
+    "compare_db": 1.94,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> kalimba-tanzania  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Kalimba, Tanzania.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-5.2 to 9.9 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 20 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does; except where it moves the note further from its key, which is left as recorded: C#3 (+24, the sample is -2), D5 (-18, the sample is -50). Tuning as the library plays it, not equal temperament: the strongest partial is -49 to +31 cents from the key's pitch."
+  }
+}

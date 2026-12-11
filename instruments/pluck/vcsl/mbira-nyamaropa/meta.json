@@ -1,0 +1,22 @@
+{
+  "name": "mbira-nyamaropa",
+  "owner": "vcsl",
+  "zh": "姆比拉 dzavadzimu（津巴布韦，nyamaropa 定弦，低音 B）",
+  "family": "pluck",
+  "description": "Mbira dzavadzimu, nyamaropa tuning, Zimbabwe, low B: 22 recordings, 22 pitches (A#2-C#6), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 22,
+    "compare_db": 2.96,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> mbira-nyamaropa  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (16.6 to 24.6 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 15 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does; except where it moves the note further from its key, which is left as recorded: E5 (-40, the sample is +10). Tuning as the library plays it, not equal temperament: the strongest partial is -20 to +41 cents from the key's pitch."
+  }
+}

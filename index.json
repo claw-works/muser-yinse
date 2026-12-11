@@ -305,6 +305,223 @@
       "kb": 25
     },
     {
+      "spec": "yinse:blow/vcsl/chromatic-harmonica",
+      "owner": "vcsl",
+      "name": "chromatic-harmonica",
+      "zh": "半音阶口琴（Hohner Super 64）",
+      "description": "Chromatic harmonica (Hohner Super 64): sustained notes, 13 sampled pitches (C3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 32
+    },
+    {
+      "spec": "yinse:blow/vcsl/chromatic-harmonica-vib",
+      "owner": "vcsl",
+      "name": "chromatic-harmonica-vib",
+      "zh": "半音阶口琴（带颤音）",
+      "description": "Chromatic harmonica (Hohner Super 64), with vibrato: sustained notes, 13 sampled pitches (C3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 34
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica",
+      "owner": "vcsl",
+      "name": "harmonica",
+      "zh": "十孔口琴（C 调，Hohner Special 20）",
+      "description": "Diatonic harmonica in C (Hohner Special 20): sustained notes, 10 sampled pitches (C4-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.5,
+        1.0
+      ],
+      "kb": 26
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-f",
+      "owner": "vcsl",
+      "name": "harmonica-f",
+      "zh": "十孔口琴（F 调）",
+      "description": "Diatonic harmonica in F (Hohner Special 20): sustained notes, 8 sampled pitches (F4-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 14
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-f-handvib",
+      "owner": "vcsl",
+      "name": "harmonica-f-handvib",
+      "zh": "十孔口琴（F 调，手颤音）",
+      "description": "Diatonic harmonica in F (Hohner Special 20), hand vibrato (the cupped hands opening and closing): sustained notes, 10 sampled pitches (F4-F7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        101
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 17
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-f-staccato",
+      "owner": "vcsl",
+      "name": "harmonica-f-staccato",
+      "zh": "十孔口琴（F 调，断音）",
+      "description": "Diatonic harmonica in F (Hohner Special 20), staccato: staccato, 8 sampled pitches (F4-C7); every note is one short stroke (85 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 14
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-f-vib",
+      "owner": "vcsl",
+      "name": "harmonica-f-vib",
+      "zh": "十孔口琴（F 调，带颤音）",
+      "description": "Diatonic harmonica in F (Hohner Special 20), with vibrato: sustained notes, 9 sampled pitches (F4-F7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        101
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 15
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-vib",
+      "owner": "vcsl",
+      "name": "harmonica-vib",
+      "zh": "十孔口琴（C 调，带颤音）",
+      "description": "Diatonic harmonica in C (Hohner Special 20), with vibrato: sustained notes, 10 sampled pitches (C4-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 19
+    },
+    {
+      "spec": "yinse:blow/vcsl/ocarina",
+      "owner": "vcsl",
+      "name": "ocarina",
+      "zh": "陶笛",
+      "description": "Ocarina: sustained notes, 11 sampled pitches (A4-C#6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        69,
+        85
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 12
+    },
+    {
+      "spec": "yinse:blow/vcsl/ocarina-small",
+      "owner": "vcsl",
+      "name": "ocarina-small",
+      "zh": "小陶笛",
+      "description": "Small ocarina: sustained notes, 10 sampled pitches (A#5-B6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (7.1 cents, 4.9 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        82,
+        95
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 15
+    },
+    {
+      "spec": "yinse:blow/vcsl/ocarina-small-staccato",
+      "owner": "vcsl",
+      "name": "ocarina-small-staccato",
+      "zh": "小陶笛（吐音）",
+      "description": "Small ocarina, staccato: staccato, 10 sampled pitches (A#5-B6); every note is one short stroke (75 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        82,
+        95
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 11
+    },
+    {
+      "spec": "yinse:blow/vcsl/ocarina-vib",
+      "owner": "vcsl",
+      "name": "ocarina-vib",
+      "zh": "陶笛（带气颤）",
+      "description": "Ocarina, with vibrato: sustained notes, 10 sampled pitches (A4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (12 cents, 4.8 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        69,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 23
+    },
+    {
       "spec": "yinse:blow/vcsl/renaissance-organ-4",
       "owner": "vcsl",
       "name": "renaissance-organ-4",
@@ -356,6 +573,64 @@
       "kb": 38
     },
     {
+      "spec": "yinse:blow/vcsl/saxello",
+      "owner": "vcsl",
+      "name": "saxello",
+      "zh": "萨克塞洛（弯管高音萨克斯，不揉）",
+      "description": "Saxello (a curved soprano saxophone), no vibrato: sustained notes, 8 sampled pitches (A#3-E6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 44
+    },
+    {
+      "spec": "yinse:blow/vcsl/saxello-staccato",
+      "owner": "vcsl",
+      "name": "saxello-staccato",
+      "zh": "萨克塞洛（吐音）",
+      "description": "Saxello, staccato: staccato, 8 sampled pitches (A#3-E6); every note is one short stroke (40 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 44
+    },
+    {
+      "spec": "yinse:blow/vcsl/saxello-vib",
+      "owner": "vcsl",
+      "name": "saxello-vib",
+      "zh": "萨克塞洛（揉音）",
+      "description": "Saxello (a curved soprano saxophone), vibrato: sustained notes, 8 sampled pitches (A#3-D#6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (14 cents, 5.3 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        58,
+        87
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 30
+    },
+    {
       "spec": "yinse:blow/vcsl/soprano-recorder",
       "owner": "vcsl",
       "name": "soprano-recorder",
@@ -405,6 +680,64 @@
         0.8
       ],
       "kb": 20
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-sax",
+      "owner": "vcsl",
+      "name": "tenor-sax",
+      "zh": "次中音萨克斯（不揉）",
+      "description": "Tenor saxophone, no vibrato: sustained notes, 23 sampled pitches (G#2-E6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        44,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 165
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-sax-staccato",
+      "owner": "vcsl",
+      "name": "tenor-sax-staccato",
+      "zh": "次中音萨克斯（吐音）",
+      "description": "Tenor saxophone, staccato: staccato, 23 sampled pitches (G#2-E6); every note is one short stroke (55 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        44,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.65,
+        0.66,
+        1.0
+      ],
+      "kb": 165
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-sax-vib",
+      "owner": "vcsl",
+      "name": "tenor-sax-vib",
+      "zh": "次中音萨克斯（揉音）",
+      "description": "Tenor saxophone, vibrato: sustained notes, 19 sampled pitches (A#2-D6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (8.5 cents, 5 Hz): change it with `vibrato_depth`.",
+      "license": "CC0-1.0",
+      "range": [
+        46,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 79
     },
     {
       "spec": "yinse:blow/vsco/bassoon",
@@ -1689,6 +2022,693 @@
       "kb": 129
     },
     {
+      "spec": "yinse:kit/vcsl/hand-drums",
+      "owner": "vcsl",
+      "name": "hand-drums",
+      "zh": "手鼓与沙锤",
+      "description": "Hand drums and shakers: 31 pieces, one stroke per key; General MIDI keys where GM has the sound (8), the rest on keys GM leaves free (82-104). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        39,
+        104
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          39,
+          "hand_clap",
+          "拍手"
+        ],
+        [
+          60,
+          "bongo_high",
+          "邦戈鼓（高）"
+        ],
+        [
+          61,
+          "bongo_low",
+          "邦戈鼓（低）"
+        ],
+        [
+          62,
+          "conga_high_muted",
+          "康加鼓（高，闷）"
+        ],
+        [
+          63,
+          "conga_high",
+          "康加鼓（高）"
+        ],
+        [
+          64,
+          "conga_low",
+          "康加鼓（低）"
+        ],
+        [
+          69,
+          "cabasa",
+          "卡巴萨"
+        ],
+        [
+          70,
+          "maracas",
+          "沙锤"
+        ],
+        [
+          82,
+          "bongo_high_muted",
+          "邦戈鼓（高，闷）"
+        ],
+        [
+          83,
+          "bongo_low_muted",
+          "邦戈鼓（低，闷）"
+        ],
+        [
+          84,
+          "conga_low_muted",
+          "康加鼓（低，闷）"
+        ],
+        [
+          85,
+          "tumba",
+          "通巴鼓"
+        ],
+        [
+          86,
+          "tumba_muted",
+          "通巴鼓（闷）"
+        ],
+        [
+          87,
+          "darbuka_1",
+          "达布卡 1"
+        ],
+        [
+          88,
+          "darbuka_2",
+          "达布卡 2"
+        ],
+        [
+          89,
+          "darbuka_3",
+          "达布卡 3"
+        ],
+        [
+          90,
+          "darbuka_4",
+          "达布卡 4"
+        ],
+        [
+          91,
+          "darbuka_5",
+          "达布卡 5"
+        ],
+        [
+          92,
+          "frame_drum_large_hand",
+          "框鼓（大，手）"
+        ],
+        [
+          93,
+          "frame_drum_large",
+          "框鼓（大）"
+        ],
+        [
+          94,
+          "frame_drum_large_muted",
+          "框鼓（大，闷）"
+        ],
+        [
+          95,
+          "frame_drum_small_hand",
+          "框鼓（小，手）"
+        ],
+        [
+          96,
+          "frame_drum_small",
+          "框鼓（小）"
+        ],
+        [
+          97,
+          "frame_drum_small_muted",
+          "框鼓（小，闷）"
+        ],
+        [
+          98,
+          "cajon_1",
+          "卡洪鼓 1"
+        ],
+        [
+          99,
+          "cajon_2",
+          "卡洪鼓 2"
+        ],
+        [
+          100,
+          "cajon_3",
+          "卡洪鼓 3"
+        ],
+        [
+          101,
+          "clap",
+          "拍手（另一种）"
+        ],
+        [
+          102,
+          "shaker_slap",
+          "沙筒（拍）"
+        ],
+        [
+          103,
+          "shaker_large_down",
+          "大沙筒（下摇一下）"
+        ],
+        [
+          104,
+          "shaker_large_up",
+          "大沙筒（上摇一下）"
+        ]
+      ],
+      "kb": 138
+    },
+    {
+      "spec": "yinse:kit/vcsl/orchestral-percussion",
+      "owner": "vcsl",
+      "name": "orchestral-percussion",
+      "zh": "管弦打击乐与套鼓",
+      "description": "Orchestral and drum-kit percussion: 100 pieces, one stroke per key; General MIDI keys where GM has the sound (32), the rest on keys GM leaves free (13-127). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        13,
+        127
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          13,
+          "tambourine_4",
+          "铃鼓（四）"
+        ],
+        [
+          14,
+          "tambourine_3",
+          "铃鼓（三）"
+        ],
+        [
+          15,
+          "claves_2",
+          "响棒（二）"
+        ],
+        [
+          16,
+          "cowbell_2_muted",
+          "牛铃（二，闷）"
+        ],
+        [
+          17,
+          "cowbell_2",
+          "牛铃（二）"
+        ],
+        [
+          18,
+          "cowbell_muted",
+          "牛铃（闷）"
+        ],
+        [
+          19,
+          "triangle_3_muted",
+          "三角铁（三，捂住）"
+        ],
+        [
+          20,
+          "triangle_3",
+          "三角铁（三）"
+        ],
+        [
+          21,
+          "triangle_2_muted",
+          "三角铁（二，捂住）"
+        ],
+        [
+          22,
+          "triangle_2",
+          "三角铁（二）"
+        ],
+        [
+          23,
+          "hand_bell_3",
+          "尼泊尔手铃 3"
+        ],
+        [
+          24,
+          "hand_bell_2",
+          "尼泊尔手铃 2"
+        ],
+        [
+          25,
+          "hand_bell_1",
+          "尼泊尔手铃 1"
+        ],
+        [
+          26,
+          "sleigh_bells_2",
+          "雪橇铃（二）"
+        ],
+        [
+          27,
+          "sleigh_bells",
+          "雪橇铃"
+        ],
+        [
+          28,
+          "finger_cymbals",
+          "指钹"
+        ],
+        [
+          29,
+          "log_drum_low",
+          "木鼓（低）"
+        ],
+        [
+          30,
+          "log_drum_high",
+          "木鼓（高）"
+        ],
+        [
+          31,
+          "slapstick",
+          "拍板"
+        ],
+        [
+          32,
+          "brake_drum_2",
+          "刹车鼓（二）"
+        ],
+        [
+          33,
+          "brake_drum_yarn",
+          "刹车鼓（毛线槌）"
+        ],
+        [
+          34,
+          "brake_drum",
+          "刹车鼓（锤）"
+        ],
+        [
+          35,
+          "bass_drum_2",
+          "大鼓（二）"
+        ],
+        [
+          36,
+          "bass_drum",
+          "大鼓"
+        ],
+        [
+          37,
+          "side_stick",
+          "军鼓边击（绳绷军鼓）"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          40,
+          "snare_2",
+          "军鼓（二）"
+        ],
+        [
+          41,
+          "tom_low_mallet",
+          "低音通鼓（槌）"
+        ],
+        [
+          42,
+          "closed_hat",
+          "踩镲（闭）"
+        ],
+        [
+          43,
+          "tom_high_mallet",
+          "高音通鼓（槌）"
+        ],
+        [
+          44,
+          "pedal_hat",
+          "踩镲（踩）"
+        ],
+        [
+          45,
+          "tom_low",
+          "低音通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "踩镲（开）"
+        ],
+        [
+          47,
+          "tenor_drum_low",
+          "次中音鼓（低）"
+        ],
+        [
+          48,
+          "tom_high",
+          "高音通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "对镲"
+        ],
+        [
+          50,
+          "tenor_drum_high",
+          "次中音鼓（高）"
+        ],
+        [
+          51,
+          "ride",
+          "吊镲（鼓棒）"
+        ],
+        [
+          52,
+          "crash_short",
+          "对镲（短）"
+        ],
+        [
+          53,
+          "ride_bell",
+          "吊镲镲帽"
+        ],
+        [
+          54,
+          "tambourine",
+          "铃鼓"
+        ],
+        [
+          55,
+          "sus_cymbal_mallet",
+          "吊镲（槌）"
+        ],
+        [
+          56,
+          "cowbell",
+          "牛铃"
+        ],
+        [
+          57,
+          "crash_2",
+          "对镲（二）"
+        ],
+        [
+          58,
+          "vibraslap",
+          "颤击器"
+        ],
+        [
+          59,
+          "ride_2",
+          "吊镲二（鼓棒）"
+        ],
+        [
+          67,
+          "agogo_high",
+          "阿哥哥铃（高）"
+        ],
+        [
+          68,
+          "agogo_low",
+          "阿哥哥铃（低）"
+        ],
+        [
+          73,
+          "guiro_short",
+          "刮瓜（短刮）"
+        ],
+        [
+          75,
+          "claves",
+          "响棒"
+        ],
+        [
+          76,
+          "woodblock_high",
+          "木鱼（高）"
+        ],
+        [
+          77,
+          "woodblock_low",
+          "木鱼（低）"
+        ],
+        [
+          80,
+          "triangle_muted",
+          "三角铁（捂住）"
+        ],
+        [
+          81,
+          "triangle",
+          "三角铁"
+        ],
+        [
+          82,
+          "snare_off",
+          "军鼓（松开响弦）"
+        ],
+        [
+          83,
+          "snare_stick",
+          "军鼓（敲鼓棒）"
+        ],
+        [
+          84,
+          "snare_taps",
+          "军鼓（轻点）"
+        ],
+        [
+          85,
+          "snare_2_off",
+          "军鼓二（松开响弦）"
+        ],
+        [
+          86,
+          "snare_2_cross_stick",
+          "军鼓二（横棒边击）"
+        ],
+        [
+          87,
+          "snare_2_stick",
+          "军鼓二（敲鼓棒）"
+        ],
+        [
+          88,
+          "snare_2_taps",
+          "军鼓二（轻点）"
+        ],
+        [
+          89,
+          "snare_3",
+          "军鼓三"
+        ],
+        [
+          90,
+          "snare_3_cross_stick",
+          "军鼓三（横棒边击）"
+        ],
+        [
+          91,
+          "snare_3_rimshot",
+          "军鼓三（鼓边重击）"
+        ],
+        [
+          92,
+          "snare_3_stick",
+          "军鼓三（敲鼓棒）"
+        ],
+        [
+          93,
+          "snare_3_taps",
+          "军鼓三（轻点）"
+        ],
+        [
+          94,
+          "rope_snare_stick",
+          "绳绷军鼓（敲鼓棒）"
+        ],
+        [
+          95,
+          "rope_snare_high",
+          "绳绷军鼓（高）"
+        ],
+        [
+          96,
+          "rope_snare_low",
+          "绳绷军鼓（低）"
+        ],
+        [
+          97,
+          "rope_snare_low_off",
+          "绳绷军鼓（低，松开响弦）"
+        ],
+        [
+          98,
+          "rope_snare_low_tight",
+          "绳绷军鼓（低，响弦绷紧）"
+        ],
+        [
+          99,
+          "old_snare",
+          "老军鼓"
+        ],
+        [
+          100,
+          "old_snare_rim",
+          "老军鼓（鼓边）"
+        ],
+        [
+          101,
+          "snare_4",
+          "军鼓四"
+        ],
+        [
+          102,
+          "snare_4_off",
+          "军鼓四（松开响弦）"
+        ],
+        [
+          103,
+          "snare_4_click",
+          "军鼓四（鼓棒相击）"
+        ],
+        [
+          104,
+          "snare_4_rim",
+          "军鼓四（鼓边）"
+        ],
+        [
+          105,
+          "snare_4_rimshot",
+          "军鼓四（鼓边重击）"
+        ],
+        [
+          106,
+          "snare_5",
+          "军鼓五"
+        ],
+        [
+          107,
+          "snare_5_off",
+          "军鼓五（松开响弦）"
+        ],
+        [
+          108,
+          "snare_5_click",
+          "军鼓五（鼓棒相击）"
+        ],
+        [
+          109,
+          "snare_5_rimshot",
+          "军鼓五（鼓边重击）"
+        ],
+        [
+          110,
+          "marching_snare",
+          "行进军鼓"
+        ],
+        [
+          111,
+          "marching_snare_click",
+          "行进军鼓（鼓棒相击）"
+        ],
+        [
+          112,
+          "marching_snare_rimshot",
+          "行进军鼓（鼓边重击）"
+        ],
+        [
+          113,
+          "bass_drum_3",
+          "大鼓（三）"
+        ],
+        [
+          114,
+          "bass_drum_3_muted",
+          "大鼓（三，闷音）"
+        ],
+        [
+          115,
+          "bass_drum_3_side",
+          "大鼓（三，侧击）"
+        ],
+        [
+          116,
+          "bass_drum_4",
+          "大鼓（四）"
+        ],
+        [
+          117,
+          "bass_drum_5",
+          "大鼓（五）"
+        ],
+        [
+          118,
+          "tom_high_rim",
+          "高音通鼓（鼓边）"
+        ],
+        [
+          119,
+          "tom_low_rim",
+          "低音通鼓（鼓边）"
+        ],
+        [
+          120,
+          "sus_cymbal_2_mallet",
+          "吊镲二（槌）"
+        ],
+        [
+          121,
+          "ride_2_bell",
+          "吊镲二镲帽"
+        ],
+        [
+          122,
+          "hat_loose",
+          "踩镲（半开）"
+        ],
+        [
+          123,
+          "gong",
+          "大锣"
+        ],
+        [
+          124,
+          "gong_2",
+          "大锣（二）"
+        ],
+        [
+          125,
+          "gong_3",
+          "大锣（三）"
+        ],
+        [
+          126,
+          "tambourine_2",
+          "铃鼓（二）"
+        ],
+        [
+          127,
+          "anvil",
+          "铁砧"
+        ]
+      ],
+      "kb": 439
+    },
+    {
       "spec": "yinse:kit/virtuosity/drums",
       "owner": "virtuosity",
       "name": "drums",
@@ -2086,6 +3106,20 @@
       "kb": 144
     },
     {
+      "spec": "yinse:pluck/flamestudios/kay-banjo",
+      "owner": "flamestudios",
+      "name": "kay-banjo",
+      "zh": "五弦班卓",
+      "description": "Five-string banjo (a Kay, closed back), open G tuning: 70 recordings, 35 pitches (D3-C6), two dynamics; notes stop when they end (0.5 s). G4 is the short fifth string (the thumb's drone), as in the library's default.",
+      "license": "GPL-3.0-or-later",
+      "range": [
+        50,
+        84
+      ],
+      "articulations": [],
+      "kb": 531
+    },
+    {
       "spec": "yinse:pluck/freepats/classical-guitar",
       "owner": "freepats",
       "name": "classical-guitar",
@@ -2126,6 +3160,20 @@
       ],
       "articulations": [],
       "kb": 670
+    },
+    {
+      "spec": "yinse:pluck/itsclipping/guitar-banjo",
+      "owner": "itsclipping",
+      "name": "guitar-banjo",
+      "zh": "吉他班卓（六弦班卓）",
+      "description": "Guitar banjo (an SX six-string banjo: a banjo's head and body, a guitar's six strings and tuning): 27 recordings, one per key (D#2-B4), one dynamic; notes stop when they end.",
+      "license": "CC0-1.0",
+      "range": [
+        39,
+        71
+      ],
+      "articulations": [],
+      "kb": 193
     },
     {
       "spec": "yinse:pluck/karoryfer/babyblue-bass",
@@ -2230,6 +3278,37 @@
       "kb": 1008
     },
     {
+      "spec": "yinse:pluck/vcsl/concert-harp",
+      "owner": "vcsl",
+      "name": "concert-harp",
+      "zh": "竖琴（音乐会）",
+      "description": "Concert harp: 45 recordings, 23 pitches (E1-F7), 5 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        28,
+        101
+      ],
+      "articulations": [],
+      "kb": 170
+    },
+    {
+      "spec": "yinse:pluck/vcsl/dan-tranh",
+      "owner": "vcsl",
+      "name": "dan-tranh",
+      "zh": "越南筝（弹筝）",
+      "description": "Dan tranh (Vietnamese zither): 96 recordings, 16 pitches (B2-B5), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.3 s. Tremolo and vibrato are measured from the library's Tremolo and Vibrato samples (on the notes: `\"tremolo\": true`, `\"articulation\": \"vibrato\"`).",
+      "license": "CC0-1.0",
+      "range": [
+        47,
+        83
+      ],
+      "articulations": [
+        "tremolo",
+        "vibrato"
+      ],
+      "kb": 294
+    },
+    {
       "spec": "yinse:pluck/vcsl/english-harpsichord",
       "owner": "vcsl",
       "name": "english-harpsichord",
@@ -2286,6 +3365,20 @@
       "kb": 364
     },
     {
+      "spec": "yinse:pluck/vcsl/folk-harp",
+      "owner": "vcsl",
+      "name": "folk-harp",
+      "zh": "民间竖琴（勾片竖琴）",
+      "description": "Folk harp (lever harp): 58 recordings, 29 pitches (C2-G#6), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        92
+      ],
+      "articulations": [],
+      "kb": 276
+    },
+    {
       "spec": "yinse:pluck/vcsl/french-harpsichord",
       "owner": "vcsl",
       "name": "french-harpsichord",
@@ -2312,6 +3405,90 @@
       ],
       "articulations": [],
       "kb": 483
+    },
+    {
+      "spec": "yinse:pluck/vcsl/kalimba-kenya",
+      "owner": "vcsl",
+      "name": "kalimba-kenya",
+      "zh": "卡林巴（肯尼亚）",
+      "description": "Kalimba (Kenya): 11 recordings, 11 pitches (B3-B5), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        59,
+        83
+      ],
+      "articulations": [],
+      "kb": 94
+    },
+    {
+      "spec": "yinse:pluck/vcsl/kalimba-tanzania",
+      "owner": "vcsl",
+      "name": "kalimba-tanzania",
+      "zh": "卡林巴（坦桑尼亚）",
+      "description": "Kalimba (Tanzania): 25 recordings, 25 pitches (G2-C#7), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        43,
+        97
+      ],
+      "articulations": [],
+      "kb": 173
+    },
+    {
+      "spec": "yinse:pluck/vcsl/mbira-mavembe",
+      "owner": "vcsl",
+      "name": "mbira-mavembe",
+      "zh": "姆比拉 mavembe（津巴布韦，低音 G）",
+      "description": "Mbira mavembe (gandanga), Zimbabwe, low G: 22 recordings, 22 pitches (B2-A5), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        47,
+        81
+      ],
+      "articulations": [],
+      "kb": 156
+    },
+    {
+      "spec": "yinse:pluck/vcsl/mbira-nyamaropa",
+      "owner": "vcsl",
+      "name": "mbira-nyamaropa",
+      "zh": "姆比拉 dzavadzimu（津巴布韦，nyamaropa 定弦，低音 B）",
+      "description": "Mbira dzavadzimu, nyamaropa tuning, Zimbabwe, low B: 22 recordings, 22 pitches (A#2-C#6), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        46,
+        85
+      ],
+      "articulations": [],
+      "kb": 134
+    },
+    {
+      "spec": "yinse:pluck/vcsl/nyunga-nyunga",
+      "owner": "vcsl",
+      "name": "nyunga-nyunga",
+      "zh": "纽加纽加姆比拉（莫桑比克，低音 F）",
+      "description": "Nyunga nyunga mbira, Mozambique, low F: 14 recordings, 14 pitches (F3-F5), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        77
+      ],
+      "articulations": [],
+      "kb": 116
+    },
+    {
+      "spec": "yinse:pluck/vcsl/strumstick",
+      "owner": "vcsl",
+      "name": "strumstick",
+      "zh": "Strumstick（三弦自然音阶拨弦琴，指弹）",
+      "description": "Strumstick (a three-string diatonic fretted instrument, fingerpicked): 57 recordings, 19 pitches (D3-A5), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        50,
+        81
+      ],
+      "articulations": [],
+      "kb": 347
     },
     {
       "spec": "yinse:pluck/vsco/cellos-pizz",
@@ -2423,6 +3600,244 @@
       ],
       "articulations": [],
       "kb": 2390
+    },
+    {
+      "spec": "yinse:strike/vcsl/balafon",
+      "owner": "vcsl",
+      "name": "balafon",
+      "zh": "巴拉风（传统槌）",
+      "description": "Balafon, traditional mallets: 18 recordings, 6 pitches (C#4-F6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        61,
+        89
+      ],
+      "articulations": [],
+      "kb": 47
+    },
+    {
+      "spec": "yinse:strike/vcsl/balafon-hard",
+      "owner": "vcsl",
+      "name": "balafon-hard",
+      "zh": "巴拉风（硬槌）",
+      "description": "Balafon, hard mallets: 18 recordings, 6 pitches (C#4-F6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        61,
+        89
+      ],
+      "articulations": [],
+      "kb": 53
+    },
+    {
+      "spec": "yinse:strike/vcsl/balafon-soft",
+      "owner": "vcsl",
+      "name": "balafon-soft",
+      "zh": "巴拉风（软槌）",
+      "description": "Balafon, soft mallets: 18 recordings, 6 pitches (C#4-F6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        61,
+        89
+      ],
+      "articulations": [],
+      "kb": 50
+    },
+    {
+      "spec": "yinse:strike/vcsl/glockenspiel",
+      "owner": "vcsl",
+      "name": "glockenspiel",
+      "zh": "钟琴",
+      "description": "Glockenspiel: 18 recordings, 7 pitches (G4-C7), 6 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        67,
+        96
+      ],
+      "articulations": [],
+      "kb": 66
+    },
+    {
+      "spec": "yinse:strike/vcsl/hand-chimes",
+      "owner": "vcsl",
+      "name": "hand-chimes",
+      "zh": "手钟（管式手铃）",
+      "description": "Hand chimes (tuned tubular hand bells): 19 recordings, 19 pitches (C4-C7), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "kb": 51
+    },
+    {
+      "spec": "yinse:strike/vcsl/marimba",
+      "owner": "vcsl",
+      "name": "marimba",
+      "zh": "马林巴",
+      "description": "Marimba: 30 recordings, 10 pitches (F2-C7), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        41,
+        96
+      ],
+      "articulations": [],
+      "kb": 73
+    },
+    {
+      "spec": "yinse:strike/vcsl/timpani",
+      "owner": "vcsl",
+      "name": "timpani",
+      "zh": "定音鼓（一）",
+      "description": "Timpani (set 1), single hits: 15 recordings, 5 pitches (F#2-F#3), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        42,
+        54
+      ],
+      "articulations": [],
+      "kb": 91
+    },
+    {
+      "spec": "yinse:strike/vcsl/timpani-2",
+      "owner": "vcsl",
+      "name": "timpani-2",
+      "zh": "定音鼓（二）",
+      "description": "Timpani (set 2), single hits: 26 recordings, 10 pitches (D#2-A#3), 4 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        39,
+        58
+      ],
+      "articulations": [],
+      "kb": 132
+    },
+    {
+      "spec": "yinse:strike/vcsl/tubular-bells",
+      "owner": "vcsl",
+      "name": "tubular-bells",
+      "zh": "管钟（一）",
+      "description": "Tubular bells (set 1): 18 recordings, 9 pitches (C4-E5), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        76
+      ],
+      "articulations": [],
+      "kb": 107
+    },
+    {
+      "spec": "yinse:strike/vcsl/tubular-bells-2",
+      "owner": "vcsl",
+      "name": "tubular-bells-2",
+      "zh": "管钟（二）",
+      "description": "Tubular bells (set 2): 22 recordings, 11 pitches (C4-F5), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        77
+      ],
+      "articulations": [],
+      "kb": 131
+    },
+    {
+      "spec": "yinse:strike/vcsl/tubular-bells-3",
+      "owner": "vcsl",
+      "name": "tubular-bells-3",
+      "zh": "管钟（三）",
+      "description": "Tubular bells (set 3, the library's legacy chimes): 18 recordings, 18 pitches (C4-F5), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        77
+      ],
+      "articulations": [],
+      "kb": 112
+    },
+    {
+      "spec": "yinse:strike/vcsl/tubular-glockenspiel",
+      "owner": "vcsl",
+      "name": "tubular-glockenspiel",
+      "zh": "管状钟琴",
+      "description": "Tubular glockenspiel (a small set of tuned tubes): 25 recordings, 9 pitches (G5-A6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+      "license": "CC0-1.0",
+      "range": [
+        79,
+        93
+      ],
+      "articulations": [],
+      "kb": 66
+    },
+    {
+      "spec": "yinse:strike/vcsl/vibraphone",
+      "owner": "vcsl",
+      "name": "vibraphone",
+      "zh": "颤音琴（软槌）",
+      "description": "Vibraphone, soft mallets: 22 recordings, 11 pitches (F3-E6), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        88
+      ],
+      "articulations": [],
+      "kb": 56
+    },
+    {
+      "spec": "yinse:strike/vcsl/vibraphone-hard",
+      "owner": "vcsl",
+      "name": "vibraphone-hard",
+      "zh": "颤音琴（硬槌）",
+      "description": "Vibraphone, hard mallets: 22 recordings, 11 pitches (F3-E6), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        88
+      ],
+      "articulations": [],
+      "kb": 66
+    },
+    {
+      "spec": "yinse:strike/vcsl/xylophone",
+      "owner": "vcsl",
+      "name": "xylophone",
+      "zh": "木琴（中硬槌）",
+      "description": "Xylophone, medium mallets: 16 recordings, 8 pitches (G3-C7), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "kb": 41
+    },
+    {
+      "spec": "yinse:strike/vcsl/xylophone-hard",
+      "owner": "vcsl",
+      "name": "xylophone-hard",
+      "zh": "木琴（硬槌）",
+      "description": "Xylophone, hard mallets: 15 recordings, 8 pitches (G3-C7), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "kb": 42
+    },
+    {
+      "spec": "yinse:strike/vcsl/xylophone-soft",
+      "owner": "vcsl",
+      "name": "xylophone-soft",
+      "zh": "木琴（软槌）",
+      "description": "Xylophone, soft mallets: 16 recordings, 8 pitches (G3-C7), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "kb": 35
     },
     {
       "spec": "yinse:strike/vsco/glockenspiel",

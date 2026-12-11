@@ -1,0 +1,22 @@
+{
+  "name": "balafon-hard",
+  "owner": "vcsl",
+  "zh": "巴拉风（硬槌）",
+  "family": "strike",
+  "description": "Balafon, hard mallets: 18 recordings, 6 pitches (C#4-F6), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Balafon - Hard Mallet.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 18,
+    "compare_db": 2.29,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> balafon-hard  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Balafon - Hard Mallet.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (3.0 to 27.0 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Tuning as the library plays it, not equal temperament: the strongest partial is -15 to +19 cents from the key's pitch."
+  }
+}

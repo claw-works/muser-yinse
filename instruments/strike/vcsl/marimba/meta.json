@@ -1,0 +1,22 @@
+{
+  "name": "marimba",
+  "owner": "vcsl",
+  "zh": "马林巴",
+  "family": "strike",
+  "description": "Marimba: 30 recordings, 10 pitches (F2-C7), 3 velocity layers. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Marimba.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 30,
+    "compare_db": 1.48,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> marimba  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Marimba.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (11.0 to 56.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer."
+  }
+}

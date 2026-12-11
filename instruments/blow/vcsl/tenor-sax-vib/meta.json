@@ -1,0 +1,22 @@
+{
+  "name": "tenor-sax-vib",
+  "owner": "vcsl",
+  "zh": "次中音萨克斯（揉音）",
+  "family": "blow",
+  "description": "Tenor saxophone, vibrato: sustained notes, 19 sampled pitches (A#2-D6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (8.5 cents, 5 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "Versilian Community Sample Library: Tenor Saxophone - Vibrato.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 38,
+    "compare_db": 3.91,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tenor-sax-vib  # muser yinse extract --held",
+    "notes": "Keys and levels follow the library's own SFZ (Tenor Saxophone - Vibrato.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (12.4 to 22.7 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. 30 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Level: raised by 1.3 dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is 13 dB below the highest, as the library plays them)."
+  }
+}

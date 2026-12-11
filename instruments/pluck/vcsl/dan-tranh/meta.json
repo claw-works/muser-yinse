@@ -1,0 +1,22 @@
+{
+  "name": "dan-tranh",
+  "owner": "vcsl",
+  "zh": "越南筝（弹筝）",
+  "family": "pluck",
+  "description": "Dan tranh (Vietnamese zither): 96 recordings, 16 pitches (B2-B5), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.3 s. Tremolo and vibrato are measured from the library's Tremolo and Vibrato samples (on the notes: `\"tremolo\": true`, `\"articulation\": \"vibrato\"`).",
+  "source": {
+    "title": "Versilian Community Sample Library: Dan Tranh - Normal.sfz, Dan Tranh - Tremolo.sfz, Dan Tranh - Vibrato.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 96,
+    "compare_db": 1.88,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> dan-tranh  # muser yinse extract --release 0.3",
+    "notes": "Keys and levels follow the library's own SFZ (Dan Tranh - Normal.sfz, Dan Tranh - Tremolo.sfz, Dan Tranh - Vibrato.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-2.9 to 19.2 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Tuning as the library plays it, not equal temperament: the strongest partial is -27 to +37 cents from the key's pitch."
+  }
+}

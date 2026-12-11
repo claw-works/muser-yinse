@@ -1,0 +1,22 @@
+{
+  "name": "timpani-2",
+  "owner": "vcsl",
+  "zh": "定音鼓（二）",
+  "family": "strike",
+  "description": "Timpani (set 2), single hits: 26 recordings, 10 pitches (D#2-A#3), 4 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Timpani 2 - Scale.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 26,
+    "compare_db": 4.7,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> timpani-2  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Timpani 2 - Scale.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (4.8 to 33.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 22 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does; except where it moves the note further from its key, which is left as recorded: C3 (+35, the sample is +7), D#2 (+44, the sample is +69), D3 (+65, the sample is +3), D3 (+65, the sample is +4), D3 (+65, the sample is -3), F2 (-20, the sample is -102), F2 (-20, the sample is -129). Tuning as the library plays it, not equal temperament: the strongest partial is -67 to +3 cents from the key's pitch."
+  }
+}

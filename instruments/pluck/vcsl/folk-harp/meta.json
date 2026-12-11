@@ -1,0 +1,22 @@
+{
+  "name": "folk-harp",
+  "owner": "vcsl",
+  "zh": "民间竖琴（勾片竖琴）",
+  "family": "pluck",
+  "description": "Folk harp (lever harp): 58 recordings, 29 pitches (C2-G#6), 2 velocity layers. Notes ring on after they end, as in the library's SFZ (release 30 s).",
+  "source": {
+    "title": "Versilian Community Sample Library: Folk Harp.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 58,
+    "compare_db": 2.35,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> folk-harp  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's own SFZ (Folk Harp.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-2.9 to 29.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 46 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does."
+  }
+}

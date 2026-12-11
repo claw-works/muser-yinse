@@ -1,0 +1,22 @@
+{
+  "name": "orchestral-percussion",
+  "owner": "vcsl",
+  "zh": "管弦打击乐与套鼓",
+  "family": "kit",
+  "description": "Orchestral and drum-kit percussion: 100 pieces, one stroke per key; General MIDI keys where GM has the sound (32), the rest on keys GM leaves free (13-127). The key table is in the README beside this file.",
+  "source": {
+    "title": "Versilian Community Sample Library: Agogo Bells.sfz, Anvil.sfz, Brake Drum.sfz, Clash Cymbals 1.sfz, Clash Cymbals 2.sfz, Claves.sfz, Cowbells.sfz, Finger Cymbals.sfz, Gong 1.sfz, Gong 2.sfz, Guiro.sfz, Hand Bells, Nepalese.sfz, Hi-Hat Cymbal.sfz, Slapstick.sfz, Sleigh Bells.sfz, Slit Drum.sfz, Suspended Cymbal 1.sfz, Suspended Cymbal 2.sfz, Tambourine 1.sfz, Tambourine 2.sfz, Tambourine 4 - Legacy.sfz, Tambourine 5 - Legacy.sfz, Triangles.sfz, Vibraslap.sfz, Woodblock.sfz, Bass Drum 1.sfz, Bass Drum 2.sfz, Bass Drum 3 - Legacy.sfz, Legacy Snares - OldSnare.sfz, Legacy Snares - drum1.sfz, Legacy Snares - drum2.sfz, Legacy Snares - drum3_marching.sfz, Legacy Toms.sfz, Snare Drum, Modern 1.sfz, Snare Drum, Modern 2.sfz, Snare Drum, Modern 3.sfz, Snare Drum, Rope Tension.sfz, Tom 1.sfz, Tom 2.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-11",
+    "recordings": 275,
+    "compare_db": 3.85,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> orchestral-percussion  # muser yinse extract --kit",
+    "notes": "Not done, because they are not single hits (the extractor makes one hit per key: resonances and band noise that decay): rolls (snare, bass drum, toms, timpani, suspended cymbals, tambourines, triangles), bass-drum rubs and crescendos, bowed and crescendo suspended cymbals, cymbal and gong scrapes, tambourine and sleigh-bell shakes, the long guiro scrapes (Guiro Slow/Med/Fast and the legacy scrapes), the half-open hi-hat 'HitOC' (open then closed), bowed and suspended brake drum, bell tree strokes and the legacy bell-tree scrapes, mark trees, ratchets, flexatone, cowbell 'Double'. Also left out, as repeats of a stroke already here: Anvil Hit2 and Hit3, the snare 'click' variants 2 to 4 and the single mp hits of the legacy drum1, the 'sfx click' of drum2, Triangle 'HitFM'. Tambourine 3 (down/up strokes) is not used. The legacy Toms, Bass Drum 3, Snares, Claves, Guiro, Woodblock, Slapstick, Vibraslap, Finger Cymbals, Mark Trees and Tambourines 3-5 are the VSCO 1 percussion samples (not used elsewhere in this library). Cymbals, gongs and bells are the least close: the extractor keeps at most 64 resonances per piece plus band noise, so their long, dense ring comes out thinner than recorded (a known limit of the extractor, left as it is). Up to three velocity layers per piece (the softest, a middle and the loudest of what the library has); their levels are what the library plays (its `volume` and velocity squared).",
+    "kit_version": 1
+  }
+}

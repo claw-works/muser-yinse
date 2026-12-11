@@ -1,0 +1,22 @@
+{
+  "name": "ocarina-small",
+  "owner": "vcsl",
+  "zh": "小陶笛",
+  "family": "blow",
+  "description": "Small ocarina: sustained notes, 10 sampled pitches (A#5-B6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Vibrato as measured in the samples by default (7.1 cents, 4.9 Hz): change it with `vibrato_depth`.",
+  "source": {
+    "title": "Versilian Community Sample Library: Ocarina, Small - Sustain.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 20,
+    "compare_db": 1.37,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> ocarina-small  # muser yinse extract --held",
+    "notes": "Keys and levels follow the library's own SFZ (Ocarina, Small - Sustain.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (8.3 to 19.1 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. 16 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does."
+  }
+}

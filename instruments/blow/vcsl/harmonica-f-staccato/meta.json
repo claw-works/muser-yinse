@@ -1,0 +1,22 @@
+{
+  "name": "harmonica-f-staccato",
+  "owner": "vcsl",
+  "zh": "十孔口琴（F 调，断音）",
+  "family": "blow",
+  "description": "Diatonic harmonica in F (Hohner Special 20), staccato: staccato, 8 sampled pitches (F4-C7); every note is one short stroke (85 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "Versilian Community Sample Library: Harmonica-Hohner-Special20-F - Normal.sfz, Harmonica-Hohner-Special20-F - Stac.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-10",
+    "recordings": 26,
+    "compare_db": 1.74,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> harmonica-f-staccato  # muser yinse extract --held --strokes <staccato samples>",
+    "notes": "Keys and levels follow the library's own SFZ (Harmonica-Hohner-Special20-F - Normal.sfz, Harmonica-Hohner-Special20-F - Stac.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (5.9 to 14.8 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the staccato samples. The comparison figure is the sustained instrument's (harmonica-f): a stroke cannot be compared with a long note. 4 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Level: raised by 1.0 dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is 6 dB below the highest, as the library plays them)."
+  }
+}

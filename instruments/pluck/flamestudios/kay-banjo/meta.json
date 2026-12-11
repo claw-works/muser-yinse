@@ -1,0 +1,23 @@
+{
+  "name": "kay-banjo",
+  "owner": "flamestudios",
+  "zh": "五弦班卓",
+  "family": "pluck",
+  "description": "Five-string banjo (a Kay, closed back), open G tuning: 70 recordings, 35 pitches (D3-C6), two dynamics; notes stop when they end (0.5 s). G4 is the short fifth string (the thumb's drone), as in the library's default.",
+  "source": {
+    "title": "FlameStudios Kay 5-String Banjo (SFZ by S. Christian Collins, \"FS KayBanjo (release mw1).sfz\")",
+    "url": "https://github.com/sfzinstruments/FlameStudios.Kay5StringBanjo",
+    "author": "Gary Campion (FlameStudios); SFZ conversion and sample editing by S. Christian Collins",
+    "license": "GPL-3.0-or-later",
+    "license_note": "GPL-3.0-or-later with no exception for music made with it: unlike the FreePats instruments in this library, these samples carry no clause that keeps a composition using them out of the GPL. This table is derived from the samples and is under the same license. Taken in by the library's maintainer's decision; if you publish music made with it, read LICENSE.txt beside this file first."
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-11",
+    "recordings": 70,
+    "compare_db": 2.03,
+    "table_version": 2,
+    "command": "python3 scripts/kay_banjo.py <Kay5StringBanjo>  # muser yinse extract --release 0.5",
+    "notes": "Keys, levels and tuning follow the library's \"FS KayBanjo (release mw1).sfz\": soft samples for velocities 1-84, hard ones for 85-127, each entered at the middle of its range with its `volume` and velocity squared (the SFZ also closes a low-pass filter on the softest third, 1-64; that is not reproduced, the soft layer is only quieter there). Per-string `tune` as in the SFZ (string1 -10, string2 -30, string3 -35, string4 -24, string5 -10 cents). Release 0.5 s as in the SFZ (its mod wheel lengthens it to 10 s; here notes stop in 0.5 s). Not used: the harmonics and muted-string samples (muser makes `harmonic`, `mute` and `dead` itself), the first string's G4 (the SFZ's D2 keyswitch; recorded 22 cents flat) and the fifth-string copies that keyswitch stretches to F2-A2 and F6-A6. Key 67 is the fifth string, as in the SFZ's default. The original GigaSampler recordings were clipped in places and made in a noisy room; some of that is still in the samples."
+  }
+}
