@@ -1,0 +1,22 @@
+{
+  "name": "tenor-recorder-staccato",
+  "owner": "vcsl",
+  "zh": "次中音竖笛（巴洛克，吐音）",
+  "family": "blow",
+  "description": "Tenor recorder (baroque), staccato: staccato, 13 sampled pitches (C4-C6); every note is one short stroke (80 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "Versilian Community Sample Library: Baroque Tenor Recorder - Sustain.sfz, Baroque Tenor Recorder - Staccato.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 38,
+    "compare_db": 2.54,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tenor-recorder-staccato  # muser yinse extract --held --glide 0.005 --strokes <staccato samples>",
+    "notes": "Keys and levels follow the library's own SFZ (Baroque Tenor Recorder - Sustain.sfz, Baroque Tenor Recorder - Staccato.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (7.0 to 17.7 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the staccato samples. The comparison figure is the sustained instrument's (tenor-recorder): a stroke cannot be compared with a long note. 10 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Level: raised by 6.2 dB above muser's usual calibration, so that the middle of the range (the median sampled note), not the loud top, is at the reference level; the notes keep their relative levels (the lowest is 28 dB below the highest, as the library plays them)."
+  }
+}

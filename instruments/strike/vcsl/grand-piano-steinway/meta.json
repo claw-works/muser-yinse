@@ -1,0 +1,22 @@
+{
+  "name": "grand-piano-steinway",
+  "owner": "vcsl",
+  "zh": "三角钢琴（施坦威 B 型）",
+  "family": "strike",
+  "description": "Grand piano (Steinway model B): 126 recordings, 42 pitches (A#0-G#7), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+  "source": {
+    "title": "Versilian Community Sample Library: Grand Piano, Steinway B.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 126,
+    "compare_db": 3.86,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> grand-piano-steinway  # muser yinse extract --release 0.4",
+    "notes": "Keys and levels follow the library's own SFZ (Grand Piano, Steinway B.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-2.8 to 4.9 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Tuning as the library plays it, not equal temperament: the strongest partial is -8 to +24 cents from the key's pitch. Release samples (the dampers falling) are not used; a released note dies in the SFZ's release time. Some middle notes die away faster than recorded (key 58: the recording is 9 dB down at 0.5 s, the extracted note 14-16 dB): the extractor's string resonance is estimated too long and its fit to the recordings then shortens the partials; the same open question as the timpani (TODO.md)."
+  }
+}

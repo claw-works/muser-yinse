@@ -254,6 +254,24 @@
       "kb": 11
     },
     {
+      "spec": "yinse:blow/vcsl/alto-recorder-staccato",
+      "owner": "vcsl",
+      "name": "alto-recorder-staccato",
+      "zh": "中音竖笛（巴洛克，吐音）",
+      "description": "Alto recorder (baroque), staccato: staccato, 12 sampled pitches (F4-E6); every note is one short stroke (110 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 21
+    },
+    {
       "spec": "yinse:blow/vcsl/alto-recorder-vib",
       "owner": "vcsl",
       "name": "alto-recorder-vib",
@@ -288,6 +306,24 @@
       "kb": 13
     },
     {
+      "spec": "yinse:blow/vcsl/bass-recorder-staccato",
+      "owner": "vcsl",
+      "name": "bass-recorder-staccato",
+      "zh": "低音竖笛（巴洛克，吐音）",
+      "description": "Bass recorder (baroque), staccato: staccato, 12 sampled pitches (F#3-E5); every note is one short stroke (85 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        54,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 25
+    },
+    {
       "spec": "yinse:blow/vcsl/bass-recorder-vib",
       "owner": "vcsl",
       "name": "bass-recorder-vib",
@@ -310,6 +346,24 @@
       "name": "chromatic-harmonica",
       "zh": "半音阶口琴（Hohner Super 64）",
       "description": "Chromatic harmonica (Hohner Super 64): sustained notes, 13 sampled pitches (C3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 32
+    },
+    {
+      "spec": "yinse:blow/vcsl/chromatic-harmonica-accented",
+      "owner": "vcsl",
+      "name": "chromatic-harmonica-accented",
+      "zh": "半音阶口琴（重音）",
+      "description": "Chromatic harmonica (Hohner Super 64), accented: staccato, 13 sampled pitches (C3-C7); every note is one short stroke (190 ms, then it dies away) whatever its written length.",
       "license": "CC0-1.0",
       "range": [
         48,
@@ -365,6 +419,24 @@
       "name": "harmonica-f",
       "zh": "十孔口琴（F 调）",
       "description": "Diatonic harmonica in F (Hohner Special 20): sustained notes, 8 sampled pitches (F4-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 14
+    },
+    {
+      "spec": "yinse:blow/vcsl/harmonica-f-accented",
+      "owner": "vcsl",
+      "name": "harmonica-f-accented",
+      "zh": "十孔口琴（F 调，重音）",
+      "description": "Diatonic harmonica in F (Hohner Special 20), accented: staccato, 8 sampled pitches (F4-C7); every note is one short stroke (140 ms, then it dies away) whatever its written length.",
       "license": "CC0-1.0",
       "range": [
         65,
@@ -539,6 +611,24 @@
       "kb": 27
     },
     {
+      "spec": "yinse:blow/vcsl/renaissance-organ-4-8",
+      "owner": "vcsl",
+      "name": "renaissance-organ-4-8",
+      "zh": "文艺复兴管风琴（8 尺加 4 尺）",
+      "description": "Renaissance organ, 8' and 4' stops: sustained notes, 27 sampled pitches (C2-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 39
+    },
+    {
       "spec": "yinse:blow/vcsl/renaissance-organ-8",
       "owner": "vcsl",
       "name": "renaissance-organ-8",
@@ -648,6 +738,24 @@
       "kb": 11
     },
     {
+      "spec": "yinse:blow/vcsl/soprano-recorder-staccato",
+      "owner": "vcsl",
+      "name": "soprano-recorder-staccato",
+      "zh": "高音竖笛（巴洛克，吐音）",
+      "description": "Soprano recorder (baroque), staccato: staccato, 13 sampled pitches (C5-C7); every note is one short stroke (95 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        72,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 21
+    },
+    {
       "spec": "yinse:blow/vcsl/tenor-recorder",
       "owner": "vcsl",
       "name": "tenor-recorder",
@@ -663,6 +771,24 @@
         0.8
       ],
       "kb": 13
+    },
+    {
+      "spec": "yinse:blow/vcsl/tenor-recorder-staccato",
+      "owner": "vcsl",
+      "name": "tenor-recorder-staccato",
+      "zh": "次中音竖笛（巴洛克，吐音）",
+      "description": "Tenor recorder (baroque), staccato: staccato, 13 sampled pitches (C4-C6); every note is one short stroke (80 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 25
     },
     {
       "spec": "yinse:blow/vcsl/tenor-recorder-vib",
@@ -1252,6 +1378,96 @@
         0.97
       ],
       "kb": 135
+    },
+    {
+      "spec": "yinse:bow/vcsl/bowed-psaltery",
+      "owner": "vcsl",
+      "name": "bowed-psaltery",
+      "zh": "弓拉索尔特里琴（长弓）",
+      "description": "Bowed psaltery, long bows: sustained notes, 11 sampled pitches (A#4-F#6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        70,
+        90
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 24
+    },
+    {
+      "spec": "yinse:bow/vcsl/bowed-psaltery-spiccato",
+      "owner": "vcsl",
+      "name": "bowed-psaltery-spiccato",
+      "zh": "弓拉索尔特里琴（跳弓）",
+      "description": "Bowed psaltery, spiccato: staccato, 11 sampled pitches (A#4-F#6); every note is one short stroke (40 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        70,
+        90
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 24
+    },
+    {
+      "spec": "yinse:bow/vcsl/bowed-vibraphone",
+      "owner": "vcsl",
+      "name": "bowed-vibraphone",
+      "zh": "颤音琴（弓拉）",
+      "description": "Vibraphone, bowed (a bass bow on the bars): sustained notes, 6 sampled pitches (A3-E6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        57,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 13
+    },
+    {
+      "spec": "yinse:bow/vcsl/wine-glasses",
+      "owner": "vcsl",
+      "name": "wine-glasses",
+      "zh": "摩擦酒杯（慢转）",
+      "description": "Wine glasses, rubbed (slow circles): sustained notes, 4 sampled pitches (D#5-D6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        75,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 5
+    },
+    {
+      "spec": "yinse:bow/vcsl/wine-glasses-fast",
+      "owner": "vcsl",
+      "name": "wine-glasses-fast",
+      "zh": "摩擦酒杯（快转）",
+      "description": "Wine glasses, rubbed (fast circles): sustained notes, 4 sampled pitches (D#5-D6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        75,
+        86
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 7
     },
     {
       "spec": "yinse:bow/vsco/cellos",
@@ -3393,6 +3609,20 @@
       "kb": 433
     },
     {
+      "spec": "yinse:pluck/vcsl/harpsichord",
+      "owner": "vcsl",
+      "name": "harpsichord",
+      "zh": "羽管键琴（库里没写产地）",
+      "description": "Harpsichord (maker not given by the library): 61 recordings, 61 pitches (F1-F6), one velocity layer. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        29,
+        89
+      ],
+      "articulations": [],
+      "kb": 909
+    },
+    {
       "spec": "yinse:pluck/vcsl/italian-harpsichord",
       "owner": "vcsl",
       "name": "italian-harpsichord",
@@ -3475,6 +3705,20 @@
       ],
       "articulations": [],
       "kb": 116
+    },
+    {
+      "spec": "yinse:pluck/vcsl/psaltery",
+      "owner": "vcsl",
+      "name": "psaltery",
+      "zh": "索尔特里琴（拨）",
+      "description": "Psaltery, plucked: 11 recordings, 11 pitches (A#4-F#6), one velocity layer. Notes ring on after they end, as in the library's SFZ (release 15 s).",
+      "license": "CC0-1.0",
+      "range": [
+        70,
+        90
+      ],
+      "articulations": [],
+      "kb": 61
     },
     {
       "spec": "yinse:pluck/vcsl/strumstick",
@@ -3658,6 +3902,48 @@
       "kb": 66
     },
     {
+      "spec": "yinse:strike/vcsl/grand-piano-kawai",
+      "owner": "vcsl",
+      "name": "grand-piano-kawai",
+      "zh": "三角钢琴（河合）",
+      "description": "Grand piano (Kawai): 138 recordings, 38 pitches (A#0-C8), 10 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        22,
+        108
+      ],
+      "articulations": [],
+      "kb": 788
+    },
+    {
+      "spec": "yinse:strike/vcsl/grand-piano-kawai-legacy",
+      "owner": "vcsl",
+      "name": "grand-piano-kawai-legacy",
+      "zh": "三角钢琴（河合，库里较早的一套录音）",
+      "description": "Grand piano (Kawai, the library's older recording): 66 recordings, 19 pitches (C1-C8), 7 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        108
+      ],
+      "articulations": [],
+      "kb": 348
+    },
+    {
+      "spec": "yinse:strike/vcsl/grand-piano-steinway",
+      "owner": "vcsl",
+      "name": "grand-piano-steinway",
+      "zh": "三角钢琴（施坦威 B 型）",
+      "description": "Grand piano (Steinway model B): 126 recordings, 42 pitches (A#0-G#7), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        22,
+        104
+      ],
+      "articulations": [],
+      "kb": 1118
+    },
+    {
       "spec": "yinse:strike/vcsl/hand-chimes",
       "owner": "vcsl",
       "name": "hand-chimes",
@@ -3768,6 +4054,76 @@
       ],
       "articulations": [],
       "kb": 66
+    },
+    {
+      "spec": "yinse:strike/vcsl/tx81z-clavisynth",
+      "owner": "vcsl",
+      "name": "tx81z-clavisynth",
+      "zh": "雅马哈 TX81Z FM 合成器（Clavisynth 音色）",
+      "description": "Yamaha TX81Z FM synthesizer, Clavisynth patch: 56 recordings, 19 pitches (C1-C7), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.1 s. Sounds an octave above the key (the patch's design).",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        96
+      ],
+      "articulations": [],
+      "kb": 714
+    },
+    {
+      "spec": "yinse:strike/vcsl/tx81z-fm-piano",
+      "owner": "vcsl",
+      "name": "tx81z-fm-piano",
+      "zh": "雅马哈 TX81Z FM 合成器（FM Piano 音色）",
+      "description": "Yamaha TX81Z FM synthesizer, FM Piano patch: 66 recordings, 22 pitches (C1-C8), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.1 s. Sounds an octave below the key (the patch's design).",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        108
+      ],
+      "articulations": [],
+      "kb": 457
+    },
+    {
+      "spec": "yinse:strike/vcsl/tx81z-piano",
+      "owner": "vcsl",
+      "name": "tx81z-piano",
+      "zh": "雅马哈 TX81Z FM 合成器（Piano 1 音色）",
+      "description": "Yamaha TX81Z FM synthesizer, Piano 1 patch: 66 recordings, 22 pitches (C1-C8), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.1 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        108
+      ],
+      "articulations": [],
+      "kb": 465
+    },
+    {
+      "spec": "yinse:strike/vcsl/upright-piano-knight",
+      "owner": "vcsl",
+      "name": "upright-piano-knight",
+      "zh": "立式钢琴（Knight）",
+      "description": "Upright piano (Knight): 90 recordings, 45 pitches (A0-C8), 2 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 500
+    },
+    {
+      "spec": "yinse:strike/vcsl/upright-piano-yamaha",
+      "owner": "vcsl",
+      "name": "upright-piano-yamaha",
+      "zh": "立式钢琴（雅马哈）",
+      "description": "Upright piano (Yamaha): 38 recordings, 13 pitches (C1-C7), 5 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.5 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        96
+      ],
+      "articulations": [],
+      "kb": 260
     },
     {
       "spec": "yinse:strike/vcsl/vibraphone",

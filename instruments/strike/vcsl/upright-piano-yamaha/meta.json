@@ -1,0 +1,22 @@
+{
+  "name": "upright-piano-yamaha",
+  "owner": "vcsl",
+  "zh": "立式钢琴（雅马哈）",
+  "family": "strike",
+  "description": "Upright piano (Yamaha): 38 recordings, 13 pitches (C1-C7), 5 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.5 s.",
+  "source": {
+    "title": "Versilian Community Sample Library: Upright Piano, Yamaha.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 38,
+    "compare_db": 2.24,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> upright-piano-yamaha  # muser yinse extract --release 0.5",
+    "notes": "Keys and levels follow the library's own SFZ (Upright Piano, Yamaha.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-4.2 to 40.3 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 26 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Sampled every minor third or so (13 pitches): the notes between are muser's, from their neighbours. Release samples are not used."
+  }
+}

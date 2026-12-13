@@ -1,0 +1,22 @@
+{
+  "name": "bowed-psaltery-spiccato",
+  "owner": "vcsl",
+  "zh": "弓拉索尔特里琴（跳弓）",
+  "family": "bow",
+  "description": "Bowed psaltery, spiccato: staccato, 11 sampled pitches (A#4-F#6); every note is one short stroke (40 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "Versilian Community Sample Library: Psaltery, Bowed and Plucked - LongBow.sfz, Psaltery, Bowed and Plucked - Spiccato.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 33,
+    "compare_db": 5.33,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> bowed-psaltery-spiccato  # muser yinse extract --held --strokes <staccato samples>",
+    "notes": "Keys and levels follow the library's own SFZ (Psaltery, Bowed and Plucked - LongBow.sfz, Psaltery, Bowed and Plucked - Spiccato.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (11.7 to 23.4 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the staccato samples. The comparison figure is the sustained instrument's (bowed-psaltery): a stroke cannot be compared with a long note. 12 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. The comparison figure is the long-bow instrument's, the least close of the library's bowed instruments (5-8 dB on every note)."
+  }
+}

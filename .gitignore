@@ -7,3 +7,6 @@
 *.mp3
 local/
 .DS_Store
+
+# 试听用的 demo（工程 JSON 和 mp3）：不进仓库。
+demos/

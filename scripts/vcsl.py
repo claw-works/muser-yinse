@@ -189,6 +189,29 @@ MORE = {
     "tenor-sax": dict(fam="blow", mode="held", sfz=RA + "Tenor Saxophone - Non-Vibrato", en="Tenor saxophone, no vibrato", zh="次中音萨克斯（不揉）"),
     "tenor-sax-vib": dict(fam="blow", mode="held", sfz=RA + "Tenor Saxophone - Vibrato", en="Tenor saxophone, vibrato", zh="次中音萨克斯（揉音）"),
     "tenor-sax-staccato": dict(fam="blow", mode="held", sfz=RA + "Tenor Saxophone - Non-Vibrato", strokes=RA + "Tenor Saxophone - Staccato", base="tenor-sax", en="Tenor saxophone, staccato", zh="次中音萨克斯（吐音）"),
+    # 第三批：钢琴、FM 键盘、扬琴类（弓拉、拨的索尔特里琴）、摩擦的、跳音
+    "grand-piano-kawai": dict(fam="strike", sfz=ZI + "Grand Piano, Kawai", en="Grand piano (Kawai)", zh="三角钢琴（河合）", note=" Release samples (the dampers falling) are not used; a released note dies in the SFZ's release time."),
+    "grand-piano-kawai-legacy": dict(fam="strike", sfz=ZI + "Grand Piano, Kawai - Legacy", en="Grand piano (Kawai, the library's older recording)", zh="三角钢琴（河合，库里较早的一套录音）", note=" Release samples (the dampers falling) are not used; a released note dies in the SFZ's release time."),
+    "grand-piano-steinway": dict(fam="strike", sfz=ZI + "Grand Piano, Steinway B", en="Grand piano (Steinway model B)", zh="三角钢琴（施坦威 B 型）", note=" Release samples (the dampers falling) are not used; a released note dies in the SFZ's release time."),
+    "upright-piano-knight": dict(fam="strike", sfz=ZI + "Upright Piano, Knight", en="Upright piano (Knight)", zh="立式钢琴（Knight）", note=" Release samples and the pedal noises (regions on CC64) are not used; a released note dies in the SFZ's release time."),
+    "upright-piano-yamaha": dict(fam="strike", sfz=ZI + "Upright Piano, Yamaha", en="Upright piano (Yamaha)", zh="立式钢琴（雅马哈）", note=" Sampled every minor third or so (13 pitches): the notes between are muser's, from their neighbours. Release samples are not used."),
+    "tx81z-fm-piano": dict(fam="strike", sfz="Electrophones/TX81Z - FM Piano", en="Yamaha TX81Z FM synthesizer, FM Piano patch", zh="雅马哈 TX81Z FM 合成器（FM Piano 音色）", note=" The patch's strongest partial is half the key's frequency (its partials are 0.5, 1.5, 2.5 ... times it): it sounds an octave below the key, as the library maps it and as the synthesizer plays it."),
+    "tx81z-piano": dict(fam="strike", sfz="Electrophones/TX81Z - Piano 1", en="Yamaha TX81Z FM synthesizer, Piano 1 patch", zh="雅马哈 TX81Z FM 合成器（Piano 1 音色）"),
+    "tx81z-clavisynth": dict(fam="strike", sfz="Electrophones/TX81Z - Clavisynth", en="Yamaha TX81Z FM synthesizer, Clavisynth patch", zh="雅马哈 TX81Z FM 合成器（Clavisynth 音色）", note=" The patch has almost no fundamental (-40 dB) and its partials are even multiples (2, 4, 6 ... times the key's frequency): it sounds an octave above the key, as the library maps it and as the synthesizer plays it."),
+    "harpsichord": dict(fam="pluck", sfz=ZI + "Harpsichord, Unk", opts=["--fixed-velocity"], en="Harpsichord (maker not given by the library)", zh="羽管键琴（库里没写产地）", note=" Release samples (the jacks falling back) are not used; the touch changes nothing (`--fixed-velocity`), as on the instrument."),
+    "psaltery": dict(fam="pluck", sfz=ZI + "Psaltery, Bowed and Plucked - Pluck", en="Psaltery, plucked", zh="索尔特里琴（拨）"),
+    "bowed-psaltery": dict(fam="bow", mode="held", sfz=ZI + "Psaltery, Bowed and Plucked - LongBow", opts=["--glide", "0.03"], en="Bowed psaltery, long bows", zh="弓拉索尔特里琴（长弓）"),
+    "bowed-psaltery-spiccato": dict(fam="bow", mode="held", sfz=ZI + "Psaltery, Bowed and Plucked - LongBow", strokes=ZI + "Psaltery, Bowed and Plucked - Spiccato", base="bowed-psaltery", en="Bowed psaltery, spiccato", zh="弓拉索尔特里琴（跳弓）"),
+    "bowed-vibraphone": dict(fam="bow", mode="held", sfz=VS + "Vibraphone - Bowed", opts=["--poly"], en="Vibraphone, bowed (a bass bow on the bars)", zh="颤音琴（弓拉）", note=" Six sampled pitches, A2 to E5 in the library's naming (the notes between are muser's)."),
+    "wine-glasses": dict(fam="bow", mode="held", sfz="Idiophones/Friction Idiophones/Wine Glasses - Slow", opts=["--poly"], en="Wine glasses, rubbed (slow circles)", zh="摩擦酒杯（慢转）", note=" Four glasses: the notes between and around them are the nearest glass's, retuned. The release samples (the ring after the finger lifts) are not used."),
+    "wine-glasses-fast": dict(fam="bow", mode="held", sfz="Idiophones/Friction Idiophones/Wine Glasses - Fast", opts=["--poly"], en="Wine glasses, rubbed (fast circles)", zh="摩擦酒杯（快转）", note=" Four glasses: the notes between and around them are the nearest glass's, retuned. The release samples (the ring after the finger lifts) are not used."),
+    "renaissance-organ-4-8": dict(fam="blow", mode="held", sfz=EB + "Renaissance Organ - 4'+8'", opts=["--poly"], en="Renaissance organ, 8' and 4' stops", zh="文艺复兴管风琴（8 尺加 4 尺）"),
+    "harmonica-f-accented": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Special20-F - Normal", strokes=FA + "Harmonica-Hohner-Special20-F - Accented", base="harmonica-f", en="Diatonic harmonica in F (Hohner Special 20), accented", zh="十孔口琴（F 调，重音）"),
+    "chromatic-harmonica-accented": dict(fam="blow", mode="held", sfz=FA + "Harmonica-Hohner-Super64 - Normal", strokes=FA + "Harmonica-Hohner-Super64 - Accented", base="chromatic-harmonica", en="Chromatic harmonica (Hohner Super 64), accented", zh="半音阶口琴（重音）"),
+    "soprano-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Soprano Recorder - Sustain", strokes=REC + "Baroque Soprano Recorder - Staccato", base="soprano-recorder", opts=["--glide", "0.005"], en="Soprano recorder (baroque), staccato", zh="高音竖笛（巴洛克，吐音）"),
+    "alto-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Alto Recorder - Sustain", strokes=REC + "Baroque Alto Recorder - Staccato", base="alto-recorder", opts=["--glide", "0.005"], en="Alto recorder (baroque), staccato", zh="中音竖笛（巴洛克，吐音）"),
+    "tenor-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Tenor Recorder - Sustain", strokes=REC + "Baroque Tenor Recorder - Staccato", base="tenor-recorder", opts=["--glide", "0.005"], en="Tenor recorder (baroque), staccato", zh="次中音竖笛（巴洛克，吐音）"),
+    "bass-recorder-staccato": dict(fam="blow", mode="held", sfz=REC + "Baroque Bass Recorder - Sustain", strokes=REC + "Baroque Bass Recorder - Staccato", base="bass-recorder", opts=["--glide", "0.005"], en="Bass recorder (baroque), staccato", zh="低音竖笛（巴洛克，吐音）"),
 }
 
 def parse(path):
@@ -209,7 +232,7 @@ def layered(vcsl, sfzdir, sfz, edges, vel=None):
     """[(键, 力度 0…1, 增益 dB, region)]。`vel`=(lovel, hivel)：把这个 SFZ 整个当作那一层（两个 SFZ 是同一件乐器的轻、响两种吹法时）。"""
     by = {}
     for r in parse(os.path.join(sfzdir, sfz + ".sfz")):
-        if r.get("trigger") == "release" or int(r.get("seq_position", 1)) != 1: continue
+        if r.get("trigger") == "release" or int(r.get("seq_position", 1)) != 1 or "on_locc64" in r or "on_hicc64" in r: continue   # 松键的、踏板声的不用
         if vel: r["lovel"], r["hivel"] = str(vel[0]), str(vel[1])
         elif "xfout_lovel" in r: r["lovel"], r["hivel"] = r.get("lovel", "0"), str((int(r["xfout_lovel"]) + int(r["xfout_hivel"])) // 2)       # 力度交叉渐变的两层（竖琴、马林巴…）：
         elif "xfin_lovel" in r: r["lovel"], r["hivel"] = str((int(r["xfin_lovel"]) + int(r["xfin_hivel"])) // 2 + 1), r.get("hivel", "127")  # 以渐变的正中间为界
@@ -245,7 +268,7 @@ def write_notes(vcsl, sfzdir, spec, work, edges):
     """采样写成 `<键>_v<力度>[_动作].wav`（立体声，带上库的音量、tune、offset），整件一起缩到不削波。返回 (个数, 音量范围, 有 tune 的个数, ampeg_release 列表)。"""
     items = [(k, at, g, r, "") for s, *vel in sources(spec) for k, at, g, r in layered(vcsl, sfzdir, s, edges, vel or None)]
     for s, gesture in spec.get("gestures", {}).items(): items += [(k, at, g, r, "_" + gesture) for k, at, g, r in layered(vcsl, sfzdir, s, edges)]
-    loaded = []; skipped = []
+    loaded = []; skipped = []; short_ones = []
     import warnings
     for k, at, g, r, suf in items:
         if r["_path"].lower().endswith(".wav"):
@@ -253,23 +276,26 @@ def write_notes(vcsl, sfzdir, spec, work, edges):
                 warnings.simplefilter("ignore"); sr, y = wavfile.read(r["_path"])
             y = (y.astype(np.float64) / float(2 ** (8 * y.dtype.itemsize - 1)) if y.dtype.kind == "i" else y.astype(np.float64))[int(r.get("offset", 0)):] * 10 ** (g / 20)
         else: sr, y = 48000, load_any(r["_path"], int(r.get("offset", 0))) * 10 ** (g / 20)   # ogg / mp3（Tubular Bells 3 - Legacy）
+        if len(y) < 0.35 * sr and len(items) > 1 and not spec.get("_strokes"):                             # 库里录得太短的（TX81Z Clavisynth 的 C6 轻音 0.29 s，还没衰减完）：提取器要起音后 0.3 s 以上，不用
+            short_ones.append("%s%d at velocity %.2f (%.2f s)" % (NAMES[k % 12], k // 12 - 1, at, len(y) / sr)); continue
         tune = float(r.get("tune", 0))
         if tune and not spec.get("unpitched"):
             raw = cents_off(y, sr, k)                                         # 库的 tune 偶尔是错的（把音推得更远）：那样的不照它
             if raw is not None and abs(raw + tune) > abs(raw) + 15: skipped.append("%s%d (%+.0f, the sample is %+.0f)" % (NAMES[k % 12], k // 12 - 1, tune, raw)); r = {**r, "tune": "0"}; tune = 0
         loaded.append((k, at, suf, int(round(sr * 2 ** (tune / 1200))), y))
     spec["_skipped_tune"] = sorted(set(skipped))
+    spec["_too_short"] = short_ones
     top = max(np.abs(y).max() for *_, y in loaded); scale = 0.9 / top
     for k, at, suf, sr, y in loaded: wavfile.write(os.path.join(work, "%d_v%.2f%s.wav" % (k, at, suf)), sr, (y * scale).astype(np.float32))
     regs = [r for *_, r, _ in items]
-    return (len(items), (min(float(r.get("volume", 0)) for r in regs), max(float(r.get("volume", 0)) for r in regs)),
+    return (len(loaded), (min(float(r.get("volume", 0)) for r in regs), max(float(r.get("volume", 0)) for r in regs)),
             sum(1 for r in regs if float(r.get("tune", 0))), [float(r["ampeg_release"]) for r in regs if "ampeg_release" in r])
 
 def build_more(vcsl, sfzdir, name):
     spec = MORE[name]; fam = spec["fam"]; held = spec.get("mode") == "held"; opts = (["--held"] if held else []) + list(spec.get("opts", []))
     work = tempfile.mkdtemp(); n, (vlo, vhi), tuned, rels = write_notes(vcsl, sfzdir, spec, work, edges=held)
     if spec.get("strokes"):                                                   # 跳音：音色还是长音的，起音、一下多长、怎么衰减从短音量
-        short = tempfile.mkdtemp(); m, *_ = write_notes(vcsl, sfzdir, {"sfz": spec["strokes"]}, short, edges=False); opts += ["--strokes", short]; n += m
+        short = tempfile.mkdtemp(); m, *_ = write_notes(vcsl, sfzdir, {"sfz": spec["strokes"], "_strokes": True}, short, edges=False); opts += ["--strokes", short]; n += m
     rnote = ""
     if not held:
         rel = min(rels) if rels else None
@@ -301,6 +327,7 @@ def build_more(vcsl, sfzdir, name):
     if spec.get("layers_note"): notes += " " + spec["layers_note"]
     if spec.get("strokes"): notes += " The timbre is the sustained samples' (the strokes are too short to measure harmonics from); the attack, the length of a stroke and its decay are measured from the staccato samples. The comparison figure is the sustained instrument's (%s): a stroke cannot be compared with a long note." % spec["base"]
     sk = spec.get("_skipped_tune", [])
+    if spec.get("_too_short"): notes += " Not used, too short to measure (the library's recording stops while the note still sounds): %s." % ", ".join(spec["_too_short"])
     if tuned: notes += " %d samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does" % tuned + (
         "; except where it moves the note further from its key, which is left as recorded: %s." % ", ".join(sk) if sk else ".")
     if not held:

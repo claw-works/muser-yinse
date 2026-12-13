@@ -1,0 +1,22 @@
+{
+  "name": "tx81z-clavisynth",
+  "owner": "vcsl",
+  "zh": "雅马哈 TX81Z FM 合成器（Clavisynth 音色）",
+  "family": "strike",
+  "description": "Yamaha TX81Z FM synthesizer, Clavisynth patch: 56 recordings, 19 pitches (C1-C7), 3 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.1 s. Sounds an octave above the key (the patch's design).",
+  "source": {
+    "title": "Versilian Community Sample Library: TX81Z - Clavisynth.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 56,
+    "compare_db": 3.0,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> tx81z-clavisynth  # muser yinse extract --release 0.1",
+    "notes": "Keys and levels follow the library's own SFZ (TX81Z - Clavisynth.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (5.5 to 26.1 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. Not used, too short to measure (the library's recording stops while the note still sounds): C7 at velocity 0.26 (0.29 s). 42 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. The patch has almost no fundamental (-40 dB) and its partials are even multiples (2, 4, 6 ... times the key's frequency): it sounds an octave above the key, as the library maps it and as the synthesizer plays it."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "grand-piano-kawai-legacy",
+  "owner": "vcsl",
+  "zh": "三角钢琴（河合，库里较早的一套录音）",
+  "family": "strike",
+  "description": "Grand piano (Kawai, the library's older recording): 66 recordings, 19 pitches (C1-C8), 7 velocity layers. Notes stop when they end: the library's SFZ releases them in 0.4 s.",
+  "source": {
+    "title": "Versilian Community Sample Library: Grand Piano, Kawai - Legacy.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 66,
+    "compare_db": 2.49,
+    "table_version": 2,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> grand-piano-kawai-legacy  # muser yinse extract --release 0.4",
+    "notes": "Keys and levels follow the library's own SFZ (Grand Piano, Kawai - Legacy.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (-7.5 to 5.5 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the middle of its velocity layer. 55 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Tuning as the library plays it, not equal temperament: the strongest partial is -19 to +58 cents from the key's pitch. Release samples (the dampers falling) are not used; a released note dies in the SFZ's release time."
+  }
+}

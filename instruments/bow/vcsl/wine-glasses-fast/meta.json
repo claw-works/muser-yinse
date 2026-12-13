@@ -1,0 +1,22 @@
+{
+  "name": "wine-glasses-fast",
+  "owner": "vcsl",
+  "zh": "摩擦酒杯（快转）",
+  "family": "bow",
+  "description": "Wine glasses, rubbed (fast circles): sustained notes, 4 sampled pitches (D#5-D6); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Versilian Community Sample Library: Wine Glasses - Fast.sfz",
+    "url": "https://github.com/sgossner/VCSL",
+    "author": "Versilian Studios (Sam Gossner and contributors)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 8,
+    "compare_db": 2.26,
+    "table_version": 1,
+    "command": "python3 scripts/vcsl.py <VCSL> <SFZ> wine-glasses-fast  # muser yinse extract --held --poly",
+    "notes": "Keys and levels follow the library's own SFZ (Wine Glasses - Fast.sfz, tag v1.2.2-RC): the first round robin of every key and velocity layer; its `volume` (19.4 to 30.7 dB here) and velocity squared (the sampler's default response) applied, each sample entered at the bottom and the top of its velocity layer. 8 samples carry a `tune` correction in the SFZ; it is applied, so the instrument plays at the pitch the library does. Four glasses: the notes between and around them are the nearest glass's, retuned. The release samples (the ring after the finger lifts) are not used."
+  }
+}
