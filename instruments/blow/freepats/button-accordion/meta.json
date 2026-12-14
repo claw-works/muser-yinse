@@ -1,0 +1,22 @@
+{
+  "name": "button-accordion",
+  "owner": "freepats",
+  "zh": "按键手风琴（Hohner，右手）",
+  "family": "blow",
+  "description": "Button accordion (Hohner), treble side: sustained notes, 17 sampled pitches (B2-G5); plays several notes at once, each by 2 voices slightly apart in pitch. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Button Accordion HN (FreePats, SFZ+FLAC 2024-03-29, \"PRESET Button Accordion HN tuned.sfz\")",
+    "url": "https://freepats.zenvoid.org/Organ/accordion.html",
+    "author": "recorded by Jeff Stauffer; samples processed and sound bank made by michael02022 for the FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 34,
+    "compare_db": 4.63,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py button-accordion  # muser yinse extract --held --ensemble 2",
+    "notes": "Keys and levels follow the library's SFZ (PRESET Button Accordion HN tuned.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. 32 samples carry a `tune` correction in the SFZ; it is applied, except where it moves the note further from its key, left as recorded: E4 (-30, the sample is +5), F#4 (-26, the sample is +4). The samples are short (1.4-2 s) and loop while the key is held: their loops are played out to 4 s, as the sampler does, before measuring. Level: raised by 1.6 dB so that the middle of the range is at the reference level; the notes keep their relative levels. Every note sounds two reeds of about the same strength, a few hertz apart (122/123 Hz on B2, 291/295 Hz on D4, 518/525 Hz on C5): the accordion's beating. It is extracted as an ensemble of two (`--ensemble 2`), as far apart as measured; the beats do not fall at the same moments as in the recordings, which the frame-by-frame comparison counts (6.0 dB as one voice, 4.6 dB as two). Seventeen sampled pitches, B2-G5 (the file names are an octave above the key, the library maps them so); the notes between are muser's. The release samples (the bellows closing) are not used."
+  }
+}

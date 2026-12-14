@@ -1,0 +1,22 @@
+{
+  "name": "body-percussion",
+  "owner": "karoryfer",
+  "zh": "身体打击乐（跺脚、拍身体、拍手、打响指）",
+  "family": "kit",
+  "description": "Body percussion (stomps, slaps, claps, snaps): 26 pieces, one stroke per key, on the library's own keys (36-61). The key table is in the README beside this file.",
+  "source": {
+    "title": "body_percussion (SFZ, body.sfz, commit 4ac9d89)",
+    "url": "https://github.com/sfzinstruments/body_percussion",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 44,
+    "compare_db": 2.7,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py body-percussion  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (body.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. The library's keys (36-61). Two velocity layers where the library has them."
+  }
+}

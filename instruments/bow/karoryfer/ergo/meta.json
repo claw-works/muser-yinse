@@ -1,0 +1,22 @@
+{
+  "name": "ergo",
+  "owner": "karoryfer",
+  "zh": "Ergo 电立式贝斯（弓拉）",
+  "family": "bow",
+  "description": "Ergo electric upright bass, bowed: sustained notes, 15 sampled pitches (E0-A3); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Ergo (SFZ, ergo_arco.sfz, commit c3232f0)",
+    "url": "https://github.com/sfzinstruments/karoryfer.ergo",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 90,
+    "compare_db": 6.49,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py ergo  # muser yinse extract --held --glide 0.04",
+    "notes": "Keys and levels follow the library's SFZ (ergo_arco.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The lowest string is tuned down to E0 (21 Hz, measured: its fundamental is in the recordings). Known: it compares high (about 6.5 dB arco, 5.2 dB pizz) though the pitches are right and the long-term spectrum is within about 1 dB of the recording from 150 Hz up and the envelope follows it; where the difference comes from is not found yet (left for muser)."
+  }
+}

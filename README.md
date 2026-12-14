@@ -87,6 +87,18 @@ The full list with articulations is in [index.json](index.json).
 - **Bowed and rubbed** (`yinse:bow/vcsl/…`; the psaltery is solo, the vibraphone and wine glasses play chords; `-spiccato` makes every note one short bow stroke): [`bowed-psaltery`](instruments/bow/vcsl/bowed-psaltery/), [`bowed-psaltery-spiccato`](instruments/bow/vcsl/bowed-psaltery-spiccato/), [`bowed-vibraphone`](instruments/bow/vcsl/bowed-vibraphone/), [`wine-glasses`](instruments/bow/vcsl/wine-glasses/), [`wine-glasses-fast`](instruments/bow/vcsl/wine-glasses-fast/)
 - **Percussion** (`yinse:kit/vcsl/…`; one stroke per key, its velocity layers on that key; General MIDI keys where GM has the sound, the rest above 81 or below 35, all listed on each kit's page): [`orchestral-percussion`](instruments/kit/vcsl/orchestral-percussion/) (100 pieces: bass drums, eight snare drums, toms, hi-hat, clash and suspended cymbals, gongs, triangles, tambourines, cowbells, agogo, claves, woodblocks, brake drums and other small metal and wood), [`hand-drums`](instruments/kit/vcsl/hand-drums/) (31 pieces: bongos, congas, darbuka, frame drums, cajon, shakers, claps). Rolls, shakes, scrapes and bowed sounds are not done (listed in their meta.json).
 
+### Other free SFZ libraries
+
+22 instruments converted from free SFZ libraries (most from [sfzinstruments](https://github.com/sfzinstruments)), by one command, [`scripts/sfzlib.py`](scripts/sfzlib.py). Each folder's `meta.json` and `LICENSE.txt` give the library, its commit and its license; CC BY ones ask for credit:
+
+- **Erhu** (`yinse:bow/karoryfer/…`, CC0; solo, overlapping notes slurred; recorded straight, `vibrato_depth` adds vibrato): [`erhu`](instruments/bow/karoryfer/erhu/), [`erhu-staccato`](instruments/bow/karoryfer/erhu-staccato/) (every note one short bow stroke), [`erhu-sul-tasto`](instruments/bow/karoryfer/erhu-sul-tasto/) (bowed over the neck end, softer). Known: low thumps at note starts and slurs that the recordings do not have (an engine matter, in [TODO.md](TODO.md)).
+- **Bowed and plucked bass** (Karoryfer, CC0): [`ergo`](instruments/bow/karoryfer/ergo/) (the Ergo electric upright bass, bowed, solo; its low string tuned down to E0), [`ergo-pizz`](instruments/pluck/karoryfer/ergo-pizz/) (plucked). Both compare high (5-6.5 dB) for a reason not found yet.
+- **Plucked strings** (`yinse:pluck/karoryfer/…`, CC0): [`lyre`](instruments/pluck/karoryfer/lyre/) (a ten-string medieval lyre, fingers) and [`lyre-nail`](instruments/pluck/karoryfer/lyre-nail/) (nails), [`hungarian-zither`](instruments/pluck/karoryfer/hungarian-zither/) (the melody strings of a Hungarian zither), [`bass-tagelharpa`](instruments/pluck/karoryfer/bass-tagelharpa/) (a bass tagelharpa, plucked; its upper notes ring on longer than recorded).
+- **Electric pianos** (`yinse:strike/…`): [`cp80`](instruments/strike/gregsullivan/cp80/) (Yamaha CP80), [`pianet-t`](instruments/strike/gregsullivan/pianet-t/) (Hohner Pianet T), [`wurlitzer`](instruments/strike/gregsullivan/wurlitzer/) (Wurlitzer EP200), all by Greg Sullivan, CC BY 3.0; [`rhodes`](instruments/strike/jlearman/rhodes/) (a 1977 Rhodes Mark I, by Jeff Learman, CC BY 4.0).
+- **Steel drum and hang** (`yinse:strike/…`): [`steel-drum`](instruments/strike/jlearman/steel-drum/) (a chromatic C tenor pan, Unlicense), [`hang`](instruments/strike/freepats/hang/) (a D minor hang, its own nine notes only, FreePats, CC0).
+- **Accordion, bagpipe, voice** (`yinse:blow/…`, CC0): [`button-accordion`](instruments/blow/freepats/button-accordion/) (Hohner, the treble side, two reeds beating), [`bagpipe`](instruments/blow/freepats/bagpipe/) (the chanter of a bagpipe in G) and [`bagpipe-drones`](instruments/blow/freepats/bagpipe-drones/) (its two drones, play them as held notes under the chanter), [`voice-a`](instruments/blow/karoryfer/voice-a/) (a male voice singing "a", C2-A#3, no vibrato; slurs).
+- **Hand percussion** (`yinse:kit/karoryfer/…`, CC0; on each library's own keys, listed on each kit's page): [`bobobo`](instruments/kit/karoryfer/bobobo/) (five Ghanaian drums), [`cajon`](instruments/kit/karoryfer/cajon/), [`body-percussion`](instruments/kit/karoryfer/body-percussion/) (stomps, slaps, claps, snaps, cheeks: 26 pieces).
+
 ## Effect models
 
 The data of amps, speaker cabinets and pedals is in this library too (`effects/`), written `yinse:…` like the instruments. muser has the algorithm, a model here is the numbers of one piece of gear; the formats and how to add one are in [docs/effects.md](docs/effects.md).
@@ -146,7 +158,7 @@ local/               intermediate recordings, working notes (not committed)
 
 Scripts and documents in this repository: MIT or Apache-2.0, at your option. Each instrument and effect carries the license of
 its source, and every folder under `instruments/` and `effects/` has its own `LICENSE.txt`: the source, the author, the license, what the license
-asks of you and a suggested credit (generated from `meta.json` by `scripts/index.py`). Most are CC0 or CC BY; CC BY and CC BY-SA ones ask for the
+asks of you and a suggested credit (generated from `meta.json` by `scripts/index.py`). Most are CC0 or CC BY (the steel drum is Unlicense, public domain); CC BY and CC BY-SA ones ask for the
 credit in their `LICENSE.txt`. The GPL instruments' `LICENSE.txt` holds the full terms: the FreePats ones come with an exception that keeps music
 made with them free of the GPL; the Kay banjo (`pluck/flamestudios/kay-banjo`) has no such exception, so read its terms before publishing music
 made with it.

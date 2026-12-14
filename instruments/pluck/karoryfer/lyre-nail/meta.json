@@ -1,0 +1,22 @@
+{
+  "name": "lyre-nail",
+  "owner": "karoryfer",
+  "zh": "中世纪里拉琴（指甲弹）",
+  "family": "pluck",
+  "description": "Cithara barbarica (a ten-string medieval lyre), plucked with the nails: 10 recordings, 10 pitches (E4-A5), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+  "source": {
+    "title": "cithara-barbarica (SFZ, 03-cithara_barbarica_nail.sfz, commit a47c10d)",
+    "url": "https://github.com/sfzinstruments/cithara-barbarica",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 10,
+    "compare_db": 2.18,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py lyre-nail  # muser yinse extract --release 0.25",
+    "notes": "Keys and levels follow the library's SFZ (03-cithara_barbarica_nail.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics. 9 samples carry a `tune` correction in the SFZ; it is applied. Ten strings, ten pitches (E4-A5, the same tuning as `lyre`): the keys between are muser's, from the neighbouring strings."
+  }
+}

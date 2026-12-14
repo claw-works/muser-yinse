@@ -1,0 +1,22 @@
+{
+  "name": "bagpipe-drones",
+  "owner": "freepats",
+  "zh": "风笛（G 调，持续低音管）",
+  "family": "blow",
+  "description": "Bagpipe in G, the drones (G2 the low drone, G3 the high one): sustained notes, 2 sampled pitches (G2-G3); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Bagpipe (FreePats, SFZ+FLAC 2026-08-06)",
+    "url": "https://freepats.zenvoid.org/Ethnic/bagpipe.html",
+    "author": "recorded by Gilles Sadowski; FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 4,
+    "compare_db": 4.24,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py bagpipe-drones  # muser yinse extract --held --poly",
+    "notes": "Keys and levels follow the library's SFZ (Bagpipe 20260806.sfz): the first round robin of every key and velocity layer; its `volume` (-11.0 to -3.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The samples are short (1.4-2 s) and loop while the key is held: their loops are played out to 4 s, as the sampler does, before measuring. Level: raised by 1.6 dB so that the middle of the range is at the reference level; the notes keep their relative levels. The two drones, tuned to G: play G2 and G3 (other keys transpose them, as in the library). Plays several notes at once, under `bagpipe` (the chanter) on another track."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "cp80",
+  "owner": "gregsullivan",
+  "zh": "雅马哈 CP80 电三角钢琴",
+  "family": "strike",
+  "description": "Yamaha CP80 electric grand piano: 81 recordings, 23 pitches (D#1-B7), 4 velocity layers.",
+  "source": {
+    "title": "E-Pianos: Yamaha CP80 (SFZ, CP80.sfz, commit 8c3e581)",
+    "url": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+    "author": "Greg Sullivan",
+    "license": "CC-BY-3.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 81,
+    "compare_db": 2.48,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py cp80  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (CP80.sfz): the first round robin of every key and velocity layer; its `volume` (-7.0 to -2.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer."
+  }
+}

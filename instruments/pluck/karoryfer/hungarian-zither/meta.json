@@ -1,0 +1,22 @@
+{
+  "name": "hungarian-zither",
+  "owner": "karoryfer",
+  "zh": "匈牙利齐特琴（旋律弦，拨）",
+  "family": "pluck",
+  "description": "Hungarian zither (a prime zither in G), the melody strings plucked: 30 recordings, 30 pitches (G4-C7), one velocity layer.",
+  "source": {
+    "title": "hungarian_zither (SFZ, melody samples: mappings/mel.sfz)",
+    "url": "https://github.com/sfzinstruments/hungarian_zither",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 30,
+    "compare_db": 1.78,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py hungarian-zither  # muser yinse extract --release 0.3",
+    "notes": "Keys and levels follow the library's SFZ (mel.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics. Melody strings only: the library's down and up strums (all strings, drones included, one per key) are not single notes and are not made here. Notes stop 0.3 s after they end, as the library's melody program does."
+  }
+}

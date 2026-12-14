@@ -1,0 +1,22 @@
+{
+  "name": "wurlitzer",
+  "owner": "gregsullivan",
+  "zh": "Wurlitzer EP200 电钢琴",
+  "family": "strike",
+  "description": "Wurlitzer EP200 electric piano: 42 recordings, 20 pitches (A1-G#6), 4 velocity layers.",
+  "source": {
+    "title": "E-Pianos: Wurlitzer EP200 (SFZ, Wurlitzer EP200.sfz, commit 8c3e581)",
+    "url": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+    "author": "Greg Sullivan",
+    "license": "CC-BY-3.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 42,
+    "compare_db": 3.04,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py wurlitzer  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Wurlitzer EP200.sfz): the first round robin of every key and velocity layer; its `volume` (-6.0 to -3.2 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 39 samples carry a `tune` correction in the SFZ; it is applied."
+  }
+}

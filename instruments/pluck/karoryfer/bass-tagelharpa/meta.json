@@ -1,0 +1,22 @@
+{
+  "name": "bass-tagelharpa",
+  "owner": "karoryfer",
+  "zh": "低音塔格尔哈帕琴（马尾弦，拨）",
+  "family": "pluck",
+  "description": "Bass tagelharpa (a bowed lyre with horsehair strings), plucked: 28 recordings, 28 pitches (D2-F4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+  "source": {
+    "title": "Horse Pulse (SFZ, 03-pluck.sfz, commit 6f4749d)",
+    "url": "https://github.com/sfzinstruments/Karoryfer.HorsePulse",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 28,
+    "compare_db": 6.01,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py bass-tagelharpa  # muser yinse extract --release 0.25",
+    "notes": "Keys and levels follow the library's SFZ (03-pluck.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The library's scrapes, nail plucks, flams and effects are not made here. Known: from D3 up the recordings die away fast (about 50 dB down in half a second) but the extracted notes ring on much longer (only 8-20 dB down), so those notes compare at 5-18 dB and the mean is high; the low notes compare at about 1 dB. An extractor matter (the decay fit on these short, noisy horsehair notes), left for muser."
+  }
+}

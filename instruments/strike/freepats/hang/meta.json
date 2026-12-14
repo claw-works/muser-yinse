@@ -1,0 +1,22 @@
+{
+  "name": "hang",
+  "owner": "freepats",
+  "zh": "手碟（Hang，D 小调）",
+  "family": "strike",
+  "description": "Hang (handpan) in D minor, played with the hands: 9 recordings, 9 pitches (A3-D5), one velocity layer.",
+  "source": {
+    "title": "Hang D minor (FreePats, SFZ+FLAC 2022-03-30)",
+    "url": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html",
+    "author": "hang played by Mar; recorded by Gonzalo and Roberto (roberto@zenvoid.org) for the FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 9,
+    "compare_db": 1.71,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py hang  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Hang-D-minor 20220330.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Only the hang's own nine notes are recorded (A3 D4 E4 F4 G4 A4 Bb4 C5 D5; the library's README also lists C4, which is not in it); the library leaves the other keys silent, because every note carries the others resonating in D minor and shifting it would shift that chord too. muser fills the other keys from the nearest recorded note anyway: keep to the nine. The first of each note's five random takes is used. Notes ring on (the library releases them in 8 s)."
+  }
+}

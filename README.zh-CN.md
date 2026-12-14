@@ -87,6 +87,18 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 - **弓拉和摩擦的**（`yinse:bow/vcsl/…`；索尔特里琴是独奏，颤音琴和酒杯能出和弦；`-spiccato` 每个音都是短短的一弓）：[`bowed-psaltery`](instruments/bow/vcsl/bowed-psaltery/)、[`bowed-psaltery-spiccato`](instruments/bow/vcsl/bowed-psaltery-spiccato/)、[`bowed-vibraphone`](instruments/bow/vcsl/bowed-vibraphone/)、[`wine-glasses`](instruments/bow/vcsl/wine-glasses/)、[`wine-glasses-fast`](instruments/bow/vcsl/wine-glasses-fast/)
 - **打击乐**（`yinse:kit/vcsl/…`；一个键一种打法，轻重是这个键上的力度层；GM 里有的照 GM 的键，其余放在 81 以上或 35 以下，键位表在各自的页面上）：[`orchestral-percussion`](instruments/kit/vcsl/orchestral-percussion/)（100 件：大鼓、八面军鼓、通鼓、踩镲、对镲和吊镲、锣、三角铁、铃鼓、牛铃、阿哥哥铃、响棒、木鱼、刹车鼓和别的小件金属、木头）、[`hand-drums`](instruments/kit/vcsl/hand-drums/)（31 件：邦戈、康加、达布卡、框鼓、卡洪、沙锤、拍手）。滚奏、摇、刮、弓拉的没做（写在各自的 meta.json 里）。
 
+### 其他免费 SFZ 音源
+
+从其他免费 SFZ 音源（大多来自 [sfzinstruments](https://github.com/sfzinstruments)）转来的 22 件，由一条命令做出来：[`scripts/sfzlib.py`](scripts/sfzlib.py)。每个目录的 `meta.json` 和 `LICENSE.txt` 写着出处、commit 和许可证；CC BY 的要署名：
+
+- **二胡**（`yinse:bow/karoryfer/…`，CC0；独奏，重叠的音连奏；录音不带颤音，`vibrato_depth` 加）：[`erhu`](instruments/bow/karoryfer/erhu/)、[`erhu-staccato`](instruments/bow/karoryfer/erhu-staccato/)（每个音一个短弓）、[`erhu-sul-tasto`](instruments/bow/karoryfer/erhu-sul-tasto/)（靠指板拉，音色柔）。已知问题：音头和连奏处有录音里没有的低频闷响（引擎的事，记在 [TODO.md](TODO.md)）。
+- **弓拉、拨奏的低音**（Karoryfer，CC0）：[`ergo`](instruments/bow/karoryfer/ergo/)（Ergo 电立式贝斯，弓拉，独奏；最低一根弦降到 E0）、[`ergo-pizz`](instruments/pluck/karoryfer/ergo-pizz/)（拨）。两件对比分数都偏高（5-6.5 dB），原因还没找到。
+- **拨弦**（`yinse:pluck/karoryfer/…`，CC0）：[`lyre`](instruments/pluck/karoryfer/lyre/)（十弦中世纪里拉琴，指弹）和 [`lyre-nail`](instruments/pluck/karoryfer/lyre-nail/)（指甲弹）、[`hungarian-zither`](instruments/pluck/karoryfer/hungarian-zither/)（匈牙利齐特琴的旋律弦）、[`bass-tagelharpa`](instruments/pluck/karoryfer/bass-tagelharpa/)（低音塔格尔哈帕琴，拨；高音比录音响得久）。
+- **电钢琴**（`yinse:strike/…`）：[`cp80`](instruments/strike/gregsullivan/cp80/)（雅马哈 CP80）、[`pianet-t`](instruments/strike/gregsullivan/pianet-t/)（Hohner Pianet T）、[`wurlitzer`](instruments/strike/gregsullivan/wurlitzer/)（Wurlitzer EP200），都是 Greg Sullivan 录的，CC BY 3.0；[`rhodes`](instruments/strike/jlearman/rhodes/)（1977 年的 Rhodes Mark I，Jeff Learman 录，CC BY 4.0）。
+- **钢鼓和手碟**（`yinse:strike/…`）：[`steel-drum`](instruments/strike/jlearman/steel-drum/)（C 调半音阶高音钢鼓，Unlicense）、[`hang`](instruments/strike/freepats/hang/)（D 小调手碟，只有它自己的九个音，FreePats，CC0）。
+- **手风琴、风笛、人声**（`yinse:blow/…`，CC0）：[`button-accordion`](instruments/blow/freepats/button-accordion/)（Hohner，右手，两组簧片拍频）、[`bagpipe`](instruments/blow/freepats/bagpipe/)（G 调风笛的旋律管）和 [`bagpipe-drones`](instruments/blow/freepats/bagpipe-drones/)（它的两根持续低音管，在旋律下面按住长音）、[`voice-a`](instruments/blow/karoryfer/voice-a/)（男声唱 a，C2-A#3，无颤音；连奏）。
+- **手鼓和身体打击乐**（`yinse:kit/karoryfer/…`，CC0；用各音源自己的键位，每件的页面上有键位表）：[`bobobo`](instruments/kit/karoryfer/bobobo/)（加纳的五只鼓）、[`cajon`](instruments/kit/karoryfer/cajon/)（卡洪鼓）、[`body-percussion`](instruments/kit/karoryfer/body-percussion/)（跺脚、拍身体、拍手、响指、弹脸颊：26 种）。
+
 ## 效果器的数据
 
 音箱、箱体、踏板的数据也在这个库里（`effects/`），写法和乐器一样是 `yinse:…`。muser 里是算法，这里是每一台设备的数；格式和怎么加一件见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md)。
@@ -144,4 +156,4 @@ local/               中间的录音、处理记录（不进仓库）
 
 ## 许可证
 
-仓库里的脚本和文档：MIT 或 Apache-2.0（任选）。每件乐器、每个效果器的许可证跟随它的来源；`instruments/` 和 `effects/` 下每个目录都有自己的 `LICENSE.txt`：来源、作者、许可证、许可证要你做什么、建议的署名（由 `scripts/index.py` 按 `meta.json` 生成）。大多数是 CC0 或 CC BY；CC BY、CC BY-SA 的要署名，写法见各自的 `LICENSE.txt`。GPL 的乐器，`LICENSE.txt` 里是条款全文：FreePats 的带着一条例外，用它做的音乐不受 GPL 约束；Kay 五弦班卓（`pluck/flamestudios/kay-banjo`）没有这条例外，用它做的音乐要发表，先看它的条款。
+仓库里的脚本和文档：MIT 或 Apache-2.0（任选）。每件乐器、每个效果器的许可证跟随它的来源；`instruments/` 和 `effects/` 下每个目录都有自己的 `LICENSE.txt`：来源、作者、许可证、许可证要你做什么、建议的署名（由 `scripts/index.py` 按 `meta.json` 生成）。大多数是 CC0 或 CC BY（钢鼓是 Unlicense，公有领域）；CC BY、CC BY-SA 的要署名，写法见各自的 `LICENSE.txt`。GPL 的乐器，`LICENSE.txt` 里是条款全文：FreePats 的带着一条例外，用它做的音乐不受 GPL 约束；Kay 五弦班卓（`pluck/flamestudios/kay-banjo`）没有这条例外，用它做的音乐要发表，先看它的条款。

@@ -1,0 +1,22 @@
+{
+  "name": "rhodes",
+  "owner": "jlearman",
+  "zh": "Rhodes Mark I 电钢琴（1977）",
+  "family": "strike",
+  "description": "Rhodes Mark I Stage 73 electric piano (1977): 65 recordings, 15 pitches (F1-C7), 5 velocity layers. Notes stop when they end: the SFZ releases them in 0.2 s.",
+  "source": {
+    "title": "jRhodes3d (SFZ, jRhodes3d-st.sfz, commit 4508215 of 2026-11-22)",
+    "url": "https://github.com/sfzinstruments/jlearman.jRhodes3d",
+    "author": "Jeff Learman",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 65,
+    "compare_db": 1.87,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py rhodes  # muser yinse extract --release 0.2",
+    "notes": "Keys and levels follow the library's SFZ (jRhodes3d-st.sfz): the first round robin of every key and velocity layer; its `volume` (6.0 to 6.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Licence: the samples are CC BY 4.0 by the repository's LICENSE since 2026-11-22 (before, CC BY-NC; the sfzinstruments website still says NC). The credit the author asks for: \"jRhodes3d - github.com/sfzinstruments/jlearman.jRhodes3d\"."
+  }
+}

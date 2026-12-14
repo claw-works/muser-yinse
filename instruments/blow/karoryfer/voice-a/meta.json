@@ -1,0 +1,22 @@
+{
+  "name": "voice-a",
+  "owner": "karoryfer",
+  "zh": "人声（唱 a，无颤音）",
+  "family": "blow",
+  "description": "Voice singing \"a\" (from Karoryfer's Hadzi-Fia), no vibrato: sustained notes, 23 sampled pitches (C2-A#3); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "legato_vocal_tutorial (SFZ, the \"a\" vowel sustains of Hadzi-Fia: 02-basic_monophonic_no_vibrato_a.sfz, commit fac6461)",
+    "url": "https://github.com/sfzinstruments/legato_vocal_tutorial",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 46,
+    "compare_db": 2.81,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py voice-a  # muser yinse extract --held --glide 0.06",
+    "notes": "Keys and levels follow the library's SFZ (02-basic_monophonic_no_vibrato_a.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The SFZ maps the samples an octave above the pitch they sound; here they are at the pitch they sound, measured from their harmonics (the file names follow the keys: vowel_a_c4 sounds C3, 131 Hz). 28 samples carry a `tune` correction in the SFZ; it is applied. One vowel only, sung straight (the library has no vibrato samples: `vibrato_depth` adds it). The library's legato transition samples are not used; muser slurs overlapping notes itself."
+  }
+}

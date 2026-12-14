@@ -92,6 +92,60 @@
       "kb": 23
     },
     {
+      "spec": "yinse:blow/freepats/bagpipe",
+      "owner": "freepats",
+      "name": "bagpipe",
+      "zh": "风笛（G 调，旋律管）",
+      "description": "Bagpipe in G (by Remy Dubois, built by Olle Geris), the chanter: sustained notes, 13 sampled pitches (F4-G5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        65,
+        79
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 26
+    },
+    {
+      "spec": "yinse:blow/freepats/bagpipe-drones",
+      "owner": "freepats",
+      "name": "bagpipe-drones",
+      "zh": "风笛（G 调，持续低音管）",
+      "description": "Bagpipe in G, the drones (G2 the low drone, G3 the high one): sustained notes, 2 sampled pitches (G2-G3); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        43,
+        55
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 9
+    },
+    {
+      "spec": "yinse:blow/freepats/button-accordion",
+      "owner": "freepats",
+      "name": "button-accordion",
+      "zh": "按键手风琴（Hohner，右手）",
+      "description": "Button accordion (Hohner), treble side: sustained notes, 17 sampled pitches (B2-G5); plays several notes at once, each by 2 voices slightly apart in pitch. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        47,
+        79
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 54
+    },
+    {
       "spec": "yinse:blow/ixox/flute",
       "owner": "ixox",
       "name": "flute",
@@ -127,6 +181,24 @@
         1.0
       ],
       "kb": 96
+    },
+    {
+      "spec": "yinse:blow/karoryfer/voice-a",
+      "owner": "karoryfer",
+      "name": "voice-a",
+      "zh": "人声（唱 a，无颤音）",
+      "description": "Voice singing \"a\" (from Karoryfer's Hadzi-Fia), no vibrato: sustained notes, 23 sampled pitches (C2-A#3); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        58
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 128
     },
     {
       "spec": "yinse:blow/karoryfer/war-tuba",
@@ -1359,6 +1431,81 @@
       "kb": 100
     },
     {
+      "spec": "yinse:bow/karoryfer/ergo",
+      "owner": "karoryfer",
+      "name": "ergo",
+      "zh": "Ergo 电立式贝斯（弓拉）",
+      "description": "Ergo electric upright bass, bowed: sustained notes, 15 sampled pitches (E0-A3); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        16,
+        57
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.5,
+        0.78,
+        0.79,
+        1.0
+      ],
+      "kb": 175
+    },
+    {
+      "spec": "yinse:bow/karoryfer/erhu",
+      "owner": "karoryfer",
+      "name": "erhu",
+      "zh": "二胡（长弓）",
+      "description": "Erhu (a cheap one, played by a violinist), long bows: sustained notes, 20 sampled pitches (D4-A5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        62,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 52
+    },
+    {
+      "spec": "yinse:bow/karoryfer/erhu-staccato",
+      "owner": "karoryfer",
+      "name": "erhu-staccato",
+      "zh": "二胡（短弓）",
+      "description": "Erhu, short bows: short notes, 20 sampled pitches (D4-A5); every note is one short stroke (110 ms, then it dies away) whatever its written length.",
+      "license": "CC0-1.0",
+      "range": [
+        62,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 52
+    },
+    {
+      "spec": "yinse:bow/karoryfer/erhu-sul-tasto",
+      "owner": "karoryfer",
+      "name": "erhu-sul-tasto",
+      "zh": "二胡（靠指板拉，音色柔）",
+      "description": "Erhu, sul tasto (bowed over the neck end: softer, fewer high partials): sustained notes, 20 sampled pitches (D4-A5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        62,
+        81
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 45
+    },
+    {
       "spec": "yinse:bow/karoryfer/meatbass",
       "owner": "karoryfer",
       "name": "meatbass",
@@ -2019,6 +2166,274 @@
         ]
       ],
       "kb": 51
+    },
+    {
+      "spec": "yinse:kit/karoryfer/bobobo",
+      "owner": "karoryfer",
+      "name": "bobobo",
+      "zh": "加纳 bobobo 鼓",
+      "description": "Bobobo drums (five drums from Ghana): 9 pieces, one stroke per key, on the library's own keys (36-46). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        46
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "bass",
+          "低音鼓"
+        ],
+        [
+          38,
+          "tenor_large",
+          "中音鼓（大）"
+        ],
+        [
+          39,
+          "tenor_large_2",
+          "中音鼓（大，第二种打法）"
+        ],
+        [
+          40,
+          "tenor_small",
+          "中音鼓（小）"
+        ],
+        [
+          41,
+          "tenor_small_2",
+          "中音鼓（小，第二种打法）"
+        ],
+        [
+          43,
+          "treble_large",
+          "高音鼓（大）"
+        ],
+        [
+          44,
+          "treble_large_2",
+          "高音鼓（大，第二种打法）"
+        ],
+        [
+          45,
+          "treble_small",
+          "高音鼓（小）"
+        ],
+        [
+          46,
+          "treble_small_2",
+          "高音鼓（小，第二种打法）"
+        ]
+      ],
+      "kb": 68
+    },
+    {
+      "spec": "yinse:kit/karoryfer/body-percussion",
+      "owner": "karoryfer",
+      "name": "body-percussion",
+      "zh": "身体打击乐（跺脚、拍身体、拍手、打响指）",
+      "description": "Body percussion (stomps, slaps, claps, snaps): 26 pieces, one stroke per key, on the library's own keys (36-61). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        61
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "heel_l",
+          "脚跟（左）"
+        ],
+        [
+          37,
+          "heel_r",
+          "脚跟（右）"
+        ],
+        [
+          38,
+          "half_stomp_l",
+          "半跺脚（左）"
+        ],
+        [
+          39,
+          "half_stomp_r",
+          "半跺脚（右）"
+        ],
+        [
+          40,
+          "stomp_l",
+          "跺脚（左）"
+        ],
+        [
+          41,
+          "stomp_r",
+          "跺脚（右）"
+        ],
+        [
+          42,
+          "belly_side_l",
+          "拍肚子侧面（左）"
+        ],
+        [
+          43,
+          "belly_side_r",
+          "拍肚子侧面（右）"
+        ],
+        [
+          44,
+          "belly_center_l",
+          "拍肚子中间（左手）"
+        ],
+        [
+          45,
+          "belly_center_r",
+          "拍肚子中间（右手）"
+        ],
+        [
+          46,
+          "chest_thump",
+          "捶胸"
+        ],
+        [
+          47,
+          "chest_side_l",
+          "拍胸口侧面（左）"
+        ],
+        [
+          48,
+          "chest_side_r",
+          "拍胸口侧面（右）"
+        ],
+        [
+          49,
+          "shoulder_l",
+          "拍肩膀（左）"
+        ],
+        [
+          50,
+          "shoulder_r",
+          "拍肩膀（右）"
+        ],
+        [
+          51,
+          "head",
+          "拍头"
+        ],
+        [
+          52,
+          "cheek_l_out",
+          "弹脸颊（左，鼓腮）"
+        ],
+        [
+          53,
+          "cheek_l_in",
+          "弹脸颊（左，吸腮）"
+        ],
+        [
+          54,
+          "cheek_r_out",
+          "弹脸颊（右，鼓腮）"
+        ],
+        [
+          55,
+          "cheek_r_in",
+          "弹脸颊（右，吸腮）"
+        ],
+        [
+          56,
+          "snap_l",
+          "响指（左）"
+        ],
+        [
+          57,
+          "snap_r",
+          "响指（右）"
+        ],
+        [
+          58,
+          "pinky_snap_l",
+          "小指响指（左）"
+        ],
+        [
+          59,
+          "pinky_snap_r",
+          "小指响指（右）"
+        ],
+        [
+          60,
+          "finger_clap",
+          "指拍"
+        ],
+        [
+          61,
+          "hand_clap",
+          "拍手"
+        ]
+      ],
+      "kb": 66
+    },
+    {
+      "spec": "yinse:kit/karoryfer/cajon",
+      "owner": "karoryfer",
+      "name": "cajon",
+      "zh": "卡洪鼓",
+      "description": "Cajon: 9 pieces, one stroke per key, on the library's own keys (48-56). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        56
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          48,
+          "hit_1",
+          "拍击（位置 1，中心）"
+        ],
+        [
+          49,
+          "hit_2",
+          "拍击（位置 2）"
+        ],
+        [
+          50,
+          "hit_3",
+          "拍击（位置 3）"
+        ],
+        [
+          51,
+          "hit_4",
+          "拍击（位置 4）"
+        ],
+        [
+          52,
+          "hit_5",
+          "拍击（位置 5，上沿）"
+        ],
+        [
+          53,
+          "side",
+          "侧面拍"
+        ],
+        [
+          54,
+          "side_2",
+          "侧面拍（另一种）"
+        ],
+        [
+          55,
+          "no_snare_1",
+          "拍击（去掉响弦，像康加）"
+        ],
+        [
+          56,
+          "no_snare_2",
+          "拍击（去掉响弦，另一个位置）"
+        ]
+      ],
+      "kb": 57
     },
     {
       "spec": "yinse:kit/muldjord/rock-kit",
@@ -3406,6 +3821,20 @@
       "kb": 315
     },
     {
+      "spec": "yinse:pluck/karoryfer/bass-tagelharpa",
+      "owner": "karoryfer",
+      "name": "bass-tagelharpa",
+      "zh": "低音塔格尔哈帕琴（马尾弦，拨）",
+      "description": "Bass tagelharpa (a bowed lyre with horsehair strings), plucked: 28 recordings, 28 pitches (D2-F4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        38,
+        65
+      ],
+      "articulations": [],
+      "kb": 117
+    },
+    {
       "spec": "yinse:pluck/karoryfer/cello-pizz",
       "owner": "karoryfer",
       "name": "cello-pizz",
@@ -3450,6 +3879,62 @@
       ],
       "articulations": [],
       "kb": 323
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/ergo-pizz",
+      "owner": "karoryfer",
+      "name": "ergo-pizz",
+      "zh": "Ergo 电立式贝斯（拨）",
+      "description": "Ergo electric upright bass, plucked: 42 recordings, 14 pitches (E0-F#3), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.2 s.",
+      "license": "CC0-1.0",
+      "range": [
+        16,
+        54
+      ],
+      "articulations": [],
+      "kb": 362
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/hungarian-zither",
+      "owner": "karoryfer",
+      "name": "hungarian-zither",
+      "zh": "匈牙利齐特琴（旋律弦，拨）",
+      "description": "Hungarian zither (a prime zither in G), the melody strings plucked: 30 recordings, 30 pitches (G4-C7), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        67,
+        96
+      ],
+      "articulations": [],
+      "kb": 184
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/lyre",
+      "owner": "karoryfer",
+      "name": "lyre",
+      "zh": "中世纪里拉琴（十弦，金属弦，指弹）",
+      "description": "Cithara barbarica (a ten-string medieval lyre, metal strings), plucked with the fingers: 10 recordings, 10 pitches (E4-A5), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        64,
+        81
+      ],
+      "articulations": [],
+      "kb": 59
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/lyre-nail",
+      "owner": "karoryfer",
+      "name": "lyre-nail",
+      "zh": "中世纪里拉琴（指甲弹）",
+      "description": "Cithara barbarica (a ten-string medieval lyre), plucked with the nails: 10 recordings, 10 pitches (E4-A5), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        64,
+        81
+      ],
+      "articulations": [],
+      "kb": 66
     },
     {
       "spec": "yinse:pluck/karoryfer/meatbass-pizz",
@@ -3819,6 +4304,20 @@
       "kb": 76
     },
     {
+      "spec": "yinse:strike/freepats/hang",
+      "owner": "freepats",
+      "name": "hang",
+      "zh": "手碟（Hang，D 小调）",
+      "description": "Hang (handpan) in D minor, played with the hands: 9 recordings, 9 pitches (A3-D5), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        57,
+        74
+      ],
+      "articulations": [],
+      "kb": 48
+    },
+    {
       "spec": "yinse:strike/grand-piano",
       "name": "grand-piano",
       "zh": "三角钢琴",
@@ -3830,6 +4329,76 @@
       ],
       "articulations": [],
       "kb": 602
+    },
+    {
+      "spec": "yinse:strike/gregsullivan/cp80",
+      "owner": "gregsullivan",
+      "name": "cp80",
+      "zh": "雅马哈 CP80 电三角钢琴",
+      "description": "Yamaha CP80 electric grand piano: 81 recordings, 23 pitches (D#1-B7), 4 velocity layers.",
+      "license": "CC-BY-3.0",
+      "range": [
+        27,
+        107
+      ],
+      "articulations": [],
+      "kb": 404
+    },
+    {
+      "spec": "yinse:strike/gregsullivan/pianet-t",
+      "owner": "gregsullivan",
+      "name": "pianet-t",
+      "zh": "Hohner Pianet T 电钢琴",
+      "description": "Hohner Pianet T (type 2) electric piano: 33 recordings, 18 pitches (F1-E6), 2 velocity layers.",
+      "license": "CC-BY-3.0",
+      "range": [
+        29,
+        88
+      ],
+      "articulations": [],
+      "kb": 128
+    },
+    {
+      "spec": "yinse:strike/gregsullivan/wurlitzer",
+      "owner": "gregsullivan",
+      "name": "wurlitzer",
+      "zh": "Wurlitzer EP200 电钢琴",
+      "description": "Wurlitzer EP200 electric piano: 42 recordings, 20 pitches (A1-G#6), 4 velocity layers.",
+      "license": "CC-BY-3.0",
+      "range": [
+        33,
+        92
+      ],
+      "articulations": [],
+      "kb": 284
+    },
+    {
+      "spec": "yinse:strike/jlearman/rhodes",
+      "owner": "jlearman",
+      "name": "rhodes",
+      "zh": "Rhodes Mark I 电钢琴（1977）",
+      "description": "Rhodes Mark I Stage 73 electric piano (1977): 65 recordings, 15 pitches (F1-C7), 5 velocity layers. Notes stop when they end: the SFZ releases them in 0.2 s.",
+      "license": "CC-BY-4.0",
+      "range": [
+        29,
+        96
+      ],
+      "articulations": [],
+      "kb": 358
+    },
+    {
+      "spec": "yinse:strike/jlearman/steel-drum",
+      "owner": "jlearman",
+      "name": "steel-drum",
+      "zh": "钢鼓（C 调高音钢鼓）",
+      "description": "Steel drum (a chromatic C tenor pan): 108 recordings, 24 pitches (C4-B5), 5 velocity layers.",
+      "license": "Unlicense",
+      "range": [
+        60,
+        83
+      ],
+      "articulations": [],
+      "kb": 406
     },
     {
       "spec": "yinse:strike/meta/upright-piano",

@@ -1,0 +1,22 @@
+{
+  "name": "erhu-staccato",
+  "owner": "karoryfer",
+  "zh": "二胡（短弓）",
+  "family": "bow",
+  "description": "Erhu, short bows: short notes, 20 sampled pitches (D4-A5); every note is one short stroke (110 ms, then it dies away) whatever its written length.",
+  "source": {
+    "title": "aliexpress-erhu (SFZ, long and short samples: erhu_sus_map.sfz, erhu_stac_map.sfz)",
+    "url": "https://github.com/sfzinstruments/aliexpress-erhu",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 60,
+    "compare_db": 3.37,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py erhu-staccato  # muser yinse extract --held --glide 0.03 --strokes <short samples>",
+    "notes": "Keys and levels follow the library's SFZ (erhu_sus_map.sfz, erhu_stac_map.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The SFZ maps the samples an octave below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics. The timbre is the long notes'; the attack, the length of a stroke and its decay are measured from the short samples. The comparison figure is the long-note instrument's (erhu). Known problem (muser 0.9 engine or extractor, reported, not fixed here): rendered notes carry low-frequency thumps that the recordings do not have (they have nothing below 120 Hz): about 17 dB below the overall level 0.1-0.2 s into every note, and on slurs between touching notes much louder (up to +2 dB on erhu-sul-tasto). The extracted attack overshoot is large (`onset` +10.6 dB, +18 dB on sul tasto; the VSCO violin, which renders clean, has +5.9 dB)."
+  }
+}

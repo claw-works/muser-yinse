@@ -1,0 +1,22 @@
+{
+  "name": "lyre",
+  "owner": "karoryfer",
+  "zh": "中世纪里拉琴（十弦，金属弦，指弹）",
+  "family": "pluck",
+  "description": "Cithara barbarica (a ten-string medieval lyre, metal strings), plucked with the fingers: 10 recordings, 10 pitches (E4-A5), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+  "source": {
+    "title": "cithara-barbarica (SFZ, 02-cithara_barbarica_finger.sfz, commit a47c10d)",
+    "url": "https://github.com/sfzinstruments/cithara-barbarica",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 10,
+    "compare_db": 1.58,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py lyre  # muser yinse extract --release 0.25",
+    "notes": "Keys and levels follow the library's SFZ (02-cithara_barbarica_finger.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics. 9 samples carry a `tune` correction in the SFZ; it is applied. Ten strings, ten pitches (E4 F#4 G#4 B4 C#5 D#5 E5 F#5 G#5 A5; the top string's file is named b5 but it is tuned to A, as the library maps it): the keys between are muser's, from the neighbouring strings."
+  }
+}

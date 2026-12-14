@@ -1,0 +1,22 @@
+{
+  "name": "bagpipe",
+  "owner": "freepats",
+  "zh": "风笛（G 调，旋律管）",
+  "family": "blow",
+  "description": "Bagpipe in G (by Remy Dubois, built by Olle Geris), the chanter: sustained notes, 13 sampled pitches (F4-G5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Bagpipe (FreePats, SFZ+FLAC 2026-08-06)",
+    "url": "https://freepats.zenvoid.org/Ethnic/bagpipe.html",
+    "author": "recorded by Gilles Sadowski; FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 26,
+    "compare_db": 2.96,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py bagpipe  # muser yinse extract --held --glide 0.005",
+    "notes": "Keys and levels follow the library's SFZ (Bagpipe 20260806.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. 26 samples carry a `tune` correction in the SFZ; it is applied. The samples are short (1.4-2 s) and loop while the key is held: their loops are played out to 4 s, as the sampler does, before measuring. The chanter only: the two drones are `bagpipe-drones` (play both instruments together for the full sound)."
+  }
+}

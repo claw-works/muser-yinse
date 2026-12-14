@@ -1,0 +1,22 @@
+{
+  "name": "pianet-t",
+  "owner": "gregsullivan",
+  "zh": "Hohner Pianet T 电钢琴",
+  "family": "strike",
+  "description": "Hohner Pianet T (type 2) electric piano: 33 recordings, 18 pitches (F1-E6), 2 velocity layers.",
+  "source": {
+    "title": "E-Pianos: Hohner Pianet T (SFZ, Pianet T.sfz, commit 8c3e581)",
+    "url": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+    "author": "Greg Sullivan",
+    "license": "CC-BY-3.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 33,
+    "compare_db": 0.62,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py pianet-t  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Pianet T.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 14 samples carry a `tune` correction in the SFZ; it is applied. The release samples (the reed damped) are not used."
+  }
+}

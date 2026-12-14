@@ -1,0 +1,22 @@
+{
+  "name": "steel-drum",
+  "owner": "jlearman",
+  "zh": "钢鼓（C 调高音钢鼓）",
+  "family": "strike",
+  "description": "Steel drum (a chromatic C tenor pan): 108 recordings, 24 pitches (C4-B5), 5 velocity layers.",
+  "source": {
+    "title": "jSteelDrum version 2 (SFZ, jSteelDrum.sfz, commit dc15a36)",
+    "url": "https://github.com/sfzinstruments/jlearman.SteelDrum",
+    "author": "Jeff Learman",
+    "license": "Unlicense"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-13",
+    "recordings": 108,
+    "compare_db": 3.07,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py steel-drum  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (jSteelDrum.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The first of each layer's random takes is used. On the softest layer of the upper notes the other pan notes ringing in sympathy are as loud as the struck note or louder (as recorded: Bb5 soft is mostly 263-347 Hz), so those notes sound blurred; the louder layers are clean."
+  }
+}
