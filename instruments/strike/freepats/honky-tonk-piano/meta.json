@@ -1,0 +1,22 @@
+{
+  "name": "honky-tonk-piano",
+  "owner": "freepats",
+  "zh": "酒吧钢琴（Francis Bacon 自动钢琴，琴弦略不齐）",
+  "family": "strike",
+  "description": "Honky-tonk upright piano (a Francis Bacon player piano): 78 recordings, 78 pitches (G#0-B7), one velocity layer. Notes stop when they end: the SFZ releases them in 0.9 s.",
+  "source": {
+    "title": "Piano FB (FreePats, SFZ 2020-04-01, commit 9707673)",
+    "url": "https://github.com/freepats/old-piano-FB",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 78,
+    "compare_db": 2.47,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py honky-tonk-piano  # muser yinse extract --release 0.9",
+    "notes": "Keys and levels follow the library's SFZ (PianoFB 20200401.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every key recorded, one dynamic, on a portable recorder: an old player piano whose unisons are out of tune with each other (the honky-tonk beat is in the recordings)."
+  }
+}

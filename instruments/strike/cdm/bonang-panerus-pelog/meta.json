@@ -1,0 +1,22 @@
+{
+  "name": "bonang-panerus-pelog",
+  "owner": "cdm",
+  "zh": "博南（panerus，高音），pelog（七声）",
+  "family": "strike",
+  "description": "Bonang panerus (the higher bonang), pelog tuning: 14 pitches (D5-B6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 14,
+    "compare_db": 3.28,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py bonang-panerus-pelog  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 1 = D5 (-50 cents), 2 = D#5 (-8 cents), 3 = E5 (+47 cents), 4 = G5 (+15 cents), 5 = G#5 (+24 cents), 6 = A5 (+49 cents), 7 = B5 (+0 cents), 1' = D6 (-49 cents), 2' = D#6 (-3 cents), 3' = E6 (+47 cents), 4' = G6 (+2 cents), 5' = G#6 (+32 cents), 6' = A#6 (-32 cents), 7' = B6 (+5 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+  }
+}

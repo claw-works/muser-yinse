@@ -1,0 +1,209 @@
+{
+ "name": "demo: gender-panerus-slendro",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "gender-panerus-slendro",
+   "instrument": "yinse:strike/cdm/gender-panerus-slendro",
+   "clips": [
+    {
+     "start": 0,
+     "length": 18.5,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 0.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 0.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 1.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 1.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 2.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 2.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 3.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 3.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 77,
+       "start": 4.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 4.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 5.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 84,
+       "start": 5.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 87,
+       "start": 6.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 89,
+       "start": 6.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 87,
+       "start": 7.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 84,
+       "start": 7.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 8.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 8.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 77,
+       "start": 9.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 9.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 10.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 10.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 11.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 11.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 12.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 12.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 57,
+       "start": 13.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 77,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 81,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gender-barung-pelog",
+  "owner": "cdm",
+  "zh": "根德尔（barung），pelog（七声）",
+  "family": "strike",
+  "description": "Gender barung (bronze keys over tube resonators), pelog tuning: 17 pitches (A2-E5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 17,
+    "compare_db": 2.67,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py gender-barung-pelog  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 6, = A2 (+34 cents), 7, = B2 (+0 cents), 1 = C#3 (+40 cents), 2 = D#3 (-22 cents), 3 = E3 (+29 cents), 5 = G#3 (+22 cents), 6 = A3 (+43 cents), 7 = B3 (-8 cents), 1' = C#4 (+49 cents), 2' = D#4 (-15 cents), 3' = E4 (+43 cents), 5' = G#4 (+24 cents), 6' = A4 (+46 cents), 7' = B4 (-5 cents), 1'' = D5 (-47 cents), 2'' = D#5 (-8 cents), 3'' = E5 (+45 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+  }
+}

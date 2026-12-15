@@ -33,13 +33,43 @@
 - [ ] 音效类（不是乐器的单音）：Ball Whistle、Train Whistle (Toy)、Siren、Flexatone、Ocean Drum、Bell Tree、Mark Trees、Ratchet——
   滚奏、摇、刮的按规矩不做；哨子、汽笛是"一下"，可以做成一套 `kit/vcsl/sound-effects`，先放着
 
+## muser-atlas《muser虾编蟹讲》要的乐器（2026-12-14 提的，对照 adecb18）
+
+### 07-02 森巴（第一优先）
+
+免费的单音采样几乎都在 Freesound，下载要登录。维护者定了（2026-12-14）：要登录的先不做。
+
+- [ ] 卡瓦奇尼奥 cavaquinho：**哪里都没有**免费的多采样。替代：FreePats 尤克里里（CC0，C4-C6，尼龙弦，比钢弦的卡瓦奇尼奥软）——等维护者定要不要做成替代
+- [-] 潘德罗（要登录，先不做） pandeiro（kit）：[Freesound CWBudde 1933](https://freesound.org/people/CWBudde/packs/1933/)（CC BY 4.0：三只鼓 × 拇指低音 / 拍 / 点，9 下）、[MeanRaccoon 45151](https://freesound.org/people/MeanRaccoon/packs/45151/)（CC0，要切）、Paulo_Gonçalves 11555（CC BY，有一段铃片抖动）。没有单独的铃片抖动
+- [-] 苏尔多 surdo：没有开放 / 闷音成对、也没有第一 / 第二苏尔多两个音高的免费录音（只有一下处理过的 CC0 单击、几下 alfaia）。先不做，除非接受"凑"
+- [-] 坦博林（要登录，先不做） tamborim：MeanRaccoon 45151（CC0，两只鼓的整段击打，要切；开放 / 闷音没标）
+- [-] 奎卡（要登录，先不做） cuíca：[Freesound reinsamba 1339](https://freesound.org/people/reinsamba/packs/1339/)（CC BY 4.0，13 段尖叫声）、Commons Cuica01 / 02（CC BY-SA 3.0，不用登录）。只能做成几个单音，在 muser 里用弯音滑
+- [ ] 七弦吉他 / 低到 B1 的尼龙弦吉他：没有。最低的是 Freesound Kyster 7398（CC BY 4.0，降 D 到 D2）。替代：把现有尼龙弦吉他最低几个录音移调补到 B1（标明是移调的）——等维护者定
+- [ ] 同时找到的：阿哥哥铃 20 层力度（pjcohen 23370，CC BY）、caixa（Sassaby 28352，CC0）、chocalho（CamTarn 31232，CC0）、repinique（BeppeB，CC0）。库里 `kit/vcsl/orchestral-percussion` 已有阿哥哥（67/68）、沙锤类
+
+### 管风琴分音栓（第二优先）
+
+- [x] 瑞典 Bureå 教堂管风琴（Lars Palo，CC BY-SA 2.5 瑞典；scripts/organ.py）：`blow/palo/church-organ-principal-8`（1.35 dB）、`-gedakt-8`（1.44）、`-octave-4`（1.48）、`-trumpet-8`（1.89）、`-mixture`（5.08，偏高，没细查）、`-subbas-16`（1.57，写实际音高 C1-F3）
+- [ ] 同一个作者的 Norrfjärden（CC BY-SA 4.0，巴洛克风格，2 GB）、Piteå（法式簧管）可以再做一套；Sonus Paradisi、Piotr Grabowski、virtual-organs.nl 都禁止再分发或商用，不收
+
+### 以后几卷
+
+- [x] 西塔琴 `pluck/raikar/sitar`（4.36 dB）、沙奈管 `blow/raikar/shehnai`（0.79 dB）：Discord SFZ GM Bank 里写着 CC0 的两件（scripts/sfzlib.py）
+- [x] 甘美兰（Casa da Música，Artistic 2.0；scripts/gamelan.py）：萨隆三种、博南两种、根德尔两种、甘邦、克农、肯普尔，各 pelog / slendro（20 件，1.85-4.41 dB），加一套锣鼓 `kit/cdm/gamelan-percussion`（4.17 dB）。音高用它自己的，不是平均律，meta 里有音号 → 键的表
+- [-] 塔布拉 tabla（mmiron 8162 CC0 26 种击法 + ajaysm CC BY）、坦普拉 tanpura（luckylittleraven CC0）、乌德琴 oud（hammondman CC0，G2-F5 约 12 个音，来路没写）、卡农琴 qanun（barisbozkurt 211133 CC0，一整段要切）：都在 Freesound，要登录，先不做
+- [-] 鲁特琴 lute、雅乐的筚篥 / 龙笛、滑棒吉他、恰朗戈、里克手鼓 riq：没找到能收的单音采样（riq 的替代：FreePats World Percussion 的铃鼓、darbuka，CC0）
+- [-] 科拉琴 kora：只有 [SP-Kora](https://github.com/NeoSoundFonts/SP-Kora)（CC0）的 4 个音高（F#2-C#3），撑不起 21 根弦的音域，不做
+- [~] 雅乐的笙 shō：用库里的 `blow/commons/soprano-sheng`（E3-B6，能弹和弦）顶替可以：同是自由簧、竹管，shō 的音域 A4-F#6 在里面；合竹（aitake）就是 5-6 个音的和弦。差别：shō 声音更柔、几乎没有起音，换和弦时音一个个挪过去（te-utsuri）——在 muser 里 `attack` 调到 3-5、和弦里的音错开几十毫秒进出
+- [-] 图瓦呼麦：做不成单音采样（一个人同时唱基音和泛音旋律），不做
+
 ## 已经收了的其他来源
 
 VSCO 2 CE（CC0）· Virtuosity Drums（CC0）· MuldjordKit（CC BY 4.0）· Tchimera（CC BY-SA 4.0）· Salamander Grand（CC BY 3.0）· Meta Open Sound（CC0）·
 FreePats：西班牙古典吉他（CC0）、FSBS 电吉他（CC0）、FSS 钢弦吉他（GPL + 例外）· Karoryfer：Bear Sax、Weresax、War Tuba、Meatbass、Black And Blue Basses、Emilyguitar、bigcat cello（CC0）·
 Ixox Flute（CC BY 4.0）· MTG Solo Sax（CC BY 4.0）· ganjo（CC0）· FlameStudios Kay 五弦班卓（GPL，无例外）· Wikimedia Commons 笙（CC0）·
 scripts/sfzlib.py 转的 22 件（2026-12-13）：Karoryfer 的二胡、里拉琴、齐特琴、塔格尔哈帕琴、Ergo、人声、bobobo / 卡洪 / 身体打击乐（CC0），FreePats 的手风琴、手碟、风笛（CC0），
-Greg Sullivan 电钢琴三件（CC BY 3.0），Jeff Learman 的 Rhodes（CC BY 4.0）和钢鼓（Unlicense）
+Greg Sullivan 电钢琴三件（CC BY 3.0），Jeff Learman 的 Rhodes（CC BY 4.0）和钢鼓（Unlicense）·
+Discord SFZ GM Bank 的西塔琴、沙奈管（CC0）· Bureå 教堂管风琴 6 个音栓（Lars Palo，CC BY-SA 2.5）· Casa da Música 甘美兰 21 件（Artistic 2.0）
 
 ## 待查、待转的其他来源
 
@@ -51,7 +81,7 @@ Freesound 的下载要登录（账号或 API key），转之前要先解决这�
 - [x] 二胡 · [sfzinstruments/aliexpress-erhu](https://github.com/sfzinstruments/aliexpress-erhu) · CC0 · bow （scripts/sfzlib.py：erhu、erhu-staccato、erhu-sul-tasto；SFZ 比实际高八度放，已按谐波放回；有低频闷响，见上）
 - [x] 匈牙利齐特琴 · [sfzinstruments/hungarian_zither](https://github.com/sfzinstruments/hungarian_zither) · CC0 · pluck （hungarian-zither，旋律弦 G4-C7）
 - [ ] 伽倻琴（23 根弦各一个音）· [Freesound spt3125 kayageum1](https://freesound.org/people/spt3125/packs/1534/) · CC0 · pluck
-- [ ] 甘美兰（Casa da Música，两种音阶、281 下）· [Freesound Digitopia_CdM](https://freesound.org/people/Digitopia_CdM/packs/16058/) · CC BY · strike / kit
+- [x] 甘美兰（Casa da Música，两种音阶、281 下）· [Freesound Digitopia_CdM](https://freesound.org/people/Digitopia_CdM/packs/16058/) · CC BY · strike / kit —— 用了 GitHub 上的同一套（digitopia/CDM-GAMELAN-SAMPLE-LIBRARY，Artistic 2.0，不用登录）
 - [x] 按键手风琴 · [FreePats Button Accordion HN](https://freepats.zenvoid.org/Organ/accordion.html) · CC0 · blow （button-accordion，两组簧片按 `--ensemble 2` 做）
 - [x] 手碟（Hang D 小调）· [FreePats Hang](https://freepats.zenvoid.org/ChromaticPercussion/hang.html) · CC0 · strike （hang，只有九个音）
 - [x] 中世纪里拉琴（10 个音高）· [sfzinstruments/cithara-barbarica](https://github.com/sfzinstruments/cithara-barbarica) · CC0 · pluck （lyre、lyre-nail，E4-A5）
@@ -62,7 +92,7 @@ Freesound 的下载要登录（账号或 API key），转之前要先解决这�
 - [ ] 钢片琴 celesta · [Freesound pjcohen](https://freesound.org/people/pjcohen/packs/23108/)（CC BY，49 个音）、[stamperadam](https://freesound.org/people/stamperadam/packs/6166/)（CC0，轻重两层）· strike
 - [ ] 八音盒 · [Freesound folkman](https://freesound.org/people/folkman/packs/4540/)（CC0）、[UbikPhonik](https://freesound.org/people/UbikPhonik/packs/11206/)（CC BY）· strike
 - [ ] 印度风琴 harmonium · [Freesound cabled_mess](https://freesound.org/people/cabled_mess/packs/29512/) · CC0 · blow
-- [ ] 西塔琴、Shehnai · [sfzinstruments/Discord-SFZ-GM-Bank](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank)（只取文件头写着 CC0 的这两件）· pluck / blow
+- [x] 西塔琴、Shehnai · [sfzinstruments/Discord-SFZ-GM-Bank](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank)（只取文件头写着 CC0 的这两件）· pluck / blow
 - [ ] 土耳其萨兹 baglama（含微分音）· [Freesound fcerim](https://freesound.org/people/fcerim/packs/40093/) · CC0 · pluck
 - [ ] 塔布拉鼓 · [Freesound mmiron](https://freesound.org/people/mmiron/packs/8162/)（CC0，26 种击法）+ [ajaysm](https://freesound.org/people/ajaysm/packs/10737/)（CC BY）· kit
 - [~] 风笛 · [FreePats Bagpipe](https://freepats.zenvoid.org/Ethnic/bagpipe.html)（CC0）、[sfzinstruments/karoryfer.squidpipes](https://github.com/sfzinstruments/karoryfer.squidpipes)、[karoryfer.cowsynth](https://github.com/sfzinstruments/karoryfer.cowsynth)（CC0）· blow —— FreePats 的做了（bagpipe 旋律管、bagpipe-drones 持续低音管），squidpipes 还没做

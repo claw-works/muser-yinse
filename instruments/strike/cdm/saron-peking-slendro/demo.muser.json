@@ -1,0 +1,119 @@
+{
+ "name": "demo: saron-peking-slendro",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "saron-peking-slendro",
+   "instrument": "yinse:strike/cdm/saron-peking-slendro",
+   "clips": [
+    {
+     "start": 0,
+     "length": 11.5,
+     "notes": [
+      {
+       "pitch": 81,
+       "start": 0.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 84,
+       "start": 0.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 86,
+       "start": 1.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 89,
+       "start": 1.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 91,
+       "start": 2.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 94,
+       "start": 2.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 96,
+       "start": 3.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 94,
+       "start": 3.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 91,
+       "start": 4.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 89,
+       "start": 4.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 86,
+       "start": 5.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 84,
+       "start": 5.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 6.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 89,
+       "start": 6.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 96,
+       "start": 6.5,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

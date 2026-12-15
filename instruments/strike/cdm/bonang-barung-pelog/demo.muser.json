@@ -1,0 +1,209 @@
+{
+ "name": "demo: bonang-barung-pelog",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "bonang-barung-pelog",
+   "instrument": "yinse:strike/cdm/bonang-barung-pelog",
+   "clips": [
+    {
+     "start": 0,
+     "length": 18.5,
+     "notes": [
+      {
+       "pitch": 61,
+       "start": 0.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 0.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 1.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 1.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 68,
+       "start": 2.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 2.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 3.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 73,
+       "start": 3.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 75,
+       "start": 4.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 4.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 5.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 80,
+       "start": 5.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 6.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 83,
+       "start": 6.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 81,
+       "start": 7.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 80,
+       "start": 7.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 79,
+       "start": 8.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 76,
+       "start": 8.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 75,
+       "start": 9.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 73,
+       "start": 9.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 71,
+       "start": 10.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 10.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 68,
+       "start": 11.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 11.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 12.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 12.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 61,
+       "start": 13.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 73,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 80,
+       "start": 13.5,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

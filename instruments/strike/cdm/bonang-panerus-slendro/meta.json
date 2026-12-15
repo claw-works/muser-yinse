@@ -1,0 +1,22 @@
+{
+  "name": "bonang-panerus-slendro",
+  "owner": "cdm",
+  "zh": "博南（panerus，高音），slendro（五声）",
+  "family": "strike",
+  "description": "Bonang panerus (the higher bonang), slendro tuning: 12 pitches (C5-D#7), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 12,
+    "compare_db": 4.06,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py bonang-panerus-slendro  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 1 = C5 (-11 cents), 2 = D5 (+48 cents), 3 = F5 (-29 cents), 5 = G5 (+27 cents), 6 = A5 (+49 cents), 1' = C6 (-5 cents), 2' = D6 (+49 cents), 3' = F6 (-18 cents), 5' = G6 (+30 cents), 6' = A#6 (-22 cents), 1'' = C7 (+8 cents), 2'' = D#7 (+13 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+  }
+}

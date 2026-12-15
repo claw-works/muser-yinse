@@ -1,0 +1,23 @@
+{
+  "name": "church-organ-principal-8",
+  "owner": "palo",
+  "zh": "教堂管风琴：主音栓 Principal 8'（主键盘）",
+  "family": "blow",
+  "description": "Church organ, Principal 8' (great): every pipe sampled, 56 keys (C2-G6; sounds at the key); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+  "source": {
+    "title": "Bureå Church organ, GrandOrgue sample set (BureaChurch.orgue, sampled 2010, updated 2023)",
+    "url": "https://familjenpalo.se/vpo/about-burea-church/",
+    "author": "Lars Palo (recording); organ by Nils Hammarberg, 1967, Bureå Church, Sweden",
+    "license": "CC-BY-SA-2.5",
+    "license_note": "CC BY-SA 2.5 Sweden (https://creativecommons.org/licenses/by-sa/2.5/se/), as the sample set's .organ file and download page say. Changed: each pipe's sustained part taken (up to its release marker), extracted into partial tables."
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 56,
+    "compare_db": 1.35,
+    "table_version": 1,
+    "command": "python3 scripts/organ.py church-organ-principal-8  # muser yinse extract --held --poly",
+    "notes": "One recording per pipe, the sustained part up to the release marker the sample set puts in each file (3.4-6.4 s), 20 ms fade at the cut; the church's release tails are not used (muser's reverb stands in). Keys as an organist plays them: sounds at the key."
+  }
+}

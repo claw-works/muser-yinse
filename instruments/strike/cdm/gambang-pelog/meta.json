@@ -1,0 +1,22 @@
+{
+  "name": "gambang-pelog",
+  "owner": "cdm",
+  "zh": "甘邦（木琴），pelog（七声）",
+  "family": "strike",
+  "description": "Gambang (wooden xylophone), pelog tuning: 20 pitches (A2-G#6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 20,
+    "compare_db": 4.03,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py gambang-pelog  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 6,, = A2 (+47 cents), 1, = D3 (-14 cents), 2, = D#3 (-13 cents), 3, = E3 (+37 cents), 5, = G#3 (+38 cents), 6, = A#3 (-33 cents), 1 = D4 (-25 cents), 2 = D#4 (+5 cents), 3 = F4 (-34 cents), 5 = G#4 (+42 cents), 6 = A#4 (-39 cents), 1' = D5 (-34 cents), 2' = D#5 (+7 cents), 3' = F5 (-36 cents), 5' = G#5 (+48 cents), 6' = A#5 (-27 cents), 1'' = D6 (-29 cents), 2'' = D#6 (+15 cents), 3'' = F6 (-30 cents), 5'' = G#6 (+42 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+  }
+}

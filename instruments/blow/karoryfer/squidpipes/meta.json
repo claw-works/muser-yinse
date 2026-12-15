@@ -1,0 +1,22 @@
+{
+  "name": "squidpipes",
+  "owner": "karoryfer",
+  "zh": "鱿鱼风笛（旋律管，干净的音）",
+  "family": "blow",
+  "description": "Squidpipes (bagpipe chanter with a squid's mantle for a bag), clean: sustained notes, 42 sampled pitches (G3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Squidpipes (SFZ, long_clean.sfz, commit b258528)",
+    "url": "https://github.com/sfzinstruments/karoryfer.squidpipes",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 84,
+    "compare_db": 4.54,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py squidpipes  # muser yinse extract --held --glide 0.005",
+    "notes": "Keys and levels follow the library's SFZ (long_clean.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The SFZ maps the samples an octave below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the file g4_long_clean sits on key 43 and sounds G3). The chanter's long notes, clean. The drone is not made (the library plays it from keyswitches); `squidpipes-dirty` is the rougher-reeded take."
+  }
+}

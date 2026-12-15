@@ -7,7 +7,7 @@ How to record and extract: [docs/extracting.md](docs/extracting.md). Making a wh
 
 ## What can go in
 
-- **The recordings' license must allow redistribution and derivatives**: CC0, CC-BY, CC-BY-SA, public domain, or your own recordings. An instrument is data derived from the
+- **The recordings' license must allow redistribution and derivatives**: CC0, CC-BY, CC-BY-SA, public domain, another free license that allows changed versions to be redistributed (MIT / Apache, GPL, Artistic 2.0), or your own recordings. An instrument is data derived from the
   recordings: commercial libraries (Kontakt and the like), even free ones, and non-commercial licenses (CC BY-NC) cannot be extracted into this repository.
 - For CC-BY / CC-BY-SA recordings, credit them in `meta.json` and the README; an instrument from CC-BY-SA recordings is CC-BY-SA too.
 - Every instrument folder has a `LICENSE.txt` (source, author, license, what it asks, suggested credit). `scripts/index.py` writes it from `meta.json`;

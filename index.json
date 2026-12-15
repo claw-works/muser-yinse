@@ -183,6 +183,42 @@
       "kb": 96
     },
     {
+      "spec": "yinse:blow/karoryfer/squidpipes",
+      "owner": "karoryfer",
+      "name": "squidpipes",
+      "zh": "鱿鱼风笛（旋律管，干净的音）",
+      "description": "Squidpipes (bagpipe chanter with a squid's mantle for a bag), clean: sustained notes, 42 sampled pitches (G3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 94
+    },
+    {
+      "spec": "yinse:blow/karoryfer/squidpipes-dirty",
+      "owner": "karoryfer",
+      "name": "squidpipes-dirty",
+      "zh": "鱿鱼风笛（旋律管，粗的音）",
+      "description": "Squidpipes (bagpipe chanter), dirty: sustained notes, 42 sampled pitches (G3-C7); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        55,
+        96
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 89
+    },
+    {
       "spec": "yinse:blow/karoryfer/voice-a",
       "owner": "karoryfer",
       "name": "voice-a",
@@ -307,6 +343,126 @@
         0.95
       ],
       "kb": 82
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-gedakt-8",
+      "owner": "palo",
+      "name": "church-organ-gedakt-8",
+      "zh": "教堂管风琴：加盖长笛 Gedakt 8'（主键盘）",
+      "description": "Church organ, Gedakt 8' (great; a stopped flute): every pipe sampled, 56 keys (C2-G6; sounds at the key); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        36,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 45
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-mixture",
+      "owner": "palo",
+      "name": "church-organ-mixture",
+      "zh": "教堂管风琴：混合音栓 Mixtur V（主键盘，每键五根高音管）",
+      "description": "Church organ, Mixtur V (great; five ranks of high pipes per key): every pipe sampled, 56 keys (C2-G6; five ranks of pipes above the key at once (octaves and fifths, from 1 1/3' at the bottom, breaking back an octave higher up the keyboard): add it to the principals, not alone); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        36,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 104
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-octave-4",
+      "owner": "palo",
+      "name": "church-organ-octave-4",
+      "zh": "教堂管风琴：八度音栓 Oktava 4'（主键盘）",
+      "description": "Church organ, Oktava 4' (great; the principal an octave up): every pipe sampled, 56 keys (C2-G6; sounds an octave above the key); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        36,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 80
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-principal-8",
+      "owner": "palo",
+      "name": "church-organ-principal-8",
+      "zh": "教堂管风琴：主音栓 Principal 8'（主键盘）",
+      "description": "Church organ, Principal 8' (great): every pipe sampled, 56 keys (C2-G6; sounds at the key); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        36,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 61
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-subbas-16",
+      "owner": "palo",
+      "name": "church-organ-subbas-16",
+      "zh": "教堂管风琴：脚键盘低音 Subbas 16'",
+      "description": "Church organ, Subbas 16' (pedal; a stopped bass): every pipe sampled, 30 keys (C1-F3; written at the pitch it sounds, C1-F3 (on the organ these are the pedal keys C2-F4: a 16' stop sounds an octave below its key)); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        24,
+        53
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 31
+    },
+    {
+      "spec": "yinse:blow/palo/church-organ-trumpet-8",
+      "owner": "palo",
+      "name": "church-organ-trumpet-8",
+      "zh": "教堂管风琴：小号音栓 Trumpet 8'（主键盘，簧管）",
+      "description": "Church organ, Trumpet 8' (great; a reed stop): every pipe sampled, 56 keys (C2-G6; sounds at the key); plays chords. One stop: put several on tracks with the same notes to register (Principal 8' + Oktava 4' + Mixtur for a principal chorus, Gedakt 8' alone for a soft flute, Subbas 16' in the pedal).",
+      "license": "CC-BY-SA-2.5",
+      "range": [
+        36,
+        91
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.8
+      ],
+      "kb": 108
+    },
+    {
+      "spec": "yinse:blow/raikar/shehnai",
+      "owner": "raikar",
+      "name": "shehnai",
+      "zh": "沙奈管（印度双簧管，shehnai）",
+      "description": "Shehnai: sustained notes, 22 sampled pitches (C3-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 60
     },
     {
       "spec": "yinse:blow/vcsl/alto-recorder",
@@ -1939,6 +2095,112 @@
         1.0
       ],
       "kb": 64
+    },
+    {
+      "spec": "yinse:kit/cdm/gamelan-percussion",
+      "owner": "cdm",
+      "name": "gamelan-percussion",
+      "zh": "甘美兰的锣、鼓和报时小锣",
+      "description": "Javanese gamelan percussion: gong ageng and gong suwukan (f and p), the kendhang drums (ageng, ciblon, ketipung: their strokes by name), kethuk and kempyang (pelog and slendro, damped and let ring). 18 pieces on keys 36-55; the key table is in the README beside this file.",
+      "license": "Artistic-2.0",
+      "range": [
+        36,
+        55
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "gong_ageng",
+          "大锣 gong ageng"
+        ],
+        [
+          38,
+          "gong_suwukan",
+          "中锣 gong suwukan"
+        ],
+        [
+          40,
+          "kendhang_ageng_dha",
+          "大鼓 kendhang ageng：dha"
+        ],
+        [
+          41,
+          "ciblon_dlang",
+          "中鼓 ciblon：dlang"
+        ],
+        [
+          42,
+          "ciblon_lung",
+          "中鼓 ciblon：lung"
+        ],
+        [
+          43,
+          "ciblon_tak",
+          "中鼓 ciblon：tak"
+        ],
+        [
+          44,
+          "ciblon_thung",
+          "中鼓 ciblon：thung"
+        ],
+        [
+          45,
+          "ciblon_tong",
+          "中鼓 ciblon：tong"
+        ],
+        [
+          46,
+          "ketipung_dhung",
+          "小鼓 ketipung：dhung"
+        ],
+        [
+          47,
+          "ketipung_tak",
+          "小鼓 ketipung：tak"
+        ],
+        [
+          48,
+          "kethuk_pelog",
+          "kethuk（pelog 6，捂住）"
+        ],
+        [
+          49,
+          "kethuk_pelog_open",
+          "kethuk（pelog 6，任其延音）"
+        ],
+        [
+          50,
+          "kethuk_slendro",
+          "kethuk（slendro 2，捂住）"
+        ],
+        [
+          51,
+          "kethuk_slendro_open",
+          "kethuk（slendro 2，任其延音）"
+        ],
+        [
+          52,
+          "kempyang_pelog",
+          "kempyang（pelog 6，捂住）"
+        ],
+        [
+          53,
+          "kempyang_pelog_open",
+          "kempyang（pelog 6，任其延音）"
+        ],
+        [
+          54,
+          "kempyang_slendro",
+          "kempyang（slendro 1，捂住）"
+        ],
+        [
+          55,
+          "kempyang_slendro_open",
+          "kempyang（slendro 1，任其延音）"
+        ]
+      ],
+      "kb": 40
     },
     {
       "spec": "yinse:kit/cloudbeer/acoustic-drums",
@@ -3793,6 +4055,20 @@
       "kb": 670
     },
     {
+      "spec": "yinse:pluck/freepats/ukulele",
+      "owner": "freepats",
+      "name": "ukulele",
+      "zh": "尤克里里（次中音，尼龙弦）",
+      "description": "Tenor ukulele (a Flight), nylon strings: 13 recordings, 13 pitches (C4-C6), one velocity layer. Notes stop when they end: the SFZ releases them in 0.35 s.",
+      "license": "CC0-1.0",
+      "range": [
+        60,
+        84
+      ],
+      "articulations": [],
+      "kb": 73
+    },
+    {
       "spec": "yinse:pluck/itsclipping/guitar-banjo",
       "owner": "itsclipping",
       "name": "guitar-banjo",
@@ -3977,6 +4253,34 @@
       ],
       "articulations": [],
       "kb": 1008
+    },
+    {
+      "spec": "yinse:pluck/raikar/sitar",
+      "owner": "raikar",
+      "name": "sitar",
+      "zh": "西塔琴",
+      "description": "Sitar: 26 recordings, 26 pitches (C2-G5), one velocity layer. Notes stop when they end: the SFZ releases them in 1.5 s.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        79
+      ],
+      "articulations": [],
+      "kb": 404
+    },
+    {
+      "spec": "yinse:pluck/sparklecatta/guzheng",
+      "owner": "sparklecatta",
+      "name": "guzheng",
+      "zh": "古筝（拨弦）",
+      "description": "Guzheng (Chinese zither), plucked: 15 recordings, 15 pitches (D2-D6), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        38,
+        86
+      ],
+      "articulations": [],
+      "kb": 123
     },
     {
       "spec": "yinse:pluck/vcsl/concert-harp",
@@ -4304,6 +4608,286 @@
       "kb": 76
     },
     {
+      "spec": "yinse:strike/cdm/bonang-barung-pelog",
+      "owner": "cdm",
+      "name": "bonang-barung-pelog",
+      "zh": "博南（barung，低音一排小锣），pelog（七声）",
+      "description": "Bonang barung (the lower row of kettle gongs), pelog tuning: 14 pitches (C#4-B5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        61,
+        83
+      ],
+      "articulations": [],
+      "kb": 54
+    },
+    {
+      "spec": "yinse:strike/cdm/bonang-barung-slendro",
+      "owner": "cdm",
+      "name": "bonang-barung-slendro",
+      "zh": "博南（barung，低音一排小锣），slendro（五声）",
+      "description": "Bonang barung (the lower row of kettle gongs), slendro tuning: 12 pitches (C4-D6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        60,
+        86
+      ],
+      "articulations": [],
+      "kb": 51
+    },
+    {
+      "spec": "yinse:strike/cdm/bonang-panerus-pelog",
+      "owner": "cdm",
+      "name": "bonang-panerus-pelog",
+      "zh": "博南（panerus，高音），pelog（七声）",
+      "description": "Bonang panerus (the higher bonang), pelog tuning: 14 pitches (D5-B6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        74,
+        95
+      ],
+      "articulations": [],
+      "kb": 44
+    },
+    {
+      "spec": "yinse:strike/cdm/bonang-panerus-slendro",
+      "owner": "cdm",
+      "name": "bonang-panerus-slendro",
+      "zh": "博南（panerus，高音），slendro（五声）",
+      "description": "Bonang panerus (the higher bonang), slendro tuning: 12 pitches (C5-D#7), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        72,
+        99
+      ],
+      "articulations": [],
+      "kb": 39
+    },
+    {
+      "spec": "yinse:strike/cdm/gambang-pelog",
+      "owner": "cdm",
+      "name": "gambang-pelog",
+      "zh": "甘邦（木琴），pelog（七声）",
+      "description": "Gambang (wooden xylophone), pelog tuning: 20 pitches (A2-G#6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        45,
+        92
+      ],
+      "articulations": [],
+      "kb": 136
+    },
+    {
+      "spec": "yinse:strike/cdm/gambang-slendro",
+      "owner": "cdm",
+      "name": "gambang-slendro",
+      "zh": "甘邦（木琴），slendro（五声）",
+      "description": "Gambang (wooden xylophone), slendro tuning: 19 pitches (C3-G6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        48,
+        91
+      ],
+      "articulations": [],
+      "kb": 149
+    },
+    {
+      "spec": "yinse:strike/cdm/gender-barung-pelog",
+      "owner": "cdm",
+      "name": "gender-barung-pelog",
+      "zh": "根德尔（barung），pelog（七声）",
+      "description": "Gender barung (bronze keys over tube resonators), pelog tuning: 17 pitches (A2-E5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        45,
+        76
+      ],
+      "articulations": [],
+      "kb": 151
+    },
+    {
+      "spec": "yinse:strike/cdm/gender-barung-slendro",
+      "owner": "cdm",
+      "name": "gender-barung-slendro",
+      "zh": "根德尔（barung），slendro（五声）",
+      "description": "Gender barung (bronze keys over tube resonators), slendro tuning: 14 pitches (A2-F5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        45,
+        77
+      ],
+      "articulations": [],
+      "kb": 121
+    },
+    {
+      "spec": "yinse:strike/cdm/gender-panerus-pelog",
+      "owner": "cdm",
+      "name": "gender-panerus-pelog",
+      "zh": "根德尔（panerus，高音），pelog（七声）",
+      "description": "Gender panerus (the higher gender), pelog tuning: 17 pitches (A#3-F6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        58,
+        89
+      ],
+      "articulations": [],
+      "kb": 101
+    },
+    {
+      "spec": "yinse:strike/cdm/gender-panerus-slendro",
+      "owner": "cdm",
+      "name": "gender-panerus-slendro",
+      "zh": "根德尔（panerus，高音），slendro（五声）",
+      "description": "Gender panerus (the higher gender), slendro tuning: 14 pitches (A3-F6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        57,
+        89
+      ],
+      "articulations": [],
+      "kb": 94
+    },
+    {
+      "spec": "yinse:strike/cdm/kempul-pelog",
+      "owner": "cdm",
+      "name": "kempul-pelog",
+      "zh": "肯普尔（小吊锣），pelog（七声）",
+      "description": "Kempul (small hanging gongs), pelog tuning: 6 pitches (C#3-B3), two dynamics (f, p). Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        49,
+        59
+      ],
+      "articulations": [],
+      "kb": 48
+    },
+    {
+      "spec": "yinse:strike/cdm/kempul-slendro",
+      "owner": "cdm",
+      "name": "kempul-slendro",
+      "zh": "肯普尔（小吊锣），slendro（五声）",
+      "description": "Kempul (small hanging gongs), slendro tuning: 7 pitches (C2-A3), two dynamics (f, p). Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        36,
+        57
+      ],
+      "articulations": [],
+      "kb": 97
+    },
+    {
+      "spec": "yinse:strike/cdm/kenong-pelog",
+      "owner": "cdm",
+      "name": "kenong-pelog",
+      "zh": "克农（大坐锣，任其延音），pelog（七声）",
+      "description": "Kenong (large kettle gongs, let ring), pelog tuning: 6 pitches (D#4-C#5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        63,
+        73
+      ],
+      "articulations": [],
+      "kb": 38
+    },
+    {
+      "spec": "yinse:strike/cdm/kenong-slendro",
+      "owner": "cdm",
+      "name": "kenong-slendro",
+      "zh": "克农（大坐锣，任其延音），slendro（五声）",
+      "description": "Kenong (large kettle gongs, let ring), slendro tuning: 6 pitches (D4-D5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        62,
+        74
+      ],
+      "articulations": [],
+      "kb": 36
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-barung-pelog",
+      "owner": "cdm",
+      "name": "saron-barung-pelog",
+      "zh": "萨隆（barung），pelog（七声）",
+      "description": "Saron barung, pelog tuning: 7 pitches (D5-B5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        74,
+        83
+      ],
+      "articulations": [],
+      "kb": 41
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-barung-slendro",
+      "owner": "cdm",
+      "name": "saron-barung-slendro",
+      "zh": "萨隆（barung），slendro（五声）",
+      "description": "Saron barung, slendro tuning: 9 pitches (A4-F6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        69,
+        89
+      ],
+      "articulations": [],
+      "kb": 51
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-demung-pelog",
+      "owner": "cdm",
+      "name": "saron-demung-pelog",
+      "zh": "大萨隆（demung），pelog（七声）",
+      "description": "Saron demung (the large saron, an octave below the barung), pelog tuning: 7 pitches (D4-B4), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        62,
+        71
+      ],
+      "articulations": [],
+      "kb": 63
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-demung-slendro",
+      "owner": "cdm",
+      "name": "saron-demung-slendro",
+      "zh": "大萨隆（demung），slendro（五声）",
+      "description": "Saron demung (the large saron, an octave below the barung), slendro tuning: 7 pitches (A3-C5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        57,
+        72
+      ],
+      "articulations": [],
+      "kb": 76
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-peking-pelog",
+      "owner": "cdm",
+      "name": "saron-peking-pelog",
+      "zh": "小萨隆（peking），pelog（七声）",
+      "description": "Saron peking (the small saron, an octave above the barung), pelog tuning: 7 pitches (D6-B6), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        86,
+        95
+      ],
+      "articulations": [],
+      "kb": 25
+    },
+    {
+      "spec": "yinse:strike/cdm/saron-peking-slendro",
+      "owner": "cdm",
+      "name": "saron-peking-slendro",
+      "zh": "小萨隆（peking），slendro（五声）",
+      "description": "Saron peking (the small saron, an octave above the barung), slendro tuning: 7 pitches (A5-C7), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+      "license": "Artistic-2.0",
+      "range": [
+        81,
+        96
+      ],
+      "articulations": [],
+      "kb": 29
+    },
+    {
       "spec": "yinse:strike/freepats/hang",
       "owner": "freepats",
       "name": "hang",
@@ -4316,6 +4900,34 @@
       ],
       "articulations": [],
       "kb": 48
+    },
+    {
+      "spec": "yinse:strike/freepats/honky-tonk-piano",
+      "owner": "freepats",
+      "name": "honky-tonk-piano",
+      "zh": "酒吧钢琴（Francis Bacon 自动钢琴，琴弦略不齐）",
+      "description": "Honky-tonk upright piano (a Francis Bacon player piano): 78 recordings, 78 pitches (G#0-B7), one velocity layer. Notes stop when they end: the SFZ releases them in 0.9 s.",
+      "license": "CC0-1.0",
+      "range": [
+        20,
+        107
+      ],
+      "articulations": [],
+      "kb": 701
+    },
+    {
+      "spec": "yinse:strike/freepats/water-glasses",
+      "owner": "freepats",
+      "name": "water-glasses",
+      "zh": "敲水杯",
+      "description": "Water glasses, struck: 20 recordings, 20 pitches (A#4-F6), one velocity layer. Notes stop when they end: the SFZ releases them in 2 s.",
+      "license": "CC0-1.0",
+      "range": [
+        70,
+        89
+      ],
+      "articulations": [],
+      "kb": 51
     },
     {
       "spec": "yinse:strike/grand-piano",

@@ -1,0 +1,22 @@
+{
+  "name": "sitar",
+  "owner": "raikar",
+  "zh": "西塔琴",
+  "family": "pluck",
+  "description": "Sitar: 26 recordings, 26 pitches (C2-G5), one velocity layer. Notes stop when they end: the SFZ releases them in 1.5 s.",
+  "source": {
+    "title": "Discord SFZ GM Bank, 105-Sitar (Sitar.sfz, commit 7a9c478)",
+    "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/105-Sitar",
+    "author": "Dr. Narayan Bhagawan Raikar",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 26,
+    "compare_db": 4.36,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py sitar  # muser yinse extract --release 1.5",
+    "notes": "Keys and levels follow the library's SFZ (Sitar.sfz): the first round robin of every key and velocity layer; its `volume` (3.0 to 3.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. White keys only (C2-G5, one take each, one dynamic): the black keys are muser's, from the neighbours. The recordings carry the sympathetic strings and the jawari buzz; the SFZ's low-pass filter (6 kHz with an envelope) is not applied. The library's meend (slide) samples are not used: bend with pitch bend in muser."
+  }
+}

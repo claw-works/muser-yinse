@@ -1,0 +1,22 @@
+{
+  "name": "water-glasses",
+  "owner": "freepats",
+  "zh": "敲水杯",
+  "family": "strike",
+  "description": "Water glasses, struck: 20 recordings, 20 pitches (A#4-F6), one velocity layer. Notes stop when they end: the SFZ releases them in 2 s.",
+  "source": {
+    "title": "Glass (FreePats, SFZ 2019-12-27, commit 8b2fd2c)",
+    "url": "https://github.com/freepats/glass",
+    "author": "FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 20,
+    "compare_db": 1.48,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py water-glasses  # muser yinse extract --release 2",
+    "notes": "Keys and levels follow the library's SFZ (Glass-20191227.sfz): the first round robin of every key and velocity layer; its `volume` (-12.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 1 samples carry a `tune` correction in the SFZ; it is applied. Glasses tuned by their water, struck; the first of each note's random takes."
+  }
+}

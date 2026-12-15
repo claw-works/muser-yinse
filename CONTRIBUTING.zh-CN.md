@@ -7,7 +7,7 @@
 
 ## 能收什么
 
-- **录音的许可证必须允许再分发和衍生作品**：CC0、CC-BY、CC-BY-SA、公有领域，或你自己录的。乐器是录音的衍生数据：
+- **录音的许可证必须允许再分发和衍生作品**：CC0、CC-BY、CC-BY-SA、公有领域、其他允许改编再分发的自由许可证（MIT / Apache、GPL、Artistic 2.0），或你自己录的。乐器是录音的衍生数据：
   商业音源（Kontakt 等）即使免费下载，禁止商用的（CC BY-NC），都不能提取后放进这里。
 - CC-BY / CC-BY-SA 的录音，在 `meta.json` 和 README 里写清署名；CC-BY-SA 的乐器同样以 CC-BY-SA 发布。
 - 每件乐器的目录里都有一份 `LICENSE.txt`（来源、作者、许可证、要做什么、建议的署名），由 `scripts/index.py` 按 `meta.json` 生成；

@@ -1,0 +1,22 @@
+{
+  "name": "bonang-barung-pelog",
+  "owner": "cdm",
+  "zh": "博南（barung，低音一排小锣），pelog（七声）",
+  "family": "strike",
+  "description": "Bonang barung (the lower row of kettle gongs), pelog tuning: 14 pitches (C#4-B5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 14,
+    "compare_db": 3.98,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py bonang-barung-pelog  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 1 = C#4 (+43 cents), 2 = D#4 (-20 cents), 3 = E4 (+47 cents), 4 = G4 (+19 cents), 5 = G#4 (+29 cents), 6 = A4 (+43 cents), 7 = B4 (-7 cents), 1' = C#5 (+50 cents), 2' = D#5 (-9 cents), 3' = E5 (+45 cents), 4' = G5 (+20 cents), 5' = G#5 (+28 cents), 6' = A5 (+47 cents), 7' = B5 (+1 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "guzheng",
+  "owner": "sparklecatta",
+  "zh": "古筝（拨弦）",
+  "family": "pluck",
+  "description": "Guzheng (Chinese zither), plucked: 15 recordings, 15 pitches (D2-D6), one velocity layer.",
+  "source": {
+    "title": "XSXB-Band-Samples, guzheng (guzheng.sfz, commit 4ce222e; cut from Freesound #396868 by Pufermufin, CC0)",
+    "url": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+    "author": "sparklecatta-lang (像素小宝); recording by Pufermufin (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 15,
+    "compare_db": 5.33,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py guzheng  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (guzheng.sfz): the first round robin of every key and velocity layer; its `volume` (-5.8 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 15 samples carry a `tune` correction in the SFZ; it is applied, except where it moves the note further from its key, left as recorded: D2 (+39, the sample is -5). Pentatonic, as the strings are tuned (D G A B D E ... from D2 to D6, 15 pitches): the other keys are muser's, from the neighbouring strings. Cut from one played recording, so the notes were up to about 40 cents off; the SFZ's `tune` corrections are applied."
+  }
+}

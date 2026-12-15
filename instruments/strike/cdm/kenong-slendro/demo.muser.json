@@ -1,0 +1,107 @@
+{
+ "name": "demo: kenong-slendro",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "kenong-slendro",
+   "instrument": "yinse:strike/cdm/kenong-slendro",
+   "clips": [
+    {
+     "start": 0,
+     "length": 10.5,
+     "notes": [
+      {
+       "pitch": 62,
+       "start": 0.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 0.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 1.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 1.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 2.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 2.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 72,
+       "start": 3.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 3.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 4.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 4.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 5.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 5.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 72,
+       "start": 5.5,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gamelan-percussion",
+  "owner": "cdm",
+  "zh": "甘美兰的锣、鼓和报时小锣",
+  "family": "kit",
+  "description": "Javanese gamelan percussion: gong ageng and gong suwukan (f and p), the kendhang drums (ageng, ciblon, ketipung: their strokes by name), kethuk and kempyang (pelog and slendro, damped and let ring). 18 pieces on keys 36-55; the key table is in the README beside this file.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 20,
+    "compare_db": 4.17,
+    "kit_version": 1,
+    "command": "python3 scripts/gamelan.py gamelan-percussion  # muser yinse extract --kit",
+    "notes": "One take per stroke (the gongs: forte and piano as two velocity layers); at most the first 20 s of a gong. The kempul (pitched hanging gongs) are the instruments `kempul-pelog` and `kempul-slendro`."
+  }
+}

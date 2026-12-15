@@ -1,0 +1,22 @@
+{
+  "name": "shehnai",
+  "owner": "raikar",
+  "zh": "沙奈管（印度双簧管，shehnai）",
+  "family": "blow",
+  "description": "Shehnai: sustained notes, 22 sampled pitches (C3-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Discord SFZ GM Bank, 112-Shanai (Shanai.sfz, commit 7a9c478)",
+    "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai",
+    "author": "Dr. Narayan Bhagawan Raikar",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 44,
+    "compare_db": 0.79,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py shehnai  # muser yinse extract --held --glide 0.04",
+    "notes": "Keys and levels follow the library's SFZ (Shanai.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the SFZ's Shn01 sits on C1 and sounds C3). Level: raised by 2.4 dB so that the middle of the range is at the reference level; the notes keep their relative levels. White keys only (one take each, one dynamic): the black keys are muser's. The SFZ's 5 kHz low-pass filter is not applied."
+  }
+}

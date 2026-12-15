@@ -1,0 +1,22 @@
+{
+  "name": "kenong-pelog",
+  "owner": "cdm",
+  "zh": "克农（大坐锣，任其延音），pelog（七声）",
+  "family": "strike",
+  "description": "Kenong (large kettle gongs, let ring), pelog tuning: 6 pitches (D#4-C#5), one dynamic. Played on the key nearest each gong's or key's own pitch, in the gamelan's own tuning (not equal temperament): the table is in meta.json's notes and in the README.",
+  "source": {
+    "title": "Casa da Música Virtual Gamelan (CDM-GAMELAN-SAMPLE-LIBRARY, commit 2c71a7d)",
+    "url": "https://github.com/digitopia/CDM-GAMELAN-SAMPLE-LIBRARY",
+    "author": "Digitopia - Casa da Música (Porto)",
+    "license": "Artistic-2.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-14",
+    "recordings": 6,
+    "compare_db": 3.93,
+    "table_version": 2,
+    "command": "python3 scripts/gamelan.py kenong-pelog  # muser yinse extract",
+    "notes": "Pitch numbers (the gamelan's own names; ' an octave up, , an octave down) → keys, with how far the recording is from the key: 2 = D#4 (-6 cents), 3 = E4 (+45 cents), 5 = G#4 (+47 cents), 6 = A4 (+42 cents), 7 = B4 (-1 cents), 1' = C#5 (+46 cents). Measured from the recordings (the strongest partial within 1.5 semitones of the pitch the file name gives); the instrument plays them at that pitch. One take per note; the library's other takes and damped strokes are not used. The kenong are the let-ring strokes (`s` in the library's names); the damped ones are not used."
+  }
+}
