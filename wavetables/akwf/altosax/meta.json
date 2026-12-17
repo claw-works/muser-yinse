@@ -1,0 +1,48 @@
+{
+  "name": "altosax",
+  "owner": "akwf",
+  "zh": "AKWF 中音萨克斯",
+  "family": "wavetable",
+  "description": "AKWF alto saxophone: 26 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 6.4)",
+  "frames": 26,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_altosax"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_altosax_0004.wav",
+      "AKWF_altosax_0002.wav",
+      "AKWF_altosax_0003.wav",
+      "AKWF_altosax_0023.wav",
+      "AKWF_altosax_0012.wav",
+      "AKWF_altosax_0022.wav",
+      "AKWF_altosax_0021.wav",
+      "AKWF_altosax_0016.wav",
+      "AKWF_altosax_0014.wav",
+      "AKWF_altosax_0015.wav",
+      "AKWF_altosax_0020.wav",
+      "AKWF_altosax_0001.wav",
+      "AKWF_altosax_0013.wav",
+      "AKWF_altosax_0019.wav",
+      "AKWF_altosax_0011.wav",
+      "AKWF_altosax_0025.wav",
+      "AKWF_altosax_0010.wav",
+      "AKWF_altosax_0009.wav",
+      "AKWF_altosax_0024.wav",
+      "AKWF_altosax_0008.wav",
+      "AKWF_altosax_0007.wav",
+      "AKWF_altosax_0026.wav",
+      "AKWF_altosax_0005.wav",
+      "AKWF_altosax_0017.wav",
+      "AKWF_altosax_0006.wav",
+      "AKWF_altosax_0018.wav"
+    ]
+  }
+}

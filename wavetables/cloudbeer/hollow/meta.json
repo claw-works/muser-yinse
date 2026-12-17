@@ -1,0 +1,19 @@
+{
+  "name": "hollow",
+  "owner": "cloudbeer",
+  "zh": "空心",
+  "family": "wavetable",
+  "description": "Hollow: from a triangle through a square to a dull saw. The lower voice of a pad, soft leads",
+  "frames": 3,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Triangle, square, a saw of 10 harmonics; three frames."
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "format": "muser-yinse-rack",
+ "version": 1,
+ "name": "breathing-keys",
+ "zh": "会呼吸的键盘",
+ "description": "A pluck over a pad that breathes with it: every plucked note lifts the pad and pushes it along its wavetable for a moment (a follower listens to the pluck); echo and a hall behind both. Ballads, ambient, film",
+ "range": [
+  36,
+  96
+ ],
+ "level_db": 0.0,
+ "macros": [
+  {
+   "name": "space",
+   "value": 0.3
+  },
+  {
+   "name": "breath",
+   "value": 0.6
+  }
+ ],
+ "devices": [
+  {
+   "id": "pluck",
+   "type": "instrument",
+   "instrument": "yinse:synth/cloudbeer/pluck",
+   "transpose": 12
+  },
+  {
+   "id": "pad",
+   "type": "instrument",
+   "instrument": "yinse:synth/cloudbeer/evolving-pad",
+   "params": {
+    "position1": -0.1,
+    "level_db": -6
+   },
+   "gain_db": -2
+  },
+  {
+   "id": "ear",
+   "type": "follower",
+   "attack": 0.004,
+   "release": 0.5
+  },
+  {
+   "id": "depth",
+   "type": "mix",
+   "gain_db": 0
+  },
+  {
+   "id": "echo",
+   "type": "effect",
+   "effect": {
+    "type": "delay",
+    "time_beats": 0.75,
+    "feedback": 0.4,
+    "mix": 0.15
+   }
+  },
+  {
+   "id": "hall",
+   "type": "effect",
+   "effect": {
+    "type": "reverb",
+    "size": 0.85,
+    "decay_seconds": 4.0,
+    "mix": 0.2
+   }
+  }
+ ],
+ "cables": [
+  {
+   "from": "pluck",
+   "to": "echo"
+  },
+  {
+   "from": "echo",
+   "to": "hall"
+  },
+  {
+   "from": "pad",
+   "to": "hall"
+  },
+  {
+   "from": "hall",
+   "to": "out"
+  },
+  {
+   "from": "pluck",
+   "to": "depth"
+  },
+  {
+   "from": "depth",
+   "to": "ear"
+  },
+  {
+   "from": "breath",
+   "to": "depth.gain_db",
+   "amount": 12
+  },
+  {
+   "from": "ear",
+   "to": "pad.position1",
+   "amount": 0.8
+  },
+  {
+   "from": "ear",
+   "to": "pad.level_db",
+   "amount": 9
+  },
+  {
+   "from": "space",
+   "to": "echo.mix",
+   "amount": 0.4
+  },
+  {
+   "from": "space",
+   "to": "hall.mix",
+   "amount": 0.4
+  }
+ ]
+}

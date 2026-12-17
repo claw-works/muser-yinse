@@ -1,0 +1,90 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "reese-bass",
+ "zh": "Reese 贝斯",
+ "description": "Reese bass: two detuned saws beating against each other under a low-pass that drifts slowly; drum and bass, garage. Mono with glide",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.7,
+   "unison": {
+    "voices": 2,
+    "detune": 0.14,
+    "blend": 1.0,
+    "spread": 0.3
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "fine": -9,
+   "unison": {
+    "voices": 2,
+    "detune": 0.2,
+    "blend": 1.0,
+    "spread": 0.5
+   }
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.5,
+  "octave": -1
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 420,
+  "resonance": 0.25,
+  "drive_db": 6,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.006,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.12
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "rate": 0.17,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "growl",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 0.7
+  },
+  {
+   "source": "growl",
+   "target": "filter.cutoff",
+   "amount": 2.5
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.06
+ },
+ "level_db": 3.3
+}

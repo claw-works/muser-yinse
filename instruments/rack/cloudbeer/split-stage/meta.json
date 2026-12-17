@@ -1,0 +1,20 @@
+{
+  "name": "split-stage",
+  "owner": "cloudbeer",
+  "zh": "左手贝斯右手主音",
+  "family": "rack",
+  "description": "Two instruments on one keyboard: below middle C a reese bass through overdrive, from middle C up a sync lead through an echo; one LFO slowly opens and closes both. For playing a whole part with two hands",
+  "source": {
+    "title": "Written for muser: devices of this library wired together, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "macros": {
+    "dirt": "how hard the bass is driven",
+    "echo": "how much echo on the lead"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-rack file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

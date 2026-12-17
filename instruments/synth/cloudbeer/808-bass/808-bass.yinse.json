@@ -1,0 +1,76 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "808-bass",
+ "zh": "808 贝斯",
+ "description": "808 bass: a sine that drops nine semitones in the first few hundredths of a second (the knock) and then rings for seconds, pushed a little into saturation; trap and hip-hop. Overlapping notes slide",
+ "range": [
+  24,
+  55
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/warm-sine"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 1.0,
+   "position": 0.15,
+   "random_phase": 0.0,
+   "phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 900,
+  "resonance": 0.0,
+  "drive_db": 9,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 2.6,
+   "sustain": 0.0,
+   "release": 0.25,
+   "curve": 2.2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.045,
+   "sustain": 0.0,
+   "release": 0.045,
+   "curve": 4
+  }
+ },
+ "macros": [
+  {
+   "name": "dirt",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 9.0
+  },
+  {
+   "source": "dirt",
+   "target": "osc1.position",
+   "amount": 0.85
+  },
+  {
+   "source": "velocity",
+   "target": "level",
+   "amount": 0.2
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.09
+ },
+ "velocity": 0.3,
+ "level_db": 0.5
+}

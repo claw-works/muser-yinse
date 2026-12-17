@@ -1,0 +1,23 @@
+{
+  "name": "ring-bell",
+  "owner": "cloudbeer",
+  "zh": "环形调制的钟",
+  "family": "synth",
+  "description": "Ring-modulated bell: two sines multiplied, a fifth and a bit apart, so what sounds is their sum and difference - clangorous, between a bell and a gong. Gamelan-like melodies, alarms, glassy accents",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep both tables near a sine: ring modulation of rich waves is a wall of noise."
+  },
+  "macros": {
+    "clang": "moves the second sine away from the fifth: more out of tune, more gong"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

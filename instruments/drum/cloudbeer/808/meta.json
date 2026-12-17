@@ -1,0 +1,18 @@
+{
+  "name": "808",
+  "owner": "cloudbeer",
+  "zh": "808 鼓机",
+  "family": "drum",
+  "description": "After the TR-808 (1980): the long low kick, the snare of two tones and a hiss, hats and cymbal from six pulse oscillators, the cowbell, the clap; hip-hop, trap, electro, R&B, house. Sixteen pieces, each tunable; knobs of the machine at their middle",
+  "source": {
+    "title": "Synthesis recipes written for muser, no samples; the structure after io-808 by Vincent Riemer (https://github.com/vincentriemer/io-808)",
+    "author": "cloudbeer; io-808 (c) 2016 Vincent Riemer",
+    "license": "MIT"
+  },
+  "measured": true,
+  "basis": "Measured from Michael Fischer's 1994 sample set, recorded directly from a TR-808 (serial no. 103852), the files with the knobs at their middle: the six oscillator frequencies of hats, cymbal and cowbell from their spectral lines, pitch and decay of every drum, the spectrum and the level over time of every piece. Compared piece by piece; what still differs is in local/notes/. The structure started from io-808 by Vincent Riemer (MIT).",
+  "made": {
+    "date": "2026-12-16",
+    "notes": "Each piece: tones, pulse oscillators through band-passes, filtered noise; numbers fitted to measurements."
+  }
+}

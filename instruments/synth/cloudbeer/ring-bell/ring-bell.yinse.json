@@ -1,0 +1,76 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "ring-bell",
+ "zh": "环形调制的钟",
+ "description": "Ring-modulated bell: two sines multiplied, a fifth and a bit apart, so what sounds is their sum and difference - clangorous, between a bell and a gong. Gamelan-like melodies, alarms, glassy accents",
+ "range": [
+  48,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.9,
+   "ring": 0.85,
+   "octave": 1,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.2,
+   "octave": 1,
+   "semi": 7,
+   "fine": 9,
+   "random_phase": 0.0
+  }
+ ],
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 2.6,
+   "sustain": 0.0,
+   "release": 1.2,
+   "curve": 3
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.5,
+   "sustain": 0.0,
+   "release": 0.3,
+   "curve": 4
+  }
+ },
+ "macros": [
+  {
+   "name": "clang",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "clang",
+   "target": "osc2.pitch",
+   "amount": 5.0
+  },
+  {
+   "source": "env2",
+   "target": "osc1.ring",
+   "amount": 0.15
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.level",
+   "amount": 0.2
+  }
+ ],
+ "voice": {
+  "polyphony": 12
+ },
+ "level_db": 1.7
+}

@@ -1,0 +1,23 @@
+{
+  "name": "evolving-pad",
+  "owner": "cloudbeer",
+  "zh": "流动的铺底",
+  "family": "synth",
+  "description": "Evolving pad: two tables moving slowly against each other, five voices each, a slow swell in; ambient, film, chords under a vocal",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Made for swapping: any two tables with some movement in them. Table 1 is the upper voice, table 2 sounds an octave lower."
+  },
+  "macros": {
+    "motion": "how far table 1 travels"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

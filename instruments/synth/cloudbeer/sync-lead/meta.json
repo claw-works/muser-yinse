@@ -1,0 +1,23 @@
+{
+  "name": "sync-lead",
+  "owner": "cloudbeer",
+  "zh": "同步主音",
+  "family": "synth",
+  "description": "Sync lead: a saw hard-synced, the sweep of the sync following an envelope, with glide and a late vibrato; the screaming lead of electro and synthwave",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any table: the sync reads it up to eight times a cycle, which makes a lead out of almost anything."
+  },
+  "macros": {
+    "scream": "pushes the sync further (so does the mod wheel)"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

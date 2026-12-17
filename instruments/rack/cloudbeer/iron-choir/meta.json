@@ -1,0 +1,20 @@
+{
+  "name": "iron-choir",
+  "owner": "cloudbeer",
+  "zh": "铁的合唱",
+  "family": "rack",
+  "description": "Two whole instruments multiplied: a supersaw and an FM bell, sample by sample, so every chord rings with the sums and differences of both; some plain supersaw beside it, a phaser and a hall. Strange, metallic, large",
+  "source": {
+    "title": "Written for muser: devices of this library wired together, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "macros": {
+    "iron": "more of the multiplied sound, less of the plain saw",
+    "space": "more hall"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-rack file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

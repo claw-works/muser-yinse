@@ -75,3 +75,13 @@
 
 放在 `effects/<类>/<作者>/<名>/`，格式和 `meta.json` 要写什么见 [docs/effects.zh-CN.md](docs/effects.zh-CN.md)。
 和乐器不同的一条：`meta.json` 里必须写 `measured`（是不是对着录音量出来的）和 `basis`（对着什么量的、差多少；或者说明是照通常的做法定的）。没量过的也收，但要直说。
+
+## 放在你自己仓库里的音色
+
+大的音色包、个人的音色不必放进这个库。把你的仓库照这个库的样子摆（`instruments/<类>/<作者>/<名字>/`、`wavetables/<作者>/<名字>/`），
+把 `scripts/index.py` 拷过去跑一遍，仓库里就有了自己的 `index.json`。之后谁都能从它安装：
+`muser yinse install synth/<作者>/<名字> --repo <你>/<仓库>`。
+
+想让别人不写 `--repo` 也找得到，就提一个合并请求把它登记在这里：`uv run python scripts/register.py <你>/<仓库>`（把它的条目记进 `registry.json`），
+再跑 `uv run python scripts/index.py`。许可的规矩一样，名字必须是 `yinse:<类>/<作者>/<名字>`，这个库里已经有的名字不能登记。
+文件留在你的仓库里，这里只记一笔。

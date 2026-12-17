@@ -1,0 +1,103 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "evolving-pad",
+ "zh": "流动的铺底",
+ "description": "Evolving pad: two tables moving slowly against each other, five voices each, a slow swell in; ambient, film, chords under a vocal",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/glass",
+  "b": "yinse:wavetable/cloudbeer/hollow"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.6,
+   "position": 0.2,
+   "unison": {
+    "voices": 5,
+    "detune": 0.16,
+    "blend": 0.8,
+    "spread": 1.0
+   }
+  },
+  {
+   "table": "b",
+   "level": 0.45,
+   "position": 0.3,
+   "octave": -1,
+   "unison": {
+    "voices": 5,
+    "detune": 0.2,
+    "blend": 0.8,
+    "spread": 0.9
+   }
+  }
+ ],
+ "noise": {
+  "level": 0.015,
+  "color": "pink"
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 2600,
+  "resonance": 0.1,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.9,
+   "decay": 1.5,
+   "sustain": 0.85,
+   "release": 1.8,
+   "curve": 1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.09,
+   "retrigger": false
+  },
+  {
+   "shape": "triangle",
+   "rate": 0.13,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "motion",
+   "value": 0.5
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc1.position",
+   "amount": 0.4
+  },
+  {
+   "source": "lfo2",
+   "target": "osc2.position",
+   "amount": 0.4
+  },
+  {
+   "source": "lfo2",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  },
+  {
+   "source": "motion",
+   "target": "osc1.position",
+   "amount": 0.4
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": -2.9
+}

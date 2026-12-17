@@ -1,0 +1,21 @@
+{
+  "name": "808-sub",
+  "owner": "cloudbeer",
+  "zh": "808 纯低音",
+  "family": "synth",
+  "description": "808 sub: the clean one - a pure sine with a small knock that rings long and stays out of the way; under a busy beat, R&B, the slides of drill. Overlapping notes slide",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "A sine is the point."
+  },
+  "macros": {},
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

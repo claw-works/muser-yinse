@@ -1,0 +1,19 @@
+{
+  "name": "warm-sine",
+  "owner": "cloudbeer",
+  "zh": "带一点泛音的正弦",
+  "family": "wavetable",
+  "description": "A sine that gains a little second, third and fourth harmonic across the table. For 808 basses and sub basses: position is how much it growls",
+  "frames": 2,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "A sine and a table of four harmonics (1, 0.25, 0.12, 0.05); two frames."
+  }
+}

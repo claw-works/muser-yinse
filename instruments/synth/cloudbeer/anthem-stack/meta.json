@@ -1,0 +1,24 @@
+{
+  "name": "anthem-stack",
+  "owner": "cloudbeer",
+  "zh": "叠起来的主音",
+  "family": "synth",
+  "description": "Anthem stack: three instruments in one - the supersaw, the pluck an octave above it for an edge on every note, and an 808 under everything below middle C. One hand plays a whole drop",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Each layer's tables can be swapped: table1 is the supersaw's; write 2.table1 for the pluck's."
+  },
+  "macros": {
+    "bright": "opens the supersaw",
+    "length": "lets the pluck ring"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

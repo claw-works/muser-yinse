@@ -1,0 +1,26 @@
+{
+  "name": "bw-perfectwaves",
+  "owner": "akwf",
+  "zh": "AKWF 标准基本波",
+  "family": "wavetable",
+  "description": "AKWF the textbook sine, triangle, square and saw: 4 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.7)",
+  "frames": 4,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_bw_perfectwaves"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_sin.wav",
+      "AKWF_tri.wav",
+      "AKWF_squ.wav",
+      "AKWF_saw.wav"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "bw-sawbright",
+  "owner": "akwf",
+  "zh": "AKWF 亮锯齿",
+  "family": "wavetable",
+  "description": "AKWF bright saws: 10 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 4.5 to 7.3)",
+  "frames": 10,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_bw_sawbright"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_bsaw_0001.wav",
+      "AKWF_bsaw_0002.wav",
+      "AKWF_bsaw_0010.wav",
+      "AKWF_bsaw_0006.wav",
+      "AKWF_bsaw_0008.wav",
+      "AKWF_bsaw_0003.wav",
+      "AKWF_bsaw_0004.wav",
+      "AKWF_bsaw_0007.wav",
+      "AKWF_bsaw_0005.wav",
+      "AKWF_bsaw_0009.wav"
+    ]
+  }
+}

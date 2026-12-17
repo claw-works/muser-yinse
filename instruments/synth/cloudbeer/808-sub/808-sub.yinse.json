@@ -1,0 +1,65 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "808-sub",
+ "zh": "808 纯低音",
+ "description": "808 sub: the clean one - a pure sine with a small knock that rings long and stays out of the way; under a busy beat, R&B, the slides of drill. Overlapping notes slide",
+ "range": [
+  24,
+  55
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/warm-sine"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 1.0,
+   "position": 0.0,
+   "random_phase": 0.0,
+   "phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 500,
+  "resonance": 0.0,
+  "drive_db": 2,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.003,
+   "decay": 4.0,
+   "sustain": 0.0,
+   "release": 0.3,
+   "curve": 1.6
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.03,
+   "sustain": 0.0,
+   "release": 0.03,
+   "curve": 4
+  }
+ },
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 5.0
+  },
+  {
+   "source": "velocity",
+   "target": "level",
+   "amount": 0.2
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.14
+ },
+ "velocity": 0.3,
+ "level_db": 0.5
+}

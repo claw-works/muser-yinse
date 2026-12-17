@@ -1,0 +1,81 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "808-punch",
+ "zh": "808 硬的",
+ "description": "808 punch: short and hard - a deep knock (the pitch falls an octave in a few hundredths of a second), driven into the filter until it barks, gone within a beat; trap and drill where the 808 is the kick. Overlapping notes slide",
+ "range": [
+  24,
+  55
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/warm-sine"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 1.0,
+   "position": 0.3,
+   "random_phase": 0.0,
+   "phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1400,
+  "resonance": 0.1,
+  "drive_db": 20,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 0.7,
+   "sustain": 0.0,
+   "release": 0.12,
+   "curve": 2.6
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.05,
+   "sustain": 0.0,
+   "release": 0.05,
+   "curve": 4.5
+  }
+ },
+ "macros": [
+  {
+   "name": "dirt",
+   "value": 0.3
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 12.0
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "dirt",
+   "target": "osc1.position",
+   "amount": 0.7
+  },
+  {
+   "source": "velocity",
+   "target": "level",
+   "amount": 0.2
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.06
+ },
+ "velocity": 0.3,
+ "level_db": 0.5
+}

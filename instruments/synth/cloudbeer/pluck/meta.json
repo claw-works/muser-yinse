@@ -1,0 +1,23 @@
+{
+  "name": "pluck",
+  "owner": "cloudbeer",
+  "zh": "拨弦合成音",
+  "family": "synth",
+  "description": "Pluck: the filter snaps shut in a tenth of a second while the table falls from bright to dull with it; house and trance arpeggios, melodies",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Wants a table that is bright at position 1 and dull at 0 (an envelope pulls the position down); with a table sorted the other way set \"reverse\" on the oscillators in a copy."
+  },
+  "macros": {
+    "length": "lets it ring longer and brighter"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

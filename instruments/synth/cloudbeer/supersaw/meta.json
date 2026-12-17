@@ -1,0 +1,24 @@
+{
+  "name": "supersaw",
+  "owner": "cloudbeer",
+  "zh": "超级锯齿",
+  "family": "synth",
+  "description": "Supersaw: two stacks of seven detuned saws an octave apart, wide. Trance and EDM leads and chords",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any bright table works; a table with movement gives a different lead at every position (set position1 / position2)."
+  },
+  "macros": {
+    "detune": "spreads the stacks further apart",
+    "bright": "opens the filter"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

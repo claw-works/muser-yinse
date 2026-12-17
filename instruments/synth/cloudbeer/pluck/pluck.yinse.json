@@ -1,0 +1,88 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "pluck",
+ "zh": "拨弦合成音",
+ "description": "Pluck: the filter snaps shut in a tenth of a second while the table falls from bright to dull with it; house and trance arpeggios, melodies",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/saw-open"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.8,
+   "position": 0.2,
+   "unison": {
+    "voices": 3,
+    "detune": 0.07,
+    "blend": 0.5,
+    "spread": 0.7
+   }
+  },
+  {
+   "table": "a",
+   "level": 0.3,
+   "position": 0.5,
+   "octave": 1,
+   "fine": 4
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 380,
+  "resonance": 0.2,
+  "keytrack": 0.6
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.5,
+   "sustain": 0.0,
+   "release": 0.25,
+   "curve": 4
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.14,
+   "sustain": 0.0,
+   "release": 0.14,
+   "curve": 5
+  }
+ },
+ "macros": [
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 4.2
+  },
+  {
+   "source": "env2",
+   "target": "osc1.position",
+   "amount": 0.7
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  },
+  {
+   "source": "length",
+   "target": "filter.cutoff",
+   "amount": 2.0
+  }
+ ],
+ "voice": {
+  "polyphony": 12
+ },
+ "level_db": 6.6
+}

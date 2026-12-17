@@ -1,0 +1,276 @@
+{
+ "format": "muser-yinse-drum",
+ "version": 1,
+ "name": "606",
+ "zh": "606 鼓机",
+ "description": "After the TR-606 (1981): thin, crisp, a little toy-like - the short kick, the snappy snare, the hats made of six pulse oscillators; acid, electro, synth-pop, anything that wants a light machine under it. Seven pieces, each tunable",
+ "level_db": 6.0,
+ "pieces": [
+  {
+   "name": "kick",
+   "zh": "底鼓",
+   "keys": [
+    36,
+    35
+   ],
+   "level_db": 2.0,
+   "velocity": 0.6,
+   "tones": [
+    {
+     "hz": 58.5,
+     "bend": 0.0,
+     "decay": 0.27,
+     "level": 1.0
+    },
+    {
+     "hz": 127,
+     "decay": 0.045,
+     "level": 0.4
+    }
+   ]
+  },
+  {
+   "name": "snare",
+   "zh": "军鼓",
+   "keys": [
+    38,
+    40
+   ],
+   "velocity": 0.7,
+   "tones": [
+    {
+     "hz": 197,
+     "bend": 8.5,
+     "bend_s": 0.013,
+     "decay": 0.15,
+     "level": 1.0
+    }
+   ],
+   "noise": [
+    {
+     "filter": "bandpass",
+     "hz": 3200,
+     "q": 0.6,
+     "decay": 0.19,
+     "level": 2.8
+    }
+   ]
+  },
+  {
+   "name": "tom_low",
+   "zh": "低通鼓",
+   "keys": [
+    45,
+    41,
+    43
+   ],
+   "velocity": 0.6,
+   "tones": [
+    {
+     "hz": 131,
+     "bend": 4.2,
+     "bend_s": 0.045,
+     "decay": 0.36,
+     "level": 1.0
+    },
+    {
+     "hz": 262,
+     "bend": 4.2,
+     "bend_s": 0.045,
+     "decay": 0.3,
+     "level": 0.04
+    },
+    {
+     "hz": 393,
+     "bend": 4.2,
+     "bend_s": 0.045,
+     "decay": 0.25,
+     "level": 0.03
+    }
+   ]
+  },
+  {
+   "name": "tom_high",
+   "zh": "高通鼓",
+   "keys": [
+    50,
+    47,
+    48
+   ],
+   "velocity": 0.6,
+   "tones": [
+    {
+     "hz": 188,
+     "bend": 0.0,
+     "decay": 0.26,
+     "level": 1.0
+    },
+    {
+     "hz": 376,
+     "decay": 0.22,
+     "level": 0.07
+    },
+    {
+     "hz": 564,
+     "decay": 0.18,
+     "level": 0.05
+    }
+   ]
+  },
+  {
+   "name": "hat",
+   "zh": "闭镲",
+   "keys": [
+    42,
+    44
+   ],
+   "choke": "hat",
+   "velocity": 0.7,
+   "level_db": 9.0,
+   "metal": {
+    "hz": [
+     387.3,
+     476.3,
+     600.1,
+     691.4,
+     790.0,
+     1258.2
+    ],
+    "duty": 0.485,
+    "bands": [
+     {
+      "filter": "highpass",
+      "hz": 5900,
+      "q": 1.4,
+      "decay": 0.115,
+      "level": 1.0
+     }
+    ],
+    "highpass": 5900,
+    "lowpass": 17000,
+    "level": 1.0,
+    "jitter": 0.011,
+    "hiss": 0.15,
+    "hiss_hz": 20000
+   }
+  },
+  {
+   "name": "open_hat",
+   "zh": "开镲",
+   "keys": [
+    46
+   ],
+   "choke": "hat",
+   "gate": 0.565,
+   "gate_release": 0.14,
+   "velocity": 0.7,
+   "level_db": 8.0,
+   "metal": {
+    "hz": [
+     387.3,
+     476.3,
+     600.1,
+     691.4,
+     790.0,
+     1258.2
+    ],
+    "duties": [
+     0.495,
+     0.497,
+     0.474,
+     0.479,
+     0.486,
+     0.467
+    ],
+    "bands": [
+     {
+      "filter": "bandpass",
+      "hz": 6820,
+      "q": 3.9,
+      "decay": 0.41,
+      "decay2": 3.74,
+      "mix2": 0.84,
+      "level": 1.0
+     },
+     {
+      "filter": "highpass",
+      "hz": 12750,
+      "q": 2.65,
+      "order": 2,
+      "decay": 0.41,
+      "decay2": 3.74,
+      "mix2": 0.84,
+      "level": 0.266
+     },
+     {
+      "filter": "bandpass",
+      "hz": 6940,
+      "q": 10.9,
+      "decay": 0.335,
+      "level": 1.22
+     }
+    ],
+    "highpass": 6870,
+    "lowpass": 21500,
+    "level": 1.58,
+    "jitter": 0.0247,
+    "hiss": 0.272,
+    "hiss_hz": 20000
+   }
+  },
+  {
+   "name": "cymbal",
+   "zh": "吊镲",
+   "keys": [
+    49,
+    51,
+    57
+   ],
+   "velocity": 0.7,
+   "level_db": 7.0,
+   "metal": {
+    "hz": [
+     387.3,
+     476.3,
+     600.1,
+     691.4,
+     790.0,
+     1258.2
+    ],
+    "duty": 0.485,
+    "bands": [
+     {
+      "filter": "highpass",
+      "hz": 5200,
+      "q": 1.2,
+      "order": 2,
+      "decay": 0.14,
+      "level": 1.0
+     },
+     {
+      "filter": "highpass",
+      "hz": 6000,
+      "q": 0.6,
+      "decay": 2.2,
+      "level": 0.24
+     }
+    ],
+    "highpass": 1500,
+    "lowpass": 12000,
+    "level": 1.0,
+    "jitter": 0.011,
+    "hiss": 0.2,
+    "hiss_hz": 20000
+   },
+   "noise": [
+    {
+     "filter": "highpass",
+     "hz": 700,
+     "q": 0.7,
+     "decay": 1.8,
+     "level": 0.008
+    }
+   ]
+  }
+ ]
+}

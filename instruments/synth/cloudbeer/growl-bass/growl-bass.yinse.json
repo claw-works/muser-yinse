@@ -1,0 +1,120 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "growl-bass",
+ "zh": "Growl 贝斯",
+ "description": "Growl bass: a table of vowels swept by an LFO once a beat, hard-synced and pushed into the filter; the talking, snarling bass of dubstep and neuro",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/vowels",
+  "b": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.8,
+   "position": 0.1,
+   "warp": {
+    "mode": "sync",
+    "amount": 0.08
+   },
+   "unison": {
+    "voices": 3,
+    "detune": 0.08,
+    "blend": 0.5,
+    "spread": 0.5
+   },
+   "random_phase": 0.0,
+   "fm": 0.12
+  },
+  {
+   "table": "b",
+   "position": 0.6666666666666666,
+   "level": 0.25,
+   "octave": 1,
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.55,
+  "octave": -1
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1500,
+  "resonance": 0.35,
+  "drive_db": 14,
+  "keytrack": 0.2
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.2,
+   "sustain": 1.0,
+   "release": 0.07
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     0
+    ],
+    [
+     0.3,
+     1
+    ],
+    [
+     0.6,
+     0.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "beats": 1,
+   "retrigger": true,
+   "bipolar": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "talk",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc1.position",
+   "amount": 0.85
+  },
+  {
+   "source": "lfo1",
+   "target": "osc1.warp",
+   "amount": 0.25
+  },
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  },
+  {
+   "source": "talk",
+   "target": "osc1.position",
+   "amount": 0.9
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.04
+ },
+ "level_db": -4.0
+}

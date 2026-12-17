@@ -77,3 +77,13 @@ For another library write a `scripts/<library>.py` after it; the method is in [d
 
 They go in `effects/<kind>/<owner>/<name>/`; the formats and what `meta.json` must say are in [docs/effects.md](docs/effects.md).
 One rule instruments do not have: `meta.json` must say `measured` (whether the numbers were fitted to recordings) and `basis` (what against and how closely, or that they are the usual figures). Unmeasured ones are accepted, but must say so.
+
+## Sounds kept in your own repository
+
+Big packs and personal sounds need not live here. Lay your repository out like this one (`instruments/<family>/<owner>/<name>/`, `wavetables/<owner>/<name>/`),
+copy `scripts/index.py` and run it so that the repository has its own `index.json`. Anyone can then install from it:
+`muser yinse install synth/<owner>/<name> --repo <you>/<repository>`.
+
+To have it found without `--repo`, open a pull request that registers it here: `uv run python scripts/register.py <you>/<repository>` (adds its entries to
+`registry.json`), then `uv run python scripts/index.py`. The same licence rules apply, names must be `yinse:<family>/<owner>/<name>`, and a name already
+used here cannot be registered. The files stay in your repository; this one only lists them.

@@ -1,0 +1,23 @@
+{
+  "name": "808-bass",
+  "owner": "cloudbeer",
+  "zh": "808 贝斯",
+  "family": "synth",
+  "description": "808 bass: a sine that drops nine semitones in the first few hundredths of a second (the knock) and then rings for seconds, pushed a little into saturation; trap and hip-hop. Overlapping notes slide",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "It is an 808 because the table is a sine. With another table it is a long, punchy bass of another kind."
+  },
+  "macros": {
+    "dirt": "moves the table towards its harmonics: more growl"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

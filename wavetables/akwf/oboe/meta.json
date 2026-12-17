@@ -1,0 +1,35 @@
+{
+  "name": "oboe",
+  "owner": "akwf",
+  "zh": "AKWF 双簧管",
+  "family": "wavetable",
+  "description": "AKWF oboe: 13 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 4.2)",
+  "frames": 13,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_oboe"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_oboe_0009.wav",
+      "AKWF_oboe_0008.wav",
+      "AKWF_oboe_0007.wav",
+      "AKWF_oboe_0001.wav",
+      "AKWF_oboe_0004.wav",
+      "AKWF_oboe_0006.wav",
+      "AKWF_oboe_0005.wav",
+      "AKWF_oboe_0010.wav",
+      "AKWF_oboe_0003.wav",
+      "AKWF_oboe_0011.wav",
+      "AKWF_oboe_0012.wav",
+      "AKWF_oboe_0002.wav",
+      "AKWF_oboe_0013.wav"
+    ]
+  }
+}

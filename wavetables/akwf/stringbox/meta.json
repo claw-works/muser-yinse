@@ -1,0 +1,28 @@
+{
+  "name": "stringbox",
+  "owner": "akwf",
+  "zh": "AKWF 弦乐盒",
+  "family": "wavetable",
+  "description": "AKWF string box: 6 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 1.5)",
+  "frames": 6,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_stringbox"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_cheeze_0001.wav",
+      "AKWF_cheeze_0002.wav",
+      "AKWF_cheeze_0003.wav",
+      "AKWF_cheeze_0004.wav",
+      "AKWF_cheeze_0005.wav",
+      "AKWF_cheeze_0006.wav"
+    ]
+  }
+}

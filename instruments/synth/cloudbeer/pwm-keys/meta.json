@@ -1,0 +1,23 @@
+{
+  "name": "pwm-keys",
+  "owner": "cloudbeer",
+  "zh": "脉宽键盘",
+  "family": "synth",
+  "description": "PWM keys: a square squeezed and released by a slow LFO (pulse-width modulation) under a soft low-pass; the chorused keys and brass pads of the eighties",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any table: the squeeze plays it in a part of the cycle and leaves the rest silent, which thins and animates whatever is there."
+  },
+  "macros": {
+    "width": "how thin the pulse gets"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

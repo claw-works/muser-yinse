@@ -1,0 +1,47 @@
+{
+  "name": "clarinett",
+  "owner": "akwf",
+  "zh": "AKWF 单簧管",
+  "family": "wavetable",
+  "description": "AKWF clarinet: 25 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 2.8)",
+  "frames": 25,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_clarinett"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_clarinett_0019.wav",
+      "AKWF_clarinett_0014.wav",
+      "AKWF_clarinett_0017.wav",
+      "AKWF_clarinett_0018.wav",
+      "AKWF_clarinett_0015.wav",
+      "AKWF_clarinett_0010.wav",
+      "AKWF_clarinett_0009.wav",
+      "AKWF_clarinett_0006.wav",
+      "AKWF_clarinett_0011.wav",
+      "AKWF_clarinett_0008.wav",
+      "AKWF_clarinett_0013.wav",
+      "AKWF_clarinett_0007.wav",
+      "AKWF_clarinett_0005.wav",
+      "AKWF_clarinett_0003.wav",
+      "AKWF_clarinett_0004.wav",
+      "AKWF_clarinett_0023.wav",
+      "AKWF_clarinett_0024.wav",
+      "AKWF_clarinett_0012.wav",
+      "AKWF_clarinett_0002.wav",
+      "AKWF_clarinett_0016.wav",
+      "AKWF_clarinett_0001.wav",
+      "AKWF_clarinett_0020.wav",
+      "AKWF_clarinett_0025.wav",
+      "AKWF_clarinett_0021.wav",
+      "AKWF_clarinett_0022.wav"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "wobble-bass",
+ "zh": "Wobble 贝斯",
+ "description": "Wobble bass (dubstep): the table is swept while an LFO in time with the beat opens and shuts the filter, twice a beat. Mono with glide",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/sine-to-square"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "level": 0.8,
+   "position": 0.35,
+   "unison": {
+    "voices": 3,
+    "detune": 0.1,
+    "blend": 0.6,
+    "spread": 0.4
+   },
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.6,
+  "octave": -1
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 260,
+  "resonance": 0.45,
+  "drive_db": 8,
+  "keytrack": 0.2
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.2,
+   "sustain": 1.0,
+   "release": 0.06
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "beats": 0.5,
+   "retrigger": true,
+   "bipolar": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "wobble",
+   "value": 0.8
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 3.8
+  },
+  {
+   "source": "lfo1",
+   "target": "osc1.position",
+   "amount": 0.5
+  },
+  {
+   "source": "wobble",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.03
+ },
+ "level_db": 1.3
+}

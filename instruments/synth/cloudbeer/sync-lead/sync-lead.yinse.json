@@ -1,0 +1,101 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "sync-lead",
+ "zh": "同步主音",
+ "description": "Sync lead: a saw hard-synced, the sweep of the sync following an envelope, with glide and a late vibrato; the screaming lead of electro and synthwave",
+ "range": [
+  48,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.8,
+   "warp": {
+    "mode": "sync",
+    "amount": 0.15
+   },
+   "unison": {
+    "voices": 2,
+    "detune": 0.06,
+    "blend": 1.0,
+    "spread": 0.4
+   },
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.25,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3200,
+  "resonance": 0.2,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.15
+  },
+  "env2": {
+   "attack": 0.002,
+   "decay": 0.45,
+   "sustain": 0.25,
+   "release": 0.2
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.6,
+   "delay": 0.3,
+   "rise": 0.4
+  }
+ ],
+ "macros": [
+  {
+   "name": "scream",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.warp",
+   "amount": 0.35
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.warp",
+   "amount": 0.4
+  },
+  {
+   "source": "scream",
+   "target": "osc1.warp",
+   "amount": 0.5
+  },
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.18
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": 4.7
+}

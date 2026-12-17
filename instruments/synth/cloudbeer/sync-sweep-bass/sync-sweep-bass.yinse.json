@@ -1,0 +1,86 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "sync-sweep-bass",
+ "zh": "同步扫动贝斯",
+ "description": "Sync-sweep bass: a saw locked to a second oscillator at the note's pitch while its own pitch falls from two octaves up - the tearing, vowel-like sweep of oscillator sync, as a bass. Electro, techno, breaks",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.8,
+   "sync": true,
+   "semi": 5,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.5,
+  "octave": -1
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1800,
+  "resonance": 0.2,
+  "drive_db": 6,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.08
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.35,
+   "sustain": 0.0,
+   "release": 0.2,
+   "curve": 2.5
+  }
+ },
+ "macros": [
+  {
+   "name": "tear",
+   "value": 0.4
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.pitch",
+   "amount": 14.0
+  },
+  {
+   "source": "tear",
+   "target": "osc1.pitch",
+   "amount": 14.0
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.0
+ },
+ "level_db": 2.3
+}

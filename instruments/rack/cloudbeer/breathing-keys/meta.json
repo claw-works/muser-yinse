@@ -1,0 +1,20 @@
+{
+  "name": "breathing-keys",
+  "owner": "cloudbeer",
+  "zh": "会呼吸的键盘",
+  "family": "rack",
+  "description": "A pluck over a pad that breathes with it: every plucked note lifts the pad and pushes it along its wavetable for a moment (a follower listens to the pluck); echo and a hall behind both. Ballads, ambient, film",
+  "source": {
+    "title": "Written for muser: devices of this library wired together, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "macros": {
+    "space": "more echo and more hall",
+    "breath": "how far a plucked note lifts and colours the pad"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-rack file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

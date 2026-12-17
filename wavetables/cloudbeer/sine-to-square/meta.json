@@ -1,0 +1,19 @@
+{
+  "name": "sine-to-square",
+  "owner": "cloudbeer",
+  "zh": "正弦到方波",
+  "family": "wavetable",
+  "description": "From a sine through a dull saw and a full saw to a square. A bass table: dark and round at 0, hollow and buzzing at 1",
+  "frames": 4,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Sine, a saw of 6 harmonics, a full saw, a square: four frames."
+  }
+}

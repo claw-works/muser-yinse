@@ -1,0 +1,23 @@
+{
+  "name": "growl-bass",
+  "owner": "cloudbeer",
+  "zh": "Growl 贝斯",
+  "family": "synth",
+  "description": "Growl bass: a table of vowels swept by an LFO once a beat, hard-synced and pushed into the filter; the talking, snarling bass of dubstep and neuro",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "It talks because table 1 is a row of vowels. Another table whose frames differ strongly from one another growls too, in its own way; a table that only gets brighter does not."
+  },
+  "macros": {
+    "talk": "moves the vowel by hand, on top of the LFO"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

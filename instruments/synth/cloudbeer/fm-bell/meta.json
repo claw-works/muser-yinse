@@ -1,0 +1,23 @@
+{
+  "name": "fm-bell",
+  "owner": "cloudbeer",
+  "zh": "调频钟",
+  "family": "synth",
+  "description": "FM bell: a sine whose phase is driven by a second sine a twelfth and more above it, the drive falling away as the note rings; bells, electric-piano-like keys, music boxes",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Both tables should stay sines (or nearly): frequency modulation of richer waves turns to noise quickly."
+  },
+  "macros": {
+    "metal": "how hard the carrier is driven"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

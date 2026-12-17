@@ -2097,6 +2097,153 @@
       "kb": 64
     },
     {
+      "spec": "yinse:drum/cloudbeer/606",
+      "owner": "cloudbeer",
+      "name": "606",
+      "zh": "606 鼓机",
+      "description": "After the TR-606 (1981): thin, crisp, a little toy-like - the short kick, the snappy snare, the hats made of six pulse oscillators; acid, electro, synth-pop, anything that wants a light machine under it. Seven pieces, each tunable",
+      "license": "Apache-2.0",
+      "range": [
+        35,
+        57
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          42,
+          "hat",
+          "闭镲"
+        ],
+        [
+          45,
+          "tom_low",
+          "低通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          49,
+          "cymbal",
+          "吊镲"
+        ],
+        [
+          50,
+          "tom_high",
+          "高通鼓"
+        ]
+      ],
+      "kb": 4
+    },
+    {
+      "spec": "yinse:drum/cloudbeer/808",
+      "owner": "cloudbeer",
+      "name": "808",
+      "zh": "808 鼓机",
+      "description": "After the TR-808 (1980): the long low kick, the snare of two tones and a hiss, hats and cymbal from six pulse oscillators, the cowbell, the clap; hip-hop, trap, electro, R&B, house. Sixteen pieces, each tunable; knobs of the machine at their middle",
+      "license": "MIT",
+      "range": [
+        35,
+        75
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          37,
+          "rim",
+          "边击"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          39,
+          "clap",
+          "拍手"
+        ],
+        [
+          42,
+          "hat",
+          "闭镲"
+        ],
+        [
+          45,
+          "tom_low",
+          "低通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          47,
+          "tom_mid",
+          "中通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "吊镲"
+        ],
+        [
+          50,
+          "tom_high",
+          "高通鼓"
+        ],
+        [
+          56,
+          "cowbell",
+          "牛铃"
+        ],
+        [
+          62,
+          "conga_mute",
+          "中康加"
+        ],
+        [
+          63,
+          "conga_high",
+          "高康加"
+        ],
+        [
+          64,
+          "conga_low",
+          "低康加"
+        ],
+        [
+          70,
+          "maracas",
+          "沙锤"
+        ],
+        [
+          75,
+          "clave",
+          "响棒"
+        ]
+      ],
+      "kb": 8
+    },
+    {
       "spec": "yinse:kit/cdm/gamelan-percussion",
       "owner": "cdm",
       "name": "gamelan-percussion",
@@ -4608,6 +4755,156 @@
       "kb": 76
     },
     {
+      "spec": "yinse:rack/cloudbeer/breathing-keys",
+      "owner": "cloudbeer",
+      "name": "breathing-keys",
+      "zh": "会呼吸的键盘",
+      "description": "A pluck over a pad that breathes with it: every plucked note lifts the pad and pushes it along its wavetable for a moment (a follower listens to the pluck); echo and a hall behind both. Ballads, ambient, film",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "macros": [
+        "space",
+        "breath"
+      ],
+      "devices": [
+        [
+          "pluck",
+          "instrument",
+          "yinse:synth/cloudbeer/pluck"
+        ],
+        [
+          "pad",
+          "instrument",
+          "yinse:synth/cloudbeer/evolving-pad"
+        ],
+        [
+          "ear",
+          "follower",
+          ""
+        ],
+        [
+          "depth",
+          "mix",
+          ""
+        ],
+        [
+          "echo",
+          "effect",
+          "delay"
+        ],
+        [
+          "hall",
+          "effect",
+          "reverb"
+        ]
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:rack/cloudbeer/iron-choir",
+      "owner": "cloudbeer",
+      "name": "iron-choir",
+      "zh": "铁的合唱",
+      "description": "Two whole instruments multiplied: a supersaw and an FM bell, sample by sample, so every chord rings with the sums and differences of both; some plain supersaw beside it, a phaser and a hall. Strange, metallic, large",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "macros": [
+        "iron",
+        "space"
+      ],
+      "devices": [
+        [
+          "saw",
+          "instrument",
+          "yinse:synth/cloudbeer/supersaw"
+        ],
+        [
+          "bell",
+          "instrument",
+          "yinse:synth/cloudbeer/fm-bell"
+        ],
+        [
+          "times",
+          "math",
+          "multiply"
+        ],
+        [
+          "wet",
+          "mix",
+          ""
+        ],
+        [
+          "dry",
+          "mix",
+          ""
+        ],
+        [
+          "swirl",
+          "effect",
+          "phaser"
+        ],
+        [
+          "hall",
+          "effect",
+          "reverb"
+        ]
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:rack/cloudbeer/split-stage",
+      "owner": "cloudbeer",
+      "name": "split-stage",
+      "zh": "左手贝斯右手主音",
+      "description": "Two instruments on one keyboard: below middle C a reese bass through overdrive, from middle C up a sync lead through an echo; one LFO slowly opens and closes both. For playing a whole part with two hands",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        96
+      ],
+      "articulations": [],
+      "macros": [
+        "dirt",
+        "echo"
+      ],
+      "devices": [
+        [
+          "bass",
+          "instrument",
+          "yinse:synth/cloudbeer/reese-bass"
+        ],
+        [
+          "lead",
+          "instrument",
+          "yinse:synth/cloudbeer/sync-lead"
+        ],
+        [
+          "drive",
+          "effect",
+          "distortion"
+        ],
+        [
+          "tape",
+          "effect",
+          "delay"
+        ],
+        [
+          "tide",
+          "lfo",
+          ""
+        ]
+      ],
+      "kb": 2
+    },
+    {
       "spec": "yinse:strike/cdm/bonang-barung-pelog",
       "owner": "cdm",
       "name": "bonang-barung-pelog",
@@ -5445,6 +5742,326 @@
       ],
       "articulations": [],
       "kb": 22
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/808-bass",
+      "owner": "cloudbeer",
+      "name": "808-bass",
+      "zh": "808 贝斯",
+      "description": "808 bass: a sine that drops nine semitones in the first few hundredths of a second (the knock) and then rings for seconds, pushed a little into saturation; trap and hip-hop. Overlapping notes slide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        55
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/warm-sine"
+      ],
+      "macros": [
+        "dirt"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/808-punch",
+      "owner": "cloudbeer",
+      "name": "808-punch",
+      "zh": "808 硬的",
+      "description": "808 punch: short and hard - a deep knock (the pitch falls an octave in a few hundredths of a second), driven into the filter until it barks, gone within a beat; trap and drill where the 808 is the kick. Overlapping notes slide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        55
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/warm-sine"
+      ],
+      "macros": [
+        "dirt"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/808-sub",
+      "owner": "cloudbeer",
+      "name": "808-sub",
+      "zh": "808 纯低音",
+      "description": "808 sub: the clean one - a pure sine with a small knock that rings long and stays out of the way; under a busy beat, R&B, the slides of drill. Overlapping notes slide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        55
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/warm-sine"
+      ],
+      "macros": [],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/anthem-stack",
+      "owner": "cloudbeer",
+      "name": "anthem-stack",
+      "zh": "叠起来的主音",
+      "description": "Anthem stack: three instruments in one - the supersaw, the pluck an octave above it for an edge on every note, and an 808 under everything below middle C. One hand plays a whole drop",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "tables": [],
+      "macros": [
+        "bright",
+        "length"
+      ],
+      "swap": "loose",
+      "layers": [
+        "yinse:synth/cloudbeer/supersaw",
+        "yinse:synth/cloudbeer/pluck",
+        "yinse:synth/cloudbeer/808-bass"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/evolving-pad",
+      "owner": "cloudbeer",
+      "name": "evolving-pad",
+      "zh": "流动的铺底",
+      "description": "Evolving pad: two tables moving slowly against each other, five voices each, a slow swell in; ambient, film, chords under a vocal",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/glass",
+        "yinse:wavetable/cloudbeer/hollow"
+      ],
+      "macros": [
+        "motion"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/fm-bell",
+      "owner": "cloudbeer",
+      "name": "fm-bell",
+      "zh": "调频钟",
+      "description": "FM bell: a sine whose phase is driven by a second sine a twelfth and more above it, the drive falling away as the note rings; bells, electric-piano-like keys, music boxes",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        108
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "metal"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/growl-bass",
+      "owner": "cloudbeer",
+      "name": "growl-bass",
+      "zh": "Growl 贝斯",
+      "description": "Growl bass: a table of vowels swept by an LFO once a beat, hard-synced and pushed into the filter; the talking, snarling bass of dubstep and neuro",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/vowels",
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "talk"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/pluck",
+      "owner": "cloudbeer",
+      "name": "pluck",
+      "zh": "拨弦合成音",
+      "description": "Pluck: the filter snaps shut in a tenth of a second while the table falls from bright to dull with it; house and trance arpeggios, melodies",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/saw-open"
+      ],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/pwm-keys",
+      "owner": "cloudbeer",
+      "name": "pwm-keys",
+      "zh": "脉宽键盘",
+      "description": "PWM keys: a square squeezed and released by a slow LFO (pulse-width modulation) under a soft low-pass; the chorused keys and brass pads of the eighties",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "width"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/reese-bass",
+      "owner": "cloudbeer",
+      "name": "reese-bass",
+      "zh": "Reese 贝斯",
+      "description": "Reese bass: two detuned saws beating against each other under a low-pass that drifts slowly; drum and bass, garage. Mono with glide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "growl"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/ring-bell",
+      "owner": "cloudbeer",
+      "name": "ring-bell",
+      "zh": "环形调制的钟",
+      "description": "Ring-modulated bell: two sines multiplied, a fifth and a bit apart, so what sounds is their sum and difference - clangorous, between a bell and a gong. Gamelan-like melodies, alarms, glassy accents",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "clang"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/supersaw",
+      "owner": "cloudbeer",
+      "name": "supersaw",
+      "zh": "超级锯齿",
+      "description": "Supersaw: two stacks of seven detuned saws an octave apart, wide. Trance and EDM leads and chords",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "detune",
+        "bright"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/sync-lead",
+      "owner": "cloudbeer",
+      "name": "sync-lead",
+      "zh": "同步主音",
+      "description": "Sync lead: a saw hard-synced, the sweep of the sync following an envelope, with glide and a late vibrato; the screaming lead of electro and synthwave",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "scream"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/sync-sweep-bass",
+      "owner": "cloudbeer",
+      "name": "sync-sweep-bass",
+      "zh": "同步扫动贝斯",
+      "description": "Sync-sweep bass: a saw locked to a second oscillator at the note's pitch while its own pitch falls from two octaves up - the tearing, vowel-like sweep of oscillator sync, as a bass. Electro, techno, breaks",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "tear"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/wobble-bass",
+      "owner": "cloudbeer",
+      "name": "wobble-bass",
+      "zh": "Wobble 贝斯",
+      "description": "Wobble bass (dubstep): the table is swept while an LFO in time with the beat opens and shuts the filter, twice a beat. Mono with glide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "tables": [
+        "yinse:wavetable/cloudbeer/sine-to-square"
+      ],
+      "macros": [
+        "wobble"
+      ],
+      "swap": "loose",
+      "kb": 1
     }
   ],
   "effects": [
@@ -5574,5 +6191,875 @@
       "license": "Apache-2.0",
       "kb": 1
     }
-  ]
+  ],
+  "wavetables": [
+    {
+      "spec": "yinse:wavetable/akwf/aguitar",
+      "owner": "akwf",
+      "name": "aguitar",
+      "zh": "AKWF 木吉他",
+      "description": "AKWF acoustic guitar: 38 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.3 to 3.1)",
+      "frames": 38,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 45
+    },
+    {
+      "spec": "yinse:wavetable/akwf/altosax",
+      "owner": "akwf",
+      "name": "altosax",
+      "zh": "AKWF 中音萨克斯",
+      "description": "AKWF alto saxophone: 26 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 6.4)",
+      "frames": 26,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 31
+    },
+    {
+      "spec": "yinse:wavetable/akwf/birds",
+      "owner": "akwf",
+      "name": "birds",
+      "zh": "AKWF 鸟叫",
+      "description": "AKWF bird calls: 14 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 9.1)",
+      "frames": 14,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 16
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bitreduced",
+      "owner": "akwf",
+      "name": "bitreduced",
+      "zh": "AKWF 降位",
+      "description": "AKWF bit-reduced waves: 68 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 32.0)",
+      "frames": 68,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 80
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-blended",
+      "owner": "akwf",
+      "name": "bw-blended",
+      "zh": "AKWF 混合基本波",
+      "description": "AKWF basic waves blended into one another: 73 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 9.1)",
+      "frames": 73,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 86
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-perfectwaves",
+      "owner": "akwf",
+      "name": "bw-perfectwaves",
+      "zh": "AKWF 标准基本波",
+      "description": "AKWF the textbook sine, triangle, square and saw: 4 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.7)",
+      "frames": 4,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 5
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-saw",
+      "owner": "akwf",
+      "name": "bw-saw",
+      "zh": "AKWF 锯齿",
+      "description": "AKWF saws: 50 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.6 to 8.5)",
+      "frames": 50,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 59
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-sawbright",
+      "owner": "akwf",
+      "name": "bw-sawbright",
+      "zh": "AKWF 亮锯齿",
+      "description": "AKWF bright saws: 10 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 4.5 to 7.3)",
+      "frames": 10,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 12
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-sawgap",
+      "owner": "akwf",
+      "name": "bw-sawgap",
+      "zh": "AKWF 带缺口的锯齿",
+      "description": "AKWF saws with a gap: 42 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 3.0 to 56.2)",
+      "frames": 42,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 49
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-sawrounded",
+      "owner": "akwf",
+      "name": "bw-sawrounded",
+      "zh": "AKWF 圆角锯齿",
+      "description": "AKWF rounded saws: 52 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.1)",
+      "frames": 52,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 61
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-sin",
+      "owner": "akwf",
+      "name": "bw-sin",
+      "zh": "AKWF 正弦",
+      "description": "AKWF sines and near-sines: 12 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 1.0)",
+      "frames": 12,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 14
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-squ",
+      "owner": "akwf",
+      "name": "bw-squ",
+      "zh": "AKWF 方波",
+      "description": "AKWF squares and pulses: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.5 to 54.4)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-squrounded",
+      "owner": "akwf",
+      "name": "bw-squrounded",
+      "zh": "AKWF 圆角方波",
+      "description": "AKWF rounded squares: 52 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 2.3)",
+      "frames": 52,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 61
+    },
+    {
+      "spec": "yinse:wavetable/akwf/bw-tri",
+      "owner": "akwf",
+      "name": "bw-tri",
+      "zh": "AKWF 三角波",
+      "description": "AKWF triangles: 25 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 1.4)",
+      "frames": 25,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 29
+    },
+    {
+      "spec": "yinse:wavetable/akwf/c604",
+      "owner": "akwf",
+      "name": "c604",
+      "zh": "AKWF C604",
+      "description": "AKWF the C604 set: 32 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 26.3)",
+      "frames": 32,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 38
+    },
+    {
+      "spec": "yinse:wavetable/akwf/cello",
+      "owner": "akwf",
+      "name": "cello",
+      "zh": "AKWF 大提琴",
+      "description": "AKWF cello: 19 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.9 to 5.7)",
+      "frames": 19,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 22
+    },
+    {
+      "spec": "yinse:wavetable/akwf/clarinett",
+      "owner": "akwf",
+      "name": "clarinett",
+      "zh": "AKWF 单簧管",
+      "description": "AKWF clarinet: 25 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 2.8)",
+      "frames": 25,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 29
+    },
+    {
+      "spec": "yinse:wavetable/akwf/clavinet",
+      "owner": "akwf",
+      "name": "clavinet",
+      "zh": "AKWF 击弦古钢琴",
+      "description": "AKWF clavinet: 33 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 12.1)",
+      "frames": 33,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 39
+    },
+    {
+      "spec": "yinse:wavetable/akwf/dbass",
+      "owner": "akwf",
+      "name": "dbass",
+      "zh": "AKWF 低音提琴",
+      "description": "AKWF double bass: 69 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 4.1)",
+      "frames": 69,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 81
+    },
+    {
+      "spec": "yinse:wavetable/akwf/distorted",
+      "owner": "akwf",
+      "name": "distorted",
+      "zh": "AKWF 失真",
+      "description": "AKWF distorted waves: 45 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.2 to 9.5)",
+      "frames": 45,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 53
+    },
+    {
+      "spec": "yinse:wavetable/akwf/ebass",
+      "owner": "akwf",
+      "name": "ebass",
+      "zh": "AKWF 电贝斯",
+      "description": "AKWF electric bass: 70 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.9)",
+      "frames": 70,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 82
+    },
+    {
+      "spec": "yinse:wavetable/akwf/eguitar",
+      "owner": "akwf",
+      "name": "eguitar",
+      "zh": "AKWF 电吉他",
+      "description": "AKWF electric guitar: 22 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.2 to 8.8)",
+      "frames": 22,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 26
+    },
+    {
+      "spec": "yinse:wavetable/akwf/eorgan",
+      "owner": "akwf",
+      "name": "eorgan",
+      "zh": "AKWF 电风琴",
+      "description": "AKWF electric organ: 154 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 17.5)",
+      "frames": 154,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 181
+    },
+    {
+      "spec": "yinse:wavetable/akwf/epiano",
+      "owner": "akwf",
+      "name": "epiano",
+      "zh": "AKWF 电钢琴",
+      "description": "AKWF electric piano: 73 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 6.3)",
+      "frames": 73,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 86
+    },
+    {
+      "spec": "yinse:wavetable/akwf/flute",
+      "owner": "akwf",
+      "name": "flute",
+      "zh": "AKWF 长笛",
+      "description": "AKWF flute: 17 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 1.5)",
+      "frames": 17,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 20
+    },
+    {
+      "spec": "yinse:wavetable/akwf/fmsynth",
+      "owner": "akwf",
+      "name": "fmsynth",
+      "zh": "AKWF 调频合成器",
+      "description": "AKWF FM synthesizer: 122 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 40.2)",
+      "frames": 122,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 143
+    },
+    {
+      "spec": "yinse:wavetable/akwf/granular",
+      "owner": "akwf",
+      "name": "granular",
+      "zh": "AKWF 颗粒",
+      "description": "AKWF granular waves: 44 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 17.5)",
+      "frames": 44,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 52
+    },
+    {
+      "spec": "yinse:wavetable/akwf/hdrawn",
+      "owner": "akwf",
+      "name": "hdrawn",
+      "zh": "AKWF 手画的",
+      "description": "AKWF hand-drawn waves: 50 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 9.2)",
+      "frames": 50,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 59
+    },
+    {
+      "spec": "yinse:wavetable/akwf/hvoice",
+      "owner": "akwf",
+      "name": "hvoice",
+      "zh": "AKWF 人声",
+      "description": "AKWF human voice: 104 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 22.0)",
+      "frames": 104,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 122
+    },
+    {
+      "spec": "yinse:wavetable/akwf/linear",
+      "owner": "akwf",
+      "name": "linear",
+      "zh": "AKWF 折线",
+      "description": "AKWF waves made of straight lines: 85 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.8)",
+      "frames": 85,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 100
+    },
+    {
+      "spec": "yinse:wavetable/akwf/oboe",
+      "owner": "akwf",
+      "name": "oboe",
+      "zh": "AKWF 双簧管",
+      "description": "AKWF oboe: 13 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 4.2)",
+      "frames": 13,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 15
+    },
+    {
+      "spec": "yinse:wavetable/akwf/oscchip",
+      "owner": "akwf",
+      "name": "oscchip",
+      "zh": "AKWF 芯片振荡器",
+      "description": "AKWF oscillator chips: 158 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.2 to 17.4)",
+      "frames": 158,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 185
+    },
+    {
+      "spec": "yinse:wavetable/akwf/overtone",
+      "owner": "akwf",
+      "name": "overtone",
+      "zh": "AKWF 泛音",
+      "description": "AKWF overtone series: 44 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 2.4 to 25.0)",
+      "frames": 44,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 52
+    },
+    {
+      "spec": "yinse:wavetable/akwf/piano",
+      "owner": "akwf",
+      "name": "piano",
+      "zh": "AKWF 钢琴",
+      "description": "AKWF piano: 30 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 10.3)",
+      "frames": 30,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 35
+    },
+    {
+      "spec": "yinse:wavetable/akwf/pluckalgo",
+      "owner": "akwf",
+      "name": "pluckalgo",
+      "zh": "AKWF 拨弦算法",
+      "description": "AKWF plucked-string algorithm: 9 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 2.1)",
+      "frames": 9,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 11
+    },
+    {
+      "spec": "yinse:wavetable/akwf/raw",
+      "owner": "akwf",
+      "name": "raw",
+      "zh": "AKWF 原始",
+      "description": "AKWF raw waves: 36 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 24.5)",
+      "frames": 36,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 42
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0001",
+      "owner": "akwf",
+      "name": "set-0001",
+      "zh": "AKWF 第 1 组",
+      "description": "AKWF set 1 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 79.4)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0002",
+      "owner": "akwf",
+      "name": "set-0002",
+      "zh": "AKWF 第 2 组",
+      "description": "AKWF set 2 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 19.7)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0003",
+      "owner": "akwf",
+      "name": "set-0003",
+      "zh": "AKWF 第 3 组",
+      "description": "AKWF set 3 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 49.5)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0004",
+      "owner": "akwf",
+      "name": "set-0004",
+      "zh": "AKWF 第 4 组",
+      "description": "AKWF set 4 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 108.9)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0005",
+      "owner": "akwf",
+      "name": "set-0005",
+      "zh": "AKWF 第 5 组",
+      "description": "AKWF set 5 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 72.6)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0006",
+      "owner": "akwf",
+      "name": "set-0006",
+      "zh": "AKWF 第 6 组",
+      "description": "AKWF set 6 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 100.4)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0007",
+      "owner": "akwf",
+      "name": "set-0007",
+      "zh": "AKWF 第 7 组",
+      "description": "AKWF set 7 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 43.4)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0008",
+      "owner": "akwf",
+      "name": "set-0008",
+      "zh": "AKWF 第 8 组",
+      "description": "AKWF set 8 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 47.6)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0009",
+      "owner": "akwf",
+      "name": "set-0009",
+      "zh": "AKWF 第 9 组",
+      "description": "AKWF set 9 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 39.2)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0010",
+      "owner": "akwf",
+      "name": "set-0010",
+      "zh": "AKWF 第 10 组",
+      "description": "AKWF set 10 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 18.3)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0011",
+      "owner": "akwf",
+      "name": "set-0011",
+      "zh": "AKWF 第 11 组",
+      "description": "AKWF set 11 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 26.9)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0012",
+      "owner": "akwf",
+      "name": "set-0012",
+      "zh": "AKWF 第 12 组",
+      "description": "AKWF set 12 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 29.0)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0013",
+      "owner": "akwf",
+      "name": "set-0013",
+      "zh": "AKWF 第 13 组",
+      "description": "AKWF set 13 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 24.5)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0014",
+      "owner": "akwf",
+      "name": "set-0014",
+      "zh": "AKWF 第 14 组",
+      "description": "AKWF set 14 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 12.3)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0015",
+      "owner": "akwf",
+      "name": "set-0015",
+      "zh": "AKWF 第 15 组",
+      "description": "AKWF set 15 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 9.1)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0016",
+      "owner": "akwf",
+      "name": "set-0016",
+      "zh": "AKWF 第 16 组",
+      "description": "AKWF set 16 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 8.8)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0017",
+      "owner": "akwf",
+      "name": "set-0017",
+      "zh": "AKWF 第 17 组",
+      "description": "AKWF set 17 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 15.2)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0018",
+      "owner": "akwf",
+      "name": "set-0018",
+      "zh": "AKWF 第 18 组",
+      "description": "AKWF set 18 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 14.9)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0019",
+      "owner": "akwf",
+      "name": "set-0019",
+      "zh": "AKWF 第 19 组",
+      "description": "AKWF set 19 of the unsorted waves: 100 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 12.5)",
+      "frames": 100,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 117
+    },
+    {
+      "spec": "yinse:wavetable/akwf/set-0020",
+      "owner": "akwf",
+      "name": "set-0020",
+      "zh": "AKWF 第 20 组",
+      "description": "AKWF set 20 of the unsorted waves: 111 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 9.6)",
+      "frames": 111,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 130
+    },
+    {
+      "spec": "yinse:wavetable/akwf/sinharm",
+      "owner": "akwf",
+      "name": "sinharm",
+      "zh": "AKWF 正弦泛音",
+      "description": "AKWF sines with a few harmonics: 16 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.1 to 4.4)",
+      "frames": 16,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 19
+    },
+    {
+      "spec": "yinse:wavetable/akwf/snippets",
+      "owner": "akwf",
+      "name": "snippets",
+      "zh": "AKWF 片段",
+      "description": "AKWF snippets: 47 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.5 to 28.3)",
+      "frames": 47,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 55
+    },
+    {
+      "spec": "yinse:wavetable/akwf/stereo",
+      "owner": "akwf",
+      "name": "stereo",
+      "zh": "AKWF 立体声组",
+      "description": "AKWF the stereo set (left channel): 200 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 37.5)",
+      "frames": 200,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 234
+    },
+    {
+      "spec": "yinse:wavetable/akwf/stringbox",
+      "owner": "akwf",
+      "name": "stringbox",
+      "zh": "AKWF 弦乐盒",
+      "description": "AKWF string box: 6 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 1.5)",
+      "frames": 6,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 7
+    },
+    {
+      "spec": "yinse:wavetable/akwf/symetric",
+      "owner": "akwf",
+      "name": "symetric",
+      "zh": "AKWF 对称",
+      "description": "AKWF symmetric waves: 17 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 8.4)",
+      "frames": 17,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 20
+    },
+    {
+      "spec": "yinse:wavetable/akwf/theremin",
+      "owner": "akwf",
+      "name": "theremin",
+      "zh": "AKWF 特雷门琴",
+      "description": "AKWF theremin: 26 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 2.1)",
+      "frames": 26,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 31
+    },
+    {
+      "spec": "yinse:wavetable/akwf/vgame",
+      "owner": "akwf",
+      "name": "vgame",
+      "zh": "AKWF 电子游戏",
+      "description": "AKWF video-game waves: 137 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 17.1)",
+      "frames": 137,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 161
+    },
+    {
+      "spec": "yinse:wavetable/akwf/vgamebasic",
+      "owner": "akwf",
+      "name": "vgamebasic",
+      "zh": "AKWF 电子游戏基本波",
+      "description": "AKWF basic video-game waves: 64 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 3.6)",
+      "frames": 64,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 75
+    },
+    {
+      "spec": "yinse:wavetable/akwf/violin",
+      "owner": "akwf",
+      "name": "violin",
+      "zh": "AKWF 小提琴",
+      "description": "AKWF violin: 14 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 4.1)",
+      "frames": 14,
+      "frame": 600,
+      "bright": "up",
+      "license": "CC0-1.0",
+      "kb": 16
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/basic",
+      "owner": "cloudbeer",
+      "name": "basic",
+      "zh": "基本波形",
+      "description": "The four basic shapes, one frame each: sine (position 0), triangle (1/3), saw (2/3), square (1). Between them the shapes cross-fade",
+      "frames": 4,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 16
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/glass",
+      "owner": "cloudbeer",
+      "name": "glass",
+      "zh": "玻璃",
+      "description": "Glassy: mostly odd partials, thinning and shifting upward across the table. Pads, bells, anything that should shimmer",
+      "frames": 3,
+      "frame": 2048,
+      "bright": "none",
+      "license": "Apache-2.0",
+      "kb": 12
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/hollow",
+      "owner": "cloudbeer",
+      "name": "hollow",
+      "zh": "空心",
+      "description": "Hollow: from a triangle through a square to a dull saw. The lower voice of a pad, soft leads",
+      "frames": 3,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 12
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/saw-open",
+      "owner": "cloudbeer",
+      "name": "saw-open",
+      "zh": "打开的锯齿",
+      "description": "A saw that opens: 4 harmonics at position 0, 16 in the middle, all of them at 1 (three frames, cross-faded as the position moves). For plucks and anything whose brightness should follow an envelope",
+      "frames": 3,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 12
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/sine-to-square",
+      "owner": "cloudbeer",
+      "name": "sine-to-square",
+      "zh": "正弦到方波",
+      "description": "From a sine through a dull saw and a full saw to a square. A bass table: dark and round at 0, hollow and buzzing at 1",
+      "frames": 4,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 16
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/vowels",
+      "owner": "cloudbeer",
+      "name": "vowels",
+      "zh": "元音",
+      "description": "Five vowel-like frames in a row (roughly a, o, e, i, u: two formant bumps each, on a 110 Hz fundamental). Swept, it talks",
+      "frames": 5,
+      "frame": 2048,
+      "bright": "none",
+      "license": "Apache-2.0",
+      "kb": 20
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/warm-sine",
+      "owner": "cloudbeer",
+      "name": "warm-sine",
+      "zh": "带一点泛音的正弦",
+      "description": "A sine that gains a little second, third and fourth harmonic across the table. For 808 basses and sub basses: position is how much it growls",
+      "frames": 2,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 8
+    }
+  ],
+  "external": {
+    "instruments": [],
+    "wavetables": []
+  }
 }

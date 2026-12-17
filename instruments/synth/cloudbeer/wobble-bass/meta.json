@@ -1,0 +1,23 @@
+{
+  "name": "wobble-bass",
+  "owner": "cloudbeer",
+  "zh": "Wobble 贝斯",
+  "family": "synth",
+  "description": "Wobble bass (dubstep): the table is swept while an LFO in time with the beat opens and shuts the filter, twice a beat. Mono with glide",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Best with a table that goes from dark to bright (the LFO sweeps half of it); with another table it is still a wobble, of another colour."
+  },
+  "macros": {
+    "wobble": "how far the filter opens"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

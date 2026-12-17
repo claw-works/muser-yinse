@@ -1,0 +1,19 @@
+{
+  "name": "glass",
+  "owner": "cloudbeer",
+  "zh": "玻璃",
+  "family": "wavetable",
+  "description": "Glassy: mostly odd partials, thinning and shifting upward across the table. Pads, bells, anything that should shimmer",
+  "frames": 3,
+  "frame": 2048,
+  "bright": "none",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Three hand-written harmonic tables of 9 to 14 partials; three frames."
+  }
+}

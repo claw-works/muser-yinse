@@ -1,0 +1,116 @@
+{
+ "format": "muser-yinse-rack",
+ "version": 1,
+ "name": "split-stage",
+ "zh": "左手贝斯右手主音",
+ "description": "Two instruments on one keyboard: below middle C a reese bass through overdrive, from middle C up a sync lead through an echo; one LFO slowly opens and closes both. For playing a whole part with two hands",
+ "range": [
+  24,
+  96
+ ],
+ "level_db": 0.0,
+ "macros": [
+  {
+   "name": "dirt",
+   "value": 0.3
+  },
+  {
+   "name": "echo",
+   "value": 0.4
+  }
+ ],
+ "devices": [
+  {
+   "id": "bass",
+   "type": "instrument",
+   "instrument": "yinse:synth/cloudbeer/reese-bass",
+   "keys": [
+    0,
+    59
+   ],
+   "params": {
+    "cutoff": 1.0
+   }
+  },
+  {
+   "id": "lead",
+   "type": "instrument",
+   "instrument": "yinse:synth/cloudbeer/sync-lead",
+   "keys": [
+    60,
+    127
+   ],
+   "params": {
+    "cutoff": 1.0
+   },
+   "gain_db": -2
+  },
+  {
+   "id": "drive",
+   "type": "effect",
+   "effect": {
+    "type": "distortion",
+    "mode": "distortion",
+    "drive_db": 4,
+    "tone_hz": 5000,
+    "mix": 1.0
+   }
+  },
+  {
+   "id": "tape",
+   "type": "effect",
+   "effect": {
+    "type": "delay",
+    "time_beats": 0.5,
+    "feedback": 0.35,
+    "mix": 0.1
+   }
+  },
+  {
+   "id": "tide",
+   "type": "lfo",
+   "shape": "triangle",
+   "beats": 8
+  }
+ ],
+ "cables": [
+  {
+   "from": "bass",
+   "to": "drive",
+   "gain_db": 12
+  },
+  {
+   "from": "drive",
+   "to": "out",
+   "gain_db": -3
+  },
+  {
+   "from": "lead",
+   "to": "tape"
+  },
+  {
+   "from": "tape",
+   "to": "out"
+  },
+  {
+   "from": "tide",
+   "to": "bass.cutoff",
+   "amount": 0.5
+  },
+  {
+   "from": "tide",
+   "to": "lead.cutoff",
+   "amount": 0.4
+  },
+  {
+   "from": "dirt",
+   "to": "drive.drive_db",
+   "amount": 36
+  },
+  {
+   "from": "echo",
+   "to": "tape.mix",
+   "amount": 0.4
+  }
+ ]
+}

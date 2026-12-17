@@ -1,0 +1,105 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "pwm-keys",
+ "zh": "脉宽键盘",
+ "description": "PWM keys: a square squeezed and released by a slow LFO (pulse-width modulation) under a soft low-pass; the chorused keys and brass pads of the eighties",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.7,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.3
+   },
+   "unison": {
+    "voices": 3,
+    "detune": 0.09,
+    "blend": 0.6,
+    "spread": 0.8
+   }
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.35,
+   "octave": -1,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.45
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1900,
+  "resonance": 0.15,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 0.6,
+   "sustain": 0.8,
+   "release": 0.4
+  },
+  "env2": {
+   "attack": 0.03,
+   "decay": 0.7,
+   "sustain": 0.3,
+   "release": 0.4
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "rate": 0.7,
+   "retrigger": false
+  },
+  {
+   "shape": "sine",
+   "rate": 0.45,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "width",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc1.warp",
+   "amount": 0.25
+  },
+  {
+   "source": "lfo2",
+   "target": "osc2.warp",
+   "amount": 0.25
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.6
+  },
+  {
+   "source": "width",
+   "target": "osc1.warp",
+   "amount": 0.4
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 1.5
+}

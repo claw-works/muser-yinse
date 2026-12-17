@@ -1,0 +1,19 @@
+{
+  "name": "saw-open",
+  "owner": "cloudbeer",
+  "zh": "打开的锯齿",
+  "family": "wavetable",
+  "description": "A saw that opens: 4 harmonics at position 0, 16 in the middle, all of them at 1 (three frames, cross-faded as the position moves). For plucks and anything whose brightness should follow an envelope",
+  "frames": 3,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Three frames: saws of 4, 16 and 1023 harmonics."
+  }
+}

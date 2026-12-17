@@ -1,0 +1,89 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "supersaw",
+ "zh": "超级锯齿",
+ "description": "Supersaw: two stacks of seven detuned saws an octave apart, wide. Trance and EDM leads and chords",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.7,
+   "unison": {
+    "voices": 7,
+    "detune": 0.22,
+    "blend": 0.8,
+    "spread": 0.9
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.45,
+   "octave": 1,
+   "unison": {
+    "voices": 7,
+    "detune": 0.3,
+    "blend": 0.85,
+    "spread": 1.0
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 5200,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.008,
+   "decay": 0.4,
+   "sustain": 0.85,
+   "release": 0.35
+  }
+ },
+ "macros": [
+  {
+   "name": "detune",
+   "value": 0.0
+  },
+  {
+   "name": "bright",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "detune",
+   "target": "osc1.detune",
+   "amount": 0.5
+  },
+  {
+   "source": "detune",
+   "target": "osc2.detune",
+   "amount": 0.6
+  },
+  {
+   "source": "bright",
+   "target": "filter.cutoff",
+   "amount": 2.0
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  }
+ ],
+ "voice": {
+  "polyphony": 8
+ },
+ "level_db": 0.3
+}

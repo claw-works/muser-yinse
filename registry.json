@@ -1,0 +1,4 @@
+{
+  "about": "Sounds kept in other people's repositories, listed here so that `muser yinse search` shows them and `muser yinse install` fetches them. Add one with scripts/register.py; see CONTRIBUTING.md.",
+  "libraries": []
+}

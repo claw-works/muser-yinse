@@ -1,0 +1,137 @@
+"""The drum machines of the library: instruments/drum/cloudbeer/<name>/. 库里的鼓机。
+
+    uv run python scripts/drums.py && uv run python scripts/index.py
+
+A drum machine is a file of recipes (format muser-yinse-drum): every piece is a few decaying tones, a handful of pulse oscillators through band-pass
+filters (the metal of hats and cymbals) and filtered noise. No samples. The numbers were measured from recordings of the machines and are written
+down in local/notes/. 一台鼓机 = 每个鼓件一小段合成的配方，没有采样；数是照录音量出来的。
+"""
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OWNER, DATE = "cloudbeer", "2026-12-16"
+
+
+def machine(name, zh, desc, basis, pieces, level_db=0.0, measured=True, source=None):
+    d = os.path.join(ROOT, "instruments", "drum", OWNER, name)
+    os.makedirs(d, exist_ok=True)
+    p = {"format": "muser-yinse-drum", "version": 1, "name": name, "zh": zh, "description": desc, "level_db": level_db, "pieces": pieces}
+    json.dump(p, open(os.path.join(d, name + ".yinse.json"), "w"), ensure_ascii=False, indent=1)
+    meta = {"name": name, "owner": OWNER, "zh": zh, "family": "drum", "description": desc,
+            "source": source or {"title": "Written for muser: synthesis recipes, no samples", "author": "cloudbeer", "license": "Apache-2.0"},
+            "measured": measured, "basis": basis, "made": {"date": DATE, "notes": "Each piece: tones, pulse oscillators through band-passes, filtered noise; numbers fitted to measurements."}}
+    json.dump(meta, open(os.path.join(d, "meta.json"), "w"), ensure_ascii=False, indent=2)
+    print("drum", name, len(pieces), "pieces")
+
+
+# —— 606 ——
+# 六个脉冲振荡器的频率：从开镲、吊镲的录音里量的（每个都找到 7–18 条谐波线，三段录音里差不到 0.3 Hz）。
+# 低次只有奇数谐波、高次奇偶都有：占空比离一半差一点。
+M606 = [387.3, 476.3, 600.1, 691.4, 790.0, 1258.2]
+# 占空比：参考里高处的线（第 5–18 次谐波）奇数的强、偶数的弱（偶 / 奇的能量 0.1–0.6），照这个算出来离一半差 1%–2%。
+# 头一版写的 0.47 差了 3%：到第十几次谐波正好翻过来，偶数的反而强——听起来像高了一截、发"当"。
+# 抖和沙：参考的镲有三成的能量不在谐波线上（开镲 −5 dB、闭镲 −12 dB），线之间的底比最强的线低 31 dB 上下。
+# 振荡器不抖的话是纯的线谱（底低 80 dB）——听着单薄、发亮、像钟。抖千分之十一，底和"线之间的能量"就都对上了。
+metal = lambda bands, hp=5200, level=1.0, lp=17000, hiss=0.15: {"hz": M606, "duty": 0.485, "bands": bands, "highpass": hp, "lowpass": lp, "level": level,
+                                                               "jitter": 0.011, "hiss": hiss, "hiss_hz": 20000}
+machine("606", "606 鼓机", "After the TR-606 (1981): thin, crisp, a little toy-like - the short kick, the snappy snare, the hats made of six pulse oscillators; "
+        "acid, electro, synth-pop, anything that wants a light machine under it. Seven pieces, each tunable",
+        "Measured from the 'Drum Machines - 606' instrument of the Kontakt factory library (single hits rendered key by key): the six oscillator frequencies of the "
+        "hats and the cymbal from their spectral lines, the pitch and decay of kick, snare and toms, the decay of every band. Compared piece by piece; "
+        "the comparison and what still differs are in local/notes/.",
+        [
+            {"name": "kick", "zh": "底鼓", "keys": [36, 35], "level_db": 2.0, "velocity": 0.6,
+             "tones": [{"hz": 58.5, "bend": 0.0, "decay": 0.27, "level": 1.0}, {"hz": 127, "decay": 0.045, "level": 0.4}]},
+            {"name": "snare", "zh": "军鼓", "keys": [38, 40], "velocity": 0.7,
+             "tones": [{"hz": 197, "bend": 8.5, "bend_s": 0.013, "decay": 0.15, "level": 1.0}],
+             "noise": [{"filter": "bandpass", "hz": 3200, "q": 0.6, "decay": 0.19, "level": 2.8}]},
+            {"name": "tom_low", "zh": "低通鼓", "keys": [45, 41, 43], "velocity": 0.6,
+             "tones": [{"hz": 131, "bend": 4.2, "bend_s": 0.045, "decay": 0.36, "level": 1.0}, {"hz": 262, "bend": 4.2, "bend_s": 0.045, "decay": 0.3, "level": 0.04}, {"hz": 393, "bend": 4.2, "bend_s": 0.045, "decay": 0.25, "level": 0.03}]},
+            {"name": "tom_high", "zh": "高通鼓", "keys": [50, 47, 48], "velocity": 0.6,
+             "tones": [{"hz": 188, "bend": 0.0, "decay": 0.26, "level": 1.0}, {"hz": 376, "decay": 0.22, "level": 0.07}, {"hz": 564, "decay": 0.18, "level": 0.05}]},
+            {"name": "hat", "zh": "闭镲", "keys": [42, 44], "choke": "hat", "velocity": 0.7, "level_db": 9.0,
+             "metal": metal([{"filter": "highpass", "hz": 5900, "q": 1.4, "decay": 0.115, "level": 1.0}], hp=5900)},
+            # 开镲：6.8 kHz 的带通托住金属声，敲下去时 6.94 kHz 还有一小段更窄的共鸣。高处另留一路沙声。
+            # 单独敲在 565 ms 开始收，140 ms 淡完；踩闭镲仍由 choke 立刻掐住。
+            {"name": "open_hat", "zh": "开镲", "keys": [46], "choke": "hat", "gate": 0.565, "gate_release": 0.14,
+             "velocity": 0.7, "level_db": 8.0,
+             "metal": {"hz": M606, "duties": [0.495, 0.497, 0.474, 0.479, 0.486, 0.467],
+                       "bands": [{"filter": "bandpass", "hz": 6820, "q": 3.9, "decay": 0.41, "decay2": 3.74, "mix2": 0.84, "level": 1.0},
+                                 {"filter": "highpass", "hz": 12750, "q": 2.65, "order": 2, "decay": 0.41, "decay2": 3.74, "mix2": 0.84, "level": 0.266},
+                                 {"filter": "bandpass", "hz": 6940, "q": 10.9, "decay": 0.335, "level": 1.22}],
+                       "highpass": 6870, "lowpass": 21500, "level": 1.58, "jitter": 0.0247, "hiss": 0.272, "hiss_hz": 20000}},
+            {"name": "cymbal", "zh": "吊镲", "keys": [49, 51, 57], "velocity": 0.7, "level_db": 7.0,
+             # 两路：头上那一下只有 5 kHz 以上（切得陡，落得快）；尾巴另走一路，从 4.5 kHz 起慢慢往下带一点中频，拖两秒。
+             # 头一版两路用同一个包络，中频在头上就响——那一声"当"。
+             "metal": metal([{"filter": "highpass", "hz": 5200, "q": 1.2, "order": 2, "decay": 0.14, "level": 1.0},
+                             {"filter": "highpass", "hz": 6000, "q": 0.6, "decay": 2.2, "level": 0.24}], hp=1500, lp=12000, hiss=0.2),
+             # 参考的吊镲从 500 Hz 起有一层平的底（比最强的线低 35–45 dB），不走镲的高通：一点点宽的噪声，跟着尾巴落
+             "noise": [{"filter": "highpass", "hz": 700, "q": 0.7, "decay": 1.8, "level": 0.008}]},
+        ], level_db=6.0)
+
+
+# —— 808 ——
+# 参考：Michael Fischer 1994 年从一台 TR-808（序列号 103852）上直接录的那套采样（116 个，旋钮位置写在文件名里），旋钮都在中间的那些。
+# 录音只用来量，不进库。量法和对照在 local/notes/808-鼓机.md。搭法起初照 io-808（Vincent Riemer，MIT），数都换成了量出来的。
+# 六个脉冲振荡器（从吊镲、开镲的谱线里找的）；牛铃用的就是其中 558.5 和 823.8 两个。第一个是方波，另外五个占空比偏 3.5%（它们高处的线偶数次强）。
+B808 = [346.9, 486.5, 558.5, 630.6, 823.8, 852.0]
+D808 = [0.5, 0.465, 0.465, 0.46, 0.46, 0.465]
+def m808(bands, hp, lp=0, hiss=0.18, level=1.0):
+    return {"hz": B808, "duties": D808, "bands": bands, "highpass": hp, "lowpass": lp, "level": level, "jitter": 0.011, "hiss": hiss, "hiss_hz": 20000}
+def tom(hz, decay, start=0.4):   # 通鼓、康加：一个音（起头高一点点），带一点二次泛音和很轻的一层噪声
+    # 参考的通鼓不是纯正弦：基音上面每半个倍频程都有 −30 dB 上下的东西（二到五次泛音）
+    return {"tones": [{"hz": hz, "bend": start, "bend_s": 0.02, "decay": decay, "level": 1.0}] + [{"hz": k * hz, "decay": decay * 0.7, "level": lv} for k, lv in ((2, 0.04), (3, 0.035), (4, 0.03), (5, 0.022))],
+            "noise": [{"filter": "lowpass", "hz": 700, "q": 0.7, "decay": decay * 0.6, "level": 0.05}]}
+# 各件的音量：参考那套是每件的音量旋钮都拧到头录的（每个文件的峰值差不多一样高）。头一版我没管各件之间的比例，军鼓最响、底鼓和通鼓低 5–8 dB、
+# 镲低十几 dB。现在照"旋钮都到头"来：鼓（底鼓、军鼓、通鼓、康加、拍手、边击）峰值一样高；镲、牛铃、响棒、沙锤比它们低 4 dB（自己定的，不然镲太抢）。
+LEVEL808 = {"kick": 4.3, "snare": -3.5, "rim": 3.3, "clap": 12.3, "tom_low": 4.5, "tom_mid": 4.5, "tom_high": 4.5, "conga_low": 4.2, "conga_mute": 4.3, "conga_high": 4.2,
+            "hat": 13.0, "open_hat": 17.5, "crash": 17.0, "cowbell": 4.2, "clave": 0.6, "maracas": -0.4}
+LEVEL808_ALL = 0.3
+def levelled(pieces):
+    for p in pieces:
+        p["level_db"] = LEVEL808[p["name"]]
+    return pieces
+machine("808", "808 鼓机", "After the TR-808 (1980): the long low kick, the snare of two tones and a hiss, hats and cymbal from six pulse oscillators, the cowbell, the clap; "
+        "hip-hop, trap, electro, R&B, house. Sixteen pieces, each tunable; knobs of the machine at their middle",
+        "Measured from Michael Fischer's 1994 sample set, recorded directly from a TR-808 (serial no. 103852), the files with the knobs at their middle: "
+        "the six oscillator frequencies of hats, cymbal and cowbell from their spectral lines, pitch and decay of every drum, the spectrum and the level over time "
+        "of every piece. Compared piece by piece; what still differs is in local/notes/. The structure started from io-808 by Vincent Riemer (MIT).",
+        levelled([
+            {"name": "kick", "zh": "底鼓", "keys": [36, 35], "level_db": 3.0, "velocity": 0.6,
+             "tones": [{"hz": 50, "bend": 3.4, "bend_s": 0.035, "decay": 1.4, "level": 1.0}]},
+            {"name": "snare", "zh": "军鼓", "keys": [38, 40], "velocity": 0.7,
+             "tones": [{"hz": 172, "bend": 1.0, "bend_s": 0.003, "decay": 0.2, "level": 1.0}, {"hz": 339, "decay": 0.15, "level": 0.15}],
+             "noise": [{"filter": "bandpass", "hz": 3800, "q": 0.7, "decay": 0.2, "level": 2.4}]},
+            {"name": "rim", "zh": "边击", "keys": [37], "velocity": 0.6,
+             "tones": [{"hz": 477, "decay": 0.025, "level": 1.0}, {"hz": 924, "decay": 0.02, "level": 0.32}, {"hz": 1271, "decay": 0.02, "level": 0.12}, {"hz": 1714, "decay": 0.02, "level": 0.45},
+                       {"hz": 2160, "decay": 0.018, "level": 0.18}, {"hz": 2978, "decay": 0.015, "level": 0.1}],
+             "noise": [{"filter": "bandpass", "hz": 1500, "q": 0.3, "decay": 0.008, "level": 1.2}]},
+            {"name": "clap", "zh": "拍手", "keys": [39], "velocity": 0.7,
+             "noise": [{"filter": "bandpass", "hz": 1000, "q": 1.5, "decay": 0.16, "decay2": 1.3, "mix2": 0.08, "level": 1.6, "bursts": 3, "burst_ms": 12}]},
+            {"name": "tom_low", "zh": "低通鼓", "keys": [45, 41, 43], "velocity": 0.6, **tom(89, 0.6)},
+            {"name": "tom_mid", "zh": "中通鼓", "keys": [47, 48], "velocity": 0.6, **tom(136, 0.4)},
+            {"name": "tom_high", "zh": "高通鼓", "keys": [50], "velocity": 0.6, **tom(190, 0.3)},
+            {"name": "conga_low", "zh": "低康加", "keys": [64], "velocity": 0.6, "tones": [{"hz": 201, "decay": 0.53, "level": 1.0}]},
+            {"name": "conga_mute", "zh": "中康加", "keys": [62], "velocity": 0.6, "tones": [{"hz": 281, "decay": 0.27, "level": 1.0}]},
+            {"name": "conga_high", "zh": "高康加", "keys": [63], "velocity": 0.6, "tones": [{"hz": 413, "decay": 0.24, "level": 1.0}]},
+            {"name": "hat", "zh": "闭镲", "keys": [42, 44], "choke": "hat", "velocity": 0.7, "level_db": 8.0,
+             # 头 30 毫秒里参考有三四成的能量挤在 6.5–7 kHz（一个窄的共鸣），不是平着铺开的：一路底（高通）加一路 6.8 kHz 上下的窄带通
+             "metal": m808([{"filter": "highpass", "hz": 7200, "q": 1.0, "order": 2, "level": 1.0, "decay": 0.125},
+                            {"filter": "bandpass", "hz": 6800, "q": 8, "level": 1.5, "decay": 0.125}], 4500)},
+            {"name": "open_hat", "zh": "开镲", "keys": [46], "choke": "hat", "gate": 0.36, "velocity": 0.7, "level_db": 7.0,
+             "metal": m808([{"filter": "highpass", "hz": 7200, "q": 1.0, "order": 2, "level": 1.0, "decay": 0.2, "decay2": 1.9, "mix2": 0.8},
+                            {"filter": "bandpass", "hz": 6700, "q": 12, "level": 3.6, "decay": 0.2, "decay2": 1.9, "mix2": 0.8},
+                            {"filter": "highpass", "hz": 10000, "q": 0.8, "order": 2, "level": 0.2, "decay": 0.2, "decay2": 1.9, "mix2": 0.8},
+                            {"filter": "bandpass", "hz": 8500, "q": 8, "level": -1.6, "decay": 0.2, "decay2": 1.9, "mix2": 0.8}], 4500)},
+            {"name": "crash", "zh": "吊镲", "keys": [49, 51, 57], "velocity": 0.7, "level_db": 6.0,
+             "metal": m808([{"filter": "highpass", "hz": 6000, "q": 1.0, "order": 2, "level": 1.0, "decay": 0.22, "decay2": 2.6, "mix2": 0.3},
+                            {"filter": "bandpass", "hz": 6800, "q": 14, "level": 2.0, "decay": 0.22, "decay2": 2.6, "mix2": 0.3},
+                            {"filter": "highpass", "hz": 2800, "q": 0.7, "decay": 4.0, "level": 0.14}], 1500)},
+            {"name": "cowbell", "zh": "牛铃", "keys": [56], "velocity": 0.6, "level_db": 2.0,
+             "metal": {"hz": [558.5, 823.8], "duty": 0.5, "bands": [{"filter": "bandpass", "hz": 900, "q": 3.0, "decay": 0.06, "decay2": 0.75, "mix2": 0.2}], "highpass": 0, "level": 1.0}},
+            {"name": "clave", "zh": "响棒", "keys": [75], "velocity": 0.6, "tones": [{"hz": 2422, "decay": 0.065, "level": 1.0}]},
+            {"name": "maracas", "zh": "沙锤", "keys": [70], "velocity": 0.7, "gate": 0.012, "noise": [{"filter": "highpass", "hz": 7000, "q": 1.0, "decay": 0.12, "level": 0.8}]},
+        ]), level_db=LEVEL808_ALL,
+        source={"title": "Synthesis recipes written for muser, no samples; the structure after io-808 by Vincent Riemer (https://github.com/vincentriemer/io-808)",
+                "author": "cloudbeer; io-808 (c) 2016 Vincent Riemer", "license": "MIT"})

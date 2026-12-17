@@ -1,0 +1,31 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "anthem-stack",
+ "zh": "叠起来的主音",
+ "description": "Anthem stack: three instruments in one - the supersaw, the pluck an octave above it for an edge on every note, and an 808 under everything below middle C. One hand plays a whole drop",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "base": "yinse:synth/cloudbeer/supersaw"
+  },
+  {
+   "base": "yinse:synth/cloudbeer/pluck",
+   "transpose": 12,
+   "gain_db": -5
+  },
+  {
+   "base": "yinse:synth/cloudbeer/808-bass",
+   "transpose": -12,
+   "gain_db": -4,
+   "keys": [
+    0,
+    59
+   ]
+  }
+ ],
+ "level_db": -1.7
+}

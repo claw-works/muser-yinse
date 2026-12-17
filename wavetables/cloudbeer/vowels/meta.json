@@ -1,0 +1,19 @@
+{
+  "name": "vowels",
+  "owner": "cloudbeer",
+  "zh": "元音",
+  "family": "wavetable",
+  "description": "Five vowel-like frames in a row (roughly a, o, e, i, u: two formant bumps each, on a 110 Hz fundamental). Swept, it talks",
+  "frames": 5,
+  "frame": 2048,
+  "bright": "none",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "48 harmonics per frame with two Gaussian bumps at the formant frequencies of five vowels; five frames."
+  }
+}

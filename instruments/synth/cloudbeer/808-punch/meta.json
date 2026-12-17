@@ -1,0 +1,23 @@
+{
+  "name": "808-punch",
+  "owner": "cloudbeer",
+  "zh": "808 硬的",
+  "family": "synth",
+  "description": "808 punch: short and hard - a deep knock (the pitch falls an octave in a few hundredths of a second), driven into the filter until it barks, gone within a beat; trap and drill where the 808 is the kick. Overlapping notes slide",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "With another table it is a short distorted bass of another kind."
+  },
+  "macros": {
+    "dirt": "more harmonics before the drive: a harder bark"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "symetric",
+  "owner": "akwf",
+  "zh": "AKWF 对称",
+  "family": "wavetable",
+  "description": "AKWF symmetric waves: 17 one-cycle waves, sorted from dull to bright (the centre of the spectrum goes from harmonic 1.0 to 8.4)",
+  "frames": 17,
+  "frame": 600,
+  "bright": "up",
+  "source": {
+    "title": "Adventure Kid Waveforms (AKWF)",
+    "author": "Kristoffer Ekstrand (Adventure Kid)",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE",
+    "folder": "AKWF/AKWF_symetric"
+  },
+  "made": {
+    "notes": "One file = one frame of 600 samples, as in the source; DC removed, every frame at the same peak, frames sorted by brightness. `files` lists the source file of each frame in order.",
+    "files": [
+      "AKWF_symetric_0009.wav",
+      "AKWF_symetric_0002.wav",
+      "AKWF_symetric_0014.wav",
+      "AKWF_symetric_0016.wav",
+      "AKWF_symetric_0015.wav",
+      "AKWF_symetric_0012.wav",
+      "AKWF_symetric_0013.wav",
+      "AKWF_symetric_0011.wav",
+      "AKWF_symetric_0005.wav",
+      "AKWF_symetric_0017.wav",
+      "AKWF_symetric_0001.wav",
+      "AKWF_symetric_0007.wav",
+      "AKWF_symetric_0008.wav",
+      "AKWF_symetric_0010.wav",
+      "AKWF_symetric_0006.wav",
+      "AKWF_symetric_0003.wav",
+      "AKWF_symetric_0004.wav"
+    ]
+  }
+}

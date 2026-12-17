@@ -1,0 +1,19 @@
+{
+  "name": "basic",
+  "owner": "cloudbeer",
+  "zh": "基本波形",
+  "family": "wavetable",
+  "description": "The four basic shapes, one frame each: sine (position 0), triangle (1/3), saw (2/3), square (1). Between them the shapes cross-fade",
+  "frames": 4,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Sine by formula; triangle, saw and square summed from their harmonics up to the 1023rd."
+  }
+}

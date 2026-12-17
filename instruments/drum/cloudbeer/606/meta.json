@@ -1,0 +1,18 @@
+{
+  "name": "606",
+  "owner": "cloudbeer",
+  "zh": "606 鼓机",
+  "family": "drum",
+  "description": "After the TR-606 (1981): thin, crisp, a little toy-like - the short kick, the snappy snare, the hats made of six pulse oscillators; acid, electro, synth-pop, anything that wants a light machine under it. Seven pieces, each tunable",
+  "source": {
+    "title": "Written for muser: synthesis recipes, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "measured": true,
+  "basis": "Measured from the 'Drum Machines - 606' instrument of the Kontakt factory library (single hits rendered key by key): the six oscillator frequencies of the hats and the cymbal from their spectral lines, the pitch and decay of kick, snare and toms, the decay of every band. Compared piece by piece; the comparison and what still differs are in local/notes/.",
+  "made": {
+    "date": "2026-12-16",
+    "notes": "Each piece: tones, pulse oscillators through band-passes, filtered noise; numbers fitted to measurements."
+  }
+}

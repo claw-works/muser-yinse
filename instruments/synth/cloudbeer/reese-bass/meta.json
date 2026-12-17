@@ -1,0 +1,23 @@
+{
+  "name": "reese-bass",
+  "owner": "cloudbeer",
+  "zh": "Reese 贝斯",
+  "family": "synth",
+  "description": "Reese bass: two detuned saws beating against each other under a low-pass that drifts slowly; drum and bass, garage. Mono with glide",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any table rich in harmonics; the beating comes from the detune, not from the table."
+  },
+  "macros": {
+    "growl": "opens the filter"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}
