@@ -14,7 +14,7 @@
     "note": "Each layer's tables can be swapped: table1 is the supersaw's; write 2.table1 for the pluck's."
   },
   "macros": {
-    "bright": "opens the supersaw",
+    "open": "opens the supersaw",
     "length": "lets the pluck ring"
   },
   "made": {

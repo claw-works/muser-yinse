@@ -4,6 +4,7 @@
  "name": "808-sub",
  "zh": "808 纯低音",
  "description": "808 sub: the clean one - a pure sine with a small knock that rings long and stays out of the way; under a busy beat, R&B, the slides of drill. Overlapping notes slide",
+ "kind": "bass",
  "range": [
   24,
   55

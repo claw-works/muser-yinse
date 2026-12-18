@@ -4,6 +4,7 @@
  "name": "growl-bass",
  "zh": "Growl 贝斯",
  "description": "Growl bass: a table of vowels swept by an LFO once a beat, hard-synced and pushed into the filter; the talking, snarling bass of dubstep and neuro",
+ "kind": "bass",
  "range": [
   24,
   60

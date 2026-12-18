@@ -14,7 +14,7 @@
     "note": "Any table: the squeeze plays it in a part of the cycle and leaves the rest silent, which thins and animates whatever is there."
   },
   "macros": {
-    "width": "how thin the pulse gets"
+    "squeeze": "how thin the pulse gets"
   },
   "made": {
     "date": "2026-12-14",

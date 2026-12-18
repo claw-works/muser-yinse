@@ -14,7 +14,7 @@
     "note": "Made for swapping: any two tables with some movement in them. Table 1 is the upper voice, table 2 sounds an octave lower."
   },
   "macros": {
-    "motion": "how far table 1 travels"
+    "travel": "how far table 1 travels"
   },
   "made": {
     "date": "2026-12-14",

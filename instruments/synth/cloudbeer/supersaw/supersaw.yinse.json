@@ -4,6 +4,7 @@
  "name": "supersaw",
  "zh": "超级锯齿",
  "description": "Supersaw: two stacks of seven detuned saws an octave apart, wide. Trance and EDM leads and chords",
+ "kind": "lead",
  "range": [
   36,
   96
@@ -56,7 +57,7 @@
    "value": 0.0
   },
   {
-   "name": "bright",
+   "name": "open",
    "value": 0.0
   }
  ],
@@ -72,7 +73,7 @@
    "amount": 0.6
   },
   {
-   "source": "bright",
+   "source": "open",
    "target": "filter.cutoff",
    "amount": 2.0
   },

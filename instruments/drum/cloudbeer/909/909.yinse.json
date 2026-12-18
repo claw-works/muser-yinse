@@ -1,0 +1,416 @@
+{
+ "format": "muser-yinse-drum",
+ "version": 1,
+ "name": "909",
+ "zh": "909 鼓机",
+ "description": "After the TR-909 (1983), the drums: the kick that drops two octaves in a twentieth of a second, the bright snare, toms, clap and rim shot; house, techno, trance. Eleven pieces. Its hats and cymbals were samples of real cymbals in the machine: here they are the cymbals of a real kit in this library under the 909's envelopes",
+ "level_db": -1.5,
+ "pieces": [
+  {
+   "name": "kick",
+   "zh": "底鼓",
+   "keys": [
+    36,
+    35
+   ],
+   "velocity": 0.6,
+   "tones": [
+    {
+     "hz": 43.5,
+     "bend": 23.0,
+     "bend_s": 0.028,
+     "decay": 0.8,
+     "level": 1.0
+    },
+    {
+     "hz": 160,
+     "bend": 2.0,
+     "bend_s": 0.02,
+     "decay": 0.045,
+     "level": 0.8
+    },
+    {
+     "hz": 87,
+     "bend": 25.5,
+     "bend_s": 0.024,
+     "decay": 0.5,
+     "level": 0.07
+    },
+    {
+     "hz": 130.5,
+     "bend": 25.5,
+     "bend_s": 0.024,
+     "decay": 0.5,
+     "level": 0.09
+    },
+    {
+     "hz": 87,
+     "bend": 25.5,
+     "bend_s": 0.024,
+     "decay": 0.07,
+     "level": 0.4
+    },
+    {
+     "hz": 130.5,
+     "bend": 25.5,
+     "bend_s": 0.024,
+     "decay": 0.06,
+     "level": 0.15
+    }
+   ],
+   "noise": [
+    {
+     "filter": "bandpass",
+     "hz": 1500,
+     "q": 0.3,
+     "decay": 0.012,
+     "level": 0.5
+    }
+   ],
+   "level_db": 2.1
+  },
+  {
+   "name": "snare",
+   "zh": "军鼓",
+   "keys": [
+    38,
+    40
+   ],
+   "gate": 0.11,
+   "gate_release": 0.03,
+   "velocity": 0.7,
+   "tones": [
+    {
+     "hz": 182,
+     "bend": 14.5,
+     "bend_s": 0.005,
+     "decay": 0.28,
+     "level": 1.0
+    },
+    {
+     "hz": 360,
+     "bend": 14.5,
+     "bend_s": 0.005,
+     "decay": 0.2,
+     "level": 0.4
+    }
+   ],
+   "noise": [
+    {
+     "filter": "bandpass",
+     "hz": 5500,
+     "q": 0.6,
+     "decay": 0.28,
+     "level": 5.0
+    },
+    {
+     "filter": "bandpass",
+     "hz": 1500,
+     "q": 0.5,
+     "decay": 0.28,
+     "level": 1.2
+    }
+   ],
+   "level_db": -4.0
+  },
+  {
+   "name": "rim",
+   "zh": "边击",
+   "keys": [
+    37
+   ],
+   "velocity": 0.6,
+   "tones": [
+    {
+     "hz": 215,
+     "decay": 0.09,
+     "level": 1.0
+    },
+    {
+     "hz": 170,
+     "decay": 0.09,
+     "level": 0.5
+    },
+    {
+     "hz": 497,
+     "decay": 0.09,
+     "level": 0.6
+    },
+    {
+     "hz": 480,
+     "decay": 0.09,
+     "level": 0.4
+    },
+    {
+     "hz": 528,
+     "decay": 0.08,
+     "level": 0.3
+    },
+    {
+     "hz": 809,
+     "decay": 0.07,
+     "level": 0.2
+    },
+    {
+     "hz": 1040,
+     "decay": 0.06,
+     "level": 0.15
+    }
+   ],
+   "noise": [
+    {
+     "filter": "bandpass",
+     "hz": 2500,
+     "q": 0.3,
+     "decay": 0.02,
+     "level": 0.25
+    }
+   ],
+   "level_db": -1.7
+  },
+  {
+   "name": "clap",
+   "zh": "拍手",
+   "keys": [
+    39
+   ],
+   "velocity": 0.7,
+   "noise": [
+    {
+     "filter": "bandpass",
+     "hz": 850,
+     "q": 1.0,
+     "decay": 0.1,
+     "decay2": 0.75,
+     "mix2": 0.2,
+     "level": 1.6,
+     "bursts": 3,
+     "burst_ms": 11
+    }
+   ],
+   "level_db": 13.2
+  },
+  {
+   "name": "tom_low",
+   "zh": "低通鼓",
+   "keys": [
+    45,
+    41,
+    43
+   ],
+   "velocity": 0.6,
+   "gate": 0.17,
+   "gate_release": 0.15,
+   "tones": [
+    {
+     "hz": 85,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 1.0
+    },
+    {
+     "hz": 170,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.6,
+     "level": 0.2
+    },
+    {
+     "hz": 255,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.5,
+     "level": 0.24
+    },
+    {
+     "hz": 57.800000000000004,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 0.3
+    }
+   ],
+   "noise": [
+    {
+     "filter": "lowpass",
+     "hz": 900,
+     "q": 0.7,
+     "decay": 0.03,
+     "level": 0.2
+    }
+   ],
+   "level_db": 3.9
+  },
+  {
+   "name": "tom_mid",
+   "zh": "中通鼓",
+   "keys": [
+    47,
+    48
+   ],
+   "velocity": 0.6,
+   "gate": 0.16,
+   "gate_release": 0.15,
+   "tones": [
+    {
+     "hz": 105,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 1.0
+    },
+    {
+     "hz": 210,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.6,
+     "level": 0.2
+    },
+    {
+     "hz": 315,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.5,
+     "level": 0.24
+    },
+    {
+     "hz": 71.4,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 0.3
+    }
+   ],
+   "noise": [
+    {
+     "filter": "lowpass",
+     "hz": 900,
+     "q": 0.7,
+     "decay": 0.03,
+     "level": 0.2
+    }
+   ],
+   "level_db": 3.9
+  },
+  {
+   "name": "tom_high",
+   "zh": "高通鼓",
+   "keys": [
+    50
+   ],
+   "velocity": 0.6,
+   "gate": 0.15,
+   "gate_release": 0.15,
+   "tones": [
+    {
+     "hz": 128,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 1.0
+    },
+    {
+     "hz": 256,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.6,
+     "level": 0.2
+    },
+    {
+     "hz": 384,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.5,
+     "level": 0.24
+    },
+    {
+     "hz": 87.04,
+     "bend": 3.6,
+     "bend_s": 0.03,
+     "decay": 0.75,
+     "level": 0.3
+    }
+   ],
+   "noise": [
+    {
+     "filter": "lowpass",
+     "hz": 900,
+     "q": 0.7,
+     "decay": 0.03,
+     "level": 0.2
+    }
+   ],
+   "level_db": 3.9
+  },
+  {
+   "name": "hat",
+   "zh": "闭镲",
+   "keys": [
+    42,
+    44
+   ],
+   "choke": "hat",
+   "velocity": 0.7,
+   "level_db": 4.6,
+   "borrow": {
+    "instrument": "yinse:kit/muldjord/rock-kit",
+    "key": 42,
+    "decay": 0.14,
+    "highpass": 500
+   }
+  },
+  {
+   "name": "open_hat",
+   "zh": "开镲",
+   "keys": [
+    46
+   ],
+   "choke": "hat",
+   "gate": 0.19,
+   "gate_release": 0.05,
+   "velocity": 0.7,
+   "level_db": -0.5,
+   "borrow": {
+    "instrument": "yinse:kit/muldjord/rock-kit",
+    "key": 46,
+    "decay": 1.2,
+    "highpass": 500
+   }
+  },
+  {
+   "name": "crash",
+   "zh": "吊镲",
+   "keys": [
+    49,
+    57
+   ],
+   "gate": 0.68,
+   "gate_release": 0.12,
+   "velocity": 0.7,
+   "level_db": 2.1,
+   "borrow": {
+    "instrument": "yinse:kit/muldjord/rock-kit",
+    "key": 49,
+    "decay": 6.0,
+    "highpass": 900
+   }
+  },
+  {
+   "name": "ride",
+   "zh": "叮叮镲",
+   "keys": [
+    51,
+    53
+   ],
+   "velocity": 0.7,
+   "level_db": 4.7,
+   "borrow": {
+    "instrument": "yinse:kit/muldjord/rock-kit",
+    "key": 51,
+    "decay": 2.5,
+    "highpass": 1800
+   }
+  }
+ ]
+}

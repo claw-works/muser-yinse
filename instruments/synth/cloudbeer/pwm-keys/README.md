@@ -19,7 +19,7 @@ Another wavetable: **loose**. Any table: the squeeze plays it in a part of the c
 
 | macro | at first | what it does |
 |---|---|---|
-| `width` | 0 | how thin the pulse gets |
+| `squeeze` | 0 | how thin the pulse gets |
 
 Write them in `instrument_params`, or automate them (`"target": "instrument", "param": "<macro>"`).
 

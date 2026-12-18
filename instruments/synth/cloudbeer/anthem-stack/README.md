@@ -20,7 +20,7 @@ Another wavetable: **loose**. Each layer's tables can be swapped: table1 is the 
 
 | macro | what it does |
 |---|---|
-| `bright` | opens the supersaw |
+| `open` | opens the supersaw |
 | `length` | lets the pluck ring |
 
 Write them in `instrument_params`, or automate them. A macro reaches every layer that has it; `2.<macro>` reaches the second layer only.

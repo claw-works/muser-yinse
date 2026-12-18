@@ -4,6 +4,7 @@
  "name": "sync-sweep-bass",
  "zh": "同步扫动贝斯",
  "description": "Sync-sweep bass: a saw locked to a second oscillator at the note's pitch while its own pitch falls from two octaves up - the tearing, vowel-like sweep of oscillator sync, as a bass. Electro, techno, breaks",
+ "kind": "bass",
  "range": [
   24,
   60

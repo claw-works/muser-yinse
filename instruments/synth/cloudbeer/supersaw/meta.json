@@ -15,7 +15,7 @@
   },
   "macros": {
     "detune": "spreads the stacks further apart",
-    "bright": "opens the filter"
+    "open": "opens the filter"
   },
   "made": {
     "date": "2026-12-14",

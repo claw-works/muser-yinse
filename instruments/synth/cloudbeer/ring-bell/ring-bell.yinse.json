@@ -4,6 +4,7 @@
  "name": "ring-bell",
  "zh": "环形调制的钟",
  "description": "Ring-modulated bell: two sines multiplied, a fifth and a bit apart, so what sounds is their sum and difference - clangorous, between a bell and a gong. Gamelan-like melodies, alarms, glassy accents",
+ "kind": "bell",
  "range": [
   48,
   96

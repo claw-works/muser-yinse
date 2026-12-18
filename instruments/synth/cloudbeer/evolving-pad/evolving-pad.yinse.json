@@ -4,6 +4,7 @@
  "name": "evolving-pad",
  "zh": "流动的铺底",
  "description": "Evolving pad: two tables moving slowly against each other, five voices each, a slow swell in; ambient, film, chords under a vocal",
+ "kind": "pad",
  "range": [
   36,
   96
@@ -70,7 +71,7 @@
  ],
  "macros": [
   {
-   "name": "motion",
+   "name": "travel",
    "value": 0.5
   }
  ],
@@ -91,7 +92,7 @@
    "amount": 0.6
   },
   {
-   "source": "motion",
+   "source": "travel",
    "target": "osc1.position",
    "amount": 0.4
   }

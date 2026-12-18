@@ -1,0 +1,109 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "aurora-pad",
+ "zh": "极光铺底",
+ "description": "Aurora pad: the evolving pad through a chorus, and above it a glass voice an octave up whose echoes come back another octave higher (a shimmer). Both feed a six-second hall on the side. Ambient, film, long chords",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "base": "yinse:synth/cloudbeer/evolving-pad",
+   "effects": [
+    {
+     "type": "chorus",
+     "rate_hz": 0.3,
+     "depth_ms": 4,
+     "mix": 0.4,
+     "voices": 4
+    }
+   ],
+   "send": 0.45
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/glass"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "level": 0.5,
+     "position": 0.6,
+     "octave": 1,
+     "unison": {
+      "voices": 3,
+      "detune": 0.1,
+      "blend": 0.7,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 5200,
+    "resonance": 0.05,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 1.6,
+     "decay": 1.0,
+     "sustain": 0.8,
+     "release": 2.4,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.07,
+     "retrigger": false
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.35
+    }
+   ],
+   "voice": {
+    "polyphony": 10
+   },
+   "gain_db": -9,
+   "effects": [
+    {
+     "type": "granular_delay",
+     "position_ms": 320,
+     "spray_ms": 120,
+     "grain_ms": 110,
+     "density_hz": 24,
+     "pitch_semitones": 12,
+     "mix": 0.6
+    }
+   ],
+   "send": 0.5,
+   "send_pre": true
+  }
+ ],
+ "effects": [
+  {
+   "type": "widener",
+   "width": 1.4,
+   "bass_mono_hz": 150
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 6.0,
+   "size": 0.92,
+   "damping": 0.4
+  }
+ ],
+ "level_db": -4.0
+}

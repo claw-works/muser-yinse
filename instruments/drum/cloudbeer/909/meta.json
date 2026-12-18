@@ -1,0 +1,18 @@
+{
+  "name": "909",
+  "owner": "cloudbeer",
+  "zh": "909 鼓机",
+  "family": "drum",
+  "description": "After the TR-909 (1983), the drums: the kick that drops two octaves in a twentieth of a second, the bright snare, toms, clap and rim shot; house, techno, trance. Eleven pieces. Its hats and cymbals were samples of real cymbals in the machine: here they are the cymbals of a real kit in this library under the 909's envelopes",
+  "source": {
+    "title": "Synthesis recipes written for muser, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "measured": true,
+  "basis": "Measured from the 'TR-909 Detroit' samples (oramics/sampled; a TR-909 recorded through API and Neve preamps, so with their colour): pitch and decay of kick, snare, toms and rim shot, the spectrum and the level over time of every piece. The mid tom is not in that set: it sits between the two that are. Hats, crash and ride borrow the cymbals of yinse:kit/muldjord/rock-kit (partials measured from recordings), shaped with the decays and gates measured from the same samples. That kit is CC-BY-4.0 (MuldjordKit by Lars Muldjord, DrumGizmo.org; FreePats version): music made with this 909's cymbals owes it the credit.",
+  "made": {
+    "date": "2026-12-16",
+    "notes": "Each piece: tones, pulse oscillators through band-passes, filtered noise; numbers fitted to measurements."
+  }
+}

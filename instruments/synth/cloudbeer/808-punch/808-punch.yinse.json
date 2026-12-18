@@ -4,6 +4,7 @@
  "name": "808-punch",
  "zh": "808 硬的",
  "description": "808 punch: short and hard - a deep knock (the pitch falls an octave in a few hundredths of a second), driven into the filter until it barks, gone within a beat; trap and drill where the 808 is the kick. Overlapping notes slide",
+ "kind": "bass",
  "range": [
   24,
   55

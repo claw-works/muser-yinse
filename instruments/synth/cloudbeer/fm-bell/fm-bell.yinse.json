@@ -4,6 +4,7 @@
  "name": "fm-bell",
  "zh": "调频钟",
  "description": "FM bell: a sine whose phase is driven by a second sine a twelfth and more above it, the drive falling away as the note rings; bells, electric-piano-like keys, music boxes",
+ "kind": "bell",
  "range": [
   48,
   108

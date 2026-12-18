@@ -4,6 +4,7 @@
  "name": "sync-lead",
  "zh": "同步主音",
  "description": "Sync lead: a saw hard-synced, the sweep of the sync following an envelope, with glide and a late vibrato; the screaming lead of electro and synthwave",
+ "kind": "lead",
  "range": [
   48,
   96

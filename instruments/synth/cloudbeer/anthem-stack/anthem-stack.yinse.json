@@ -4,6 +4,7 @@
  "name": "anthem-stack",
  "zh": "叠起来的主音",
  "description": "Anthem stack: three instruments in one - the supersaw, the pluck an octave above it for an edge on every note, and an 808 under everything below middle C. One hand plays a whole drop",
+ "kind": "lead",
  "range": [
   36,
   96

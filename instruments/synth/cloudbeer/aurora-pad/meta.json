@@ -1,0 +1,23 @@
+{
+  "name": "aurora-pad",
+  "owner": "cloudbeer",
+  "zh": "极光铺底",
+  "family": "synth",
+  "description": "Aurora pad: the evolving pad through a chorus, and above it a glass voice an octave up whose echoes come back another octave higher (a shimmer). Both feed a six-second hall on the side. Ambient, film, long chords",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "table1 / table2 are the pad's two tables; 2.table1 is the glass voice on top."
+  },
+  "macros": {
+    "travel": "how far the pad's table travels"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

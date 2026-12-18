@@ -2244,6 +2244,77 @@
       "kb": 8
     },
     {
+      "spec": "yinse:drum/cloudbeer/909",
+      "owner": "cloudbeer",
+      "name": "909",
+      "zh": "909 鼓机",
+      "description": "After the TR-909 (1983), the drums: the kick that drops two octaves in a twentieth of a second, the bright snare, toms, clap and rim shot; house, techno, trance. Eleven pieces. Its hats and cymbals were samples of real cymbals in the machine: here they are the cymbals of a real kit in this library under the 909's envelopes",
+      "license": "Apache-2.0",
+      "range": [
+        35,
+        57
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick",
+          "底鼓"
+        ],
+        [
+          37,
+          "rim",
+          "边击"
+        ],
+        [
+          38,
+          "snare",
+          "军鼓"
+        ],
+        [
+          39,
+          "clap",
+          "拍手"
+        ],
+        [
+          42,
+          "hat",
+          "闭镲"
+        ],
+        [
+          45,
+          "tom_low",
+          "低通鼓"
+        ],
+        [
+          46,
+          "open_hat",
+          "开镲"
+        ],
+        [
+          47,
+          "tom_mid",
+          "中通鼓"
+        ],
+        [
+          49,
+          "crash",
+          "吊镲"
+        ],
+        [
+          50,
+          "tom_high",
+          "高通鼓"
+        ],
+        [
+          51,
+          "ride",
+          "叮叮镲"
+        ]
+      ],
+      "kb": 6
+    },
+    {
       "spec": "yinse:kit/cdm/gamelan-percussion",
       "owner": "cdm",
       "name": "gamelan-percussion",
@@ -5755,6 +5826,7 @@
         55
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/warm-sine"
       ],
@@ -5776,6 +5848,7 @@
         55
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/warm-sine"
       ],
@@ -5797,6 +5870,7 @@
         55
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/warm-sine"
       ],
@@ -5816,9 +5890,10 @@
         96
       ],
       "articulations": [],
+      "kind": "lead",
       "tables": [],
       "macros": [
-        "bright",
+        "open",
         "length"
       ],
       "swap": "loose",
@@ -5826,6 +5901,54 @@
         "yinse:synth/cloudbeer/supersaw",
         "yinse:synth/cloudbeer/pluck",
         "yinse:synth/cloudbeer/808-bass"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/aurora-pad",
+      "owner": "cloudbeer",
+      "name": "aurora-pad",
+      "zh": "极光铺底",
+      "description": "Aurora pad: the evolving pad through a chorus, and above it a glass voice an octave up whose echoes come back another octave higher (a shimmer). Both feed a six-second hall on the side. Ambient, film, long chords",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "travel"
+      ],
+      "swap": "loose",
+      "layers": [
+        "yinse:synth/cloudbeer/evolving-pad",
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/dub-pluck",
+      "owner": "cloudbeer",
+      "name": "dub-pluck",
+      "zh": "回声拨弦",
+      "description": "Dub pluck: the pluck with a dark echo on the dotted eighth that jumps from side to side, a clean sub under everything below E3, and a slow phaser into a hall on the side (fed from before the echo, so the hall stays clear). Dub, reggae stabs, techno chords",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "layers": [
+        "yinse:synth/cloudbeer/pluck",
+        "yinse:synth/cloudbeer/808-sub"
       ],
       "kb": 1
     },
@@ -5841,12 +5964,13 @@
         96
       ],
       "articulations": [],
+      "kind": "pad",
       "tables": [
         "yinse:wavetable/cloudbeer/glass",
         "yinse:wavetable/cloudbeer/hollow"
       ],
       "macros": [
-        "motion"
+        "travel"
       ],
       "swap": "loose",
       "kb": 2
@@ -5863,6 +5987,7 @@
         108
       ],
       "articulations": [],
+      "kind": "bell",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
@@ -5871,6 +5996,30 @@
       ],
       "swap": "tight",
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/glass-choir",
+      "owner": "cloudbeer",
+      "name": "glass-choir",
+      "zh": "玻璃合唱",
+      "description": "Glass choir: a slow choir of voice-like waves, nine voices wide, with ring-modulated bells an octave above that are heard mostly as their scattered, pitched echoes. A long bright hall on the side. Intros, endings, the quiet part",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null,
+        "yinse:synth/cloudbeer/ring-bell"
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/growl-bass",
@@ -5884,6 +6033,7 @@
         60
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/vowels",
         "yinse:wavetable/cloudbeer/basic"
@@ -5906,6 +6056,7 @@
         96
       ],
       "articulations": [],
+      "kind": "pluck",
       "tables": [
         "yinse:wavetable/cloudbeer/saw-open"
       ],
@@ -5927,11 +6078,12 @@
         96
       ],
       "articulations": [],
+      "kind": "keys",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
       "macros": [
-        "width"
+        "squeeze"
       ],
       "swap": "loose",
       "kb": 2
@@ -5948,6 +6100,7 @@
         60
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
@@ -5969,6 +6122,7 @@
         96
       ],
       "articulations": [],
+      "kind": "bell",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
@@ -5990,12 +6144,13 @@
         96
       ],
       "articulations": [],
+      "kind": "lead",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
       "macros": [
         "detune",
-        "bright"
+        "open"
       ],
       "swap": "loose",
       "kb": 1
@@ -6012,6 +6167,7 @@
         96
       ],
       "articulations": [],
+      "kind": "lead",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
@@ -6033,6 +6189,7 @@
         60
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/basic"
       ],
@@ -6041,6 +6198,28 @@
       ],
       "swap": "loose",
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/tape-keys",
+      "owner": "cloudbeer",
+      "name": "tape-keys",
+      "zh": "磁带电钢",
+      "description": "Tape keys: an electric-piano table with a tremolo that goes from side to side; played hard, an FM bell joins on top (the tine). The whole thing through a worn tape, a small room on the side. Lo-fi, neo-soul chords",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [],
+      "swap": "loose",
+      "layers": [
+        null,
+        "yinse:synth/cloudbeer/fm-bell"
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/wobble-bass",
@@ -6054,6 +6233,7 @@
         60
       ],
       "articulations": [],
+      "kind": "bass",
       "tables": [
         "yinse:wavetable/cloudbeer/sine-to-square"
       ],

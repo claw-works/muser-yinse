@@ -4,6 +4,7 @@
  "name": "808-bass",
  "zh": "808 贝斯",
  "description": "808 bass: a sine that drops nine semitones in the first few hundredths of a second (the knock) and then rings for seconds, pushed a little into saturation; trap and hip-hop. Overlapping notes slide",
+ "kind": "bass",
  "range": [
   24,
   55

@@ -4,6 +4,7 @@
  "name": "pwm-keys",
  "zh": "脉宽键盘",
  "description": "PWM keys: a square squeezed and released by a slow LFO (pulse-width modulation) under a soft low-pass; the chorused keys and brass pads of the eighties",
+ "kind": "keys",
  "range": [
   36,
   96
@@ -72,7 +73,7 @@
  ],
  "macros": [
   {
-   "name": "width",
+   "name": "squeeze",
    "value": 0.0
   }
  ],
@@ -93,7 +94,7 @@
    "amount": 1.6
   },
   {
-   "source": "width",
+   "source": "squeeze",
    "target": "osc1.warp",
    "amount": 0.4
   }

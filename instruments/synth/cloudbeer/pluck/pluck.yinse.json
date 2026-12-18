@@ -4,6 +4,7 @@
  "name": "pluck",
  "zh": "拨弦合成音",
  "description": "Pluck: the filter snaps shut in a tenth of a second while the table falls from bright to dull with it; house and trance arpeggios, melodies",
+ "kind": "pluck",
  "range": [
   36,
   96

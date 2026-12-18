@@ -4,6 +4,7 @@
  "name": "reese-bass",
  "zh": "Reese 贝斯",
  "description": "Reese bass: two detuned saws beating against each other under a low-pass that drifts slowly; drum and bass, garage. Mono with glide",
+ "kind": "bass",
  "range": [
   24,
   60

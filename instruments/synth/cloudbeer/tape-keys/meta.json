@@ -1,0 +1,21 @@
+{
+  "name": "tape-keys",
+  "owner": "cloudbeer",
+  "zh": "磁带电钢",
+  "family": "synth",
+  "description": "Tape keys: an electric-piano table with a tremolo that goes from side to side; played hard, an FM bell joins on top (the tine). The whole thing through a worn tape, a small room on the side. Lo-fi, neo-soul chords",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "table1 is the piano's table: any table with a strong fundamental."
+  },
+  "macros": {},
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

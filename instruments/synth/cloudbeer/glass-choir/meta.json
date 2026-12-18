@@ -1,0 +1,23 @@
+{
+  "name": "glass-choir",
+  "owner": "cloudbeer",
+  "zh": "玻璃合唱",
+  "family": "synth",
+  "description": "Glass choir: a slow choir of voice-like waves, nine voices wide, with ring-modulated bells an octave above that are heard mostly as their scattered, pitched echoes. A long bright hall on the side. Intros, endings, the quiet part",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "table1 is the choir's table (any vowel-like table); the bells are the second layer."
+  },
+  "macros": {
+    "open": "opens the choir"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

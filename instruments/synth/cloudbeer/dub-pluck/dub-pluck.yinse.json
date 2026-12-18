@@ -1,0 +1,54 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "dub-pluck",
+ "zh": "回声拨弦",
+ "description": "Dub pluck: the pluck with a dark echo on the dotted eighth that jumps from side to side, a clean sub under everything below E3, and a slow phaser into a hall on the side (fed from before the echo, so the hall stays clear). Dub, reggae stabs, techno chords",
+ "kind": "pluck",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "base": "yinse:synth/cloudbeer/pluck",
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.75,
+     "feedback": 0.55,
+     "mix": 0.4,
+     "tone_hz": 2400,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.35,
+   "send_pre": true
+  },
+  {
+   "base": "yinse:synth/cloudbeer/808-sub",
+   "gain_db": -7,
+   "keys": [
+    0,
+    52
+   ]
+  }
+ ],
+ "aux": [
+  {
+   "type": "phaser",
+   "rate_hz": 0.15,
+   "feedback": 0.5,
+   "mix": 0.6,
+   "stages": 6
+  },
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.6,
+   "size": 0.7,
+   "damping": 0.55
+  }
+ ],
+ "level_db": -1.7
+}

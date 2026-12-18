@@ -55,9 +55,13 @@ WARM = table("warm-sine", "带一点泛音的正弦", "A sine that gains a littl
 # —— 模式 ——
 ENV = lambda a=0.003, d=0.2, s=1.0, r=0.08, **k: {"attack": a, "decay": d, "sustain": s, "release": r, **k}
 SAW_AT, SQ_AT = 2 / 3, 1.0
+KIND = {"supersaw": "lead", "reese-bass": "bass", "wobble-bass": "bass", "growl-bass": "bass", "pluck": "pluck", "evolving-pad": "pad", "sync-lead": "lead",
+        "808-bass": "bass", "808-sub": "bass", "808-punch": "bass", "fm-bell": "bell", "pwm-keys": "keys", "ring-bell": "bell", "sync-sweep-bass": "bass",
+        "anthem-stack": "lead", "aurora-pad": "pad", "tape-keys": "keys", "dub-pluck": "pluck", "glass-choir": "pad"}
 def synth(name, zh, desc, rng, swap, macros_doc, **body):
     d = os.path.join(ROOT, "instruments", "synth", OWNER, name); os.makedirs(d, exist_ok=True)
-    p = {"format": "muser-yinse-synth", "version": 1, "name": name, "zh": zh, "description": desc, "range": rng, **body}
+    # kind：做什么用的（选音色的时候按它分）：pad、keys、bass、lead、pluck、bell、fx
+    p = {"format": "muser-yinse-synth", "version": 1, "name": name, "zh": zh, "description": desc, "kind": KIND[name], "range": rng, **body}
     json.dump(p, open(os.path.join(d, name + ".yinse.json"), "w"), ensure_ascii=False, indent=1)
     meta = {"name": name, "owner": OWNER, "zh": zh, "family": "synth", "description": desc, "source": SRC,
             # swap：换一张波表还成不成立（loose：换什么都行；tight：靠的就是这张表，不建议换），和一句话的说明
@@ -66,13 +70,13 @@ def synth(name, zh, desc, rng, swap, macros_doc, **body):
 
 synth("supersaw", "超级锯齿", "Supersaw: two stacks of seven detuned saws an octave apart, wide. Trance and EDM leads and chords", [36, 96],
       {"fit": "loose", "note": "Any bright table works; a table with movement gives a different lead at every position (set position1 / position2)."},
-      {"detune": "spreads the stacks further apart", "bright": "opens the filter"},
+      {"detune": "spreads the stacks further apart", "open": "opens the filter"},
       tables={"a": BASIC},
       osc=[{"table": "a", "position": SAW_AT, "level": 0.7, "unison": {"voices": 7, "detune": 0.22, "blend": 0.8, "spread": 0.9}},
            {"table": "a", "position": SAW_AT, "level": 0.45, "octave": 1, "unison": {"voices": 7, "detune": 0.3, "blend": 0.85, "spread": 1.0}}],
       filter={"model": "lp12", "cutoff": 5200, "resonance": 0.1, "keytrack": 0.4},
-      env={"amp": ENV(0.008, 0.4, 0.85, 0.35)}, macros=[{"name": "detune", "value": 0.0}, {"name": "bright", "value": 0.0}],
-      mod=[{"source": "detune", "target": "osc1.detune", "amount": 0.5}, {"source": "detune", "target": "osc2.detune", "amount": 0.6}, {"source": "bright", "target": "filter.cutoff", "amount": 2.0},
+      env={"amp": ENV(0.008, 0.4, 0.85, 0.35)}, macros=[{"name": "detune", "value": 0.0}, {"name": "open", "value": 0.0}],
+      mod=[{"source": "detune", "target": "osc1.detune", "amount": 0.5}, {"source": "detune", "target": "osc2.detune", "amount": 0.6}, {"source": "open", "target": "filter.cutoff", "amount": 2.0},
            {"source": "velocity", "target": "filter.cutoff", "amount": 0.6}],
       voice={"polyphony": 8}, level_db=0.3)
 
@@ -128,16 +132,16 @@ synth("pluck", "拨弦合成音", "Pluck: the filter snaps shut in a tenth of a 
 
 synth("evolving-pad", "流动的铺底", "Evolving pad: two tables moving slowly against each other, five voices each, a slow swell in; ambient, film, chords under a vocal", [36, 96],
       {"fit": "loose", "note": "Made for swapping: any two tables with some movement in them. Table 1 is the upper voice, table 2 sounds an octave lower."},
-      {"motion": "how far table 1 travels"},
+      {"travel": "how far table 1 travels"},
       tables={"a": GLASS, "b": HOLLOW},
       osc=[{"table": "a", "level": 0.6, "position": 0.2, "unison": {"voices": 5, "detune": 0.16, "blend": 0.8, "spread": 1.0}},
            {"table": "b", "level": 0.45, "position": 0.3, "octave": -1, "unison": {"voices": 5, "detune": 0.2, "blend": 0.8, "spread": 0.9}}],
       noise={"level": 0.015, "color": "pink"},
       filter={"model": "lp12", "cutoff": 2600, "resonance": 0.1, "keytrack": 0.3},
       env={"amp": ENV(0.9, 1.5, 0.85, 1.8, curve=1)}, lfo=[{"shape": "sine", "rate": 0.09, "retrigger": False}, {"shape": "triangle", "rate": 0.13, "retrigger": False}],
-      macros=[{"name": "motion", "value": 0.5}],
+      macros=[{"name": "travel", "value": 0.5}],
       mod=[{"source": "lfo1", "target": "osc1.position", "amount": 0.4}, {"source": "lfo2", "target": "osc2.position", "amount": 0.4}, {"source": "lfo2", "target": "filter.cutoff", "amount": 0.6},
-           {"source": "motion", "target": "osc1.position", "amount": 0.4}],
+           {"source": "travel", "target": "osc1.position", "amount": 0.4}],
       voice={"polyphony": 10}, level_db=-2.9)
 
 synth("sync-lead", "同步主音", "Sync lead: a saw hard-synced, the sweep of the sync following an envelope, with glide and a late vibrato; the screaming lead of electro and synthwave", [48, 96],
@@ -200,14 +204,14 @@ synth("fm-bell", "调频钟", "FM bell: a sine whose phase is driven by a second
 
 synth("pwm-keys", "脉宽键盘", "PWM keys: a square squeezed and released by a slow LFO (pulse-width modulation) under a soft low-pass; the chorused keys and brass pads of the eighties", [36, 96],
       {"fit": "loose", "note": "Any table: the squeeze plays it in a part of the cycle and leaves the rest silent, which thins and animates whatever is there."},
-      {"width": "how thin the pulse gets"},
+      {"squeeze": "how thin the pulse gets"},
       tables={"a": BASIC},
       osc=[{"table": "a", "position": SQ_AT, "level": 0.7, "warp": {"mode": "squeeze", "amount": 0.3}, "unison": {"voices": 3, "detune": 0.09, "blend": 0.6, "spread": 0.8}},
            {"table": "a", "position": SQ_AT, "level": 0.35, "octave": -1, "warp": {"mode": "squeeze", "amount": 0.45}}],
       filter={"model": "lp24", "cutoff": 1900, "resonance": 0.15, "keytrack": 0.5},
       env={"amp": ENV(0.02, 0.6, 0.8, 0.4), "env2": ENV(0.03, 0.7, 0.3, 0.4)}, lfo=[{"shape": "triangle", "rate": 0.7, "retrigger": False}, {"shape": "sine", "rate": 0.45, "retrigger": False}],
-      macros=[{"name": "width", "value": 0.0}],
-      mod=[{"source": "lfo1", "target": "osc1.warp", "amount": 0.25}, {"source": "lfo2", "target": "osc2.warp", "amount": 0.25}, {"source": "env2", "target": "filter.cutoff", "amount": 1.6}, {"source": "width", "target": "osc1.warp", "amount": 0.4}],
+      macros=[{"name": "squeeze", "value": 0.0}],
+      mod=[{"source": "lfo1", "target": "osc1.warp", "amount": 0.25}, {"source": "lfo2", "target": "osc2.warp", "amount": 0.25}, {"source": "env2", "target": "filter.cutoff", "amount": 1.6}, {"source": "squeeze", "target": "osc1.warp", "amount": 0.4}],
       voice={"polyphony": 10}, level_db=1.5)
 
 # —— 用上环形调制、振荡器同步、层的三件 ——
@@ -238,8 +242,59 @@ synth("sync-sweep-bass", "同步扫动贝斯", "Sync-sweep bass: a saw locked to
 
 synth("anthem-stack", "叠起来的主音", "Anthem stack: three instruments in one - the supersaw, the pluck an octave above it for an edge on every note, and an 808 under everything below middle C. One hand plays a whole drop", [36, 96],
       {"fit": "loose", "note": "Each layer's tables can be swapped: table1 is the supersaw's; write 2.table1 for the pluck's."},
-      {"bright": "opens the supersaw", "length": "lets the pluck ring"},
+      {"open": "opens the supersaw", "length": "lets the pluck ring"},
       layers=[{"base": "yinse:synth/cloudbeer/supersaw"},
               {"base": "yinse:synth/cloudbeer/pluck", "transpose": 12, "gain_db": -5},
               {"base": "yinse:synth/cloudbeer/808-bass", "transpose": -12, "gain_db": -4, "keys": [0, 59]}],
       level_db=-1.7)
+
+# —— 层 + 效果器 + 发送：一件音色里的整条路（每层自己的效果器 → 相加 → 公共的；旁边一路辅助的，各层照 send 分过去） ——
+EPIANO, HVOICE = "yinse:wavetable/akwf/epiano", "yinse:wavetable/akwf/hvoice"
+HALL = lambda s, size=0.85, damp=0.45: {"type": "reverb", "mix": 1.0, "decay_seconds": s, "size": size, "damping": damp}
+
+synth("aurora-pad", "极光铺底", "Aurora pad: the evolving pad through a chorus, and above it a glass voice an octave up whose echoes come back another octave higher (a shimmer). Both feed a six-second hall on the side. Ambient, film, long chords", [36, 96],
+      {"fit": "loose", "note": "table1 / table2 are the pad's two tables; 2.table1 is the glass voice on top."},
+      {"travel": "how far the pad's table travels"},
+      layers=[{"base": "yinse:synth/cloudbeer/evolving-pad", "effects": [{"type": "chorus", "rate_hz": 0.3, "depth_ms": 4, "mix": 0.4, "voices": 4}], "send": 0.45},
+              {"tables": {"a": GLASS}, "osc": [{"table": "a", "level": 0.5, "position": 0.6, "octave": 1, "unison": {"voices": 3, "detune": 0.1, "blend": 0.7, "spread": 1.0}}],
+               "filter": {"model": "lp12", "cutoff": 5200, "resonance": 0.05, "keytrack": 0.3}, "env": {"amp": ENV(1.6, 1.0, 0.8, 2.4, curve=1)},
+               "lfo": [{"shape": "sine", "rate": 0.07, "retrigger": False}], "mod": [{"source": "lfo1", "target": "osc1.position", "amount": 0.35}],
+               "voice": {"polyphony": 10}, "gain_db": -9,
+               "effects": [{"type": "granular_delay", "position_ms": 320, "spray_ms": 120, "grain_ms": 110, "density_hz": 24, "pitch_semitones": 12, "mix": 0.6}], "send": 0.5, "send_pre": True}],
+      effects=[{"type": "widener", "width": 1.4, "bass_mono_hz": 150}],
+      aux=[HALL(6.0, 0.92, 0.4)], level_db=-4.0)
+
+synth("tape-keys", "磁带电钢", "Tape keys: an electric-piano table with a tremolo that goes from side to side; played hard, an FM bell joins on top (the tine). The whole thing through a worn tape, a small room on the side. Lo-fi, neo-soul chords", [36, 96],
+      {"fit": "loose", "note": "table1 is the piano's table: any table with a strong fundamental."},
+      {},
+      layers=[{"tables": {"a": EPIANO}, "osc": [{"table": "a", "level": 0.8, "position": 0.35, "unison": {"voices": 2, "detune": 0.05, "blend": 0.5, "spread": 0.4}}],
+               "sub": {"wave": "sine", "level": 0.25, "octave": 0},
+               "filter": {"model": "lp12", "cutoff": 1500, "resonance": 0.08, "keytrack": 0.5}, "env": {"amp": ENV(0.003, 1.8, 0.22, 0.35), "env2": ENV(0.0, 0.5, 0.0, 0.3)},
+               "mod": [{"source": "env2", "target": "filter.cutoff", "amount": 1.6}, {"source": "velocity", "target": "filter.cutoff", "amount": 1.4}, {"source": "velocity", "target": "osc1.position", "amount": 0.3}],
+               "voice": {"polyphony": 10}, "velocity": 0.9,
+               "effects": [{"type": "tremolo", "rate_hz": 4.6, "depth": 0.3, "stereo_phase": 0.5}], "send": 0.22},
+              {"base": "yinse:synth/cloudbeer/fm-bell", "gain_db": -13, "velocities": [0.7, 1.0], "send": 0.3}],
+      effects=[{"type": "tape", "drive_db": 5, "wow_cents": 9, "flutter_cents": 2}, {"type": "eq", "shape": "high_shelf", "frequency": 6000, "gain_db": -4}],
+      aux=[HALL(1.3, 0.45, 0.6)], level_db=2.4)
+
+synth("dub-pluck", "回声拨弦", "Dub pluck: the pluck with a dark echo on the dotted eighth that jumps from side to side, a clean sub under everything below E3, and a slow phaser into a hall on the side (fed from before the echo, so the hall stays clear). Dub, reggae stabs, techno chords", [36, 96],
+      {"fit": "loose", "note": "table1 is the pluck's table."},
+      {"length": "lets the pluck ring"},
+      layers=[{"base": "yinse:synth/cloudbeer/pluck", "effects": [{"type": "delay", "time_beats": 0.75, "feedback": 0.55, "mix": 0.4, "tone_hz": 2400, "ping_pong": 1.0}], "send": 0.35, "send_pre": True},
+              {"base": "yinse:synth/cloudbeer/808-sub", "gain_db": -7, "keys": [0, 52]}],
+      aux=[{"type": "phaser", "rate_hz": 0.15, "feedback": 0.5, "mix": 0.6, "stages": 6}, HALL(2.6, 0.7, 0.55)], level_db=-1.7)
+
+synth("glass-choir", "玻璃合唱", "Glass choir: a slow choir of voice-like waves, nine voices wide, with ring-modulated bells an octave above that are heard mostly as their scattered, pitched echoes. A long bright hall on the side. Intros, endings, the quiet part", [36, 96],
+      {"fit": "loose", "note": "table1 is the choir's table (any vowel-like table); the bells are the second layer."},
+      {"open": "opens the choir"},
+      layers=[{"tables": {"a": HVOICE}, "osc": [{"table": "a", "level": 0.7, "position": 0.3, "unison": {"voices": 9, "detune": 0.18, "blend": 0.85, "spread": 1.0}}],
+               "noise": {"level": 0.02, "color": "pink"},
+               "filter": {"model": "lp12", "cutoff": 2200, "resonance": 0.1, "keytrack": 0.4}, "env": {"amp": ENV(0.7, 1.2, 0.85, 1.6, curve=1)},
+               "lfo": [{"shape": "sine", "rate": 0.11, "retrigger": False}], "macros": [{"name": "open", "value": 0.0}],
+               "mod": [{"source": "lfo1", "target": "osc1.position", "amount": 0.25}, {"source": "open", "target": "filter.cutoff", "amount": 2.0}, {"source": "velocity", "target": "filter.cutoff", "amount": 0.6}],
+               "voice": {"polyphony": 10},
+               "effects": [{"type": "chorus", "rate_hz": 0.5, "depth_ms": 5, "mix": 0.35, "voices": 6, "delay_ms": 22}], "send": 0.5},
+              {"base": "yinse:synth/cloudbeer/ring-bell", "transpose": 12, "gain_db": -14,
+               "effects": [{"type": "granular_delay", "position_ms": 400, "spray_ms": 250, "grain_ms": 80, "density_hz": 18, "pitch_semitones": 7, "pitch_spray": 5, "mix": 0.85}], "send": 0.8}],
+      effects=[{"type": "widener", "width": 1.3, "bass_mono_hz": 150}],
+      aux=[HALL(7.5, 0.95, 0.3)], level_db=-0.3)

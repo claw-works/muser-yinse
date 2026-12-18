@@ -4,6 +4,7 @@
  "name": "wobble-bass",
  "zh": "Wobble 贝斯",
  "description": "Wobble bass (dubstep): the table is swept while an LFO in time with the beat opens and shuts the filter, twice a beat. Mono with glide",
+ "kind": "bass",
  "range": [
   24,
   60

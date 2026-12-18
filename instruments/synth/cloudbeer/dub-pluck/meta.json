@@ -1,0 +1,23 @@
+{
+  "name": "dub-pluck",
+  "owner": "cloudbeer",
+  "zh": "回声拨弦",
+  "family": "synth",
+  "description": "Dub pluck: the pluck with a dark echo on the dotted eighth that jumps from side to side, a clean sub under everything below E3, and a slow phaser into a hall on the side (fed from before the echo, so the hall stays clear). Dub, reggae stabs, techno chords",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "table1 is the pluck's table."
+  },
+  "macros": {
+    "length": "lets the pluck ring"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Written by hand as a muser-yinse-synth file; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

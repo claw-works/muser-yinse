@@ -1,0 +1,130 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "glass-choir",
+ "zh": "玻璃合唱",
+ "description": "Glass choir: a slow choir of voice-like waves, nine voices wide, with ring-modulated bells an octave above that are heard mostly as their scattered, pitched echoes. A long bright hall on the side. Intros, endings, the quiet part",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/akwf/hvoice"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "level": 0.7,
+     "position": 0.3,
+     "unison": {
+      "voices": 9,
+      "detune": 0.18,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    }
+   ],
+   "noise": {
+    "level": 0.02,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2200,
+    "resonance": 0.1,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.7,
+     "decay": 1.2,
+     "sustain": 0.85,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.11,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.25
+    },
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "voice": {
+    "polyphony": 10
+   },
+   "effects": [
+    {
+     "type": "chorus",
+     "rate_hz": 0.5,
+     "depth_ms": 5,
+     "mix": 0.35,
+     "voices": 6,
+     "delay_ms": 22
+    }
+   ],
+   "send": 0.5
+  },
+  {
+   "base": "yinse:synth/cloudbeer/ring-bell",
+   "transpose": 12,
+   "gain_db": -14,
+   "effects": [
+    {
+     "type": "granular_delay",
+     "position_ms": 400,
+     "spray_ms": 250,
+     "grain_ms": 80,
+     "density_hz": 18,
+     "pitch_semitones": 7,
+     "pitch_spray": 5,
+     "mix": 0.85
+    }
+   ],
+   "send": 0.8
+  }
+ ],
+ "effects": [
+  {
+   "type": "widener",
+   "width": 1.3,
+   "bass_mono_hz": 150
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 7.5,
+   "size": 0.95,
+   "damping": 0.3
+  }
+ ],
+ "level_db": -0.3
+}

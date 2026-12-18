@@ -19,7 +19,7 @@ Another wavetable: **loose**. Made for swapping: any two tables with some moveme
 
 | macro | at first | what it does |
 |---|---|---|
-| `motion` | 0.5 | how far table 1 travels |
+| `travel` | 0.5 | how far table 1 travels |
 
 Write them in `instrument_params`, or automate them (`"target": "instrument", "param": "<macro>"`).
 

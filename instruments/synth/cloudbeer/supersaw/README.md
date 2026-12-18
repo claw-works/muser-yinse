@@ -20,7 +20,7 @@ Another wavetable: **loose**. Any bright table works; a table with movement give
 | macro | at first | what it does |
 |---|---|---|
 | `detune` | 0 | spreads the stacks further apart |
-| `bright` | 0 | opens the filter |
+| `open` | 0 | opens the filter |
 
 Write them in `instrument_params`, or automate them (`"target": "instrument", "param": "<macro>"`).
 
