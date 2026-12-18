@@ -11,6 +11,7 @@ circuit, a power amp, a cabinet or a wah filter is computed); a model here is th
 | `pedal` | `{ "type": "wah", "model": "yinse:pedal/cloudbeer/wah" }` | `muser-yinse-wah` |
 | `pedal` | `{ "type": "spring_reverb", "model": "yinse:pedal/cloudbeer/spring-tank" }` | `muser-yinse-spring` |
 | `pedal` | `{ "type": "rotary", "model": "yinse:pedal/cloudbeer/rotary-speaker" }` | `muser-yinse-rotary` |
+| `pedal` | `{ "type": "distortion", "model": "yinse:pedal/cloudbeer/germanium-fuzz" }` | `muser-yinse-fuzz` |
 
 What belongs here: an effect that is an algorithm in muser plus the numbers of one piece of gear. An effect that is only an algorithm with
 knobs (delay, pitch shifter, graphic EQ, swell, feedback …) has nothing to put here and lives in muser alone.
@@ -93,6 +94,21 @@ How long it rings, the top of the tank and the amount of drip are knobs of the e
 - `horn_travel_ms`: how far the horn's mouth swings towards and away from the microphone, as sound travel time each way (0.3 ms is 10 cm): the depth of the pitch wobble.
 - `horn_depth_db`, `drum_depth_db`: how much quieter each is when it faces away, with the effect's `depth` at 1.
 - `drum_ratio`: the drum's speed as a fraction of the horn's.
+
+## A fuzz pedal (`muser-yinse-fuzz`)
+
+Used by `distortion` as `"model": "yinse:pedal/…"` (then its `mode` is not used; `drive_db`, `tone_hz`, `low_cut_hz`, `cabinet` and the loudness compensation stay the effect's). Needs muser with distortion models (claw-works/muser#5).
+
+```json
+{ "format": "muser-yinse-fuzz", "version": 1, "name": "Three-transistor germanium fuzz",
+  "stages": [ { "curve": "tanh", "share": 0.25, "bias": 0.1 }, { "curve": "soft", "share": 0.35, "bias": 0.25 }, { "curve": "soft", "share": 0.4, "bias": 0.35 } ],
+  "input": [ { "shape": "low_shelf", "hz": 220, "q": 0.7, "gain_db": -4 }, { "shape": "peak", "hz": 900, "q": 0.8, "gain_db": 3 } ],
+  "between": [ { "shape": "highpass", "hz": 60, "q": 0.7 }, { "shape": "lowpass", "hz": 6000, "q": 0.7 } ] }
+```
+
+- `stages`: one to four clipping stages in a row (one per transistor). `curve` `soft` / `tanh` / `hard`; `share`: its part of the drive (together 1); `bias`: how far off-centre it works, as a fraction of its clipping level (asymmetric clipping, even harmonics). The bias is added after the drive, so quiet signals still pass: a fading note is not gated.
+- `input`: filters before the first stage, after the effect's `low_cut_hz` high-pass (shapes as in a cabinet).
+- `between`: filters between every two stages (coupling capacitors, the transistors' own top roll-off).
 
 ## meta.json
 

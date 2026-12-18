@@ -72,12 +72,12 @@ def auth():
 
 def req(url, raw=False):
     if not url.startswith("http"): url = API + url
-    for _ in range(5):
+    for _ in range(10):
         try:
             r = urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": "Bearer " + token()}), timeout=120)
             return r if raw else json.load(r)
         except urllib.error.HTTPError as e:
-            if e.code == 429: time.sleep(30); continue
+            if e.code == 429: print("rate limited, waiting", file=sys.stderr); time.sleep(60); continue
             raise SystemExit("HTTP %d %s: %s" % (e.code, url.split("?")[0], e.read()[:300]))
     raise SystemExit("rate limited")
 
@@ -105,7 +105,8 @@ def get(sid, sub):
     if not any(x in s["license"] for x in OK_LIC): raise SystemExit("not CC0 / CC BY: " + short(s))
     fn = os.path.join(d, fname(s))
     if not os.path.exists(fn):
-        open(fn, "wb").write(req("/sounds/%d/download/" % sid, raw=True).read()); print("ok", short(s))
+        data = req("/sounds/%d/download/" % sid, raw=True).read()
+        open(fn + ".part", "wb").write(data); os.replace(fn + ".part", fn); print("ok", short(s))
     s["file"] = os.path.basename(fn); meta[sid] = s
     json.dump(list(meta.values()), open(mp, "w"), indent=1, ensure_ascii=False)
     return fn

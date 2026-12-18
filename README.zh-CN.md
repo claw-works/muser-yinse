@@ -156,6 +156,7 @@ muser yinse install amp/freepats/clean  # 装一台音箱（它的箱体一起�
 | `yinse:pedal/cloudbeer/wah` | [哇音踏板](effects/pedal/cloudbeer/wah/) | 通常的做法，没量过 | Apache-2.0 |
 | `yinse:pedal/cloudbeer/spring-tank` | [三根弹簧的混响箱](effects/pedal/cloudbeer/spring-tank/) | 通常的做法，没量过 | Apache-2.0 |
 | `yinse:pedal/cloudbeer/rotary-speaker` | [旋转音箱](effects/pedal/cloudbeer/rotary-speaker/) | 通常的做法，没量过 | Apache-2.0 |
+| `yinse:pedal/cloudbeer/germanium-fuzz` | [三个锗管的法兹](effects/pedal/cloudbeer/germanium-fuzz/)，给 `distortion` 用（`"model"`；要 claw-works/muser#5） | 照通常的电路，没量过哪一块 | Apache-2.0 |
 
 每一件旁边的 `meta.json` 里写着依据（`basis`）：对着哪些录音量的、差多少，或者是照这类设备通常的做法定的。
 
