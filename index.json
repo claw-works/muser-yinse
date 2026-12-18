@@ -1,6 +1,24 @@
 {
   "instruments": [
     {
+      "spec": "yinse:blow/cabledmess/harmonium",
+      "owner": "cabledmess",
+      "name": "harmonium",
+      "zh": "印度风琴（手风箱簧风琴）",
+      "description": "Harmonium (Indian hand-pumped reed organ): sustained notes, 39 sampled pitches (C2-D5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        74
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 131
+    },
+    {
       "spec": "yinse:blow/cloudbeer/bangdi",
       "owner": "cloudbeer",
       "name": "bangdi",
@@ -92,6 +110,24 @@
       "kb": 23
     },
     {
+      "spec": "yinse:blow/fese/melodica",
+      "owner": "fese",
+      "name": "melodica",
+      "zh": "口风琴（Hohner）",
+      "description": "Melodica (a Hohner): sustained notes, 9 sampled pitches (C4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        84
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 18
+    },
+    {
       "spec": "yinse:blow/freepats/bagpipe",
       "owner": "freepats",
       "name": "bagpipe",
@@ -144,6 +180,48 @@
         1.0
       ],
       "kb": 54
+    },
+    {
+      "spec": "yinse:blow/freepats/ocarina",
+      "owner": "freepats",
+      "name": "ocarina",
+      "zh": "陶笛",
+      "description": "Ocarina: sustained notes, 12 sampled pitches (F#4-E6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        66,
+        88
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 16
+    },
+    {
+      "spec": "yinse:blow/g8009/trumpet-fortissimo",
+      "owner": "g8009",
+      "name": "trumpet-fortissimo",
+      "zh": "小号（Fortissimo）",
+      "description": "Trumpet (Fortissimo): sustained notes, 15 sampled pitches (F3-D5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "unknown",
+      "range": [
+        53,
+        74
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.2,
+        0.4,
+        0.41,
+        0.6,
+        0.61,
+        0.8,
+        1.0
+      ],
+      "kb": 156
     },
     {
       "spec": "yinse:blow/ixox/flute",
@@ -463,6 +541,464 @@
         1.0
       ],
       "kb": 60
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-alto-ah",
+      "owner": "thepok",
+      "name": "choir-alto-ah",
+      "zh": "合唱：女低音声部，唱\"ah\"（啊）",
+      "description": "Choir, alto section, singing \"ah\": sustained notes, 10 sampled pitches (A#3-E5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        58,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 96
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-alto-ee",
+      "owner": "thepok",
+      "name": "choir-alto-ee",
+      "zh": "合唱：女低音声部，唱\"ee\"（衣）",
+      "description": "Choir, alto section, singing \"ee\": sustained notes, 10 sampled pitches (A#3-E5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        58,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 82
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-alto-eh",
+      "owner": "thepok",
+      "name": "choir-alto-eh",
+      "zh": "合唱：女低音声部，唱\"eh\"（诶）",
+      "description": "Choir, alto section, singing \"eh\": sustained notes, 10 sampled pitches (A#3-E5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        58,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 96
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-alto-oh",
+      "owner": "thepok",
+      "name": "choir-alto-oh",
+      "zh": "合唱：女低音声部，唱\"oh\"（哦）",
+      "description": "Choir, alto section, singing \"oh\": sustained notes, 10 sampled pitches (A#3-E5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        58,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 93
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-alto-oo",
+      "owner": "thepok",
+      "name": "choir-alto-oo",
+      "zh": "合唱：女低音声部，唱\"oo\"（乌）",
+      "description": "Choir, alto section, singing \"oo\": sustained notes, 10 sampled pitches (A#3-E5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        58,
+        76
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 75
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-bass-ah",
+      "owner": "thepok",
+      "name": "choir-bass-ah",
+      "zh": "合唱：男低音声部，唱\"ah\"（啊）",
+      "description": "Choir, bass section, singing \"ah\": sustained notes, 10 sampled pitches (A#2-E4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        46,
+        64
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 131
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-bass-ee",
+      "owner": "thepok",
+      "name": "choir-bass-ee",
+      "zh": "合唱：男低音声部，唱\"ee\"（衣）",
+      "description": "Choir, bass section, singing \"ee\": sustained notes, 10 sampled pitches (A#2-E4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        46,
+        64
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 131
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-bass-eh",
+      "owner": "thepok",
+      "name": "choir-bass-eh",
+      "zh": "合唱：男低音声部，唱\"eh\"（诶）",
+      "description": "Choir, bass section, singing \"eh\": sustained notes, 10 sampled pitches (A#2-E4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        46,
+        64
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 133
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-bass-oh",
+      "owner": "thepok",
+      "name": "choir-bass-oh",
+      "zh": "合唱：男低音声部，唱\"oh\"（哦）",
+      "description": "Choir, bass section, singing \"oh\": sustained notes, 10 sampled pitches (A#2-E4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        46,
+        64
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 122
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-bass-oo",
+      "owner": "thepok",
+      "name": "choir-bass-oo",
+      "zh": "合唱：男低音声部，唱\"oo\"（乌）",
+      "description": "Choir, bass section, singing \"oo\": sustained notes, 10 sampled pitches (A#2-E4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        46,
+        64
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 124
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-soprano-ah",
+      "owner": "thepok",
+      "name": "choir-soprano-ah",
+      "zh": "合唱：女高音声部，唱\"ah\"（啊）",
+      "description": "Choir, soprano section, singing \"ah\": sustained notes, 10 sampled pitches (C4-F#5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 88
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-soprano-ee",
+      "owner": "thepok",
+      "name": "choir-soprano-ee",
+      "zh": "合唱：女高音声部，唱\"ee\"（衣）",
+      "description": "Choir, soprano section, singing \"ee\": sustained notes, 10 sampled pitches (C4-F#5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 80
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-soprano-eh",
+      "owner": "thepok",
+      "name": "choir-soprano-eh",
+      "zh": "合唱：女高音声部，唱\"eh\"（诶）",
+      "description": "Choir, soprano section, singing \"eh\": sustained notes, 10 sampled pitches (C4-F#5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 89
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-soprano-oh",
+      "owner": "thepok",
+      "name": "choir-soprano-oh",
+      "zh": "合唱：女高音声部，唱\"oh\"（哦）",
+      "description": "Choir, soprano section, singing \"oh\": sustained notes, 10 sampled pitches (C4-F#5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 82
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-soprano-oo",
+      "owner": "thepok",
+      "name": "choir-soprano-oo",
+      "zh": "合唱：女高音声部，唱\"oo\"（乌）",
+      "description": "Choir, soprano section, singing \"oo\": sustained notes, 10 sampled pitches (C4-F#5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        60,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 75
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-tenor-ah",
+      "owner": "thepok",
+      "name": "choir-tenor-ah",
+      "zh": "合唱：男高音声部，唱\"ah\"（啊）",
+      "description": "Choir, tenor section, singing \"ah\": sustained notes, 10 sampled pitches (C3-F#4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        48,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 123
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-tenor-ee",
+      "owner": "thepok",
+      "name": "choir-tenor-ee",
+      "zh": "合唱：男高音声部，唱\"ee\"（衣）",
+      "description": "Choir, tenor section, singing \"ee\": sustained notes, 10 sampled pitches (C3-F#4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        48,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 125
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-tenor-eh",
+      "owner": "thepok",
+      "name": "choir-tenor-eh",
+      "zh": "合唱：男高音声部，唱\"eh\"（诶）",
+      "description": "Choir, tenor section, singing \"eh\": sustained notes, 10 sampled pitches (C3-F#4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        48,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 126
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-tenor-oh",
+      "owner": "thepok",
+      "name": "choir-tenor-oh",
+      "zh": "合唱：男高音声部，唱\"oh\"（哦）",
+      "description": "Choir, tenor section, singing \"oh\": sustained notes, 10 sampled pitches (C3-F#4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        48,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 115
+    },
+    {
+      "spec": "yinse:blow/thepok/choir-tenor-oo",
+      "owner": "thepok",
+      "name": "choir-tenor-oo",
+      "zh": "合唱：男高音声部，唱\"oo\"（乌）",
+      "description": "Choir, tenor section, singing \"oo\": sustained notes, 10 sampled pitches (C3-F#4); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC-BY-4.0",
+      "range": [
+        48,
+        66
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.47,
+        0.48,
+        0.8,
+        0.81,
+        1.0
+      ],
+      "kb": 118
+    },
+    {
+      "spec": "yinse:blow/triyop/low-whistle",
+      "owner": "triyop",
+      "name": "low-whistle",
+      "zh": "低音哨笛（D 调，Susato Kildare）",
+      "description": "Low whistle in D (a Susato Kildare): sustained notes, 10 sampled pitches (D4-F#5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "unknown",
+      "range": [
+        62,
+        78
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.4,
+        1.0
+      ],
+      "kb": 25
     },
     {
       "spec": "yinse:blow/vcsl/alto-recorder",
@@ -1547,6 +2083,49 @@
       "kb": 58
     },
     {
+      "spec": "yinse:bow/bobobo/viola-da-gamba",
+      "owner": "bobobo",
+      "name": "viola-da-gamba",
+      "zh": "维奥尔琴（古大提琴，弓奏）",
+      "description": "Viola da gamba (bowed viol): sustained notes, 22 sampled pitches (C3-A4); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "unknown",
+      "range": [
+        48,
+        69
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        1.0
+      ],
+      "kb": 48
+    },
+    {
+      "spec": "yinse:bow/dsmolken/double-bass-arco",
+      "owner": "dsmolken",
+      "name": "double-bass-arco",
+      "zh": "低音提琴（弓奏，1958 年 Otto Rubner）",
+      "description": "Double bass, bowed (a 1958 Otto Rubner): sustained notes, 15 sampled pitches (C1-A4); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        69
+      ],
+      "articulations": [],
+      "dynamics": [
+        0.1,
+        0.12,
+        0.13,
+        0.46,
+        0.47,
+        0.8,
+        0.81,
+        0.98,
+        1.0
+      ],
+      "kb": 209
+    },
+    {
       "spec": "yinse:bow/karoryfer/cello",
       "owner": "karoryfer",
       "name": "cello",
@@ -2315,6 +2894,253 @@
       "kb": 6
     },
     {
+      "spec": "yinse:kit/alexanderholm/salamander-drums",
+      "owner": "alexanderholm",
+      "name": "salamander-drums",
+      "zh": "鼓组（Salamander Drumkit）",
+      "description": "Drum kit (Salamander Drumkit): 30 pieces, one stroke per key, on the library's own keys (35-64). The key table is in the README beside this file.",
+      "license": "CC-BY-SA-3.0",
+      "range": [
+        35,
+        64
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "kick",
+          "kick"
+        ],
+        [
+          36,
+          "kick2",
+          "kick2"
+        ],
+        [
+          37,
+          "snare2off",
+          "snare2OFF"
+        ],
+        [
+          38,
+          "snare2",
+          "snare2"
+        ],
+        [
+          39,
+          "snare_off",
+          "snare OFF"
+        ],
+        [
+          40,
+          "snare",
+          "snare"
+        ],
+        [
+          41,
+          "snare_stick",
+          "snare Stick"
+        ],
+        [
+          42,
+          "hihat_closed",
+          "hihat Closed"
+        ],
+        [
+          43,
+          "lo_tom",
+          "lo Tom"
+        ],
+        [
+          44,
+          "hihat_foot",
+          "hihat Foot"
+        ],
+        [
+          45,
+          "hi_tom",
+          "hi Tom"
+        ],
+        [
+          46,
+          "hihat_open",
+          "hihat Open"
+        ],
+        [
+          47,
+          "cow_bell",
+          "Cow Bell"
+        ],
+        [
+          48,
+          "ride2",
+          "ride2"
+        ],
+        [
+          49,
+          "ride2bell",
+          "ride2Bell"
+        ],
+        [
+          50,
+          "ride2crash",
+          "ride2Crash"
+        ],
+        [
+          51,
+          "ride2crash_choke",
+          "ride2Crash Choke"
+        ],
+        [
+          52,
+          "ride1",
+          "ride1"
+        ],
+        [
+          53,
+          "ride1bell",
+          "ride1Bell"
+        ],
+        [
+          54,
+          "crash1choke",
+          "crash1Choke"
+        ],
+        [
+          55,
+          "crash1",
+          "crash1"
+        ],
+        [
+          56,
+          "crash2choke",
+          "crash2Choke"
+        ],
+        [
+          57,
+          "crash2",
+          "crash2"
+        ],
+        [
+          58,
+          "china1choke",
+          "china1Choke"
+        ],
+        [
+          59,
+          "china1",
+          "china1"
+        ],
+        [
+          60,
+          "china2",
+          "china2"
+        ],
+        [
+          61,
+          "china2choke",
+          "china2Choke"
+        ],
+        [
+          62,
+          "crash3",
+          "crash3"
+        ],
+        [
+          63,
+          "splash1",
+          "splash1"
+        ],
+        [
+          64,
+          "bellchime",
+          "bellchime"
+        ]
+      ],
+      "kb": 128
+    },
+    {
+      "spec": "yinse:kit/avl/avl-percussion",
+      "owner": "avl",
+      "name": "avl-percussion",
+      "zh": "AVL 打击乐：卡洪、木鱼、拍手、响指、邦戈、沙锤、铃鼓、牛铃、响棒、水杯",
+      "description": "AVL percussion: cajon, woodblock, claps, snaps, bongos, maracas, tambourine, cowbell, claves, water glass: 13 pieces, one stroke per key, on the library's own keys (36-48). The key table is in the README beside this file.",
+      "license": "CC-BY-SA-3.0",
+      "range": [
+        36,
+        48
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "cajon_center",
+          "Cajon Center"
+        ],
+        [
+          37,
+          "woodblock",
+          "Woodblock"
+        ],
+        [
+          38,
+          "cajon_edge",
+          "Cajon Edge"
+        ],
+        [
+          39,
+          "handclap",
+          "Handclap"
+        ],
+        [
+          40,
+          "fingersnap",
+          "Fingersnap"
+        ],
+        [
+          41,
+          "bongo_lo",
+          "Bongo Lo"
+        ],
+        [
+          42,
+          "maraca",
+          "Maraca"
+        ],
+        [
+          43,
+          "bongo_hi",
+          "Bongo Hi"
+        ],
+        [
+          44,
+          "tambourine",
+          "Tambourine"
+        ],
+        [
+          45,
+          "cowbell",
+          "Cowbell"
+        ],
+        [
+          46,
+          "claves",
+          "Claves"
+        ],
+        [
+          47,
+          "waterglass_lo",
+          "Waterglass Lo"
+        ],
+        [
+          48,
+          "waterglass_hi",
+          "Waterglass Hi"
+        ]
+      ],
+      "kb": 81
+    },
+    {
       "spec": "yinse:kit/cdm/gamelan-percussion",
       "owner": "cdm",
       "name": "gamelan-percussion",
@@ -2648,6 +3474,540 @@
       "kb": 51
     },
     {
+      "spec": "yinse:kit/drumgizmo/drs-kit",
+      "owner": "drumgizmo",
+      "name": "drs-kit",
+      "zh": "摇滚鼓组（DRSKit）",
+      "description": "Rock drum kit (DRSKit): 35 pieces, one stroke per key, on the library's own keys (35-76). The key table is in the README beside this file.",
+      "license": "CC-BY-4.0",
+      "range": [
+        35,
+        76
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "kdrum_without_contact",
+          "Kdrum_without_contact"
+        ],
+        [
+          36,
+          "kdrum_with_contact",
+          "Kdrum_with_contact"
+        ],
+        [
+          37,
+          "snare_rim",
+          "Snare_rim"
+        ],
+        [
+          38,
+          "snare",
+          "Snare"
+        ],
+        [
+          40,
+          "snare_rest",
+          "Snare_rest"
+        ],
+        [
+          41,
+          "tom3",
+          "Tom3"
+        ],
+        [
+          42,
+          "hihat_closed_shank",
+          "Hihat_closed_shank"
+        ],
+        [
+          43,
+          "tom2",
+          "Tom2"
+        ],
+        [
+          44,
+          "hihat_foot",
+          "Hihat_foot"
+        ],
+        [
+          46,
+          "hihat_semi_open",
+          "Hihat_semi_open"
+        ],
+        [
+          47,
+          "tom1",
+          "Tom1"
+        ],
+        [
+          49,
+          "crash_left_shank",
+          "Crash_left_shank"
+        ],
+        [
+          51,
+          "ride_tip",
+          "Ride_tip"
+        ],
+        [
+          53,
+          "ride_shank_bell",
+          "Ride_shank_bell"
+        ],
+        [
+          54,
+          "crash_left_tip",
+          "Crash_left_tip"
+        ],
+        [
+          55,
+          "crash_right_tip",
+          "Crash_right_tip"
+        ],
+        [
+          56,
+          "hihat_closed",
+          "Hihat_closed"
+        ],
+        [
+          57,
+          "crash_right_shank",
+          "Crash_right_shank"
+        ],
+        [
+          58,
+          "hihat_open",
+          "Hihat_open"
+        ],
+        [
+          60,
+          "crash_left_whisker",
+          "Crash_left_whisker"
+        ],
+        [
+          61,
+          "hihat_open_tip",
+          "Hihat_open_tip"
+        ],
+        [
+          62,
+          "crash_right_whisker",
+          "Crash_right_whisker"
+        ],
+        [
+          63,
+          "ride_rest",
+          "Ride_rest"
+        ],
+        [
+          64,
+          "hihat_closed_whisker",
+          "Hihat_closed_whisker"
+        ],
+        [
+          65,
+          "hihat_open_whisker",
+          "Hihat_open_whisker"
+        ],
+        [
+          66,
+          "ride_shank",
+          "Ride_shank"
+        ],
+        [
+          67,
+          "ride_whisker",
+          "Ride_whisker"
+        ],
+        [
+          68,
+          "ride_tip_bell",
+          "Ride_tip_bell"
+        ],
+        [
+          69,
+          "snare_circle_whisker",
+          "Snare_circle_whisker"
+        ],
+        [
+          70,
+          "ride_tip_bell_chain",
+          "Ride_tip_bell_chain"
+        ],
+        [
+          71,
+          "snare_whisker",
+          "Snare_whisker"
+        ],
+        [
+          72,
+          "tom1_whisker",
+          "Tom1_whisker"
+        ],
+        [
+          73,
+          "ride_tip_chain",
+          "Ride_tip_chain"
+        ],
+        [
+          74,
+          "tom2_whisker",
+          "Tom2_whisker"
+        ],
+        [
+          76,
+          "tom3_whisker",
+          "Tom3_whisker"
+        ]
+      ],
+      "kb": 244
+    },
+    {
+      "spec": "yinse:kit/freepats/world-percussion",
+      "owner": "freepats",
+      "name": "world-percussion",
+      "zh": "世界打击乐：弗拉门戈卡洪、邦戈、蛋形沙锤、铃鼓、响板、沙锤、达布卡",
+      "description": "World percussion: flamenco cajon, bongos, egg shaker, tambourine, castanets, maracas, darbuka: 18 pieces, one stroke per key, on the library's own keys (48-71). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        71
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          48,
+          "caj_n_flamenco_1",
+          "Cajón flamenco 1"
+        ],
+        [
+          49,
+          "caj_n_flamenco_3",
+          "Cajón Flamenco 3"
+        ],
+        [
+          50,
+          "caj_n_flamenco_2",
+          "Cajón flamenco 2"
+        ],
+        [
+          51,
+          "bongo_muted",
+          "Bongo muted"
+        ],
+        [
+          52,
+          "bongo_high",
+          "Bongo high"
+        ],
+        [
+          53,
+          "bongo_low_low_velocity",
+          "Bongo low (low velocity)"
+        ],
+        [
+          54,
+          "egg_shaker_slow",
+          "Egg shaker slow"
+        ],
+        [
+          55,
+          "egg_shaker_fast",
+          "Egg shaker fast"
+        ],
+        [
+          56,
+          "egg_shaker_soft",
+          "Egg shaker soft"
+        ],
+        [
+          57,
+          "tambourine",
+          "Tambourine"
+        ],
+        [
+          58,
+          "tambourine_fast",
+          "Tambourine fast"
+        ],
+        [
+          59,
+          "hand_clap",
+          "Hand Clap"
+        ],
+        [
+          61,
+          "castanets",
+          "Castanets"
+        ],
+        [
+          67,
+          "maracas_fw",
+          "Maracas fw"
+        ],
+        [
+          68,
+          "maracas_bw",
+          "Maracas bw"
+        ],
+        [
+          69,
+          "darbuka_doom",
+          "Darbuka doom"
+        ],
+        [
+          70,
+          "darbuka_tak",
+          "Darbuka tak"
+        ],
+        [
+          71,
+          "darbuka_pa",
+          "Darbuka pa"
+        ]
+      ],
+      "kb": 40
+    },
+    {
+      "spec": "yinse:kit/freesound/samba",
+      "owner": "freesound",
+      "name": "samba",
+      "zh": "森巴打击乐：苏尔多、卡夏、潘德罗、坦博林、阿哥哥、沙铃、奎卡",
+      "description": "Samba percussion: surdo, caixa, pandeiro, tamborim, agogo, chocalho, cuica: 21 pieces, one stroke per key, on the library's own keys (35-82). The key table is in the README beside this file.",
+      "license": "CC-BY-4.0",
+      "range": [
+        35,
+        82
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          35,
+          "surdo_muted",
+          "苏尔多（闷击）"
+        ],
+        [
+          36,
+          "surdo_open",
+          "苏尔多（开放）"
+        ],
+        [
+          37,
+          "caixa_rim",
+          "卡夏（击鼓边）"
+        ],
+        [
+          38,
+          "caixa",
+          "卡夏（军鼓）"
+        ],
+        [
+          40,
+          "caixa_rimshot",
+          "卡夏（边击）"
+        ],
+        [
+          43,
+          "pandeiro_bass",
+          "潘德罗（拇指低音）"
+        ],
+        [
+          44,
+          "pandeiro_slap",
+          "潘德罗（拍击）"
+        ],
+        [
+          45,
+          "pandeiro_tap",
+          "潘德罗（指尖点）"
+        ],
+        [
+          46,
+          "pandeiro_jingles_1",
+          "潘德罗（铃片 1）"
+        ],
+        [
+          47,
+          "pandeiro_jingles_2",
+          "潘德罗（铃片 2）"
+        ],
+        [
+          48,
+          "pandeiro_jingles_3",
+          "潘德罗（铃片 3）"
+        ],
+        [
+          49,
+          "pandeiro_low",
+          "潘德罗（低音，另一只）"
+        ],
+        [
+          50,
+          "pandeiro_trill",
+          "潘德罗（摇铃滚奏）"
+        ],
+        [
+          51,
+          "tamborim_open",
+          "坦博林（开放）"
+        ],
+        [
+          52,
+          "tamborim_muted",
+          "坦博林（闷击）"
+        ],
+        [
+          67,
+          "agogo_high",
+          "阿哥哥（高）"
+        ],
+        [
+          68,
+          "agogo_low",
+          "阿哥哥（低）"
+        ],
+        [
+          70,
+          "chocalho_forward",
+          "沙铃（向前推）"
+        ],
+        [
+          78,
+          "cuica_high",
+          "奎卡（高）"
+        ],
+        [
+          79,
+          "cuica_low",
+          "奎卡（低）"
+        ],
+        [
+          82,
+          "chocalho_back",
+          "沙铃（往回拉）"
+        ]
+      ],
+      "kb": 45
+    },
+    {
+      "spec": "yinse:kit/karoryfer/big-rusty-drums",
+      "owner": "karoryfer",
+      "name": "big-rusty-drums",
+      "zh": "鼓组（Big Rusty Drums，老鼓）",
+      "description": "Drum kit (Big Rusty Drums): 20 pieces, one stroke per key, on the library's own keys (34-56). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        34,
+        56
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          34,
+          "hi_hat_pedal_return",
+          "hi-hat pedal return"
+        ],
+        [
+          36,
+          "kick",
+          "kick"
+        ],
+        [
+          37,
+          "snare_side_stick",
+          "snare side stick"
+        ],
+        [
+          38,
+          "snare_center",
+          "snare center"
+        ],
+        [
+          39,
+          "snare_edge",
+          "snare edge"
+        ],
+        [
+          40,
+          "snare_rimshot",
+          "snare rimshot"
+        ],
+        [
+          42,
+          "hi_hat_tight",
+          "hi-hat tight"
+        ],
+        [
+          43,
+          "tom_18",
+          "tom 18"
+        ],
+        [
+          44,
+          "hi_hat_foot_chick",
+          "hi-hat foot chick"
+        ],
+        [
+          45,
+          "tom_15",
+          "tom 15"
+        ],
+        [
+          46,
+          "hi_hat_open",
+          "hi-hat open"
+        ],
+        [
+          47,
+          "tom_14",
+          "tom 14"
+        ],
+        [
+          49,
+          "crash",
+          "crash"
+        ],
+        [
+          50,
+          "crash_choke",
+          "crash choke"
+        ],
+        [
+          51,
+          "ride",
+          "ride"
+        ],
+        [
+          52,
+          "ride_edge",
+          "ride edge"
+        ],
+        [
+          53,
+          "ride_bell",
+          "ride bell"
+        ],
+        [
+          54,
+          "hi_hat_tight_shank",
+          "hi-hat tight shank"
+        ],
+        [
+          55,
+          "ride_edge_choke",
+          "ride edge choke"
+        ],
+        [
+          56,
+          "hi_hat_foot_splash",
+          "hi-hat foot splash"
+        ]
+      ],
+      "kb": 119
+    },
+    {
       "spec": "yinse:kit/karoryfer/bobobo",
       "owner": "karoryfer",
       "name": "bobobo",
@@ -2916,6 +4276,808 @@
       "kb": 57
     },
     {
+      "spec": "yinse:kit/karoryfer/gogodze-drums",
+      "owner": "karoryfer",
+      "name": "gogodze-drums",
+      "zh": "七十年代风格的鼓组（Gogodze Phu Vol II）",
+      "description": "1970s-style drum kit (Gogodze Phu Vol II): 10 pieces, one stroke per key, on the library's own keys (36-46). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        46
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick",
+          "kick"
+        ],
+        [
+          37,
+          "snare_side_stick",
+          "snare side stick"
+        ],
+        [
+          38,
+          "snare_center",
+          "snare center"
+        ],
+        [
+          40,
+          "snare_edge",
+          "snare edge"
+        ],
+        [
+          41,
+          "tom_low",
+          "tom low"
+        ],
+        [
+          42,
+          "hi_hat_tight",
+          "hi-hat tight"
+        ],
+        [
+          43,
+          "tom_mid",
+          "tom mid"
+        ],
+        [
+          44,
+          "hi_hat_foot",
+          "hi-hat foot"
+        ],
+        [
+          45,
+          "tom_high",
+          "tom high"
+        ],
+        [
+          46,
+          "hi_hat_closed",
+          "hi-hat closed"
+        ]
+      ],
+      "kb": 65
+    },
+    {
+      "spec": "yinse:kit/karoryfer/hat-with-the-phat",
+      "owner": "karoryfer",
+      "name": "hat-with-the-phat",
+      "zh": "巨型踩镲（两片叮叮镲做的）",
+      "description": "Oversized hi-hat made of two ride cymbals (The Hat With The Phat): 3 pieces, one stroke per key, on the library's own keys (42-46). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        42,
+        46
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          42,
+          "hat_20_squash_bow",
+          "hat 20 squash bow"
+        ],
+        [
+          44,
+          "hat_20_chik",
+          "hat 20 chik"
+        ],
+        [
+          46,
+          "hat_20_open_bow",
+          "hat 20 open bow"
+        ]
+      ],
+      "kb": 21
+    },
+    {
+      "spec": "yinse:kit/karoryfer/swirly-drums",
+      "owner": "karoryfer",
+      "name": "swirly-drums",
+      "zh": "鼓组（Swirly Drums，行进大鼓当底鼓）",
+      "description": "Drum kit with a marching kick (Swirly Drums): 13 pieces, one stroke per key, on the library's own keys (36-54). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        54
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "marching_kick",
+          "marching kick"
+        ],
+        [
+          38,
+          "snare_hit",
+          "snare hit"
+        ],
+        [
+          39,
+          "snare_dig",
+          "snare dig"
+        ],
+        [
+          40,
+          "snare_edge",
+          "snare edge"
+        ],
+        [
+          41,
+          "tom_floor",
+          "tom floor"
+        ],
+        [
+          42,
+          "hh_tight",
+          "hh tight"
+        ],
+        [
+          44,
+          "hh_foot",
+          "hh foot"
+        ],
+        [
+          45,
+          "tom_xmed",
+          "tom xmed"
+        ],
+        [
+          46,
+          "hh_closed",
+          "hh closed"
+        ],
+        [
+          47,
+          "tom_mhi",
+          "tom mhi"
+        ],
+        [
+          49,
+          "crash",
+          "crash"
+        ],
+        [
+          51,
+          "ride",
+          "ride"
+        ],
+        [
+          54,
+          "hh_footsplash",
+          "hh footsplash"
+        ]
+      ],
+      "kb": 103
+    },
+    {
+      "spec": "yinse:kit/karoryfer/unruly-drums",
+      "owner": "karoryfer",
+      "name": "unruly-drums",
+      "zh": "鼓组（鼓棒）",
+      "description": "Drum kit played with sticks (Unruly Drums): 49 pieces, one stroke per key, on the library's own keys (25-83). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        25,
+        83
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          25,
+          "s22_sstick",
+          "s22 sstick"
+        ],
+        [
+          26,
+          "s22_center",
+          "s22 center"
+        ],
+        [
+          27,
+          "s22_edge",
+          "s22 edge"
+        ],
+        [
+          34,
+          "kick_dirtiest",
+          "kick dirtiest"
+        ],
+        [
+          35,
+          "kick_dirty",
+          "kick dirty"
+        ],
+        [
+          36,
+          "kick_clean",
+          "kick clean"
+        ],
+        [
+          37,
+          "s14_sstick",
+          "s14 sstick"
+        ],
+        [
+          38,
+          "s14_center",
+          "s14 center"
+        ],
+        [
+          39,
+          "s14_edge",
+          "s14 edge"
+        ],
+        [
+          40,
+          "s14_rimshot",
+          "s14 rimshot"
+        ],
+        [
+          41,
+          "s22_tom_clean",
+          "s22 tom clean"
+        ],
+        [
+          42,
+          "hh_tight_tip",
+          "hh tight tip"
+        ],
+        [
+          43,
+          "s22_tom_clean_edge",
+          "s22 tom clean edge"
+        ],
+        [
+          44,
+          "hh_footchik",
+          "hh footchik"
+        ],
+        [
+          45,
+          "s14_tom_clean",
+          "s14 tom clean"
+        ],
+        [
+          46,
+          "hh_open_tip",
+          "hh open tip"
+        ],
+        [
+          47,
+          "s13_tom_clean",
+          "s13 tom clean"
+        ],
+        [
+          49,
+          "cr_edge",
+          "cr edge"
+        ],
+        [
+          50,
+          "cr_choke",
+          "cr choke"
+        ],
+        [
+          51,
+          "ride_bow",
+          "ride bow"
+        ],
+        [
+          52,
+          "ride_choke",
+          "ride choke"
+        ],
+        [
+          53,
+          "ride_bell",
+          "ride bell"
+        ],
+        [
+          54,
+          "hh_tight_shank",
+          "hh tight shank"
+        ],
+        [
+          55,
+          "ride_edge",
+          "ride edge"
+        ],
+        [
+          56,
+          "hh_footspl",
+          "hh footspl"
+        ],
+        [
+          57,
+          "cr_bow",
+          "cr bow"
+        ],
+        [
+          58,
+          "hh_open_shank",
+          "hh open shank"
+        ],
+        [
+          59,
+          "woodblock_lo",
+          "woodblock lo"
+        ],
+        [
+          60,
+          "woodblock_hi",
+          "woodblock hi"
+        ],
+        [
+          61,
+          "s13_sstick",
+          "s13 sstick"
+        ],
+        [
+          62,
+          "s13_center",
+          "s13 center"
+        ],
+        [
+          63,
+          "s13_edge",
+          "s13 edge"
+        ],
+        [
+          64,
+          "s13_rimshot",
+          "s13 rimshot"
+        ],
+        [
+          65,
+          "kick_rcshank",
+          "kick rcshank"
+        ],
+        [
+          66,
+          "kick_rctip",
+          "kick rctip"
+        ],
+        [
+          67,
+          "s22_rcshank",
+          "s22 rcshank"
+        ],
+        [
+          68,
+          "s22_rctip",
+          "s22 rctip"
+        ],
+        [
+          69,
+          "s14_rcshank",
+          "s14 rcshank"
+        ],
+        [
+          70,
+          "s14_rctip",
+          "s14 rctip"
+        ],
+        [
+          71,
+          "s13_rcshank",
+          "s13 rcshank"
+        ],
+        [
+          72,
+          "s13_rctip",
+          "s13 rctip"
+        ],
+        [
+          74,
+          "kick_pedal_down",
+          "kick pedal down"
+        ],
+        [
+          76,
+          "kick_pedal_groan",
+          "kick pedal groan"
+        ],
+        [
+          77,
+          "kick_pedal_up",
+          "kick pedal up"
+        ],
+        [
+          78,
+          "hh_pedal_down",
+          "hh pedal down"
+        ],
+        [
+          80,
+          "hh_return",
+          "hh return"
+        ],
+        [
+          81,
+          "stool_sit",
+          "stool sit"
+        ],
+        [
+          82,
+          "hh_pedal_up",
+          "hh pedal up"
+        ],
+        [
+          83,
+          "stool_turn",
+          "stool turn"
+        ]
+      ],
+      "kb": 290
+    },
+    {
+      "spec": "yinse:kit/karoryfer/unruly-drums-brushes",
+      "owner": "karoryfer",
+      "name": "unruly-drums-brushes",
+      "zh": "鼓组（鼓刷）",
+      "description": "Drum kit played with brushes (Unruly Drums): 46 pieces, one stroke per key, on the library's own keys (25-83). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        25,
+        83
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          25,
+          "s22_sstick",
+          "s22 sstick"
+        ],
+        [
+          26,
+          "s22_b_center",
+          "s22 b center"
+        ],
+        [
+          27,
+          "s22_b_dig",
+          "s22 b dig"
+        ],
+        [
+          28,
+          "s22_b_edge",
+          "s22 b edge"
+        ],
+        [
+          32,
+          "s14_flutter",
+          "s14 flutter"
+        ],
+        [
+          34,
+          "kick_dirtiest",
+          "kick dirtiest"
+        ],
+        [
+          35,
+          "kick_dirty",
+          "kick dirty"
+        ],
+        [
+          36,
+          "kick_clean",
+          "kick clean"
+        ],
+        [
+          37,
+          "s14_sstick",
+          "s14 sstick"
+        ],
+        [
+          38,
+          "s14_b_center",
+          "s14 b center"
+        ],
+        [
+          39,
+          "s14_b_dig",
+          "s14 b dig"
+        ],
+        [
+          40,
+          "s14_b_rimshot",
+          "s14 b rimshot"
+        ],
+        [
+          41,
+          "s22_tom_clean",
+          "s22 tom clean"
+        ],
+        [
+          42,
+          "hh_tight_brush",
+          "hh tight brush"
+        ],
+        [
+          43,
+          "s22_tom_clean_edge",
+          "s22 tom clean edge"
+        ],
+        [
+          44,
+          "hh_footchik",
+          "hh footchik"
+        ],
+        [
+          45,
+          "s14_tom_clean",
+          "s14 tom clean"
+        ],
+        [
+          46,
+          "hh_open_brush",
+          "hh open brush"
+        ],
+        [
+          47,
+          "s13_tom_clean",
+          "s13 tom clean"
+        ],
+        [
+          49,
+          "cr_brush",
+          "cr brush"
+        ],
+        [
+          50,
+          "cr_choke",
+          "cr choke"
+        ],
+        [
+          51,
+          "ride_brush",
+          "ride brush"
+        ],
+        [
+          52,
+          "ride_choke",
+          "ride choke"
+        ],
+        [
+          56,
+          "hh_footspl",
+          "hh footspl"
+        ],
+        [
+          59,
+          "woodblock_lo",
+          "woodblock lo"
+        ],
+        [
+          60,
+          "woodblock_hi",
+          "woodblock hi"
+        ],
+        [
+          61,
+          "s13_sstick",
+          "s13 sstick"
+        ],
+        [
+          62,
+          "s13_b_center",
+          "s13 b center"
+        ],
+        [
+          63,
+          "s13_b_dig",
+          "s13 b dig"
+        ],
+        [
+          64,
+          "s13_b_rimshot",
+          "s13 b rimshot"
+        ],
+        [
+          65,
+          "kick_rcshank",
+          "kick rcshank"
+        ],
+        [
+          66,
+          "kick_rctip",
+          "kick rctip"
+        ],
+        [
+          67,
+          "s22_rcshank",
+          "s22 rcshank"
+        ],
+        [
+          68,
+          "s22_rctip",
+          "s22 rctip"
+        ],
+        [
+          69,
+          "s14_rcshank",
+          "s14 rcshank"
+        ],
+        [
+          70,
+          "s14_rctip",
+          "s14 rctip"
+        ],
+        [
+          71,
+          "s13_rcshank",
+          "s13 rcshank"
+        ],
+        [
+          72,
+          "s13_rctip",
+          "s13 rctip"
+        ],
+        [
+          74,
+          "kick_pedal_down",
+          "kick pedal down"
+        ],
+        [
+          76,
+          "kick_pedal_groan",
+          "kick pedal groan"
+        ],
+        [
+          77,
+          "kick_pedal_up",
+          "kick pedal up"
+        ],
+        [
+          78,
+          "hh_pedal_down",
+          "hh pedal down"
+        ],
+        [
+          80,
+          "hh_return",
+          "hh return"
+        ],
+        [
+          81,
+          "stool_sit",
+          "stool sit"
+        ],
+        [
+          82,
+          "hh_pedal_up",
+          "hh pedal up"
+        ],
+        [
+          83,
+          "stool_turn",
+          "stool turn"
+        ]
+      ],
+      "kb": 254
+    },
+    {
+      "spec": "yinse:kit/kinwie/cabasa",
+      "owner": "kinwie",
+      "name": "cabasa",
+      "zh": "卡巴萨（串珠沙铃）",
+      "description": "Cabasa: 2 pieces, one stroke per key, on the library's own keys (69-70). The key table is in the README beside this file.",
+      "license": "CC-BY-4.0",
+      "range": [
+        69,
+        70
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          69,
+          "bw",
+          "bw"
+        ],
+        [
+          70,
+          "fw",
+          "fw"
+        ]
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:kit/mmiron/tabla",
+      "owner": "mmiron",
+      "name": "tabla",
+      "zh": "塔布拉鼓（印度手鼓）：左手低音鼓 bayan、右手高音鼓 dayan 的各种击法（bol）",
+      "description": "Tabla (Indian hand drums): bayan bass strokes and dayan strokes: 15 pieces, one stroke per key, on the library's own keys (36-58). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        58
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "ghe",
+          "ghe（左鼓开放低音）"
+        ],
+        [
+          37,
+          "ghe_long",
+          "ghe（左鼓，余音长）"
+        ],
+        [
+          38,
+          "ghe_longer",
+          "ghe（左鼓，余音更长）"
+        ],
+        [
+          39,
+          "ke",
+          "ke（左鼓闷击）"
+        ],
+        [
+          48,
+          "na",
+          "na（右鼓边，响）"
+        ],
+        [
+          49,
+          "na_open",
+          "na（更开放的）"
+        ],
+        [
+          50,
+          "na_sharp",
+          "na（尖的）"
+        ],
+        [
+          51,
+          "tun",
+          "tun（右鼓中心，响）"
+        ],
+        [
+          52,
+          "tun_2",
+          "tun（另一下）"
+        ],
+        [
+          53,
+          "te",
+          "te（右鼓闷击）"
+        ],
+        [
+          54,
+          "te_ne",
+          "te（ne）"
+        ],
+        [
+          55,
+          "te_middle_finger",
+          "te（中指）"
+        ],
+        [
+          56,
+          "re",
+          "re"
+        ],
+        [
+          57,
+          "tas",
+          "tas（闷击）"
+        ],
+        [
+          58,
+          "dhec",
+          "dhec（闷击）"
+        ]
+      ],
+      "kb": 34
+    },
+    {
       "spec": "yinse:kit/muldjord/rock-kit",
       "owner": "muldjord",
       "name": "rock-kit",
@@ -3015,6 +5177,1304 @@
         ]
       ],
       "kb": 111
+    },
+    {
+      "spec": "yinse:kit/musescore/marching-bass-line",
+      "owner": "musescore",
+      "name": "marching-bass-line",
+      "zh": "行进大鼓组（五只不同音高）",
+      "description": "Marching bass drums (five pitched drums): 52 pieces, one stroke per key, on the library's own keys (48-106). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        48,
+        106
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          48,
+          "bass_drum_5_crush",
+          "bass drum 5 crush"
+        ],
+        [
+          49,
+          "bass_drum_5_crush_49",
+          "bass drum 5 crush"
+        ],
+        [
+          51,
+          "bass_drum_5_crush_51",
+          "bass drum 5 crush"
+        ],
+        [
+          52,
+          "bass_drum_4_crush",
+          "bass drum 4 crush"
+        ],
+        [
+          53,
+          "bass_drum_4_crush_53",
+          "bass drum 4 crush"
+        ],
+        [
+          54,
+          "bass_drum_3_crush",
+          "bass drum 3 crush"
+        ],
+        [
+          55,
+          "bass_drum_3_crush_55",
+          "bass drum 3 crush"
+        ],
+        [
+          56,
+          "bass_drum_2_crush",
+          "bass drum 2 crush"
+        ],
+        [
+          57,
+          "bass_drum_2_crush_57",
+          "bass drum 2 crush"
+        ],
+        [
+          58,
+          "bass_drum_1_crush",
+          "bass drum 1 crush"
+        ],
+        [
+          60,
+          "bass_drum_6_hit",
+          "bass drum 6 hit"
+        ],
+        [
+          61,
+          "bass_drum_6_hit_61",
+          "bass drum 6 hit"
+        ],
+        [
+          62,
+          "bass_drum_5_hit",
+          "bass drum 5 hit"
+        ],
+        [
+          63,
+          "bass_drum_5_hit_63",
+          "bass drum 5 hit"
+        ],
+        [
+          64,
+          "bass_drum_4_hit",
+          "bass drum 4 hit"
+        ],
+        [
+          65,
+          "bass_drum_4_hit_65",
+          "bass drum 4 hit"
+        ],
+        [
+          66,
+          "bass_drum_3_hit",
+          "bass drum 3 hit"
+        ],
+        [
+          67,
+          "bass_drum_3_hit_67",
+          "bass drum 3 hit"
+        ],
+        [
+          68,
+          "bass_drum_2_hit",
+          "bass drum 2 hit"
+        ],
+        [
+          69,
+          "bass_drum_2_hit_69",
+          "bass drum 2 hit"
+        ],
+        [
+          70,
+          "bass_drum_1_hit",
+          "bass drum 1 hit"
+        ],
+        [
+          72,
+          "bass_drum_5_rim",
+          "bass drum 5 rim"
+        ],
+        [
+          73,
+          "bass_drum_5_rim_73",
+          "bass drum 5 rim"
+        ],
+        [
+          75,
+          "bass_drum_5_rim_75",
+          "bass drum 5 rim"
+        ],
+        [
+          76,
+          "bass_drum_4_rim",
+          "bass drum 4 rim"
+        ],
+        [
+          77,
+          "bass_drum_4_rim_77",
+          "bass drum 4 rim"
+        ],
+        [
+          78,
+          "bass_drum_3_rim",
+          "bass drum 3 rim"
+        ],
+        [
+          79,
+          "bass_drum_3_rim_79",
+          "bass drum 3 rim"
+        ],
+        [
+          80,
+          "bass_drum_2_rim",
+          "bass drum 2 rim"
+        ],
+        [
+          81,
+          "bass_drum_2_rim_81",
+          "bass drum 2 rim"
+        ],
+        [
+          82,
+          "bass_drum_1_rim",
+          "bass drum 1 rim"
+        ],
+        [
+          84,
+          "bass_drum_5_sticks_in",
+          "bass drum 5 sticks in"
+        ],
+        [
+          85,
+          "bass_drum_5_sticks_in_85",
+          "bass drum 5 sticks in"
+        ],
+        [
+          87,
+          "bass_drum_5_sticks_in_87",
+          "bass drum 5 sticks in"
+        ],
+        [
+          88,
+          "bass_drum_4_sticks_in",
+          "bass drum 4 sticks in"
+        ],
+        [
+          89,
+          "bass_drum_4_sticks_in_89",
+          "bass drum 4 sticks in"
+        ],
+        [
+          90,
+          "bass_drum_3_sticks_in",
+          "bass drum 3 sticks in"
+        ],
+        [
+          91,
+          "bass_drum_3_sticks_in_91",
+          "bass drum 3 sticks in"
+        ],
+        [
+          92,
+          "bass_drum_2_sticks_in",
+          "bass drum 2 sticks in"
+        ],
+        [
+          93,
+          "bass_drum_2_sticks_in_93",
+          "bass drum 2 sticks in"
+        ],
+        [
+          94,
+          "bass_drum_1_sticks_in",
+          "bass drum 1 sticks in"
+        ],
+        [
+          95,
+          "stick_click",
+          "stick click"
+        ],
+        [
+          96,
+          "bass_drum_5_hand_mute",
+          "bass drum 5 hand mute"
+        ],
+        [
+          97,
+          "bass_drum_5_hand_mute_97",
+          "bass drum 5 hand mute"
+        ],
+        [
+          99,
+          "bass_drum_5_hand_mute_99",
+          "bass drum 5 hand mute"
+        ],
+        [
+          100,
+          "bass_drum_4_hand_mute",
+          "bass drum 4 hand mute"
+        ],
+        [
+          101,
+          "bass_drum_4_hand_mute_101",
+          "bass drum 4 hand mute"
+        ],
+        [
+          102,
+          "bass_drum_3_hand_mute",
+          "bass drum 3 hand mute"
+        ],
+        [
+          103,
+          "bass_drum_3_hand_mute_103",
+          "bass drum 3 hand mute"
+        ],
+        [
+          104,
+          "bass_drum_2_hand_mute",
+          "bass drum 2 hand mute"
+        ],
+        [
+          105,
+          "bass_drum_2_hand_mute_105",
+          "bass drum 2 hand mute"
+        ],
+        [
+          106,
+          "bass_drum_1_hand_mute",
+          "bass drum 1 hand mute"
+        ]
+      ],
+      "kb": 251
+    },
+    {
+      "spec": "yinse:kit/musescore/marching-cymbals",
+      "owner": "musescore",
+      "name": "marching-cymbals",
+      "zh": "行进镲组（对镲、闷镲、嘶嘶声、吊镲）",
+      "description": "Marching cymbal line (crash pairs, chokes, sizzles, suspended cymbal): 30 pieces, one stroke per key, on the library's own keys (36-99). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        99
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "cymbals_3_crash_loose_v0.20",
+          ""
+        ],
+        [
+          40,
+          "cymbals_3_crash_tight_v0.80",
+          ""
+        ],
+        [
+          43,
+          "cymbals_3_crash_loose_v0.25",
+          ""
+        ],
+        [
+          44,
+          "cymbals_3_crash_tight_44_v0.37",
+          ""
+        ],
+        [
+          45,
+          "cymbals_3_crash_verytight_v0.80",
+          ""
+        ],
+        [
+          46,
+          "cymbals_1_close",
+          "cymbals 1 Close"
+        ],
+        [
+          47,
+          "cymbals_1_hito",
+          "cymbals 1 HitO"
+        ],
+        [
+          48,
+          "cymbals_1_close_48",
+          "cymbals 1 Close"
+        ],
+        [
+          50,
+          "cymbals_1_hit_bell",
+          "cymbals 1 hit bell"
+        ],
+        [
+          51,
+          "cymbals_1_scrape",
+          "cymbals 1 scrape"
+        ],
+        [
+          60,
+          "cymbals_2_crash_v0.30",
+          ""
+        ],
+        [
+          64,
+          "cymbals_1_crash_short",
+          "cymbals 1 crash short"
+        ],
+        [
+          67,
+          "cymbals_2_crash",
+          "cymbals 2 crash"
+        ],
+        [
+          68,
+          "cymbals_1_crash_short_68",
+          "cymbals 1 crash short"
+        ],
+        [
+          69,
+          "cymbals_3_crash_verytight_69_v0.37",
+          ""
+        ],
+        [
+          70,
+          "cymbals_1_close_70",
+          "cymbals 1 Close"
+        ],
+        [
+          71,
+          "cymbals_1_hito_71",
+          "cymbals 1 HitO"
+        ],
+        [
+          72,
+          "cymbals_1_close_72",
+          "cymbals 1 Close"
+        ],
+        [
+          74,
+          "cymbals_1_hit_bell_74",
+          "cymbals 1 hit bell"
+        ],
+        [
+          75,
+          "cymbals_1_scrape_75",
+          "cymbals 1 scrape"
+        ],
+        [
+          84,
+          "cymbals_1_crash",
+          "cymbals 1 crash"
+        ],
+        [
+          88,
+          "cymbals_1_crash_short_88",
+          "cymbals 1 crash short"
+        ],
+        [
+          91,
+          "cymbals_1_crash_91",
+          "cymbals 1 crash"
+        ],
+        [
+          92,
+          "cymbals_1_crash_short_92",
+          "cymbals 1 crash short"
+        ],
+        [
+          93,
+          "cymbals_3_crash_verytight_93_v0.24",
+          ""
+        ],
+        [
+          94,
+          "cymbals_1_close_94",
+          "cymbals 1 Close"
+        ],
+        [
+          95,
+          "cymbals_1_hito_95",
+          "cymbals 1 HitO"
+        ],
+        [
+          96,
+          "cymbals_1_close_96",
+          "cymbals 1 Close"
+        ],
+        [
+          98,
+          "cymbals_1_hit_bell_98",
+          "cymbals 1 hit bell"
+        ],
+        [
+          99,
+          "cymbals_1_scrape_99",
+          "cymbals 1 scrape"
+        ]
+      ],
+      "kb": 151
+    },
+    {
+      "spec": "yinse:kit/musescore/marching-snare",
+      "owner": "musescore",
+      "name": "marching-snare",
+      "zh": "行进军鼓（独奏）",
+      "description": "Marching snare (solo): 15 pieces, one stroke per key, on the library's own keys (57-76). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        57,
+        76
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          57,
+          "dry_crush",
+          "Dry Crush"
+        ],
+        [
+          58,
+          "fat_crush",
+          "Fat Crush"
+        ],
+        [
+          60,
+          "hit",
+          "Hit"
+        ],
+        [
+          61,
+          "rim_shot",
+          "Rim Shot"
+        ],
+        [
+          62,
+          "rim_knock",
+          "Rim Knock"
+        ],
+        [
+          63,
+          "rim",
+          "Rim"
+        ],
+        [
+          64,
+          "ping_shot",
+          "Ping Shot"
+        ],
+        [
+          65,
+          "stick_shot",
+          "Stick Shot"
+        ],
+        [
+          66,
+          "double_shot",
+          "Double Shot"
+        ],
+        [
+          67,
+          "backstick",
+          "Backstick"
+        ],
+        [
+          68,
+          "hand_hit",
+          "Hand Hit"
+        ],
+        [
+          72,
+          "rods",
+          "Rods"
+        ],
+        [
+          73,
+          "dreads",
+          "Dreads"
+        ],
+        [
+          74,
+          "shell",
+          "Shell"
+        ],
+        [
+          76,
+          "stick_click",
+          "Stick Click"
+        ]
+      ],
+      "kb": 79
+    },
+    {
+      "spec": "yinse:kit/musescore/marching-snare-line",
+      "owner": "musescore",
+      "name": "marching-snare-line",
+      "zh": "行进军鼓组（几面齐奏）",
+      "description": "Marching snare line (several snares in unison): 17 pieces, one stroke per key, on the library's own keys (57-77). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        57,
+        77
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          57,
+          "crush_short",
+          "crush short"
+        ],
+        [
+          58,
+          "crush_long",
+          "crush long"
+        ],
+        [
+          60,
+          "hit",
+          "hit"
+        ],
+        [
+          61,
+          "rim_shot",
+          "rim shot"
+        ],
+        [
+          62,
+          "rim_knock",
+          "rim knock"
+        ],
+        [
+          63,
+          "rim",
+          "rim"
+        ],
+        [
+          64,
+          "ping_shot",
+          "ping shot"
+        ],
+        [
+          65,
+          "stick_shot",
+          "stick shot"
+        ],
+        [
+          66,
+          "double_shot",
+          "double shot"
+        ],
+        [
+          67,
+          "backstick",
+          "backstick"
+        ],
+        [
+          68,
+          "hand",
+          "hand"
+        ],
+        [
+          72,
+          "rods",
+          "rods"
+        ],
+        [
+          73,
+          "dreads",
+          "dreads"
+        ],
+        [
+          74,
+          "shell",
+          "shell"
+        ],
+        [
+          75,
+          "harness",
+          "harness"
+        ],
+        [
+          76,
+          "stick_click",
+          "stick click"
+        ],
+        [
+          77,
+          "sticks_in",
+          "sticks in"
+        ]
+      ],
+      "kb": 65
+    },
+    {
+      "spec": "yinse:kit/musescore/marching-tenors",
+      "owner": "musescore",
+      "name": "marching-tenors",
+      "zh": "行进多音鼓（四只鼓加两只小鼓）",
+      "description": "Marching tenors (quads: four drums and two spocks): 56 pieces, one stroke per key, on the library's own keys (45-107). The key table is in the README beside this file.",
+      "license": "CC0-1.0",
+      "range": [
+        45,
+        107
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          45,
+          "mallet_click",
+          "Mallet Click"
+        ],
+        [
+          47,
+          "double_stop_on_shells",
+          "Double Stop on Shells"
+        ],
+        [
+          48,
+          "drum_4_crush_short",
+          "Drum 4 crush short"
+        ],
+        [
+          49,
+          "drum_3_crush_short",
+          "Drum 3 crush short"
+        ],
+        [
+          50,
+          "drum_2_crush_short",
+          "Drum 2 crush short"
+        ],
+        [
+          51,
+          "drum_1_crush_short",
+          "Drum 1 crush short"
+        ],
+        [
+          52,
+          "spock_2_crush_short",
+          "Spock 2 crush short"
+        ],
+        [
+          53,
+          "spock_1_crush_short",
+          "Spock 1 crush short"
+        ],
+        [
+          54,
+          "drum_4_crush_long",
+          "Drum 4 crush long"
+        ],
+        [
+          55,
+          "drum_3_crush_long",
+          "Drum 3 crush long"
+        ],
+        [
+          56,
+          "drum_2_crush_long",
+          "Drum 2 crush long"
+        ],
+        [
+          57,
+          "drum_1_crush_long",
+          "Drum 1 crush long"
+        ],
+        [
+          58,
+          "spock_2_crush_long",
+          "Spock 2 crush long"
+        ],
+        [
+          59,
+          "spock_1_crush_long",
+          "Spock 1 crush long"
+        ],
+        [
+          60,
+          "drum_4_hit",
+          "Drum 4 hit"
+        ],
+        [
+          61,
+          "drum_3_hit",
+          "Drum 3 hit"
+        ],
+        [
+          62,
+          "drum_2_hit",
+          "Drum 2 hit"
+        ],
+        [
+          63,
+          "drum_1_hit",
+          "Drum 1 hit"
+        ],
+        [
+          64,
+          "spock_2_hit",
+          "Spock 2 hit"
+        ],
+        [
+          65,
+          "spock_1_hit",
+          "Spock 1 hit"
+        ],
+        [
+          72,
+          "drum_4_rim_shot",
+          "Drum 4 rim shot"
+        ],
+        [
+          73,
+          "drum_3_rim_shot",
+          "Drum 3 rim shot"
+        ],
+        [
+          74,
+          "drum_2_rim_shot",
+          "Drum 2 rim shot"
+        ],
+        [
+          75,
+          "drum_1_rim_shot",
+          "Drum 1 rim shot"
+        ],
+        [
+          76,
+          "spock_2_rim_shot",
+          "Spock 2 rim shot"
+        ],
+        [
+          77,
+          "spock_1_rim_shot",
+          "Spock 1 rim shot"
+        ],
+        [
+          78,
+          "drum_4_rim",
+          "Drum 4 rim"
+        ],
+        [
+          79,
+          "drum_3_rim",
+          "Drum 3 rim"
+        ],
+        [
+          80,
+          "drum_2_rim",
+          "Drum 2 rim"
+        ],
+        [
+          81,
+          "drum_1_rim",
+          "Drum 1 rim"
+        ],
+        [
+          82,
+          "spock_2_rim",
+          "Spock 2 rim"
+        ],
+        [
+          83,
+          "spock_1_rim",
+          "Spock 1 rim"
+        ],
+        [
+          84,
+          "drum_4_rod",
+          "Drum 4 rod"
+        ],
+        [
+          85,
+          "drum_3_rod",
+          "Drum 3 rod"
+        ],
+        [
+          86,
+          "drum_2_rod",
+          "Drum 2 rod"
+        ],
+        [
+          87,
+          "drum_1_rod",
+          "Drum 1 rod"
+        ],
+        [
+          88,
+          "spock_2_rod",
+          "Spock 2 rod"
+        ],
+        [
+          89,
+          "spock_1_rod",
+          "Spock 1 rod"
+        ],
+        [
+          90,
+          "drum_4_dread",
+          "Drum 4 dread"
+        ],
+        [
+          91,
+          "drum_3_dread",
+          "Drum 3 dread"
+        ],
+        [
+          92,
+          "drum_2_dread",
+          "Drum 2 dread"
+        ],
+        [
+          93,
+          "drum_1_dread",
+          "Drum 1 dread"
+        ],
+        [
+          94,
+          "spock_2_dread",
+          "Spock 2 dread"
+        ],
+        [
+          95,
+          "spock_1_dread",
+          "Spock 1 dread"
+        ],
+        [
+          96,
+          "drum_4_stick_shot",
+          "Drum 4 stick shot"
+        ],
+        [
+          97,
+          "drum_3_stick_shot",
+          "Drum 3 stick shot"
+        ],
+        [
+          98,
+          "drum_2_stick_shot",
+          "Drum 2 stick shot"
+        ],
+        [
+          99,
+          "drum_1_stick_shot",
+          "Drum 1 stick shot"
+        ],
+        [
+          100,
+          "spock_2_stick_shot",
+          "Spock 2 stick shot"
+        ],
+        [
+          101,
+          "skank_drum_4",
+          "Skank (Drum 4)"
+        ],
+        [
+          102,
+          "drum_4_snenor",
+          "Drum 4 snenor"
+        ],
+        [
+          103,
+          "drum_3_snenor",
+          "Drum 3 snenor"
+        ],
+        [
+          104,
+          "drum_2_snenor",
+          "Drum 2 snenor"
+        ],
+        [
+          105,
+          "drum_1_snenor",
+          "Drum 1 snenor"
+        ],
+        [
+          106,
+          "spock_2_snenor",
+          "Spock 2 snenor"
+        ],
+        [
+          107,
+          "hand_muffle_tap_drum_4",
+          "Hand Muffle Tap (Drum 4)"
+        ]
+      ],
+      "kb": 274
+    },
+    {
+      "spec": "yinse:kit/samgreene/sams-sonor",
+      "owner": "samgreene",
+      "name": "sams-sonor",
+      "zh": "鼓组（Sonor Force 3001）",
+      "description": "Drum kit (a Sonor Force 3001, Sam's Sonor): 19 pieces, one stroke per key, on the library's own keys (36-58). The key table is in the README beside this file.",
+      "license": "CC-BY-SA-4.0",
+      "range": [
+        36,
+        58
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick_center",
+          "Kick Center"
+        ],
+        [
+          37,
+          "snare_rimshot",
+          "Snare Rimshot"
+        ],
+        [
+          38,
+          "snare_left_hand",
+          "Snare Left Hand"
+        ],
+        [
+          39,
+          "snare_center",
+          "Snare Center"
+        ],
+        [
+          40,
+          "snare_right_hand",
+          "Snare Right Hand"
+        ],
+        [
+          42,
+          "hihat_closed",
+          "Hihat Closed"
+        ],
+        [
+          43,
+          "tom_low_center",
+          "Tom Low Center"
+        ],
+        [
+          44,
+          "hihat_pedal",
+          "Hihat Pedal"
+        ],
+        [
+          45,
+          "tom_high_center",
+          "Tom High Center"
+        ],
+        [
+          46,
+          "hihat_open_clang",
+          "Hihat Open Clang"
+        ],
+        [
+          47,
+          "tom_high_clicks",
+          "Tom High Clicks"
+        ],
+        [
+          48,
+          "snare_off_left",
+          "Snare Off Left"
+        ],
+        [
+          49,
+          "crash_clang",
+          "Crash Clang"
+        ],
+        [
+          50,
+          "snare_off_right",
+          "Snare Off Right"
+        ],
+        [
+          51,
+          "ride_tip",
+          "Ride Tip"
+        ],
+        [
+          52,
+          "crash_tip",
+          "Crash Tip"
+        ],
+        [
+          53,
+          "ride_bell",
+          "Ride Bell"
+        ],
+        [
+          56,
+          "hihat_half_open",
+          "Hihat Half Open"
+        ],
+        [
+          58,
+          "hihat_open_tip",
+          "Hihat Open Tip"
+        ]
+      ],
+      "kb": 117
+    },
+    {
+      "spec": "yinse:kit/samuelsantana/ludwig-black-cortex",
+      "owner": "samuelsantana",
+      "name": "ludwig-black-cortex",
+      "zh": "鼓组（七十年代末的 Ludwig SuperClassic）",
+      "description": "Drum kit (a late-1970s Ludwig SuperClassic Black Cortex): 30 pieces, one stroke per key, on the library's own keys (7-60). The key table is in the README beside this file.",
+      "license": "MIT",
+      "range": [
+        7,
+        60
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          7,
+          "hihat_closed_edge",
+          "Hihat Closed Edge"
+        ],
+        [
+          8,
+          "hihat_closed_bow",
+          "Hihat Closed Bow"
+        ],
+        [
+          12,
+          "hihat_open1bow",
+          "Hihat Open1Bow"
+        ],
+        [
+          14,
+          "hihat_open2bow",
+          "Hihat Open2Bow"
+        ],
+        [
+          15,
+          "hihat_open3bow",
+          "Hihat Open3Bow"
+        ],
+        [
+          16,
+          "hihat_open4bow",
+          "Hihat Open4Bow"
+        ],
+        [
+          17,
+          "hihat_open_full_bow",
+          "Hihat Open Full Bow"
+        ],
+        [
+          20,
+          "hihat_splash",
+          "Hihat Splash"
+        ],
+        [
+          21,
+          "hihat_pedal",
+          "Hihat Pedal"
+        ],
+        [
+          24,
+          "hihat_open1edge",
+          "Hihat Open1Edge"
+        ],
+        [
+          25,
+          "hihat_open2edge",
+          "Hihat Open2Edge"
+        ],
+        [
+          26,
+          "hihat_open3edge",
+          "Hihat Open3Edge"
+        ],
+        [
+          33,
+          "snare_edge",
+          "Snare Edge"
+        ],
+        [
+          35,
+          "kick_open",
+          "Kick Open"
+        ],
+        [
+          37,
+          "snare_sidestick",
+          "Snare Sidestick"
+        ],
+        [
+          38,
+          "snare_center",
+          "Snare Center"
+        ],
+        [
+          40,
+          "snare_rimshot",
+          "Snare Rimshot"
+        ],
+        [
+          41,
+          "floortom2_center",
+          "Floortom2 Center"
+        ],
+        [
+          43,
+          "floortom1_center",
+          "Floortom1 Center"
+        ],
+        [
+          45,
+          "racktom3_center",
+          "Racktom3 Center"
+        ],
+        [
+          46,
+          "hihat_open_full_edge",
+          "Hihat Open Full Edge"
+        ],
+        [
+          47,
+          "racktom2_center",
+          "Racktom2 Center"
+        ],
+        [
+          48,
+          "racktom1_center",
+          "Racktom1 Center"
+        ],
+        [
+          49,
+          "crash1_edge",
+          "Crash1 Edge"
+        ],
+        [
+          51,
+          "ride_bow",
+          "Ride Bow"
+        ],
+        [
+          53,
+          "ride_bell",
+          "Ride Bell"
+        ],
+        [
+          55,
+          "crash3_edge",
+          "Crash3 Edge"
+        ],
+        [
+          57,
+          "crash2_edge",
+          "Crash2 Edge"
+        ],
+        [
+          59,
+          "ride_edge",
+          "Ride Edge"
+        ],
+        [
+          60,
+          "hihat_open4edge",
+          "Hihat Open4Edge"
+        ]
+      ],
+      "kb": 213
+    },
+    {
+      "spec": "yinse:kit/sccollins/taiko",
+      "owner": "sccollins",
+      "name": "taiko",
+      "zh": "太鼓（日本）",
+      "description": "Taiko drums (Japanese): 15 pieces, one stroke per key, on the library's own keys (36-69). The key table is in the README beside this file.",
+      "license": "CC-BY-SA-4.0",
+      "range": [
+        36,
+        69
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "taiko_1",
+          "Taiko 1"
+        ],
+        [
+          38,
+          "taiko_2",
+          "Taiko 2"
+        ],
+        [
+          41,
+          "taiko_3",
+          "Taiko 3"
+        ],
+        [
+          43,
+          "taiko_4",
+          "Taiko 4"
+        ],
+        [
+          45,
+          "taiko_5",
+          "Taiko 5"
+        ],
+        [
+          48,
+          "taiko_6",
+          "Taiko 6"
+        ],
+        [
+          50,
+          "taiko_7",
+          "Taiko 7"
+        ],
+        [
+          53,
+          "taiko_8",
+          "Taiko 8"
+        ],
+        [
+          55,
+          "taiko_9",
+          "Taiko 9"
+        ],
+        [
+          57,
+          "taiko_crash",
+          "太鼓（重击）"
+        ],
+        [
+          60,
+          "taiko_10_single",
+          "Taiko 10 single"
+        ],
+        [
+          62,
+          "taiko_11",
+          "Taiko 11"
+        ],
+        [
+          65,
+          "taiko_10",
+          "Taiko 10"
+        ],
+        [
+          67,
+          "taiko_rims",
+          "敲鼓边"
+        ],
+        [
+          69,
+          "taiko_sticks",
+          "鼓槌互击"
+        ]
+      ],
+      "kb": 74
     },
     {
       "spec": "yinse:kit/tchackpoum/tchimera",
@@ -4217,6 +7677,212 @@
       "kb": 144
     },
     {
+      "spec": "yinse:kit/wilkinsonaudio/naked-drums",
+      "owner": "wilkinsonaudio",
+      "name": "naked-drums",
+      "zh": "鼓组（Naked Drums）",
+      "description": "Drum kit (Naked Drums): 24 pieces, one stroke per key, on the library's own keys (36-59). The key table is in the README beside this file.",
+      "license": "CC-BY-4.0",
+      "range": [
+        36,
+        59
+      ],
+      "articulations": [],
+      "pieces": [
+        [
+          36,
+          "kick_center",
+          "Kick Center"
+        ],
+        [
+          37,
+          "snare1_sidestick",
+          "Snare1 Sidestick"
+        ],
+        [
+          38,
+          "snare1_center",
+          "Snare1 Center"
+        ],
+        [
+          39,
+          "hats_tight",
+          "Hats Tight"
+        ],
+        [
+          40,
+          "snare2_center",
+          "Snare2 Center"
+        ],
+        [
+          41,
+          "tom5_center",
+          "Tom5 Center"
+        ],
+        [
+          42,
+          "hats_closed",
+          "Hats Closed"
+        ],
+        [
+          43,
+          "tom4_center",
+          "Tom4 Center"
+        ],
+        [
+          44,
+          "hats_pedal",
+          "Hats Pedal"
+        ],
+        [
+          45,
+          "tom3_center",
+          "Tom3 Center"
+        ],
+        [
+          46,
+          "hats_half",
+          "Hats Half"
+        ],
+        [
+          47,
+          "tom2_center",
+          "Tom2 Center"
+        ],
+        [
+          48,
+          "tom1_center",
+          "Tom1 Center"
+        ],
+        [
+          49,
+          "hats_open",
+          "Hats Open"
+        ],
+        [
+          50,
+          "china1_edge",
+          "China1 Edge"
+        ],
+        [
+          51,
+          "ride_bow",
+          "Ride Bow"
+        ],
+        [
+          52,
+          "china2_edge",
+          "China2 Edge"
+        ],
+        [
+          53,
+          "ride_bell",
+          "Ride Bell"
+        ],
+        [
+          54,
+          "splash1_edge",
+          "Splash1 Edge"
+        ],
+        [
+          55,
+          "crash1_edge",
+          "Crash1 Edge"
+        ],
+        [
+          56,
+          "splash2_edge",
+          "Splash2 Edge"
+        ],
+        [
+          57,
+          "crash2_edge",
+          "Crash2 Edge"
+        ],
+        [
+          58,
+          "crash1_bell",
+          "Crash1 Bell"
+        ],
+        [
+          59,
+          "crash2_bell",
+          "Crash2 Bell"
+        ]
+      ],
+      "kb": 131
+    },
+    {
+      "spec": "yinse:pluck/barisbozkurt/kanun",
+      "owner": "barisbozkurt",
+      "name": "kanun",
+      "zh": "卡农琴（kanun / qanun，土耳其拨弦齐特琴）",
+      "description": "Kanun (qanun, Turkish plucked zither): 35 recordings, 35 pitches (F3-D#6), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        53,
+        87
+      ],
+      "articulations": [],
+      "kb": 200
+    },
+    {
+      "spec": "yinse:pluck/behdad/tanbur",
+      "owner": "behdad",
+      "name": "tanbur",
+      "zh": "坦布尔（库尔德长颈鲁特）",
+      "description": "Tanbur (Kurdish long-necked lute): 13 recordings, 13 pitches (C3-C4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.4 s.",
+      "license": "unknown",
+      "range": [
+        48,
+        60
+      ],
+      "articulations": [],
+      "kb": 285
+    },
+    {
+      "spec": "yinse:pluck/drmarkreuter/fire-lyre",
+      "owner": "drmarkreuter",
+      "name": "fire-lyre",
+      "zh": "里拉琴（Fire Lyre，拨弦）",
+      "description": "Lyre (Fire Lyre), plucked: 7 recordings, 7 pitches (D4-E5), one velocity layer.",
+      "license": "unknown",
+      "range": [
+        62,
+        76
+      ],
+      "articulations": [],
+      "kb": 65
+    },
+    {
+      "spec": "yinse:pluck/dsmolken/double-bass-pizz",
+      "owner": "dsmolken",
+      "name": "double-bass-pizz",
+      "zh": "低音提琴（拨弦，1958 年 Otto Rubner）",
+      "description": "Double bass, pizzicato (a 1958 Otto Rubner): 31 recordings, 11 pitches (C1-A3), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.4 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        57
+      ],
+      "articulations": [],
+      "kb": 184
+    },
+    {
+      "spec": "yinse:pluck/fcerim/baglama",
+      "owner": "fcerim",
+      "name": "baglama",
+      "zh": "巴格拉玛（短颈萨兹，土耳其长颈鲁特）",
+      "description": "Baglama (short-neck saz, Turkish long-necked lute): 20 recordings, 20 pitches (G2-E4), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        43,
+        64
+      ],
+      "articulations": [],
+      "kb": 230
+    },
+    {
       "spec": "yinse:pluck/flamestudios/kay-banjo",
       "owner": "flamestudios",
       "name": "kay-banjo",
@@ -4301,6 +7967,48 @@
       "kb": 193
     },
     {
+      "spec": "yinse:pluck/jlearman/clavinet",
+      "owner": "jlearman",
+      "name": "clavinet",
+      "zh": "击弦电钢琴 Clavinet",
+      "description": "Clavinet (Stevie Clavinet): 240 recordings, 60 pitches (F1-E6), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.2 s.",
+      "license": "unknown",
+      "range": [
+        29,
+        88
+      ],
+      "articulations": [],
+      "kb": 2746
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/archtop-guitar",
+      "owner": "karoryfer",
+      "name": "archtop-guitar",
+      "zh": "弓形面板吉他（话筒录的）",
+      "description": "Archtop guitar, microphone (Shinyguitar): 68 recordings, 17 pitches (C#2-C6), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        37,
+        84
+      ],
+      "articulations": [],
+      "kb": 392
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/archtop-guitar-pickup",
+      "owner": "karoryfer",
+      "name": "archtop-guitar-pickup",
+      "zh": "弓形面板吉他（拾音器录的）",
+      "description": "Archtop guitar, magnetic pickup (Shinyguitar): 68 recordings, 17 pitches (C#2-C6), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        37,
+        84
+      ],
+      "articulations": [],
+      "kb": 310
+    },
+    {
       "spec": "yinse:pluck/karoryfer/babyblue-bass",
       "owner": "karoryfer",
       "name": "babyblue-bass",
@@ -4327,6 +8035,20 @@
       ],
       "articulations": [],
       "kb": 117
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/big-little-bass",
+      "owner": "karoryfer",
+      "name": "big-little-bass",
+      "zh": "木贝斯（多在高把位弹，音短而圆）",
+      "description": "Acoustic bass guitar played high on the neck (Big Little Bass): 88 recordings, 44 pitches (B0-F#4), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.05 s.",
+      "license": "CC0-1.0",
+      "range": [
+        23,
+        66
+      ],
+      "articulations": [],
+      "kb": 278
     },
     {
       "spec": "yinse:pluck/karoryfer/cello-pizz",
@@ -4389,6 +8111,62 @@
       "kb": 362
     },
     {
+      "spec": "yinse:pluck/karoryfer/fashionbass",
+      "owner": "karoryfer",
+      "name": "fashionbass",
+      "zh": "电贝斯（五度定弦，Killer KB-Simmony）",
+      "description": "Electric bass in fifths (a Killer KB-Simmony): 85 recordings, 17 pitches (C1-A4), 5 velocity layers. Notes stop when they end: the SFZ releases them in 0.15 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        69
+      ],
+      "articulations": [],
+      "kb": 369
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/gretsch-guitar",
+      "owner": "karoryfer",
+      "name": "gretsch-guitar",
+      "zh": "空心电吉他（Gretsch Anniversary）",
+      "description": "Hollow-body electric guitar (a green Gretsch Anniversary): 94 recordings, 47 pitches (E2-D6), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        40,
+        86
+      ],
+      "articulations": [],
+      "kb": 556
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/growlybass",
+      "owner": "karoryfer",
+      "name": "growlybass",
+      "zh": "电贝斯（Squier Jazz Bass，手指）",
+      "description": "Electric bass (a Squier Jazz Bass, fingers): 56 recordings, 14 pitches (C#1-D#4), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.3 s.",
+      "license": "CC0-1.0",
+      "range": [
+        25,
+        63
+      ],
+      "articulations": [],
+      "kb": 541
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/hofner-guitar",
+      "owner": "karoryfer",
+      "name": "hofner-guitar",
+      "zh": "空心电吉他（Hofner Club）",
+      "description": "Hollow-body electric guitar (a black Hofner Club): 141 recordings, 47 pitches (E2-D6), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        40,
+        86
+      ],
+      "articulations": [],
+      "kb": 786
+    },
+    {
       "spec": "yinse:pluck/karoryfer/hungarian-zither",
       "owner": "karoryfer",
       "name": "hungarian-zither",
@@ -4445,6 +8223,48 @@
       "kb": 364
     },
     {
+      "spec": "yinse:pluck/karoryfer/pastabass",
+      "owner": "karoryfer",
+      "name": "pastabass",
+      "zh": "六弦贝斯（Squier Bass VI，圆缠弦）",
+      "description": "Six-string bass (a Squier Bass VI, roundwound): 51 recordings, 17 pitches (C#1-C#5), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        25,
+        73
+      ],
+      "articulations": [],
+      "kb": 475
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/sneakybass",
+      "owner": "karoryfer",
+      "name": "sneakybass",
+      "zh": "低音提琴（拨弦，轻轻地弹）",
+      "description": "Double bass, pizzicato, played very quietly (Sneakybass): 37 recordings, 37 pitches (C1-C4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.25 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kb": 156
+    },
+    {
+      "spec": "yinse:pluck/karoryfer/swagbass",
+      "owner": "karoryfer",
+      "name": "swagbass",
+      "zh": "电贝斯（旧的平缠弦）",
+      "description": "Electric bass with old flatwound strings (Swagbass): 48 recordings, 16 pitches (C1-A4), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.15 s.",
+      "license": "CC0-1.0",
+      "range": [
+        24,
+        69
+      ],
+      "articulations": [],
+      "kb": 223
+    },
+    {
       "spec": "yinse:pluck/meta/nylon-guitar",
       "owner": "meta",
       "name": "nylon-guitar",
@@ -4487,6 +8307,48 @@
       "kb": 404
     },
     {
+      "spec": "yinse:pluck/sccollins/lap-harp",
+      "owner": "sccollins",
+      "name": "lap-harp",
+      "zh": "膝上竖琴（类扬琴的齐特琴，拨片弹）",
+      "description": "Lap harp (a dulcimer-like zither), picked: 10 recordings, 10 pitches (C4-E5), one velocity layer. Notes stop when they end: the SFZ releases them in 1 s.",
+      "license": "unknown",
+      "range": [
+        60,
+        76
+      ],
+      "articulations": [],
+      "kb": 63
+    },
+    {
+      "spec": "yinse:pluck/sccollins/mandolin",
+      "owner": "sccollins",
+      "name": "mandolin",
+      "zh": "曼陀林",
+      "description": "Mandolin: 78 recordings, 39 pitches (G3-A6), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.3 s.",
+      "license": "unknown",
+      "range": [
+        55,
+        93
+      ],
+      "articulations": [],
+      "kb": 411
+    },
+    {
+      "spec": "yinse:pluck/sccollins/ovation-guitar",
+      "owner": "sccollins",
+      "name": "ovation-guitar",
+      "zh": "木吉他（Ovation 钢弦）",
+      "description": "Acoustic guitar (an Ovation), steel strings: 32 recordings, 32 pitches (E2-B4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.3 s.",
+      "license": "unknown",
+      "range": [
+        40,
+        71
+      ],
+      "articulations": [],
+      "kb": 326
+    },
+    {
       "spec": "yinse:pluck/sparklecatta/guzheng",
       "owner": "sparklecatta",
       "name": "guzheng",
@@ -4499,6 +8361,20 @@
       ],
       "articulations": [],
       "kb": 123
+    },
+    {
+      "spec": "yinse:pluck/spt3125/gayageum",
+      "owner": "spt3125",
+      "name": "gayageum",
+      "zh": "伽倻琴（韩国筝，拨弦）",
+      "description": "Gayageum (Korean zither), plucked: 23 recordings, 23 pitches (C2-D5), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        36,
+        74
+      ],
+      "articulations": [],
+      "kb": 156
     },
     {
       "spec": "yinse:pluck/vcsl/concert-harp",
@@ -4742,6 +8618,20 @@
       "kb": 347
     },
     {
+      "spec": "yinse:pluck/versilian/celtic-harp",
+      "owner": "versilian",
+      "name": "celtic-harp",
+      "zh": "凯尔特竖琴",
+      "description": "Celtic harp (Etherealwinds Harp II CE): 116 recordings, 58 pitches (C2-A6), 2 velocity layers.",
+      "license": "CC-BY-4.0",
+      "range": [
+        36,
+        93
+      ],
+      "articulations": [],
+      "kb": 542
+    },
+    {
       "spec": "yinse:pluck/vsco/cellos-pizz",
       "owner": "vsco",
       "name": "cellos-pizz",
@@ -4974,6 +8864,34 @@
         ]
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:strike/akai/splendid-grand-piano",
+      "owner": "akai",
+      "name": "splendid-grand-piano",
+      "zh": "三角钢琴（Splendid Grand，施坦威）",
+      "description": "Grand piano (Splendid Grand, a Steinway): 226 recordings, 62 pitches (B0-C8), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.1 s.",
+      "license": "public-domain",
+      "range": [
+        23,
+        108
+      ],
+      "articulations": [],
+      "kb": 1653
+    },
+    {
+      "spec": "yinse:strike/bengtnilsson/headroom-piano",
+      "owner": "bengtnilsson",
+      "name": "headroom-piano",
+      "zh": "三角钢琴（Headroom，Yamaha C3）",
+      "description": "Grand piano (Headroom Piano, a Yamaha C3): 150 recordings, 30 pitches (A0-C8), 5 velocity layers.",
+      "license": "CC-BY-4.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 1189
     },
     {
       "spec": "yinse:strike/cdm/bonang-barung-pelog",
@@ -5256,6 +9174,34 @@
       "kb": 29
     },
     {
+      "spec": "yinse:strike/drmarkreuter/toy-piano",
+      "owner": "drmarkreuter",
+      "name": "toy-piano",
+      "zh": "玩具钢琴",
+      "description": "Toy piano: 18 recordings, 18 pitches (C4-F5), one velocity layer. Notes stop when they end: the SFZ releases them in 2 s.",
+      "license": "unknown",
+      "range": [
+        60,
+        77
+      ],
+      "articulations": [],
+      "kb": 140
+    },
+    {
+      "spec": "yinse:strike/folkman/music-box",
+      "owner": "folkman",
+      "name": "music-box",
+      "zh": "八音盒（D 调音梳）",
+      "description": "Music box comb (in D): 16 recordings, 16 pitches (D5-E7), one velocity layer.",
+      "license": "CC0-1.0",
+      "range": [
+        74,
+        100
+      ],
+      "articulations": [],
+      "kb": 44
+    },
+    {
       "spec": "yinse:strike/freepats/hang",
       "owner": "freepats",
       "name": "hang",
@@ -5282,6 +9228,20 @@
       ],
       "articulations": [],
       "kb": 701
+    },
+    {
+      "spec": "yinse:strike/freepats/upright-piano-kw",
+      "owner": "freepats",
+      "name": "upright-piano-kw",
+      "zh": "立式钢琴（Kawai，客厅里录的）",
+      "description": "Upright piano (a Kawai, in a living room): 66 recordings, 38 pitches (A0-C8), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.6 s.",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 393
     },
     {
       "spec": "yinse:strike/freepats/water-glasses",
@@ -5381,6 +9341,20 @@
       "kb": 406
     },
     {
+      "spec": "yinse:strike/karoryfer/osiris-piano",
+      "owner": "karoryfer",
+      "name": "osiris-piano",
+      "zh": "三角钢琴（Osiris）",
+      "description": "Grand piano (Osiris Piano): 103 recordings, 52 pitches (A0-C8), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.375 s.",
+      "license": "CC0-1.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 511
+    },
+    {
       "spec": "yinse:strike/meta/upright-piano",
       "owner": "meta",
       "name": "upright-piano",
@@ -5393,6 +9367,48 @@
       ],
       "articulations": [],
       "kb": 2390
+    },
+    {
+      "spec": "yinse:strike/pjcohen/celesta",
+      "owner": "pjcohen",
+      "name": "celesta",
+      "zh": "钢片琴",
+      "description": "Celesta: 49 recordings, 49 pitches (G2-G6), one velocity layer.",
+      "license": "CC-BY-4.0",
+      "range": [
+        43,
+        91
+      ],
+      "articulations": [],
+      "kb": 157
+    },
+    {
+      "spec": "yinse:strike/sccollins/marimba-terkelsen",
+      "owner": "sccollins",
+      "name": "marimba-terkelsen",
+      "zh": "马林巴（Terkelsen 采样）",
+      "description": "Marimba (Terkelsen's): 147 recordings, 49 pitches (C3-C7), 3 velocity layers.",
+      "license": "unknown",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kb": 401
+    },
+    {
+      "spec": "yinse:strike/sccollins/steel-pan",
+      "owner": "sccollins",
+      "name": "steel-pan",
+      "zh": "钢鼓（double second 双鼓）",
+      "description": "Steel pan (double seconds): 33 recordings, 11 pitches (F#3-B5), 3 velocity layers.",
+      "license": "unknown",
+      "range": [
+        54,
+        83
+      ],
+      "articulations": [],
+      "kb": 152
     },
     {
       "spec": "yinse:strike/vcsl/balafon",
@@ -5813,6 +9829,20 @@
       ],
       "articulations": [],
       "kb": 22
+    },
+    {
+      "spec": "yinse:strike/washiyamagiken/kamoe-upright-piano",
+      "owner": "washiyamagiken",
+      "name": "kamoe-upright-piano",
+      "zh": "立式钢琴（kamoepiano301，滨松加茂江艺术中心）",
+      "description": "Upright piano (kamoepiano301, Hamamatsu Kamoe Art Center): 90 recordings, 30 pitches (A0-C8), 7 velocity layers. Notes stop when they end: the SFZ releases them in 0.6 s.",
+      "license": "CC-BY-SA-4.0",
+      "range": [
+        21,
+        108
+      ],
+      "articulations": [],
+      "kb": 637
     },
     {
       "spec": "yinse:synth/cloudbeer/808-bass",

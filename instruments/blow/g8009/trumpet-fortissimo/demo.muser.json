@@ -1,0 +1,209 @@
+{
+ "name": "demo: trumpet-fortissimo",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "trumpet-fortissimo",
+   "instrument": "yinse:blow/g8009/trumpet-fortissimo",
+   "clips": [
+    {
+     "start": 0,
+     "length": 34.0,
+     "notes": [
+      {
+       "pitch": 53,
+       "start": 0.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 1.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 59,
+       "start": 2.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 3.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 61,
+       "start": 4.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 5.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 6.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 7.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 8.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 9.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 10.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 68,
+       "start": 11.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 12.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 70,
+       "start": 13.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 74,
+       "start": 14.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 70,
+       "start": 15.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 69,
+       "start": 16.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 68,
+       "start": 17.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 67,
+       "start": 18.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 19.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 65,
+       "start": 20.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 21.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 63,
+       "start": 22.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 23.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 61,
+       "start": 24.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 25.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 59,
+       "start": 26.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 27.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 53,
+       "start": 28.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 29.0,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

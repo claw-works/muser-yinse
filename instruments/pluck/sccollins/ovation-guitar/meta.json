@@ -1,0 +1,22 @@
+{
+  "name": "ovation-guitar",
+  "owner": "sccollins",
+  "zh": "木吉他（Ovation 钢弦）",
+  "family": "pluck",
+  "description": "Acoustic guitar (an Ovation), steel strings: 32 recordings, 32 pitches (E2-B4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.3 s.",
+  "source": {
+    "title": "OvationGuitar (SFZ conversion of a GigaSampler library, commit 770c5ca)",
+    "url": "https://github.com/sfzinstruments/OvationGuitar",
+    "author": "unknown (GigaSampler library); SFZ conversion by S. Christian Collins",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 32,
+    "compare_db": 1.61,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py ovation-guitar  # muser yinse extract --release 0.3",
+    "notes": "Keys and levels follow the library's SFZ (Ovation Guitar (mw1 for 12-string).sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave above the pitch they sound; here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low E on key 52; it sounds E2). Every semitone E2-B4, one dynamic. The 12-string layer the SFZ adds on the mod wheel is not used. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

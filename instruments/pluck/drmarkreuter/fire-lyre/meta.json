@@ -1,0 +1,22 @@
+{
+  "name": "fire-lyre",
+  "owner": "drmarkreuter",
+  "zh": "里拉琴（Fire Lyre，拨弦）",
+  "family": "pluck",
+  "description": "Lyre (Fire Lyre), plucked: 7 recordings, 7 pitches (D4-E5), one velocity layer.",
+  "source": {
+    "title": "abominableInstruments, Fire-lyre (Fire_Lyre.sfz, commit b39275e)",
+    "url": "https://github.com/drmarkreuter/abominableInstruments",
+    "author": "Dr Mark Reuter (abominableInstruments)",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 7,
+    "compare_db": 3.82,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py fire-lyre  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Fire_Lyre.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Seven strings D4-E5, the first of each string's takes; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

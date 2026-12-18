@@ -1,0 +1,22 @@
+{
+  "name": "steel-pan",
+  "owner": "sccollins",
+  "zh": "钢鼓（double second 双鼓）",
+  "family": "strike",
+  "description": "Steel pan (double seconds): 33 recordings, 11 pitches (F#3-B5), 3 velocity layers.",
+  "source": {
+    "title": "Kastendieck.SteelDrum (SFZ conversion of a GigaSampler library, commit 6995b58)",
+    "url": "https://github.com/sfzinstruments/Kastendieck.SteelDrum",
+    "author": "M. Kastendieck; SFZ conversion by S. Christian Collins",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 33,
+    "compare_db": 2.79,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py steel-pan  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Steel Drum.sfz): the first round robin of every key and velocity layer; its `volume` (-6.0 to 23.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone or so (11 notes, F#3-B5), three dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

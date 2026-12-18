@@ -1,0 +1,17 @@
+// muser-yinse: tabla strokes (bols) by mmiron on Freesound, pack 8162, CC0.
+<group> lovel=1 hivel=127
+<region> key=36 sample=tabla-mmiron/130406__ghe.wav
+<region> key=37 sample=tabla-mmiron/130405__ghe_2.wav
+<region> key=38 sample=tabla-mmiron/130410__ghe_5.wav
+<region> key=39 sample=tabla-mmiron/130423__ke_3.wav
+<region> key=48 sample=tabla-mmiron/130421__na.wav
+<region> key=49 sample=tabla-mmiron/130422__na-open.wav
+<region> key=50 sample=tabla-mmiron/130428__na_sharp.wav
+<region> key=51 sample=tabla-mmiron/130416__tun.wav
+<region> key=52 sample=tabla-mmiron/130419__tun_2.wav
+<region> key=53 sample=tabla-mmiron/130429__te.wav
+<region> key=54 sample=tabla-mmiron/130417__te_(ne).wav
+<region> key=55 sample=tabla-mmiron/130415__te_middlefinger.wav
+<region> key=56 sample=tabla-mmiron/130427__re.wav
+<region> key=57 sample=tabla-mmiron/130426__tas.wav
+<region> key=58 sample=tabla-mmiron/130407__dhec.wav

@@ -1,0 +1,22 @@
+{
+  "name": "double-bass-pizz",
+  "owner": "dsmolken",
+  "zh": "低音提琴（拨弦，1958 年 Otto Rubner）",
+  "family": "pluck",
+  "description": "Double bass, pizzicato (a 1958 Otto Rubner): 31 recordings, 11 pitches (C1-A3), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.4 s.",
+  "source": {
+    "title": "D. Smolken's double bass (SFZ, d_smolken_rubner_bass_pizz.sfz, commit c2985eb)",
+    "url": "https://github.com/sfzinstruments/dsmolken.double-bass",
+    "author": "D. Smolken (Karoryfer Samples)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 31,
+    "compare_db": 1.97,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py double-bass-pizz  # muser yinse extract --release 0.4",
+    "notes": "Keys and levels follow the library's SFZ (d_smolken_rubner_bass_pizz.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Eleven notes C1-A3, several dynamics; the library's slaps, thumps and string noises (keys 72-110) are not used."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "music-box",
+  "owner": "folkman",
+  "zh": "八音盒（D 调音梳）",
+  "family": "strike",
+  "description": "Music box comb (in D): 16 recordings, 16 pitches (D5-E7), one velocity layer.",
+  "source": {
+    "title": "Music Box In the Key of D (Freesound pack 4540)",
+    "url": "https://freesound.org/people/folkman/packs/4540/",
+    "author": "folkman (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 16,
+    "compare_db": 4.41,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py music-box  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (musicbox-folkman.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 13 samples carry a `tune` correction in the SFZ; it is applied. Its sixteen teeth, D5-E7 in D major (D E F# G A B C#); the other keys are muser's. The file names count octaves of the comb from its lowest D."
+  }
+}

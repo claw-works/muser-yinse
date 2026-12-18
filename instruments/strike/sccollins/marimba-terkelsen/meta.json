@@ -1,0 +1,22 @@
+{
+  "name": "marimba-terkelsen",
+  "owner": "sccollins",
+  "zh": "马林巴（Terkelsen 采样）",
+  "family": "strike",
+  "description": "Marimba (Terkelsen's): 147 recordings, 49 pitches (C3-C7), 3 velocity layers.",
+  "source": {
+    "title": "Terkelsen.Marimba (SFZ conversion of a GigaSampler library, commit 473e8dc)",
+    "url": "https://github.com/sfzinstruments/Terkelsen.Marimba",
+    "author": "Lars Terkelsen (contributor); SFZ conversion by S. Christian Collins",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 147,
+    "compare_db": 2.0,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py marimba-terkelsen  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Terkelsen's Marimba.sfz): the first round robin of every key and velocity layer; its `volume` (-2.0 to 10.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low C on key 24; it sounds C3). Every third semitone or so C3-C7, three dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

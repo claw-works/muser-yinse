@@ -1,0 +1,22 @@
+{
+  "name": "avl-percussion",
+  "owner": "avl",
+  "zh": "AVL 打击乐：卡洪、木鱼、拍手、响指、邦戈、沙锤、铃鼓、牛铃、响棒、水杯",
+  "family": "kit",
+  "description": "AVL percussion: cajon, woodblock, claps, snaps, bongos, maracas, tambourine, cowbell, claves, water glass: 13 pieces, one stroke per key, on the library's own keys (36-48). The key table is in the README beside this file.",
+  "source": {
+    "title": "AVL Drumkits Percussion 1.0 (SFZ, commit 86e91b9)",
+    "url": "https://github.com/studiorack/avl-percussions",
+    "author": "Glen MacArthur (AV Linux)",
+    "license": "CC-BY-SA-3.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 65,
+    "compare_db": 4.15,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py avl-percussion  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (AVL_Drumkits_Percussion-1.0.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Five velocity layers each."
+  }
+}

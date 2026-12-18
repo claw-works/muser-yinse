@@ -1,0 +1,22 @@
+{
+  "name": "marching-tenors",
+  "owner": "musescore",
+  "zh": "行进多音鼓（四只鼓加两只小鼓）",
+  "family": "kit",
+  "description": "Marching tenors (quads: four drums and two spocks): 56 pieces, one stroke per key, on the library's own keys (45-107). The key table is in the README beside this file.",
+  "source": {
+    "title": "MuseScore Drumline 1.3 (MDL_Tenors.sfz, commit b01159c)",
+    "url": "https://github.com/musescore/mdl",
+    "author": "S. Christian Collins (programming); recorded by Amir Oosman and S. Christian Collins",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 112,
+    "compare_db": 2.23,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py marching-tenors  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (MDL_Tenors.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Drums 1-4 from high to low and the two small spock drums, each with hits, rim shots, rims, crushes, rods, dreads, stick shots and more. Rolls are not made. The samples are Ogg Vorbis (lossy) in the library."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "salamander-drums",
+  "owner": "alexanderholm",
+  "zh": "鼓组（Salamander Drumkit）",
+  "family": "kit",
+  "description": "Drum kit (Salamander Drumkit): 30 pieces, one stroke per key, on the library's own keys (35-64). The key table is in the README beside this file.",
+  "source": {
+    "title": "Salamander Drumkit (SFZ, ALL.sfz; a mirror, commit bf1f8ec)",
+    "url": "https://github.com/utkorose/salamander-drumkit",
+    "author": "Alexander Holm",
+    "license": "CC-BY-SA-3.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 59,
+    "compare_db": 4.08,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py salamander-drums  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (ALL.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, the microphones mixed as the SFZ plays them. Credit: \"Salamander Drumkit by Alexander Holm, CC BY-SA 3.0\"."
+  }
+}

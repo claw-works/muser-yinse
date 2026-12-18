@@ -1,0 +1,22 @@
+{
+  "name": "upright-piano-kw",
+  "owner": "freepats",
+  "zh": "立式钢琴（Kawai，客厅里录的）",
+  "family": "strike",
+  "description": "Upright piano (a Kawai, in a living room): 66 recordings, 38 pitches (A0-C8), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.6 s.",
+  "source": {
+    "title": "Upright piano KW (FreePats, SFZ 2022-02-21, commit 570f6c6)",
+    "url": "https://github.com/freepats/upright-piano-KW",
+    "author": "FreePats project (Gonzalo and Roberto)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 66,
+    "compare_db": 2.66,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py upright-piano-kw  # muser yinse extract --release 0.6",
+    "notes": "Keys and levels follow the library's SFZ (UprightPianoKW-20220221.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 38 notes A0-C8, two dynamics."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "trumpet-fortissimo",
+  "owner": "g8009",
+  "zh": "小号（Fortissimo）",
+  "family": "blow",
+  "description": "Trumpet (Fortissimo): sustained notes, 15 sampled pitches (F3-D5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Fortissimo, Trumpet (SFZ: Programs/Legato.sfz, commit 2bd8294)",
+    "url": "https://github.com/G8009/Fortissimo",
+    "author": "G8009 (Fortissimo)",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 130,
+    "compare_db": 3.35,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py trumpet-fortissimo  # muser yinse extract --held --glide 0.03",
+    "notes": "Keys and levels follow the library's SFZ (Legato.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. Fifteen notes F3-D5, five dynamics (p to ff); the SFZ's sample paths with a stray leading backslash are read as relative. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

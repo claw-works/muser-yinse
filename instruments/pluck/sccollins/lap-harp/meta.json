@@ -1,0 +1,22 @@
+{
+  "name": "lap-harp",
+  "owner": "sccollins",
+  "zh": "膝上竖琴（类扬琴的齐特琴，拨片弹）",
+  "family": "pluck",
+  "description": "Lap harp (a dulcimer-like zither), picked: 10 recordings, 10 pitches (C4-E5), one velocity layer. Notes stop when they end: the SFZ releases them in 1 s.",
+  "source": {
+    "title": "PickedLapharp (SFZ conversion of a GigaSampler library, commit 2b686e1)",
+    "url": "https://github.com/sfzinstruments/PickedLapharp",
+    "author": "Ken Theriot (contributor); SFZ conversion by S. Christian Collins",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 10,
+    "compare_db": 2.12,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py lap-harp  # muser yinse extract --release 1",
+    "notes": "Keys and levels follow the library's SFZ (Lapharppick.sfz): the first round robin of every key and velocity layer; its `volume` (-3.0 to 3.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 10 samples carry a `tune` correction in the SFZ; it is applied. Ten notes C4-E5, two dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

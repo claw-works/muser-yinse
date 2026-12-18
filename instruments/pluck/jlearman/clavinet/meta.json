@@ -1,0 +1,22 @@
+{
+  "name": "clavinet",
+  "owner": "jlearman",
+  "zh": "击弦电钢琴 Clavinet",
+  "family": "pluck",
+  "description": "Clavinet (Stevie Clavinet): 240 recordings, 60 pitches (F1-E6), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.2 s.",
+  "source": {
+    "title": "stevie-clavinet (SFZ, commit 0a1263c)",
+    "url": "https://github.com/jlearman/stevie-clavinet",
+    "author": "anonymous (musical-artifacts.com artifact 646), modified by Jeff Learman",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 240,
+    "compare_db": 1.82,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py clavinet  # muser yinse extract --release 0.2",
+    "notes": "Keys and levels follow the library's SFZ (Stevie Clavinet.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every key E1-E6, five dynamics; the key-release clicks are not used. The library's README says \"License is unknown.\" The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

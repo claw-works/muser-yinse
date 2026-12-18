@@ -1,0 +1,22 @@
+{
+  "name": "tabla",
+  "owner": "mmiron",
+  "zh": "塔布拉鼓（印度手鼓）：左手低音鼓 bayan、右手高音鼓 dayan 的各种击法（bol）",
+  "family": "kit",
+  "description": "Tabla (Indian hand drums): bayan bass strokes and dayan strokes: 15 pieces, one stroke per key, on the library's own keys (36-58). The key table is in the README beside this file.",
+  "source": {
+    "title": "tabla bols (Freesound pack 8162)",
+    "url": "https://freesound.org/people/mmiron/packs/8162/",
+    "author": "mmiron (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 15,
+    "compare_db": 2.98,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py tabla  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (tabla-kit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Keys: bayan (left, bass drum) 36-39, dayan (right) 48-58. Compound bols are two keys at once: dha = na + ghe, dhin = tun + ghe (or na + ghe), dhit = te + ghe. One stroke per key, one dynamic. The pitch-bent ghe (pressing the heel while it rings) is as recorded in 37-38 and cannot be shaped in muser."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ludwig-black-cortex",
+  "owner": "samuelsantana",
+  "zh": "鼓组（七十年代末的 Ludwig SuperClassic）",
+  "family": "kit",
+  "description": "Drum kit (a late-1970s Ludwig SuperClassic Black Cortex): 30 pieces, one stroke per key, on the library's own keys (7-60). The key table is in the README beside this file.",
+  "source": {
+    "title": "Ludwig Black Cortex (SFZ, commit b97f9dc)",
+    "url": "https://github.com/samuelsantanaoficial/LudwigBlackCortex",
+    "author": "Samuel Santana",
+    "license": "MIT"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 287,
+    "compare_db": 3.46,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py ludwig-black-cortex  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (Ludwig Black Cortex.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, the microphones mixed as the SFZ plays them."
+  }
+}

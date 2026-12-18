@@ -1,0 +1,22 @@
+{
+  "name": "big-little-bass",
+  "owner": "karoryfer",
+  "zh": "木贝斯（多在高把位弹，音短而圆）",
+  "family": "pluck",
+  "description": "Acoustic bass guitar played high on the neck (Big Little Bass): 88 recordings, 44 pitches (B0-F#4), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.05 s.",
+  "source": {
+    "title": "Big Little Bass (SFZ, 01-big_little_pluck.sfz, commit 4e92bdf)",
+    "url": "https://github.com/sfzinstruments/karoryfer.big-little-bass",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 88,
+    "compare_db": 0.83,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py big-little-bass  # muser yinse extract --release 0.05",
+    "notes": "Keys and levels follow the library's SFZ (01-big_little_pluck.sfz): the first round robin of every key and velocity layer; its `volume` (2.0 to 6.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave above the pitch they sound; here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low B on key 35; it sounds B0). Every semitone B0-F#4, two dynamics: a Washburn AB95 hollowbody bass with a very thick low string, played mostly above the 12th fret."
+  }
+}

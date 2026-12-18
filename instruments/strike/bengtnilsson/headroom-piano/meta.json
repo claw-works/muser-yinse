@@ -1,0 +1,22 @@
+{
+  "name": "headroom-piano",
+  "owner": "bengtnilsson",
+  "zh": "三角钢琴（Headroom，Yamaha C3）",
+  "family": "strike",
+  "description": "Grand piano (Headroom Piano, a Yamaha C3): 150 recordings, 30 pitches (A0-C8), 5 velocity layers.",
+  "source": {
+    "title": "Headroom Piano (SFZ conversion by kinwie, Headroom Piano (NoFX).sfz, commit 2a7df3f)",
+    "url": "https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano",
+    "author": "Bengt Nilsson; SFZ by kinwie",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 150,
+    "compare_db": 3.27,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py headroom-piano  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Headroom Piano (NoFX).sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third key (30 notes A0-C8), five dynamics, the close microphones only (the library's Decca tree pair is not used). Credit: \"Headroom Piano by Bengt Nilsson, CC BY 4.0\"."
+  }
+}

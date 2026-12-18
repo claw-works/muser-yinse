@@ -1,0 +1,155 @@
+{
+ "name": "demo: choir-tenor-oh",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "choir-tenor-oh",
+   "instrument": "yinse:blow/thepok/choir-tenor-oh",
+   "clips": [
+    {
+     "start": 0,
+     "length": 24.0,
+     "notes": [
+      {
+       "pitch": 48,
+       "start": 0.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 50,
+       "start": 1.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 52,
+       "start": 2.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 54,
+       "start": 3.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 56,
+       "start": 4.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 5.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 6.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 7.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 8.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 66,
+       "start": 9.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 64,
+       "start": 10.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 62,
+       "start": 11.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 60,
+       "start": 12.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 13.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 56,
+       "start": 14.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 54,
+       "start": 15.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 52,
+       "start": 16.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 50,
+       "start": 17.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 48,
+       "start": 18.0,
+       "length": 1.02,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 58,
+       "start": 19.0,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 19.0,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

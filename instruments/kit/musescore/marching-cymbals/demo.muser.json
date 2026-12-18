@@ -1,0 +1,305 @@
+{
+ "name": "demo: marching-cymbals",
+ "tempo": 100,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "marching-cymbals",
+   "instrument": "yinse:kit/musescore/marching-cymbals",
+   "clips": [
+    {
+     "start": 0,
+     "length": 25.95,
+     "notes": [
+      {
+       "pitch": 36,
+       "start": 0.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 40,
+       "start": 0.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 43,
+       "start": 1.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 44,
+       "start": 1.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 45,
+       "start": 2.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 46,
+       "start": 2.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 47,
+       "start": 3.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 48,
+       "start": 3.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 50,
+       "start": 4.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 51,
+       "start": 4.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 60,
+       "start": 5.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 5.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 6.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 68,
+       "start": 6.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 69,
+       "start": 7.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 70,
+       "start": 7.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 71,
+       "start": 8.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 72,
+       "start": 8.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 9.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 75,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 84,
+       "start": 10.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 88,
+       "start": 10.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 91,
+       "start": 11.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 92,
+       "start": 11.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 93,
+       "start": 12.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 94,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 95,
+       "start": 13.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 96,
+       "start": 13.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 98,
+       "start": 14.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 99,
+       "start": 14.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 36,
+       "start": 16.0,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 46,
+       "start": 16.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 60,
+       "start": 17.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 70,
+       "start": 17.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 36,
+       "start": 18.0,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 94,
+       "start": 18.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 36,
+       "start": 19.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 46,
+       "start": 19.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 36,
+       "start": 20.0,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 70,
+       "start": 20.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 84,
+       "start": 21.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 94,
+       "start": 21.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 36,
+       "start": 22.0,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 46,
+       "start": 22.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 60,
+       "start": 23.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 70,
+       "start": 23.5,
+       "length": 0.45,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

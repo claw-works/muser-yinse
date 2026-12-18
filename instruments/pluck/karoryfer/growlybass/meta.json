@@ -1,0 +1,22 @@
+{
+  "name": "growlybass",
+  "owner": "karoryfer",
+  "zh": "电贝斯（Squier Jazz Bass，手指）",
+  "family": "pluck",
+  "description": "Electric bass (a Squier Jazz Bass, fingers): 56 recordings, 14 pitches (C#1-D#4), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.3 s.",
+  "source": {
+    "title": "Growlybass (SFZ, growlybass_clean.sfz, commit 4f48326)",
+    "url": "https://github.com/sfzinstruments/karoryfer.growlybass",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 56,
+    "compare_db": 2.45,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py growlybass  # muser yinse extract --release 0.3",
+    "notes": "Keys and levels follow the library's SFZ (growlybass_clean.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave above the pitch they sound; here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low C# on key 37; it sounds C#1). Every third semitone C#1-D#4, five dynamics, recorded direct; the library's string scrapes are not used."
+  }
+}

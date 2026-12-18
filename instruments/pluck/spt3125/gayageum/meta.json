@@ -1,0 +1,22 @@
+{
+  "name": "gayageum",
+  "owner": "spt3125",
+  "zh": "伽倻琴（韩国筝，拨弦）",
+  "family": "pluck",
+  "description": "Gayageum (Korean zither), plucked: 23 recordings, 23 pitches (C2-D5), one velocity layer.",
+  "source": {
+    "title": "kayageum1 (Freesound pack 1534)",
+    "url": "https://freesound.org/people/spt3125/packs/1534/",
+    "author": "spt3125 (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 23,
+    "compare_db": 2.09,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py gayageum  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (kayageum.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 16 samples carry a `tune` correction in the SFZ; it is applied. Its 23 strings, one each, C2-D5 in the natural scale (white keys); the black keys are muser's. Plucked medium-loud with a finger and left to ring."
+  }
+}

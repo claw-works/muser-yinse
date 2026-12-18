@@ -1,0 +1,22 @@
+{
+  "name": "swagbass",
+  "owner": "karoryfer",
+  "zh": "电贝斯（旧的平缠弦）",
+  "family": "pluck",
+  "description": "Electric bass with old flatwound strings (Swagbass): 48 recordings, 16 pitches (C1-A4), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.15 s.",
+  "source": {
+    "title": "Swagbass (SFZ, swagbass_clean.sfz, commit 9d10fca)",
+    "url": "https://github.com/sfzinstruments/karoryfer.swagbass",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 48,
+    "compare_db": 1.16,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py swagbass  # muser yinse extract --release 0.15",
+    "notes": "Keys and levels follow the library's SFZ (swagbass_clean.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone C1-A4, four dynamics, fifths tuning, dead d'Addario Chromes: a dull, thumpy tone. The low string tuned down to A and the noises are not used."
+  }
+}

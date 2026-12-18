@@ -1,0 +1,22 @@
+{
+  "name": "low-whistle",
+  "owner": "triyop",
+  "zh": "低音哨笛（D 调，Susato Kildare）",
+  "family": "blow",
+  "description": "Low whistle in D (a Susato Kildare): sustained notes, 10 sampled pitches (D4-F#5); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "FairyLowDWhistle (body variant: FairyLowDWhistle-body.sfz, commit d1c4c13)",
+    "url": "https://github.com/TriYop/FairyLowDWhistle",
+    "author": "TriYop",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 20,
+    "compare_db": 2.88,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py low-whistle  # muser yinse extract --held --glide 0.04",
+    "notes": "Keys and levels follow the library's SFZ (FairyLowDWhistle-body.sfz): the first round robin of every key and velocity layer; its `volume` (-3.0 to 15.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The SFZ maps the samples 2 octaves below the pitch they sound (its octave control moves them back); here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low D on key 38; it sounds D4). Ten notes D4-F#5 (the whistle's two registers), one dynamic, the first of each note's takes; the legato samples are not used. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "samba",
+  "owner": "freesound",
+  "zh": "森巴打击乐：苏尔多、卡夏、潘德罗、坦博林、阿哥哥、沙铃、奎卡",
+  "family": "kit",
+  "description": "Samba percussion: surdo, caixa, pandeiro, tamborim, agogo, chocalho, cuica: 21 pieces, one stroke per key, on the library's own keys (35-82). The key table is in the README beside this file.",
+  "source": {
+    "title": "Freesound recordings, assembled for muser-yinse (2026-12-18)",
+    "url": "https://freesound.org",
+    "author": "Freesound users CWBudde, Paulo_Gonçalves (pandeiro), MeanRaccoon (tamborim), plotzki (surdo), Sassaby (caixa), BlueCircleSounds (agogo), CamTarn (chocalho), reinsamba (cuica)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 21,
+    "compare_db": 4.64,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py samba  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (samba-kit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Keys: surdo 35-36, caixa 37-40, pandeiro 43-50, tamborim 51-52, then General MIDI's agogo (67-68), cuica (78-79) and two shaker keys (70, 82). One stroke per key, one dynamic. The surdo, tamborim and cuica hits were cut from longer recordings (onset to the next onset). Sounds used (freesound.org/s/<id>): pandeiro 31331 31332 31333 (CWBudde, CC BY 4.0), 182565 182566 182567 182569 182570 (Paulo_Gonçalves, CC BY 4.0); tamborim 844754 (MeanRaccoon, CC0); surdo 36127 (plotzki, CC0); caixa 531784 531785 511274 (Sassaby, CC0); agogo 524019 524022 (BlueCircleSounds, CC0); chocalho 556069 556070 (CamTarn, CC0); cuica 21715 21722 (reinsamba, CC BY 4.0). Credit: \"Samba percussion from Freesound: CWBudde, Paulo_Gonçalves, reinsamba (CC BY 4.0); MeanRaccoon, plotzki, Sassaby, BlueCircleSounds, CamTarn (CC0)\"."
+  }
+}

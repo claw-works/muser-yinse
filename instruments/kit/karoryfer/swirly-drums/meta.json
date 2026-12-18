@@ -1,0 +1,22 @@
+{
+  "name": "swirly-drums",
+  "owner": "karoryfer",
+  "zh": "鼓组（Swirly Drums，行进大鼓当底鼓）",
+  "family": "kit",
+  "description": "Drum kit with a marching kick (Swirly Drums): 13 pieces, one stroke per key, on the library's own keys (36-54). The key table is in the README beside this file.",
+  "source": {
+    "title": "Swirly Drums (SFZ, Basic_kit.sfz, commit c40dafe)",
+    "url": "https://github.com/sfzinstruments/karoryfer.swirly-drums",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 132,
+    "compare_db": 4.7,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py swirly-drums  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (Basic_kit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys; all microphones mixed as the library plays them by default."
+  }
+}
