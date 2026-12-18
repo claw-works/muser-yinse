@@ -10,6 +10,7 @@
 | `pedal` 踏板 | `{ "type": "wah", "model": "yinse:pedal/cloudbeer/wah" }` | `muser-yinse-wah` |
 | `pedal` 弹簧混响箱 | `{ "type": "spring_reverb", "model": "yinse:pedal/cloudbeer/spring-tank" }` | `muser-yinse-spring` |
 | `pedal` 旋转音箱 | `{ "type": "rotary", "model": "yinse:pedal/cloudbeer/rotary-speaker" }` | `muser-yinse-rotary` |
+| `pedal` fuzz | `{ "type": "distortion", "model": "yinse:pedal/cloudbeer/germanium-fuzz" }` | `muser-yinse-fuzz` |
 
 什么放在这里：muser 里是算法、再加上"某一台设备的数"的效果器。只有算法和旋钮的（延迟、移调、图示均衡、音量渐入、回授……）没有可放的东西，只在 muser 里。
 
@@ -91,6 +92,21 @@ muser yinse list                       # 本机有哪些
 - `horn_travel_ms`：号角口朝话筒来回摆多远，按声音走的时间算（单边；0.3 ms 是十厘米）：音高摆动的深浅。
 - `horn_depth_db`、`drum_depth_db`：背着话筒时各轻多少（效果器的 `depth` 开到 1 的时候）。
 - `drum_ratio`：鼓的转速是号角的几分之几。
+
+## fuzz 踏板（`muser-yinse-fuzz`）
+
+给 `distortion` 用：`"model": "yinse:pedal/…"`（这时 `mode` 不用；`drive_db`、`tone_hz`、`low_cut_hz`、`cabinet` 和响度补偿还是效果器上的）。要能读失真模型的 muser（claw-works/muser#5）。
+
+```json
+{ "format": "muser-yinse-fuzz", "version": 1, "name": "Three-transistor germanium fuzz",
+  "stages": [ { "curve": "tanh", "share": 0.25, "bias": 0.1 }, { "curve": "soft", "share": 0.35, "bias": 0.25 }, { "curve": "soft", "share": 0.4, "bias": 0.35 } ],
+  "input": [ { "shape": "low_shelf", "hz": 220, "q": 0.7, "gain_db": -4 }, { "shape": "peak", "hz": 900, "q": 0.8, "gain_db": 3 } ],
+  "between": [ { "shape": "highpass", "hz": 60, "q": 0.7 }, { "shape": "lowpass", "hz": 6000, "q": 0.7 } ] }
+```
+
+- `stages`：一到四级削波，串在一起（一级一个晶体管）。`curve` 是 `soft` / `tanh` / `hard`；`share`：这一级分到多少驱动（加起来是 1）；`bias`：工作点偏多少，以这一级的削波电平为单位（两边削得不一样，出偶次谐波）。偏置加在驱动之后，小信号照样过去：渐弱的长音不会被门掉。
+- `input`：第一级之前的滤波器，在效果器的 `low_cut_hz` 高通之后（写法和箱体一样）。
+- `between`：每两级之间的滤波器（耦合电容、晶体管自己的高频滚降）。
 
 ## meta.json
 

@@ -1,0 +1,18 @@
+{
+  "format": "muser-yinse-fuzz",
+  "version": 1,
+  "name": "Three-transistor germanium fuzz",
+  "stages": [
+    { "curve": "tanh", "share": 0.25, "bias": 0.1 },
+    { "curve": "soft", "share": 0.35, "bias": 0.25 },
+    { "curve": "soft", "share": 0.4, "bias": 0.35 }
+  ],
+  "input": [
+    { "shape": "low_shelf", "hz": 220, "q": 0.7, "gain_db": -4 },
+    { "shape": "peak", "hz": 900, "q": 0.8, "gain_db": 3 }
+  ],
+  "between": [
+    { "shape": "highpass", "hz": 60, "q": 0.7 },
+    { "shape": "lowpass", "hz": 6000, "q": 0.7 }
+  ]
+}

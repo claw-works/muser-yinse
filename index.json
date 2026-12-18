@@ -10369,6 +10369,17 @@
       "kb": 1
     },
     {
+      "spec": "yinse:pedal/cloudbeer/germanium-fuzz",
+      "kind": "pedal",
+      "owner": "cloudbeer",
+      "name": "germanium-fuzz",
+      "zh": "三个锗管的法兹",
+      "description": "A fuzz box with three germanium transistors in a row, after the British three-transistor fuzz boxes of the mid-1960s: a soft first stage, then two stages driven hard and biased off-centre (germanium's leaky, asymmetric clipping: strong even harmonics, a rasp on the decay), a little bass taken out and the mids pushed before them, 6 kHz rolled off between stages. Use it as `{ \"type\": \"distortion\", \"model\": \"yinse:pedal/cloudbeer/germanium-fuzz\", \"drive_db\": 36, \"cabinet\": \"guitar\" }` (needs muser with distortion models: claw-works/muser#5). Fading notes keep sounding (no gating); drive 20-40 dB, 40 is the full fuzz with long sustain.",
+      "measured": false,
+      "license": "Apache-2.0",
+      "kb": 1
+    },
+    {
       "spec": "yinse:pedal/cloudbeer/rotary-speaker",
       "kind": "pedal",
       "owner": "cloudbeer",

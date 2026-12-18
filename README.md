@@ -156,6 +156,7 @@ muser yinse install amp/freepats/clean  # install an amp (its cabinet comes with
 | `yinse:pedal/cloudbeer/wah` | [Classic wah](effects/pedal/cloudbeer/wah/) | the usual figures, not measured | Apache-2.0 |
 | `yinse:pedal/cloudbeer/spring-tank` | [Three-spring reverb tank](effects/pedal/cloudbeer/spring-tank/) | the usual figures, not measured | Apache-2.0 |
 | `yinse:pedal/cloudbeer/rotary-speaker` | [Rotary speaker](effects/pedal/cloudbeer/rotary-speaker/) | the usual figures, not measured | Apache-2.0 |
+| `yinse:pedal/cloudbeer/germanium-fuzz` | [Three-transistor germanium fuzz](effects/pedal/cloudbeer/germanium-fuzz/), for `distortion` (`"model"`; needs claw-works/muser#5) | the usual circuit, not measured from one pedal | Apache-2.0 |
 
 The `meta.json` beside each one gives its basis: which recordings it was measured against and how closely, or that it is the usual figures for that kind of gear.
 
@@ -171,7 +172,7 @@ instruments/
     meta.json          name, source and license of the recordings, how it was extracted
     README.md          (optional)
 effects/
-  amp/ cabinet/ pedal/   the data of amps, cabinets and pedals (muser-yinse-amp / -cabinet / -wah / -spring / -rotary)
+  amp/ cabinet/ pedal/   the data of amps, cabinets and pedals (muser-yinse-amp / -cabinet / -wah / -spring / -rotary / -fuzz)
   <kind>/<owner>/<name>/
     <name>.yinse.json  the numbers of that piece of gear
     meta.json          name, whether it was measured, its basis, source and licence

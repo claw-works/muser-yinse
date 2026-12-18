@@ -20,6 +20,9 @@
   bass-tagelharpa 6.01 dB（D3 以上原录音半秒降 50 dB，提取出来只降 8-20 dB）。
 - [~] **64 个分音的上限**：镲、锣做出来偏薄（orchestral-percussion 的 meta.json 里写了）。不改提取器，记着。
 
+- [~] **muser 引擎：`distortion` 的 `mode: "fuzz"` 把渐弱的长音门掉**（muser-atlas 03-04 量的）：第一级 0.2 的偏置加在驱动之前，驱动 30 dB 时 -17 dBFS 以下整个没声。
+  修好了、并让 `distortion` 能读音色库里的 fuzz 踏板（`"model"`，格式 `muser-yinse-fuzz`）：claw-works/muser#5，等合并。库里第一块：`pedal/cloudbeer/germanium-fuzz`（三个锗管）
+
 ## VCSL（Versilian Community Sample Library，CC0）
 
 - [x] 第一批 16 件、第二批 46 件（含两套打击乐）
@@ -62,6 +65,21 @@
 - [-] 科拉琴 kora：只有 [SP-Kora](https://github.com/NeoSoundFonts/SP-Kora)（CC0）的 4 个音高（F#2-C#3），撑不起 21 根弦的音域，不做
 - [~] 雅乐的笙 shō：用库里的 `blow/commons/soprano-sheng`（E3-B6，能弹和弦）顶替可以：同是自由簧、竹管，shō 的音域 A4-F#6 在里面；合竹（aitake）就是 5-6 个音的和弦。差别：shō 声音更柔、几乎没有起音，换和弦时音一个个挪过去（te-utsuri）——在 muser 里 `attack` 调到 3-5、和弦里的音错开几十毫秒进出
 - [-] 图瓦呼麦：做不成单音采样（一个人同时唱基音和泛音旋律），不做
+
+### 07-02 钢鼓的中音、低音（2026-12-18 提的，对照 841b393）
+
+- [-] 低音钢鼓 bass pan（A1-F3）、大提琴 / 吉他钢鼓 cello / guitar pan（C3-C5）、许可清楚的 double second：**都没找到能收的录音**，没做（不拿高音钢鼓移调冒充）。查过的：
+  - Freesound（已登录，文本搜 steel pan / steelpan / steel drum / steeldrum / bass pan / cello pan / tenor pan / guitar pan / double second / steel drum note / steel drum low 等，
+    标签 steelpan / steeldrum / steel-pan / steel-drum / steelband / trinidad / calypso，包名 "Steel Drum(s)" / "Steel Pan(s)"）：没有一个包是成套的低音区单音。
+    能用许可的只有：kevp888 的 SteelBand / SteelDrumsIndoor（CC BY 4.0，整个钢鼓乐队的现场录音，带人声和掌声）、thatjeffcarter 7507（CC BY 4.0，乐队排练）、
+    ChrisButler99 20662（CC BY 4.0，高音钢鼓的旋律和音阶）、potentjello 12298（CC0，玩具钢鼓）、robin saville（CC BY 3.0，钢鼓里撒米）、
+    sciencewithmike 742254（CC0，28 分钟"Various sounds from the steel drum"）——这一段切出来一千多下量过：音是 D 大调 / b 小调的那几个（B2、C#3、F#3、A3、B3、D4、E4、F#4），
+    A3、D4、E4 几乎是纯正弦（二次谐波低 20-45 dB），是**钢舌鼓（tongue drum）**，不是钢鼓（钢鼓的音有很强的八度和十二度分音），不收。
+    hollandm 38732、SignatureSoundsOrg 46238、tosha73 也都是钢舌鼓。CC BY-NC 的（TheSoundLibrary 的合成钢鼓等）、Sampling+ 的按规矩跳过。
+  - GitHub：sfzinstruments 只有 jlearman 的高音钢鼓（已收）；几个钢鼓练习 App 带的采样都是高音（mickeyfriends/Steelpan、Rushninga/Steelpan-Simulator，A4 一带）；
+    urbansmash/urbanPan 有 double second F3-C6 的 80 个 wav，但仓库**没有许可证**（不是"版权不明的老音源"那一类，是别人 App 里的素材），不收。
+  - Wikimedia Commons：Category:Steelpans 下没有音频（只有照片）；musical-artifacts.com 拒绝访问（403），没查成。
+  - 现在库里最低的还是 `strike/sccollins/steel-pan`（double second F#3-B5，许可没写）。要低音钢鼓只能等有人录（或去找愿意以 CC0 / CC BY 给录音的钢鼓乐队）。
 
 ## 已经收了的其他来源
 
