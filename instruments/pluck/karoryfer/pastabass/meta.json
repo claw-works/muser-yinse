@@ -1,0 +1,22 @@
+{
+  "name": "pastabass",
+  "owner": "karoryfer",
+  "zh": "六弦贝斯（Squier Bass VI，圆缠弦）",
+  "family": "pluck",
+  "description": "Six-string bass (a Squier Bass VI, roundwound): 51 recordings, 17 pitches (C#1-C#5), 3 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+  "source": {
+    "title": "Pastabass (SFZ, spaghetti.sfz, commit 90135cd)",
+    "url": "https://github.com/sfzinstruments/karoryfer.pastabass",
+    "author": "Karoryfer Samples (recorded by spacecoyote, mapped by D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 51,
+    "compare_db": 1.65,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py pastabass  # muser yinse extract --release 0.25",
+    "notes": "Keys and levels follow the library's SFZ (spaghetti.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. The SFZ maps the samples an octave above the pitch they sound; here they are at the pitch they sound, measured from their harmonics (the SFZ puts the low C# on key 37; it sounds C#1). 36 samples carry a `tune` correction in the SFZ; it is applied. Every third semitone C#1-C#5, three dynamics, recorded direct."
+  }
+}

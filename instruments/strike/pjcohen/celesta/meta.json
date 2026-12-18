@@ -1,0 +1,22 @@
+{
+  "name": "celesta",
+  "owner": "pjcohen",
+  "zh": "钢片琴",
+  "family": "strike",
+  "description": "Celesta: 49 recordings, 49 pitches (G2-G6), one velocity layer.",
+  "source": {
+    "title": "Celesta (Freesound pack 23108)",
+    "url": "https://freesound.org/people/pjcohen/packs/23108/",
+    "author": "Paul J. Cohen (pjcohen, Freesound)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 49,
+    "compare_db": 1.52,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py celesta  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (celesta-pjcohen.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 44 samples carry a `tune` correction in the SFZ; it is applied. Every semitone G2-G6 as the files are named (one take each, one dynamic). Credit: \"Celesta by pjcohen (freesound.org), CC BY 4.0\"."
+  }
+}

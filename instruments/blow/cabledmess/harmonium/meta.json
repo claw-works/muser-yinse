@@ -1,0 +1,22 @@
+{
+  "name": "harmonium",
+  "owner": "cabledmess",
+  "zh": "印度风琴（手风箱簧风琴）",
+  "family": "blow",
+  "description": "Harmonium (Indian hand-pumped reed organ): sustained notes, 39 sampled pitches (C2-D5); plays several notes at once. Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Harmonium (Freesound pack 29512)",
+    "url": "https://freesound.org/people/cabled_mess/packs/29512/",
+    "author": "cabled_mess (cut), from a recording by donyaquick (Euterpea Studio, Yale), Freesound",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 78,
+    "compare_db": 2.58,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py harmonium  # muser yinse extract --held --poly",
+    "notes": "Keys and levels follow the library's SFZ (harmonium.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. 64 samples carry a `tune` correction in the SFZ; it is applied. Every semitone C2-C5 (39 keys), one take each, as the files are named; plays chords. The instrument's drone stops are not used."
+  }
+}

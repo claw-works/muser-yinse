@@ -1,0 +1,22 @@
+{
+  "name": "celtic-harp",
+  "owner": "versilian",
+  "zh": "凯尔特竖琴",
+  "family": "pluck",
+  "description": "Celtic harp (Etherealwinds Harp II CE): 116 recordings, 58 pitches (C2-A6), 2 velocity layers.",
+  "source": {
+    "title": "Free Multisampled Celtic Harp (Floe's version of Versilian Studios' Etherealwinds Harp 2 CE, Harp_Normal.sfz, commit a18f700)",
+    "url": "https://github.com/floe-audio/Harp",
+    "author": "Versilian Studios (Etherealwinds Harp 2: Community Edition); Floe version by the Floe team",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 116,
+    "compare_db": 2.19,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py celtic-harp  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (Harp_Normal.sfz): the first round robin of every key and velocity layer; its `volume` (2.0 to 14.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every semitone C2-A6, two dynamics, the first of each note's takes. Credit: \"Etherealwinds Harp 2 CE by Versilian Studios, CC BY 4.0\"."
+  }
+}

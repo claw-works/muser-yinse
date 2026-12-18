@@ -1,0 +1,22 @@
+// muser-yinse: short-neck baglama (fcerim). Only the frets within 30 cents of equal temperament; the microtonal frets (names with 2 / 3) are left out.
+<group> lovel=1 hivel=127
+<region> key=43 tune=0 sample=baglama/717204__Baglama_Gl.mp3
+<region> key=44 tune=-6 sample=baglama/717179__Baglama_Abl.mp3
+<region> key=45 tune=0 sample=baglama/717175__Baglama_A.mp3
+<region> key=46 tune=-10 sample=baglama/717182__Baglama_Bb.mp3
+<region> key=47 tune=-9 sample=baglama/717181__Baglama_B.mp3
+<region> key=48 tune=-6 sample=baglama/717187__Baglama_C.mp3
+<region> key=50 tune=3 sample=baglama/719281__Baglama_D1N.mp3
+<region> key=51 tune=-9 sample=baglama/717196__Baglama_Eb.mp3
+<region> key=52 tune=-4 sample=baglama/717195__Baglama_E.mp3
+<region> key=53 tune=3 sample=baglama/717200__Baglama_F.mp3
+<region> key=54 tune=-6 sample=baglama/717201__Baglama_Fsharp.mp3
+<region> key=55 tune=2 sample=baglama/717203__Baglama_G.mp3
+<region> key=56 tune=-3 sample=baglama/717176__Baglama_Ab.mp3
+<region> key=57 tune=-2 sample=baglama/717180__Baglama_Ah.mp3
+<region> key=58 tune=-6 sample=baglama/717185__Baglama_Bbh.mp3
+<region> key=59 tune=-10 sample=baglama/717186__Baglama_Bh.mp3
+<region> key=60 tune=-10 sample=baglama/717188__Baglama_Ch.mp3
+<region> key=61 tune=-14 sample=baglama/717189__Baglama_Cs.mp3
+<region> key=63 tune=-17 sample=baglama/717198__Baglama_Ebh.mp3
+<region> key=64 tune=-26 sample=baglama/717199__Baglama_Eh.mp3

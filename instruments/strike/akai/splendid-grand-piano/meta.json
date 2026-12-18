@@ -1,0 +1,22 @@
+{
+  "name": "splendid-grand-piano",
+  "owner": "akai",
+  "zh": "三角钢琴（Splendid Grand，施坦威）",
+  "family": "strike",
+  "description": "Grand piano (Splendid Grand, a Steinway): 226 recordings, 62 pitches (B0-C8), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.1 s.",
+  "source": {
+    "title": "Splendid Grand Piano (SFZ by kinwie, commit 1c595d8)",
+    "url": "https://github.com/sfzinstruments/SplendidGrandPiano",
+    "author": "AKAI (samples, released into the public domain in 2000); SFZ by kinwie",
+    "license": "public-domain"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 226,
+    "compare_db": 2.74,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py splendid-grand-piano  # muser yinse extract --release 0.1",
+    "notes": "Keys and levels follow the library's SFZ (Splendid Grand Piano.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 1.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 62 notes B0-C8, four dynamics, sustain pedal up."
+  }
+}

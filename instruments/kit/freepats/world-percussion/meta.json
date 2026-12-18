@@ -1,0 +1,22 @@
+{
+  "name": "world-percussion",
+  "owner": "freepats",
+  "zh": "世界打击乐：弗拉门戈卡洪、邦戈、蛋形沙锤、铃鼓、响板、沙锤、达布卡",
+  "family": "kit",
+  "description": "World percussion: flamenco cajon, bongos, egg shaker, tambourine, castanets, maracas, darbuka: 18 pieces, one stroke per key, on the library's own keys (48-71). The key table is in the README beside this file.",
+  "source": {
+    "title": "World Percussion (FreePats, SFZ 2020-09-05, commit e54eb29)",
+    "url": "https://github.com/freepats/world-percussion",
+    "author": "Xavimart, Gonzalo and Roberto; FreePats project",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 19,
+    "compare_db": 3.54,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py world-percussion  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (WorldPercussion 20200905.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. The library's claves and congas (keys 60, 62-66) are made from VCSL samples, already in `kit/vcsl/*`: not made here."
+  }
+}

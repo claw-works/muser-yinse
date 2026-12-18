@@ -1,0 +1,227 @@
+{
+ "name": "demo: marching-snare-line",
+ "tempo": 100,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "marching-snare-line",
+   "instrument": "yinse:kit/musescore/marching-snare-line",
+   "clips": [
+    {
+     "start": 0,
+     "length": 19.45,
+     "notes": [
+      {
+       "pitch": 57,
+       "start": 0.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 58,
+       "start": 0.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 60,
+       "start": 1.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 61,
+       "start": 1.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 62,
+       "start": 2.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 63,
+       "start": 2.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 64,
+       "start": 3.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 65,
+       "start": 3.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 66,
+       "start": 4.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 67,
+       "start": 4.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 68,
+       "start": 5.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 72,
+       "start": 5.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 73,
+       "start": 6.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 74,
+       "start": 6.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 75,
+       "start": 7.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 76,
+       "start": 7.5,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 77,
+       "start": 8.0,
+       "length": 0.45,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 57,
+       "start": 9.5,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 63,
+       "start": 10.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 68,
+       "start": 10.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 76,
+       "start": 11.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 57,
+       "start": 11.5,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 66,
+       "start": 12.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 74,
+       "start": 12.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 58,
+       "start": 13.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 57,
+       "start": 13.5,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 72,
+       "start": 14.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 77,
+       "start": 14.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 62,
+       "start": 15.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 57,
+       "start": 15.5,
+       "length": 0.45,
+       "velocity": 0.9
+      },
+      {
+       "pitch": 75,
+       "start": 16.0,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 60,
+       "start": 16.5,
+       "length": 0.45,
+       "velocity": 0.6
+      },
+      {
+       "pitch": 65,
+       "start": 17.0,
+       "length": 0.45,
+       "velocity": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

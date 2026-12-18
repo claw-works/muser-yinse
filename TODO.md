@@ -37,15 +37,15 @@
 
 ### 07-02 森巴（第一优先）
 
-免费的单音采样几乎都在 Freesound，下载要登录。维护者定了（2026-12-14）：要登录的先不做。
+免费的单音采样几乎都在 Freesound。维护者先定了要登录的不做（2026-12-14），后来登录了（2026-12-18，OAuth2，scripts/freesound.py）：做成一套 `kit/freesound/samba`（21 件，4.64 dB），见下。
 
-- [ ] 卡瓦奇尼奥 cavaquinho：**哪里都没有**免费的多采样。替代：FreePats 尤克里里（CC0，C4-C6，尼龙弦，比钢弦的卡瓦奇尼奥软）——等维护者定要不要做成替代
-- [-] 潘德罗（要登录，先不做） pandeiro（kit）：[Freesound CWBudde 1933](https://freesound.org/people/CWBudde/packs/1933/)（CC BY 4.0：三只鼓 × 拇指低音 / 拍 / 点，9 下）、[MeanRaccoon 45151](https://freesound.org/people/MeanRaccoon/packs/45151/)（CC0，要切）、Paulo_Gonçalves 11555（CC BY，有一段铃片抖动）。没有单独的铃片抖动
-- [-] 苏尔多 surdo：没有开放 / 闷音成对、也没有第一 / 第二苏尔多两个音高的免费录音（只有一下处理过的 CC0 单击、几下 alfaia）。先不做，除非接受"凑"
-- [-] 坦博林（要登录，先不做） tamborim：MeanRaccoon 45151（CC0，两只鼓的整段击打，要切；开放 / 闷音没标）
-- [-] 奎卡（要登录，先不做） cuíca：[Freesound reinsamba 1339](https://freesound.org/people/reinsamba/packs/1339/)（CC BY 4.0，13 段尖叫声）、Commons Cuica01 / 02（CC BY-SA 3.0，不用登录）。只能做成几个单音，在 muser 里用弯音滑
-- [ ] 七弦吉他 / 低到 B1 的尼龙弦吉他：没有。最低的是 Freesound Kyster 7398（CC BY 4.0，降 D 到 D2）。替代：把现有尼龙弦吉他最低几个录音移调补到 B1（标明是移调的）——等维护者定
-- [ ] 同时找到的：阿哥哥铃 20 层力度（pjcohen 23370，CC BY）、caixa（Sassaby 28352，CC0）、chocalho（CamTarn 31232，CC0）、repinique（BeppeB，CC0）。库里 `kit/vcsl/orchestral-percussion` 已有阿哥哥（67/68）、沙锤类
+- [~] 卡瓦奇尼奥 cavaquinho：**哪里都没有**免费的多采样（Freesound 上也没有成套的单音）。替代：`pluck/freepats/ukulele`（FreePats 尤克里里，CC0，C4-C6，尼龙弦，比钢弦的卡瓦奇尼奥软），README 里写了可以顶替
+- [x] 潘德罗 pandeiro：`kit/freesound/samba` 里，CWBudde 1933（CC BY 4.0：拇指低音 / 拍 / 点）+ Paulo_Gonçalves（CC BY 4.0）
+- [x] 苏尔多 surdo：`kit/freesound/samba` 里，开放和闷音各一下，从 plotzki 36127（CC0）一段里切的。第一 / 第二苏尔多两个音高仍然没有（只有一只鼓）
+- [x] 坦博林 tamborim：`kit/freesound/samba` 里，开放 / 闷音各一下，从 MeanRaccoon 844754（CC0）一段里切的
+- [x] 奎卡 cuíca：`kit/freesound/samba` 里，高 / 低两声，从 reinsamba 21722 / 21715（CC BY 4.0）切的；karch 的奎卡是雅马哈电子琴的音色，不收
+- [-] 七弦吉他 / 低到 B1 的尼龙弦吉他：没有（Freesound 也没有）。最低的是 Freesound Kyster 7398（CC BY 4.0，降 D 到 D2）。不做：移调补出来的音不像真的
+- [x] 同时找到的：阿哥哥（BlueCircleSounds，CC0）、caixa（Sassaby 28352，CC0）、chocalho（CamTarn 31232，CC0）都进了 `kit/freesound/samba`；repinique 没找到能用的
 
 ### 管风琴分音栓（第二优先）
 
@@ -56,7 +56,8 @@
 
 - [x] 西塔琴 `pluck/raikar/sitar`（4.36 dB）、沙奈管 `blow/raikar/shehnai`（0.79 dB）：Discord SFZ GM Bank 里写着 CC0 的两件（scripts/sfzlib.py）
 - [x] 甘美兰（Casa da Música，Artistic 2.0；scripts/gamelan.py）：萨隆三种、博南两种、根德尔两种、甘邦、克农、肯普尔，各 pelog / slendro（20 件，1.85-4.41 dB），加一套锣鼓 `kit/cdm/gamelan-percussion`（4.17 dB）。音高用它自己的，不是平均律，meta 里有音号 → 键的表
-- [-] 塔布拉 tabla（mmiron 8162 CC0 26 种击法 + ajaysm CC BY）、坦普拉 tanpura（luckylittleraven CC0）、乌德琴 oud（hammondman CC0，G2-F5 约 12 个音，来路没写）、卡农琴 qanun（barisbozkurt 211133 CC0，一整段要切）：都在 Freesound，要登录，先不做
+- [x] 塔布拉 `kit/mmiron/tabla`（mmiron 8162，CC0，15 种击法，2.98 dB；ke 只有 40 ms，换成 ke_3）· 卡农琴 `pluck/barisbozkurt/kanun`（211133，CC0，一段半音阶切成 35 个音，F3-D#6，2.28 dB）
+- [-] 坦普拉 tanpura：Freesound 上只有整段持续音（drone）和处理过的录音，没有单根弦的音，不做 · 乌德琴 oud（hammondman CC0）：其实只有 3 个音，不做
 - [-] 鲁特琴 lute、雅乐的筚篥 / 龙笛、滑棒吉他、恰朗戈、里克手鼓 riq：没找到能收的单音采样（riq 的替代：FreePats World Percussion 的铃鼓、darbuka，CC0）
 - [-] 科拉琴 kora：只有 [SP-Kora](https://github.com/NeoSoundFonts/SP-Kora)（CC0）的 4 个音高（F#2-C#3），撑不起 21 根弦的音域，不做
 - [~] 雅乐的笙 shō：用库里的 `blow/commons/soprano-sheng`（E3-B6，能弹和弦）顶替可以：同是自由簧、竹管，shō 的音域 A4-F#6 在里面；合竹（aitake）就是 5-6 个音的和弦。差别：shō 声音更柔、几乎没有起音，换和弦时音一个个挪过去（te-utsuri）——在 muser 里 `attack` 调到 3-5、和弦里的音错开几十毫秒进出
@@ -74,13 +75,13 @@ Discord SFZ GM Bank 的西塔琴、沙奈管（CC0）· Bureå 教堂管风琴 6
 ## 待查、待转的其他来源
 
 2026-12-13 调研的结果（完整的表和许可证原文的出处在本机 `local/survey-sfzinstruments.md`、`local/survey-other.md`，不进仓库）。
-Freesound 的下载要登录（账号或 API key），转之前要先解决这一步。
+Freesound 的下载要登录：2026-12-18 用 OAuth2 登录好了，下载、切、写 SFZ 都在 scripts/freesound.py（令牌在本机 ~/.config/freesound，不进仓库）。
 
 ### 要转（按优先级，独特的音色在前）
 
 - [x] 二胡 · [sfzinstruments/aliexpress-erhu](https://github.com/sfzinstruments/aliexpress-erhu) · CC0 · bow （scripts/sfzlib.py：erhu、erhu-staccato、erhu-sul-tasto；SFZ 比实际高八度放，已按谐波放回；有低频闷响，见上）
 - [x] 匈牙利齐特琴 · [sfzinstruments/hungarian_zither](https://github.com/sfzinstruments/hungarian_zither) · CC0 · pluck （hungarian-zither，旋律弦 G4-C7）
-- [ ] 伽倻琴（23 根弦各一个音）· [Freesound spt3125 kayageum1](https://freesound.org/people/spt3125/packs/1534/) · CC0 · pluck
+- [x] 伽倻琴（23 根弦各一个音）· [Freesound spt3125 kayageum1](https://freesound.org/people/spt3125/packs/1534/) · CC0 · pluck （gayageum，C2-D5，2.09 dB）
 - [x] 甘美兰（Casa da Música，两种音阶、281 下）· [Freesound Digitopia_CdM](https://freesound.org/people/Digitopia_CdM/packs/16058/) · CC BY · strike / kit —— 用了 GitHub 上的同一套（digitopia/CDM-GAMELAN-SAMPLE-LIBRARY，Artistic 2.0，不用登录）
 - [x] 按键手风琴 · [FreePats Button Accordion HN](https://freepats.zenvoid.org/Organ/accordion.html) · CC0 · blow （button-accordion，两组簧片按 `--ensemble 2` 做）
 - [x] 手碟（Hang D 小调）· [FreePats Hang](https://freepats.zenvoid.org/ChromaticPercussion/hang.html) · CC0 · strike （hang，只有九个音）
@@ -89,28 +90,36 @@ Freesound 的下载要登录（账号或 API key），转之前要先解决这�
 - [x] 钢鼓 · [sfzinstruments/jlearman.SteelDrum](https://github.com/sfzinstruments/jlearman.SteelDrum) · Unlicense · strike （steel-drum；高音区最轻那层里别的音的共鸣比本音还响，录音本来如此）
 - [x] 电钢琴：Yamaha CP80、Hohner Pianet T、Wurlitzer EP200 · [sfzinstruments/GregSullivan.E-Pianos](https://github.com/sfzinstruments/GregSullivan.E-Pianos) · CC BY · strike （cp80、pianet-t、wurlitzer）
 - [x] Rhodes Mark I · [sfzinstruments/jlearman.jRhodes3d](https://github.com/sfzinstruments/jlearman.jRhodes3d) · CC BY 4.0（仓库的 LICENSE 2026-11-22 从 NC 改过来的，官网还写着 NC：以仓库为准，记下提交）· strike （rhodes，commit 4508215）
-- [ ] 钢片琴 celesta · [Freesound pjcohen](https://freesound.org/people/pjcohen/packs/23108/)（CC BY，49 个音）、[stamperadam](https://freesound.org/people/stamperadam/packs/6166/)（CC0，轻重两层）· strike
-- [ ] 八音盒 · [Freesound folkman](https://freesound.org/people/folkman/packs/4540/)（CC0）、[UbikPhonik](https://freesound.org/people/UbikPhonik/packs/11206/)（CC BY）· strike
-- [ ] 印度风琴 harmonium · [Freesound cabled_mess](https://freesound.org/people/cabled_mess/packs/29512/) · CC0 · blow
+- [x] 钢片琴 celesta · [Freesound pjcohen](https://freesound.org/people/pjcohen/packs/23108/)（CC BY，49 个音）· strike （celesta，G2-G6，1.52 dB）
+- [x] 八音盒 · [Freesound folkman](https://freesound.org/people/folkman/packs/4540/)（CC0）· strike （music-box，D5-E7，4.41 dB；文件名的八度从 D5 数起，手工对的键）
+- [x] 印度风琴 harmonium · [Freesound cabled_mess](https://freesound.org/people/cabled_mess/packs/29512/) · CC0 · blow （harmonium，C2-D5，2.58 dB；音高测不准，按文件名放的键）
 - [x] 西塔琴、Shehnai · [sfzinstruments/Discord-SFZ-GM-Bank](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank)（只取文件头写着 CC0 的这两件）· pluck / blow
-- [ ] 土耳其萨兹 baglama（含微分音）· [Freesound fcerim](https://freesound.org/people/fcerim/packs/40093/) · CC0 · pluck
-- [ ] 塔布拉鼓 · [Freesound mmiron](https://freesound.org/people/mmiron/packs/8162/)（CC0，26 种击法）+ [ajaysm](https://freesound.org/people/ajaysm/packs/10737/)（CC BY）· kit
+- [x] 土耳其萨兹 baglama · [Freesound fcerim](https://freesound.org/people/fcerim/packs/40093/) · CC0 · pluck （baglama，G2-E4，3.49 dB；微分音的品没收，只取离平均律 30 音分以内的）
+- [x] 塔布拉鼓 · [Freesound mmiron](https://freesound.org/people/mmiron/packs/8162/)（CC0）· kit （tabla，2.98 dB；ajaysm 的没用）
 - [~] 风笛 · [FreePats Bagpipe](https://freepats.zenvoid.org/Ethnic/bagpipe.html)（CC0）、[sfzinstruments/karoryfer.squidpipes](https://github.com/sfzinstruments/karoryfer.squidpipes)、[karoryfer.cowsynth](https://github.com/sfzinstruments/karoryfer.cowsynth)（CC0）· blow —— FreePats 的做了（bagpipe 旋律管、bagpipe-drones 持续低音管），squidpipes 还没做
 - [ ] 晶体管风琴 Unitra · [sfzinstruments/karoryfer.caveman-cosmonaut](https://github.com/sfzinstruments/karoryfer.caveman-cosmonaut) · CC0 · blow
-- [ ] 锣 tam-tam（15 个力度）· [Freesound pjcohen](https://freesound.org/people/pjcohen/packs/23301/) · CC BY · strike / kit
-- [ ] 扬琴类 hammered dulcimer · [Freesound iternetcone](https://freesound.org/people/iternetcone/packs/19445/) · CC BY · strike
+- [-] 锣 tam-tam（15 个力度）· [Freesound pjcohen](https://freesound.org/people/pjcohen/packs/23301/) · CC BY —— 做出来 9.29 dB，太不像（64 个分音的上限，见上），库里已有 VCSL / VSCO 的锣，不收
+- [-] 扬琴类 hammered dulcimer · [Freesound iternetcone](https://freesound.org/people/iternetcone/packs/19445/) · CC BY —— 只有一个半八度，音高也不齐，不做
 - [x] 电立式贝斯（拨、弓）· [sfzinstruments/karoryfer.ergo](https://github.com/sfzinstruments/karoryfer.ergo) · CC0 · pluck / bow （ergo 6.49 dB、ergo-pizz 5.20 dB：音高对、长时间的频谱差 1 dB 内，分数为什么高还没查出来）
 - [ ] 西非鼓 djembe / dunun · Hydrogen circAfrique v4 · CC BY-SA 3.0 · kit
 - [x] 加纳 bobobo 鼓 · [sfzinstruments/karoryfer.gogodze-phu-vol-i](https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i) · CC0 · kit （bobobo 9 种；同一个库里的卡洪鼓也做了：cajon，只用电容话筒那一路，手指滚奏没做）
-- [ ] 口弦、敲水杯、老钢琴（honky-tonk）、尤克里里、世界打击乐 · FreePats（都是 CC0）
+- [x] 敲水杯、老钢琴（honky-tonk）、尤克里里、世界打击乐、陶笛、Kawai 立式钢琴 · FreePats（CC0）；口弦还没做
 - [x] 人声"啊"· [sfzinstruments/legato_vocal_tutorial](https://github.com/sfzinstruments/legato_vocal_tutorial) · CC0 · blow （voice-a：文件名和键都比实际高八度，按谐波放回 C2-A#3，8.05→2.81 dB）
-- [~] 身体打击乐、巨型踩镲 · sfzinstruments/body_percussion、Karoryfer.TheHatWithThePhat · CC0 · kit —— 身体打击乐做了（body-percussion，26 种），巨型踩镲还没做
+- [x] 身体打击乐、巨型踩镲 · sfzinstruments/body_percussion、Karoryfer.TheHatWithThePhat · CC0 · kit （body-percussion 26 种；hat-with-the-phat 4.47 dB）
+- [x] 2026-12-18 又转了一批和库里重复、但质量好的（scripts/sfzlib.py）：钢琴 osiris 2.78、headroom 3.27、splendid-grand 2.74、kamoe-upright 2.66、upright-piano-kw 2.66；
+  低音提琴 double-bass-arco 5.89（f / ff 两层原来挤在同一个力度上，6.48）、double-bass-pizz 1.97；贝斯 sneakybass 1.90、big-little-bass 0.83、growlybass 2.45、pastabass 1.65、fashionbass 1.56、swagbass 1.16；
+  吉他 archtop-guitar 1.42、archtop-guitar-pickup 1.26、gretsch-guitar 3.22（最轻那层高音全是拾音器的嗡声，不用）、hofner-guitar 2.28；celtic-harp 2.19、ocarina 1.98；
+  鼓组 unruly-drums 2.69、unruly-drums-brushes 2.55、big-rusty-drums 2.81、swirly-drums 4.70、gogodze-drums 3.19、drs-kit 4.95、naked-drums 3.28、salamander-drums 4.08、sams-sonor 3.37、ludwig-black-cortex 3.46、cabasa 4.05；
+  合唱 20 件（thepok epic-choir，VocalSet 的 CC BY 4.0）5.4-6.8 dB：是几个人一起唱、带混响的声部，八度都对过
+- [-] 不收的：scarypiano（处理过的恐怖钢琴）、string-cyborgs / merry-orks / zamenhof（合成的）、电贝斯 YR（一个八度）、xylophone（9 个音）、floe 陶笛（重复）、colomboADK（GPL，重复）、AVL 鼓组（没有 SFZ）、
+  Clavecin、Krumhorn、OrgueEglise、Hsiau-Yuhaya、lotkey（5-6 个音高、金属直录）、funky-guitar（0.2 s 的闷音加 50 Hz 嗡声，8.70 dB）
 - [ ] 再往后：sfzinstruments 里其余的钢琴、吉他、贝斯、鼓组（和库里重复多）；DrumGizmo 的 CrocellKit、Aasimonster 等（CC BY 4.0）；
-  玩具钟琴、玩具甘美兰、口风琴；爱荷华大学 MIS（crotales、tam-tam、中音 / 低音长笛）；NSynth（CC BY 4.0，16 kHz）
+  玩具甘美兰、爱荷华大学 MIS（crotales、tam-tam、中音 / 低音长笛）；NSynth（CC BY 4.0，16 kHz）
 
 ### 不清楚，先不收（要问作者或再查）
 
-- [ ] S. Christian Collins 转的 11 套 GigaSampler 老音源，哪里都没写许可证：Terkelsen 曼陀林和马林巴、克鲁姆管、膝上竖琴、教堂管风琴、羽管键琴、Ovation 吉他、钢鼓等
+- [x] 维护者定了（2026-12-17）：没写许可证的也收，有人提异议再拿掉（README「没写许可证的」一节，meta.json 里 `"license": "unknown"`）。收了：
+  S. Christian Collins 的 steel-pan 2.79、ovation-guitar 1.61、lap-harp 2.12、mandolin 4.01、marimba-terkelsen 2.00；clavinet 1.82、tanbur 3.43、trumpet-fortissimo 3.35、fire-lyre 3.82、toy-piano 2.81、low-whistle 2.88、viola-da-gamba 4.84
 - [ ] EthanWiner.Soundfonts（"royalty free, use in any way"，没有具体许可证）· SMDrums（只说 free）· 爱荷华大学 MIS（"可以下载用于任何项目，没有限制"，没写能不能再分发衍生数据）
 - [ ] GeneralUser GS、FluidR3、MuseScore_General：自己的许可证是 MIT 之类，但有一部分采样来源不明
 - [ ] Hydrogen 里只写了 "GPL"、没写版本和例外的鼓组；Freesound 上 Hypnotriod 的笛子（来源不明，有些半音是移调出来的）

@@ -1,0 +1,22 @@
+{
+  "name": "kamoe-upright-piano",
+  "owner": "washiyamagiken",
+  "zh": "立式钢琴（kamoepiano301，滨松加茂江艺术中心）",
+  "family": "strike",
+  "description": "Upright piano (kamoepiano301, Hamamatsu Kamoe Art Center): 90 recordings, 30 pitches (A0-C8), 7 velocity layers. Notes stop when they end: the SFZ releases them in 0.6 s.",
+  "source": {
+    "title": "kamoepiano301 (SFZ, commit ac08783)",
+    "url": "https://github.com/washiyamagiken/kamoepiano301",
+    "author": "washiyamagiken (Kamoe Art Center artist-in-residence 2025)",
+    "license": "CC-BY-SA-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 90,
+    "compare_db": 2.67,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py kamoe-upright-piano  # muser yinse extract --release 0.6",
+    "notes": "Keys and levels follow the library's SFZ (kamoepiano301.sfz): the first round robin of every key and velocity layer; its `volume` (-2.0 to 14.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 60 samples carry a `tune` correction in the SFZ; it is applied. Every third key (30 notes A0-C8), many dynamics (the library has seven)."
+  }
+}

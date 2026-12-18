@@ -1,0 +1,22 @@
+{
+  "name": "cabasa",
+  "owner": "kinwie",
+  "zh": "卡巴萨（串珠沙铃）",
+  "family": "kit",
+  "description": "Cabasa: 2 pieces, one stroke per key, on the library's own keys (69-70). The key table is in the README beside this file.",
+  "source": {
+    "title": "Dim Cabasa (SFZ, commit 016457e)",
+    "url": "https://github.com/sfzinstruments/kinwie.dim-cabasa",
+    "author": "kinwie (played by Dimas Syah)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 2,
+    "compare_db": 4.05,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py cabasa  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (Dim Cabasa.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. A backward and a forward stroke (General MIDI keys 69 and 70). Credit: \"Dim Cabasa by kinwie, CC BY 4.0\"."
+  }
+}

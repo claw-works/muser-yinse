@@ -9,7 +9,11 @@
   - 音量 = SFZ 的 volume + 力度的平方（amp_veltrack 写了 0 就不跟力度）；敲、拨的记在层的正中间，长音的记在层的下沿和上沿；
   - tune 照 SFZ（把采样率乘 2^(tune/1200)，数据不动），但把音推得更远的不照它；offset 照它；
   - 敲、拨的 ampeg_release 不超过 2 秒就 `--release` 它；
-  - `shift`：SFZ 把采样放在比实际低几个八度的键上（靠它自己的"八度"控制器挪回来）时，这里放回实际的音高（量谐波定的，不信文件名），写在 meta 里。"""
+  - `shift`：SFZ 把采样放在比实际低几个八度的键上（靠它自己的"八度"控制器挪回来）时，这里放回实际的音高（量谐波定的，不信文件名），写在 meta 里；
+  - CC 条件按默认值判断（<control> 的 set_ccN，没写的是 0）；`cc`：替库定几个 CC 的默认值（选话筒之类）；
+  - 套件（KITS）：`auto` 自动取键和名字；`cc_defaults` CC 条件按默认值判断而不是一律不要；`mics_on` 把当门用的话筒音量 CC 全开；
+    `mix` 同一下的几路话筒加在一起；`aria_labels` 用 master_label / group_label 当名字；`strip` 名字里去掉的部分（正则）；`rename` {键: 名字}。
+Freesound 的录音（scripts 外的 local/fs.py 下载、local/fs_sfz.py 按量出的音高写成 SFZ，放在 $SAMPLES/freesound 下）也走这里，每条的 url 是 Freesound 的页面。"""
 import datetime, json, os, re, shutil, subprocess, sys, tempfile, warnings
 import numpy as np
 from scipy.io import wavfile
@@ -145,6 +149,184 @@ LIBS = {
                              en="Squidpipes (bagpipe chanter), dirty", zh="鱿鱼风笛（旋律管，粗的音）",
                              title="Squidpipes (SFZ, long_dirty.sfz, commit b258528)", url="https://github.com/sfzinstruments/karoryfer.squidpipes", **KAR,
                              note=" The chanter's long notes, played rough."),
+    "steel-pan": dict(fam="strike", owner="sccollins", dir="Kastendieck.SteelDrum", sfz="Steel Drum.sfz",
+        en="Steel pan (double seconds)", zh="钢鼓（double second 双鼓）",
+        title="Kastendieck.SteelDrum (SFZ conversion of a GigaSampler library, commit 6995b58)", url="https://github.com/sfzinstruments/Kastendieck.SteelDrum",
+        author="M. Kastendieck; SFZ conversion by S. Christian Collins", license="unknown",
+        note=" Every third semitone or so (11 notes, F#3-B5), three dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "ovation-guitar": dict(fam="pluck", owner="sccollins", dir="OvationGuitar", sfz="Ovation Guitar (mw1 for 12-string).sfz", shift=-12, shift_note=" (the SFZ puts the low E on key 52; it sounds E2)",
+        en="Acoustic guitar (an Ovation), steel strings", zh="木吉他（Ovation 钢弦）",
+        title="OvationGuitar (SFZ conversion of a GigaSampler library, commit 770c5ca)", url="https://github.com/sfzinstruments/OvationGuitar",
+        author="unknown (GigaSampler library); SFZ conversion by S. Christian Collins", license="unknown",
+        note=" Every semitone E2-B4, one dynamic. The 12-string layer the SFZ adds on the mod wheel is not used. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "lap-harp": dict(fam="pluck", owner="sccollins", dir="PickedLapharp", sfz="Lapharppick.sfz",
+        en="Lap harp (a dulcimer-like zither), picked", zh="膝上竖琴（类扬琴的齐特琴，拨片弹）",
+        title="PickedLapharp (SFZ conversion of a GigaSampler library, commit 2b686e1)", url="https://github.com/sfzinstruments/PickedLapharp",
+        author="Ken Theriot (contributor); SFZ conversion by S. Christian Collins", license="unknown",
+        note=" Ten notes C4-E5, two dynamics; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "mandolin": dict(fam="pluck", owner="sccollins", dir="Terkelsen.Mandolin", sfz="Terkelsen's Mandolin.sfz", shift=12, shift_note=" (the SFZ puts the open G on key 43; it sounds G3)",
+        en="Mandolin", zh="曼陀林",
+        title="Terkelsen.Mandolin (SFZ conversion of a GigaSampler library, commit e16c316)", url="https://github.com/sfzinstruments/Terkelsen.Mandolin",
+        author="Lars Terkelsen (contributor); SFZ conversion by S. Christian Collins", license="unknown",
+        note=" Every semitone G3-A6, two dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "marimba-terkelsen": dict(fam="strike", owner="sccollins", dir="Terkelsen.Marimba", sfz="Terkelsen's Marimba.sfz", shift=24, shift_note=" (the SFZ puts the low C on key 24; it sounds C3)",
+        en="Marimba (Terkelsen's)", zh="马林巴（Terkelsen 采样）",
+        title="Terkelsen.Marimba (SFZ conversion of a GigaSampler library, commit 473e8dc)", url="https://github.com/sfzinstruments/Terkelsen.Marimba",
+        author="Lars Terkelsen (contributor); SFZ conversion by S. Christian Collins", license="unknown",
+        note=" Every third semitone or so C3-C7, three dynamics. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "clavinet": dict(fam="pluck", owner="jlearman", dir="stevie-clavinet", sfz="Stevie Clavinet.sfz",
+        en="Clavinet (Stevie Clavinet)", zh="击弦电钢琴 Clavinet",
+        title="stevie-clavinet (SFZ, commit 0a1263c)", url="https://github.com/jlearman/stevie-clavinet",
+        author="anonymous (musical-artifacts.com artifact 646), modified by Jeff Learman", license="unknown",
+        note=" Every key F1-E6, five dynamics; the key-release clicks are not used. The library's README says \"License is unknown.\" The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "tanbur": dict(fam="pluck", owner="behdad", dir="tanbur", sfz="tanbour.sfz", keep=lambda r, k: k <= 60,
+        en="Tanbur (Kurdish long-necked lute)", zh="坦布尔（库尔德长颈鲁特）",
+        title="Tanbur-Multisample-for-Serum-2 (SFZ, commit 9523e66)", url="https://github.com/behdad-bahadivand-chegini/Tanbur-Multisample-for-Serum-2",
+        author="Behdad Bahadivand Chegini", license="unknown",
+        note=" Single notes C3-C4, one per semitone, one dynamic; the library's two-note samples above them are not single notes and are not used. The open drone string rings through every recording; it is lost here, since only the played note's partials are kept. The README names a LICENSE file that is not in the repository. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "trumpet-fortissimo": dict(fam="blow", owner="g8009", dir="Fortissimo/Fortissimo/Trumpet", sfz="Programs/Legato.sfz", mode="held", opts=["--glide", "0.03"],
+        en="Trumpet (Fortissimo)", zh="小号（Fortissimo）",
+        title="Fortissimo, Trumpet (SFZ: Programs/Legato.sfz, commit 2bd8294)", url="https://github.com/G8009/Fortissimo",
+        author="G8009 (Fortissimo)", license="unknown",
+        note=" Fifteen notes F3-D5, five dynamics (p to ff); the SFZ's sample paths with a stray leading backslash are read as relative. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "fire-lyre": dict(fam="pluck", owner="drmarkreuter", dir="abominableInstruments/Fire-lyre/instruments", sfz="Fire_Lyre.sfz",
+        en="Lyre (Fire Lyre), plucked", zh="里拉琴（Fire Lyre，拨弦）",
+        title="abominableInstruments, Fire-lyre (Fire_Lyre.sfz, commit b39275e)", url="https://github.com/drmarkreuter/abominableInstruments",
+        author="Dr Mark Reuter (abominableInstruments)", license="unknown",
+        note=" Seven strings D4-E5, the first of each string's takes; the rest muser's. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "toy-piano": dict(fam="strike", owner="drmarkreuter", dir="abominableInstruments/Toy Piano/instruments", sfz="SFZ_toy piano.sfz",
+        en="Toy piano", zh="玩具钢琴",
+        title="abominableInstruments, Toy Piano (SFZ_toy piano.sfz, commit b39275e)", url="https://github.com/drmarkreuter/abominableInstruments",
+        author="Dr Mark Reuter (abominableInstruments)", license="unknown",
+        note=" Every semitone C4-F5, one take each. The struck rods are inharmonic, so muser's harmonic partials only approximate them. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "low-whistle": dict(fam="blow", owner="triyop", dir="FairyLowDWhistle", sfz="FairyLowDWhistle-body.sfz", mode="held", shift=24, opts=["--glide", "0.04"],
+        shift_note=" (the SFZ puts the low D on key 38; it sounds D4)",
+        en="Low whistle in D (a Susato Kildare)", zh="低音哨笛（D 调，Susato Kildare）",
+        title="FairyLowDWhistle (body variant: FairyLowDWhistle-body.sfz, commit d1c4c13)", url="https://github.com/TriYop/FairyLowDWhistle",
+        author="TriYop", license="unknown",
+        note=" Ten notes D4-F#5 (the whistle's two registers), one dynamic, the first of each note's takes; the legato samples are not used. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "viola-da-gamba": dict(fam="bow", owner="bobobo", dir="gamba", sfz="violaDaGamba.sfz", mode="held", opts=["--glide", "0.03"],
+        en="Viola da gamba (bowed viol)", zh="维奥尔琴（古大提琴，弓奏）",
+        title="SFZ-Viola-Da-Gamba (sfz/violadagamba.zip, commit fae8c61)", url="https://github.com/bobobo-git/SFZ-Viola-Da-Gamba",
+        author="bobobo-git; samples from Bigcat Instruments' GM set for Kontakt", license="unknown",
+        note=" Every semitone C3-A4, one dynamic. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."),
+    "osiris-piano": dict(fam="strike", owner="karoryfer", dir="Osiris_Piano", sfz="Programs/01-natural.sfz", base="Programs",
+        en="Grand piano (Osiris Piano)", zh="三角钢琴（Osiris）",
+        title="Osiris Piano (SFZ, 01-natural.sfz, commit 18c6afc)", url="https://github.com/sfzinstruments/Osiris_Piano",
+        author="Versilian Studios and Karoryfer Samples", license="CC0-1.0",
+        note=" Every other key or so (52 notes A0-C8), the first microphone only, sustain pedal up, two dynamics; the library's pedal-down, sympathetic-resonance and noise samples are not used."),
+    "headroom-piano": dict(fam="strike", owner="bengtnilsson", dir="BengtNilsson.HeadroomPiano", sfz="Headroom Piano (NoFX).sfz", base="", cc={74: 127},
+        en="Grand piano (Headroom Piano, a Yamaha C3)", zh="三角钢琴（Headroom，Yamaha C3）",
+        title="Headroom Piano (SFZ conversion by kinwie, Headroom Piano (NoFX).sfz, commit 2a7df3f)", url="https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano",
+        author="Bengt Nilsson; SFZ by kinwie", license="CC-BY-4.0",
+        note=" Every third key (30 notes A0-C8), five dynamics, the close microphones only (the library's Decca tree pair is not used). Credit: \"Headroom Piano by Bengt Nilsson, CC BY 4.0\"."),
+    "splendid-grand-piano": dict(fam="strike", owner="akai", dir="SplendidGrandPiano", sfz="Splendid Grand Piano.sfz", base="",
+        en="Grand piano (Splendid Grand, a Steinway)", zh="三角钢琴（Splendid Grand，施坦威）",
+        title="Splendid Grand Piano (SFZ by kinwie, commit 1c595d8)", url="https://github.com/sfzinstruments/SplendidGrandPiano",
+        author="AKAI (samples, released into the public domain in 2000); SFZ by kinwie", license="public-domain",
+        note=" 62 notes B0-C8, four dynamics, sustain pedal up."),
+    "kamoe-upright-piano": dict(fam="strike", owner="washiyamagiken", dir="kamoepiano301", sfz="kamoepiano301.sfz",
+        en="Upright piano (kamoepiano301, Hamamatsu Kamoe Art Center)", zh="立式钢琴（kamoepiano301，滨松加茂江艺术中心）",
+        title="kamoepiano301 (SFZ, commit ac08783)", url="https://github.com/washiyamagiken/kamoepiano301",
+        author="washiyamagiken (Kamoe Art Center artist-in-residence 2025)", license="CC-BY-SA-4.0",
+        note=" Every third key (30 notes A0-C8), many dynamics (the library has seven)."),
+    "upright-piano-kw": dict(fam="strike", owner="freepats", dir="upright-piano-KW", sfz="UprightPianoKW-20220221.sfz",
+        en="Upright piano (a Kawai, in a living room)", zh="立式钢琴（Kawai，客厅里录的）",
+        title="Upright piano KW (FreePats, SFZ 2022-02-21, commit 570f6c6)", url="https://github.com/freepats/upright-piano-KW", author="FreePats project (Gonzalo and Roberto)", **FP,
+        note=" 38 notes A0-C8, two dynamics."),
+    "ocarina": dict(fam="blow", owner="freepats", dir="ocarina1", sfz="Ocarina 20241002.sfz", mode="held", opts=["--glide", "0.04"],
+        en="Ocarina", zh="陶笛",
+        title="Ocarina (FreePats, SFZ 2024-10-02, commit 241bdfd)", url="https://github.com/freepats/ocarina1", author="FreePats project (played by Xavimart)", **FP,
+        note=" Twelve notes F#4-E6, one dynamic; the rest muser's."),
+    "celtic-harp": dict(fam="pluck", owner="versilian", dir="Harp", sfz="library/Original Files/Harp_Normal.sfz", base="library/Samples/Harp",
+        en="Celtic harp (Etherealwinds Harp II CE)", zh="凯尔特竖琴",
+        title="Free Multisampled Celtic Harp (Floe's version of Versilian Studios' Etherealwinds Harp 2 CE, Harp_Normal.sfz, commit a18f700)", url="https://github.com/floe-audio/Harp",
+        author="Versilian Studios (Etherealwinds Harp 2: Community Edition); Floe version by the Floe team", license="CC-BY-4.0",
+        note=" Every semitone C2-A6, two dynamics, the first of each note's takes. Credit: \"Etherealwinds Harp 2 CE by Versilian Studios, CC BY 4.0\"."),
+    "double-bass-arco": dict(fam="bow", owner="dsmolken", dir="dsmolken.double-bass", sfz="d_smolken_rubner_bass_arco.sfz", mode="held", opts=["--glide", "0.04"],
+        keep=lambda r, k: k <= 69 and k != 58,
+        en="Double bass, bowed (a 1958 Otto Rubner)", zh="低音提琴（弓奏，1958 年 Otto Rubner）",
+        title="D. Smolken's double bass (SFZ, d_smolken_rubner_bass_arco.sfz, commit c2985eb)", url="https://github.com/sfzinstruments/dsmolken.double-bass",
+        author="D. Smolken (Karoryfer Samples)", license="CC0-1.0",
+        note=" Fifteen notes C1-A4, several dynamics, down-bows; the library's bow noises (keys 84-107) are not used, nor its C4 sample, which sits on key 58."),
+    "double-bass-pizz": dict(fam="pluck", owner="dsmolken", dir="dsmolken.double-bass", sfz="d_smolken_rubner_bass_pizz.sfz", keep=lambda r, k: k <= 57,
+        en="Double bass, pizzicato (a 1958 Otto Rubner)", zh="低音提琴（拨弦，1958 年 Otto Rubner）",
+        title="D. Smolken's double bass (SFZ, d_smolken_rubner_bass_pizz.sfz, commit c2985eb)", url="https://github.com/sfzinstruments/dsmolken.double-bass",
+        author="D. Smolken (Karoryfer Samples)", license="CC0-1.0",
+        note=" Eleven notes C1-A3, several dynamics; the library's slaps, thumps and string noises (keys 72-110) are not used."),
+    "sneakybass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.sneakybass", sfz="Programs/02-sneakybass_pluck.sfz", base="Programs", shift=-12,
+        shift_note=" (the SFZ puts the low C on key 36; it sounds C1)",
+        en="Double bass, pizzicato, played very quietly (Sneakybass)", zh="低音提琴（拨弦，轻轻地弹）",
+        title="Sneakybass (SFZ, 02-sneakybass_pluck.sfz, commit cc1a67e)", url="https://github.com/sfzinstruments/karoryfer.sneakybass", **KAR,
+        note=" Every semitone C1-C4, one dynamic: a 1958 Otto Rubner bass, fifths tuning, played very softly (\"late night practice\")."),
+    "big-little-bass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.big-little-bass", sfz="Programs/01-big_little_pluck.sfz", base="Programs", shift=-12,
+        shift_note=" (the SFZ puts the low B on key 35; it sounds B0)",
+        en="Acoustic bass guitar played high on the neck (Big Little Bass)", zh="木贝斯（多在高把位弹，音短而圆）",
+        title="Big Little Bass (SFZ, 01-big_little_pluck.sfz, commit 4e92bdf)", url="https://github.com/sfzinstruments/karoryfer.big-little-bass", **KAR,
+        note=" Every semitone B0-F#4, two dynamics: a Washburn AB95 hollowbody bass with a very thick low string, played mostly above the 12th fret."),
+    "growlybass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.growlybass", sfz="growlybass_clean.sfz", shift=-12, keep=lambda r, k: k <= 63,
+        shift_note=" (the SFZ puts the low C# on key 37; it sounds C#1)",
+        en="Electric bass (a Squier Jazz Bass, fingers)", zh="电贝斯（Squier Jazz Bass，手指）",
+        title="Growlybass (SFZ, growlybass_clean.sfz, commit 4f48326)", url="https://github.com/sfzinstruments/karoryfer.growlybass", **KAR,
+        note=" Every third semitone C#1-D#4, five dynamics, recorded direct; the library's string scrapes are not used."),
+    "pastabass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.pastabass", sfz="spaghetti.sfz", shift=-12,
+        shift_note=" (the SFZ puts the low C# on key 37; it sounds C#1)",
+        en="Six-string bass (a Squier Bass VI, roundwound)", zh="六弦贝斯（Squier Bass VI，圆缠弦）",
+        title="Pastabass (SFZ, spaghetti.sfz, commit 90135cd)", url="https://github.com/sfzinstruments/karoryfer.pastabass", author="Karoryfer Samples (recorded by spacecoyote, mapped by D. Smolken)", license="CC0-1.0",
+        note=" Every third semitone C#1-C#5, three dynamics, recorded direct."),
+    "fashionbass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.fashionbass", sfz="fashionbass_clean.sfz", keep=lambda r, k: 24 <= k <= 69,
+        en="Electric bass in fifths (a Killer KB-Simmony)", zh="电贝斯（五度定弦，Killer KB-Simmony）",
+        title="Fashionbass (SFZ, fashionbass_clean.sfz, commit 0703973)", url="https://github.com/sfzinstruments/karoryfer.fashionbass", **KAR,
+        note=" Every third semitone C1-A4, five dynamics, recorded direct, neck pickup; the low string tuned down to F#0 and A0 and the noises are not used."),
+    "swagbass": dict(fam="pluck", owner="karoryfer", dir="karoryfer.swagbass", sfz="swagbass_clean.sfz", keep=lambda r, k: 24 <= k <= 69,
+        en="Electric bass with old flatwound strings (Swagbass)", zh="电贝斯（旧的平缠弦）",
+        title="Swagbass (SFZ, swagbass_clean.sfz, commit 9d10fca)", url="https://github.com/sfzinstruments/karoryfer.swagbass", **KAR,
+        note=" Every third semitone C1-A4, four dynamics, fifths tuning, dead d'Addario Chromes: a dull, thumpy tone. The low string tuned down to A and the noises are not used."),
+    "archtop-guitar": dict(fam="pluck", owner="karoryfer", dir="karoryfer.shinyguitar", sfz="Programs/acoustic_one.sfz", base="Samples", cc={100: 127},
+        en="Archtop guitar, microphone (Shinyguitar)", zh="弓形面板吉他（话筒录的）",
+        title="Shinyguitar (SFZ, acoustic_one.sfz, commit 57243cc)", url="https://github.com/sfzinstruments/karoryfer.shinyguitar", **KAR,
+        note=" Every third semitone C#2-C6, four dynamics, the microphone signal."),
+    "archtop-guitar-pickup": dict(fam="pluck", owner="karoryfer", dir="karoryfer.shinyguitar", sfz="Programs/electric_one.sfz", base="Samples",
+        en="Archtop guitar, magnetic pickup (Shinyguitar)", zh="弓形面板吉他（拾音器录的）",
+        title="Shinyguitar (SFZ, electric_one.sfz, commit 57243cc)", url="https://github.com/sfzinstruments/karoryfer.shinyguitar", **KAR,
+        note=" Every third semitone C#2-C6, four dynamics, the magnetic pickup signal, recorded direct (for an amp after it)."),
+    "gretsch-guitar": dict(fam="pluck", owner="karoryfer", dir="karoryfer.black-and-green-guitars", sfz="Programs/04-green_twang.sfz", base="Programs", keep=lambda r, k: "_p_rr" not in r["_path"],
+        en="Hollow-body electric guitar (a green Gretsch Anniversary)", zh="空心电吉他（Gretsch Anniversary）",
+        title="Black And Green Guitars (SFZ, 04-green_twang.sfz, commit b3b3249)", url="https://github.com/sfzinstruments/karoryfer.black-and-green-guitars", author="Karoryfer Samples (recorded by Brian Wood)", license="CC0-1.0",
+        note=" Every semitone E2-D6, two dynamics (mf and f; the soft layer is left out, its high notes sit in the hum of the pickup), recorded direct (for an amp after it)."),
+    "hofner-guitar": dict(fam="pluck", owner="karoryfer", dir="karoryfer.black-and-green-guitars", sfz="Programs/07-black_twang.sfz", base="Programs",
+        en="Hollow-body electric guitar (a black Hofner Club)", zh="空心电吉他（Hofner Club）",
+        title="Black And Green Guitars (SFZ, 07-black_twang.sfz, commit b3b3249)", url="https://github.com/sfzinstruments/karoryfer.black-and-green-guitars", author="Karoryfer Samples (recorded by Brian Wood)", license="CC0-1.0",
+        note=" Every semitone E2-D6, three dynamics, recorded direct (for an amp after it)."),
+    "gayageum": dict(fam="pluck", owner="spt3125", dir="freesound", sfz="kayageum.sfz", base="",
+        en="Gayageum (Korean zither), plucked", zh="伽倻琴（韩国筝，拨弦）",
+        title="kayageum1 (Freesound pack 1534)", url="https://freesound.org/people/spt3125/packs/1534/", author="spt3125 (Freesound)", license="CC0-1.0",
+        note=" Its 23 strings, one each, C2-D5 in the natural scale (white keys); the black keys are muser's. Plucked medium-loud with a finger and left to ring."),
+    "celesta": dict(fam="strike", owner="pjcohen", dir="freesound", sfz="celesta-pjcohen.sfz", base="",
+        en="Celesta", zh="钢片琴",
+        title="Celesta (Freesound pack 23108)", url="https://freesound.org/people/pjcohen/packs/23108/", author="Paul J. Cohen (pjcohen, Freesound)", license="CC-BY-4.0",
+        note=" Every semitone G2-G6 as the files are named (one take each, one dynamic). Credit: \"Celesta by pjcohen (freesound.org), CC BY 4.0\"."),
+    "harmonium": dict(fam="blow", owner="cabledmess", dir="freesound", sfz="harmonium.sfz", base="", mode="held", opts=["--poly"],
+        en="Harmonium (Indian hand-pumped reed organ)", zh="印度风琴（手风箱簧风琴）",
+        title="Harmonium (Freesound pack 29512)", url="https://freesound.org/people/cabled_mess/packs/29512/",
+        author="cabled_mess (cut), from a recording by donyaquick (Euterpea Studio, Yale), Freesound", license="CC0-1.0",
+        note=" Every semitone C2-C5 (39 keys), one take each, as the files are named; plays chords. The instrument's drone stops are not used."),
+    "music-box": dict(fam="strike", owner="folkman", dir="freesound", sfz="musicbox-folkman.sfz", base="",
+        en="Music box comb (in D)", zh="八音盒（D 调音梳）",
+        title="Music Box In the Key of D (Freesound pack 4540)", url="https://freesound.org/people/folkman/packs/4540/", author="folkman (Freesound)", license="CC0-1.0",
+        note=" Its sixteen teeth, D5-E7 in D major (D E F# G A B C#); the other keys are muser's. The file names count octaves of the comb from its lowest D."),
+    "baglama": dict(fam="pluck", owner="fcerim", dir="freesound", sfz="baglama.sfz", base="",
+        en="Baglama (short-neck saz, Turkish long-necked lute)", zh="巴格拉玛（短颈萨兹，土耳其长颈鲁特）",
+        title="Baglama Notes (Freesound pack 40093)", url="https://freesound.org/people/fcerim/packs/40093/", author="fcerim (Freesound)", license="CC0-1.0",
+        note=" G2-E4, one take per fret, one dynamic; only the frets within 30 cents of equal temperament: the baglama's microtonal frets (the files named ...2 / ...3) are left out, so makam intervals need pitch bend. The library's files are MP3 (lossy)."),
+    "kanun": dict(fam="pluck", owner="barisbozkurt", dir="freesound", sfz="kanun.sfz", base="",
+        en="Kanun (qanun, Turkish plucked zither)", zh="卡农琴（kanun / qanun，土耳其拨弦齐特琴）",
+        title="kanun_moderate_Chromatic_moreIsolated (Freesound 211133)", url="https://freesound.org/s/211133/", author="Barış Bozkurt (barisbozkurt, Freesound)", license="CC0-1.0",
+        note=" Every semitone F3-D#6, one take each, cut from one recording of the whole chromatic range played note by note (onset to the next note, at most 4 s). The kanun's mandal (microtonal levers) are not recorded: makam intervals need pitch bend. The recording is MP3 (lossy)."),
+    "melodica": dict(fam="blow", owner="fese", dir="freesound", sfz="melodica.sfz", base="", mode="held", opts=["--glide", "0.03"],
+        en="Melodica (a Hohner)", zh="口风琴（Hohner）",
+        title="melodica (Freesound pack 1425)", url="https://freesound.org/people/fese/packs/1425/", author="fese (Freesound)", license="CC-BY-4.0",
+        note=" Four notes per octave C4-C6 (C E G Bb), one dynamic; the rest muser's. The file names are an octave below the sound and use the German b (B flat). Credit: \"Melodica by fese (freesound.org), CC BY 4.0\"."),
     "choir-soprano-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_ah.sfz", mode="held", opts=["--poly"],
                      en="Choir, soprano section, singing \"ah\"", zh="合唱：女高音声部，唱\"ah\"（啊）",
                      title="epic-choir v1.0 (S_ah.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
@@ -258,22 +440,38 @@ def keynum(v):
 
 
 def expand(path, base, seen=(), defs=None):
-    """#include（相对 base）展开、#define 换掉（被包含的文件里定义的，包含它的文件里也算），注释去掉。"""
-    top = defs is None; defs = {} if top else defs; out = []
-    for line in open(path, errors="ignore").read().splitlines():
+    """#include（相对 base）展开、#define 换掉（按出现的先后：后面的 #define 覆盖前面的，#include 的路径里也换），注释去掉。"""
+    defs = {} if defs is None else defs; out = []
+    def sub(t):                                                               # $NAME 换成定义的值（$DIRX 里没定义的部分留着）
+        def one(m):
+            k = next((k for k in sorted(defs, key=len, reverse=True) if m[0].startswith(k)), None)
+            return defs[k] + m[0][len(k):] if k else m[0]
+        return re.sub(r"\$\w+", one, t)
+    for line in re.sub(r"/\*.*?\*/", " ", open(path, errors="ignore").read(), flags=re.S).splitlines():   # /* … */ 块注释
         line = re.sub(r"//.*", "", line)
-        m = re.match(r'\s*#define\s+(\$\w+)\s+(\S+)', line)
-        if m: defs[m[1]] = m[2]; continue
-        m = re.match(r'\s*#include\s+"([^"]+)"', line)
-        if m:
-            inc = os.path.join(base, m[1].replace("\\", "/"))
-            if os.path.isfile(inc) and inc not in seen: out.append(expand(inc, base, seen + (inc,), defs))
-            continue
-        out.append(line)
-    text = "\n".join(out)
-    if top:
-        for k, v in sorted(defs.items(), key=lambda x: -len(x[0])): text = text.replace(k, v)
-    return text
+        for piece in re.split(r'(#define\s+\$\w+\s+[^\s<]+|#include\s+"[^"]+")', line):   # 指令可以在一行中间（Headroom 的 <region> #define … #include …）
+            m = re.fullmatch(r'#define\s+(\$\w+)\s+([^\s<]+)', piece)
+            if m: defs[m[1]] = sub(m[2]); continue
+            m = re.fullmatch(r'#include\s+"([^"]+)"', piece)
+            if m:
+                inc = ci_path(os.path.normpath(os.path.join(base, sub(m[1]).replace("\\", "/"))))
+                if os.path.isfile(inc) and inc not in seen: out.append(expand(inc, base, seen + (inc,), defs))
+                continue
+            out.append(sub(piece))
+    return "\n".join(out)
+
+
+def ci_path(p):
+    """路径不在就逐级不分大小写地找（Windows 上做的库，Bass/ 写成 bass/ 之类）。"""
+    if os.path.exists(p): return p
+    head, parts = os.sep if p.startswith(os.sep) else "", [x for x in p.split(os.sep) if x]
+    cur = head or "."
+    for x in parts:
+        nxt = os.path.join(cur, x)
+        if not os.path.exists(nxt) and os.path.isdir(cur):
+            nxt = next((os.path.join(cur, y) for y in os.listdir(cur) if y.lower() == x.lower()), nxt)
+        cur = nxt
+    return cur
 
 
 def regions(sfz, base):
@@ -290,10 +488,25 @@ def regions(sfz, base):
         ops = dict(("sample" if k.lower() == "sample" else k, v.strip()) for k, v in re.findall(r"(\w+)=((?:(?!\s+\w+=).)*)", t.replace("\n", " ").replace("\r", " ")))
         if cur == "region":
             r = {**ctx["global"], **ctx["master"], **ctx["group"], **ops}
+            r["_cc"] = {int(k[6:]): float(v) for k, v in ctx["control"].items() if k.startswith("set_cc") and k[6:].isdigit()}
             if r.get("sample", "").startswith("*"): continue
-            r["_path"] = os.path.normpath(os.path.join(base, (ctx["control"].get("default_path", "") + r["sample"]).replace("\\", "/"))); out.append(r)
+            r["_path"] = ci_path(os.path.normpath(os.path.join(base, (ctx["control"].get("default_path", "") + r["sample"]).replace("\\", "/").lstrip("/")))); 
+            if not os.path.exists(r["_path"]):                                # 改过目录的版本（Floe 的竖琴：default_path 没跟着改）：采样直接在 base 下
+                alt = ci_path(os.path.join(base, os.path.basename(r["sample"].replace("\\", "/"))))
+                if os.path.exists(alt): r["_path"] = alt
+            out.append(r)
         elif cur in ctx: ctx[cur].update(ops)
     return out
+
+
+def cc_ok(r, over=None):
+    """CC 都在默认值（<control> 里 set_ccN 的，没写的是 0）时这个 region 响不响：踏板踩下才响的、要开某个话筒才响的，按默认的来。CC1 的交叉淡化另算。"""
+    for k, v in r.items():
+        m = re.fullmatch(r"(lo|hi)cc(\d+)", k)
+        if not m or m[2] == "1": continue
+        x = {**r["_cc"], **(over or {})}.get(int(m[2]), 0)
+        if (m[1] == "lo" and x < float(v)) or (m[1] == "hi" and x > float(v)): return False
+    return True
 
 
 def layered(spec, sfz, edges):
@@ -301,8 +514,9 @@ def layered(spec, sfz, edges):
     d = os.path.join(SAMPLES, spec["dir"]); base = os.path.join(d, spec.get("base", os.path.dirname(sfz)))
     by, seen_paths = {}, set()
     for r in regions(os.path.join(d, sfz), base):
-        if r.get("trigger") == "release" or int(r.get("seq_position", 1)) != 1 or float(r.get("lorand", 0)) > 0: continue
+        if r.get("trigger") in ("release", "release_key", "legato") or int(r.get("seq_position", 1)) != 1 or float(r.get("lorand", 0)) > 0: continue
         if any(k.startswith(("on_locc", "on_hicc")) for k in r): continue
+        if not cc_ok(r, spec.get("cc")): continue                             # spec 的 cc：替库定 CC 的默认值（选哪个话筒之类）
         for a in ("xfout", "xfin"):                                          # CC1 上的力度层交叉淡化（epic-choir）：当作力度层
             if a + "_locc1" in r and a + "_lovel" not in r: r[a + "_lovel"], r[a + "_hivel"] = r[a + "_locc1"], r[a + "_hicc1"]
         if "xfout_lovel" in r and "xfin_lovel" in r:                         # 中间一层：两头的中点之间
@@ -319,7 +533,7 @@ def layered(spec, sfz, edges):
         split = {v: r for v, r in ls.items() if v != (0, 127)} or ls; seen = {}
         for (lo, hi), r in sorted(split.items(), key=lambda x: (x[0][1], x[0][0])): seen.setdefault(hi, (lo, hi, r))
         for lo, hi, r in seen.values():
-            for at in ((max(lo, 13) / 127, hi / 127) if edges else ((lo + hi) / 2 / 127,)):
+            for at in (((max(lo, 13) / 127, hi / 127) if hi - lo >= 8 else (hi / 127,)) if edges else ((lo + hi) / 2 / 127,)):   # 很窄的层（ff 125-127）只取上沿：下沿会和下一层的上沿撞在同一个力度上
                 at = round(at, 2); vt = float(r.get("amp_veltrack", 100)) / 100
                 out.append((k, at, float(r.get("volume", 0)) + 20 * np.log10(1 - vt + vt * at * at), r))
     return out
@@ -418,6 +632,82 @@ def build(name):
 # 打击乐：一个键一种打法，照库里的键位（它们都是自己的键位，不是 GM 的）；同一个键上的几个力度层是这件的几层，取每层的第一个轮换。
 # pieces: {键: (名字, 中文)}；keep(r, k)：哪些 region 要（比如只要一支话筒的）。
 KITS = {
+    "unruly-drums-brushes": dict(owner="karoryfer", dir="karoryfer.unruly-drums", sfz="Programs/02-kit-brushes.sfz", base="Programs", auto=True, cc_defaults=True, mix=True, keep=lambda r, k: "stir" not in r["_path"],
+        en="Drum kit played with brushes (Unruly Drums)", zh="鼓组（鼓刷）",
+        title="Unruly Drums (SFZ, 02-kit-brushes.sfz, commit 9bf75c2)", url="https://github.com/sfzinstruments/karoryfer.unruly-drums", **KAR,
+        note=" A jazz kit with brushes: three snares (22, 14, 13 inch), kicks, toms, hi-hat, crash, ride, woodblocks and rim clicks, on the library's own keys. All of the library's microphones mixed as it plays them by default. Brush stirs (loops) are not made."),
+    "unruly-drums": dict(owner="karoryfer", dir="karoryfer.unruly-drums", sfz="Programs/01-kit-sticks.sfz", base="Programs", auto=True, cc_defaults=True, mix=True,
+        en="Drum kit played with sticks (Unruly Drums)", zh="鼓组（鼓棒）",
+        title="Unruly Drums (SFZ, 01-kit-sticks.sfz, commit 9bf75c2)", url="https://github.com/sfzinstruments/karoryfer.unruly-drums", **KAR,
+        note=" Three snares (22, 14, 13 inch), kicks, toms, hi-hat, cymbals, woodblocks, on the library's own keys; all microphones mixed as the library plays them by default."),
+    "big-rusty-drums": dict(owner="karoryfer", dir="karoryfer.big-rusty-drums", sfz="Programs/02-basic.sfz", base="Programs", auto=True, cc_defaults=True, mix=True, rename={34: "hi-hat pedal return", 36: "kick", 37: "snare side stick", 38: "snare center", 39: "snare edge", 40: "snare rimshot", 42: "hi-hat tight", 43: "tom 18", 44: "hi-hat foot chick", 45: "tom 15", 46: "hi-hat open", 47: "tom 14", 49: "crash", 50: "crash choke", 51: "ride", 52: "ride edge", 53: "ride bell", 54: "hi-hat tight shank", 55: "ride edge choke", 56: "hi-hat foot splash"},
+        en="Drum kit (Big Rusty Drums)", zh="鼓组（Big Rusty Drums，老鼓）",
+        title="Big Rusty Drums (SFZ, 02-basic.sfz, commit f07ce00)", url="https://github.com/sfzinstruments/karoryfer.big-rusty-drums", **KAR,
+        note=" On the library's own keys; all microphones mixed as the library plays them by default."),
+    "swirly-drums": dict(owner="karoryfer", dir="karoryfer.swirly-drums", sfz="Programs/Basic_kit.sfz", base="Programs", auto=True, cc_defaults=True, mix=True, strip=r"(?i)( vl\d+)?( rr\d+)?( (reso|btm|top))?$", keep=lambda r, k: not re.search(r"stir|flutter", r["_path"]),
+        en="Drum kit with a marching kick (Swirly Drums)", zh="鼓组（Swirly Drums，行进大鼓当底鼓）",
+        title="Swirly Drums (SFZ, Basic_kit.sfz, commit c40dafe)", url="https://github.com/sfzinstruments/karoryfer.swirly-drums", **KAR,
+        note=" On the library's own keys; all microphones mixed as the library plays them by default."),
+    "gogodze-drums": dict(owner="karoryfer", dir="karoryfer.gogodze-phu-vol-ii", sfz="Programs/Kit.sfz", base="Programs", auto=True, cc_defaults=True, mix=True, rename={36: "kick", 37: "snare side stick", 38: "snare center", 40: "snare edge", 41: "tom low", 42: "hi-hat tight", 43: "tom mid", 44: "hi-hat foot", 45: "tom high", 46: "hi-hat closed"},
+        en="1970s-style drum kit (Gogodze Phu Vol II)", zh="七十年代风格的鼓组（Gogodze Phu Vol II）",
+        title="Gogodze Phu Vol II (SFZ, Kit.sfz, commit 69a0274)", url="https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii", **KAR,
+        note=" Kick, snare, three toms and hi-hat, \"vaguely trying to sound like the drums on Kim Jung Mi's Now (1973)\"; on the library's own keys, all microphones mixed."),
+    "hat-with-the-phat": dict(owner="karoryfer", dir="Karoryfer.TheHatWithThePhat", sfz="Programs/02-basic.sfz", base="Programs", auto=True, cc_defaults=True, mix=True,
+        en="Oversized hi-hat made of two ride cymbals (The Hat With The Phat)", zh="巨型踩镲（两片叮叮镲做的）",
+        title="The Hat With The Phat (SFZ, 02-basic.sfz, commit afa76f2)", url="https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat", **KAR,
+        note=" Its strokes on the library's own keys; all microphones mixed."),
+    "drs-kit": dict(owner="drumgizmo", dir="DrumGizmo.DRSKit", sfz="DrumGizmo/DRSKit/Stereo/DrumGizmo DRSKit.sfz", base="DrumGizmo/DRSKit/Stereo", auto=True, cc_defaults=True, mix=True, aria_labels=True, mics_on=True,
+        en="Rock drum kit (DRSKit)", zh="摇滚鼓组（DRSKit）",
+        title="DRSKit v1.0 (SFZ, Stereo/DrumGizmo DRSKit.sfz, commit b014489)", url="https://github.com/sfzinstruments/DrumGizmo.DRSKit",
+        author="the DrumGizmo team and Jes Eiler (DRSDrums)", license="CC-BY-4.0",
+        note=" On the library's own keys, its stereo mix of the microphones. Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."),
+    "naked-drums": dict(owner="wilkinsonaudio", dir="WilkinsonAudio.NakedDrums", sfz="Wilkinson Audio/Naked Drums/Stereo/Naked Drums.sfz", base="Wilkinson Audio/Naked Drums/Stereo", auto=True, cc_defaults=True, mix=True, aria_labels=True, mics_on=True,
+        en="Drum kit (Naked Drums)", zh="鼓组（Naked Drums）",
+        title="Naked Drums (SFZ by kinwie, Stereo/Naked Drums.sfz, commit 407732a)", url="https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums",
+        author="Wilkinson Audio; SFZ by kinwie", license="CC-BY-4.0",
+        note=" On the library's own keys, its microphones mixed as it plays them by default. Credit: \"Naked Drums by Wilkinson Audio, CC BY 4.0\"."),
+    "salamander-drums": dict(owner="alexanderholm", dir="salamander-drumkit", sfz="ALL.sfz", base="", auto=True, cc_defaults=True, mix=True, strip=r"(?i) oh$",
+        en="Drum kit (Salamander Drumkit)", zh="鼓组（Salamander Drumkit）",
+        title="Salamander Drumkit (SFZ, ALL.sfz; a mirror, commit bf1f8ec)", url="https://github.com/utkorose/salamander-drumkit",
+        author="Alexander Holm", license="CC-BY-SA-3.0",
+        note=" On the library's own keys, the microphones mixed as the SFZ plays them. Credit: \"Salamander Drumkit by Alexander Holm, CC BY-SA 3.0\"."),
+    "sams-sonor": dict(owner="samgreene", dir="SamsSonor", sfz="SamsSonor.sfz", base="", auto=True, cc_defaults=True, mix=True, aria_labels=True, mics_on=True,
+        en="Drum kit (a Sonor Force 3001, Sam's Sonor)", zh="鼓组（Sonor Force 3001）",
+        title="SamsSonor (SFZ, commit ef3e320)", url="https://github.com/sfzinstruments/SamsSonor", author="Sam Greene", license="CC-BY-SA-4.0",
+        note=" On the library's own keys. Credit: \"Sam's Sonor by Sam Greene, CC BY-SA 4.0\"."),
+    "ludwig-black-cortex": dict(owner="samuelsantana", dir="LudwigBlackCortex", sfz="Ludwig Black Cortex.sfz", base="", auto=True, cc_defaults=True, mix=True, strip=r"(?i) a vel\d+ mic .*$",
+        en="Drum kit (a late-1970s Ludwig SuperClassic Black Cortex)", zh="鼓组（七十年代末的 Ludwig SuperClassic）",
+        title="Ludwig Black Cortex (SFZ, commit b97f9dc)", url="https://github.com/samuelsantanaoficial/LudwigBlackCortex",
+        author="Samuel Santana", license="MIT",
+        note=" On the library's own keys, the microphones mixed as the SFZ plays them."),
+    "cabasa": dict(owner="kinwie", dir="kinwie.dim-cabasa", sfz="Dim Cabasa.sfz", base="", auto=True, cc_defaults=True, mix=True,
+        en="Cabasa", zh="卡巴萨（串珠沙铃）",
+        title="Dim Cabasa (SFZ, commit 016457e)", url="https://github.com/sfzinstruments/kinwie.dim-cabasa", author="kinwie (played by Dimas Syah)", license="CC-BY-4.0",
+        note=" A backward and a forward stroke (General MIDI keys 69 and 70). Credit: \"Dim Cabasa by kinwie, CC BY 4.0\"."),
+    "tabla": dict(owner="mmiron", dir="freesound", sfz="tabla-kit.sfz", base="",
+        en="Tabla (Indian hand drums): bayan bass strokes and dayan strokes", zh="塔布拉鼓（印度手鼓）：左手低音鼓 bayan、右手高音鼓 dayan 的各种击法（bol）",
+        title="tabla bols (Freesound pack 8162)", url="https://freesound.org/people/mmiron/packs/8162/", author="mmiron (Freesound)", license="CC0-1.0",
+        pieces={36: ("ghe", "ghe（左鼓开放低音）"), 37: ("ghe_long", "ghe（左鼓，余音长）"), 38: ("ghe_longer", "ghe（左鼓，余音更长）"), 39: ("ke", "ke（左鼓闷击）"),
+                48: ("na", "na（右鼓边，响）"), 49: ("na_open", "na（更开放的）"), 50: ("na_sharp", "na（尖的）"), 51: ("tun", "tun（右鼓中心，响）"), 52: ("tun_2", "tun（另一下）"),
+                53: ("te", "te（右鼓闷击）"), 54: ("te_ne", "te（ne）"), 55: ("te_middle_finger", "te（中指）"), 56: ("re", "re"), 57: ("tas", "tas（闷击）"), 58: ("dhec", "dhec（闷击）")},
+        note=" Keys: bayan (left, bass drum) 36-39, dayan (right) 48-58. Compound bols are two keys at once: dha = na + ghe, dhin = tun + ghe (or na + ghe), dhit = te + ghe. One stroke per key, one dynamic."
+             " The pitch-bent ghe (pressing the heel while it rings) is as recorded in 37-38 and cannot be shaped in muser."),
+    "samba": dict(owner="freesound", dir="freesound", sfz="samba-kit.sfz", base="",
+        en="Samba percussion: surdo, caixa, pandeiro, tamborim, agogo, chocalho, cuica", zh="森巴打击乐：苏尔多、卡夏、潘德罗、坦博林、阿哥哥、沙铃、奎卡",
+        title="Freesound recordings, assembled for muser-yinse (2026-12-18)", url="https://freesound.org",
+        author="Freesound users CWBudde, Paulo_Gonçalves (pandeiro), MeanRaccoon (tamborim), plotzki (surdo), Sassaby (caixa), BlueCircleSounds (agogo), CamTarn (chocalho), reinsamba (cuica)",
+        license="CC-BY-4.0",
+        pieces={35: ("surdo_muted", "苏尔多（闷击）"), 36: ("surdo_open", "苏尔多（开放）"), 37: ("caixa_rim", "卡夏（击鼓边）"), 38: ("caixa", "卡夏（军鼓）"), 40: ("caixa_rimshot", "卡夏（边击）"),
+                43: ("pandeiro_bass", "潘德罗（拇指低音）"), 44: ("pandeiro_slap", "潘德罗（拍击）"), 45: ("pandeiro_tap", "潘德罗（指尖点）"),
+                46: ("pandeiro_jingles_1", "潘德罗（铃片 1）"), 47: ("pandeiro_jingles_2", "潘德罗（铃片 2）"), 48: ("pandeiro_jingles_3", "潘德罗（铃片 3）"),
+                49: ("pandeiro_low", "潘德罗（低音，另一只）"), 50: ("pandeiro_trill", "潘德罗（摇铃滚奏）"),
+                51: ("tamborim_open", "坦博林（开放）"), 52: ("tamborim_muted", "坦博林（闷击）"), 67: ("agogo_high", "阿哥哥（高）"), 68: ("agogo_low", "阿哥哥（低）"),
+                70: ("chocalho_forward", "沙铃（向前推）"), 82: ("chocalho_back", "沙铃（往回拉）"), 78: ("cuica_high", "奎卡（高）"), 79: ("cuica_low", "奎卡（低）")},
+        note=" Keys: surdo 35-36, caixa 37-40, pandeiro 43-50, tamborim 51-52, then General MIDI's agogo (67-68), cuica (78-79) and two shaker keys (70, 82). One stroke per key, one dynamic."
+             " The surdo, tamborim and cuica hits were cut from longer recordings (onset to the next onset). Sounds used (freesound.org/s/<id>): "
+             "pandeiro 31331 31332 31333 (CWBudde, CC BY 4.0), 182565 182566 182567 182569 182570 (Paulo_Gonçalves, CC BY 4.0); tamborim 844754 (MeanRaccoon, CC0); "
+             "surdo 36127 (plotzki, CC0); caixa 531784 531785 511274 (Sassaby, CC0); agogo 524019 524022 (BlueCircleSounds, CC0); chocalho 556069 556070 (CamTarn, CC0); cuica 21715 21722 (reinsamba, CC BY 4.0)."
+             " Credit: \"Samba percussion from Freesound: CWBudde, Paulo_Gonçalves, reinsamba (CC BY 4.0); MeanRaccoon, plotzki, Sassaby, BlueCircleSounds, CamTarn (CC0)\"."),
     "bobobo": dict(owner="karoryfer", dir="karoryfer.gogodze-phu-vol-i", sfz="Programs/Bobobo.sfz", base="Programs",
                    en="Bobobo drums (five drums from Ghana)", zh="加纳 bobobo 鼓",
                    title="Gogodze Phu Vol I (SFZ, Bobobo.sfz, commit 7452f62)", url="https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i", **KAR,
@@ -480,7 +770,7 @@ KITS = {
                en='Marching cymbal line (crash pairs, chokes, sizzles, suspended cymbal)', zh='行进镲组（对镲、闷镲、嘶嘶声、吊镲）',
                title="MuseScore Drumline 1.3 (MDL_CymbalLine.sfz, commit b01159c)", url="https://github.com/musescore/mdl",
                author="S. Christian Collins (programming); recorded by Amir Oosman and S. Christian Collins", license="CC0-1.0",
-               note=' Strokes the library keeps on several keys are made once. The whale call (a looped scrape) is not made. The samples are Ogg Vorbis (lossy) in the library.'),
+               note=' Strokes the library keeps on several keys are made once. The whale call (a looped scrape) is not made. The samples are Ogg Vorbis (lossy) in the library. Known: cymbals compare high (6.0 dB): the 64-partial limit makes crashes thinner than recorded (as in `kit/vcsl/orchestral-percussion`; in TODO.md).'),
 }
 
 
@@ -496,10 +786,16 @@ def comment_labels(sfz):
     return lab
 
 
-def kit_skip(r):
-    """不是单击的 region：放开键才响的、轮换的第二个以后、随机的、循环的（滚奏）、要踩 CC 才响的。"""
-    if r.get("trigger") == "release" or int(r.get("seq_position", 1)) != 1 or float(r.get("lorand", 0)) > 0: return True
+def kit_skip(r, spec=None):
+    """不是单击的 region：放开键才响的、轮换的第二个以后、随机的、循环的（滚奏）、要踩 CC 才响的。
+    spec 有 cc_defaults 时：CC 条件按默认值判断（cc_ok，话筒音量、踏板之类的 CC 都在默认位置时响的就要），不是一律不要。"""
+    if r.get("trigger") in ("release", "release_key") or int(r.get("seq_position", 1)) != 1 or float(r.get("lorand", 0)) > 0: return True
     if r.get("loop_mode", "") in ("loop_continuous", "loop_sustain"): return True
+    if spec and spec.get("cc_defaults"):
+        over = dict(spec.get("cc") or {})
+        if spec.get("mics_on"):                                               # 话筒音量 CC 当门用的库（locc=1：音量大于 0 才响），GUI 才把它们推上去：这里全开
+            over.update({int(k[4:]): 127 for k, v in r.items() if re.fullmatch(r"locc\d+", k) and float(v) <= 1 and k != "locc1" and int(k[4:]) not in over})
+        return any(k.startswith(("on_locc", "on_hicc")) for k in r) or not cc_ok(r, over)
     for k, v in r.items():
         if k.startswith(("on_locc", "on_hicc")): return True
         if re.fullmatch(r"locc\d+", k) and float(v) > 0: return True
@@ -511,7 +807,7 @@ def auto_pieces(spec, regs):
     """{键: (名字, 中文)}：名字取库里的注释（太笼统的取采样文件名），同一组采样放在几个键上的只要最低的那个键。"""
     lab = comment_labels(os.path.join(SAMPLES, spec["dir"], spec["sfz"])); keys = {}
     for r in regs:
-        if kit_skip(r): continue
+        if kit_skip(r, spec): continue
         k = keynum(r.get("pitch_keycenter", r.get("key", r.get("lokey", 60))))
         lo, hi = spec.get("keys", (0, 127))
         if lo <= k <= hi and not (spec.get("keep") and not spec["keep"](r, k)): keys.setdefault(k, []).append(r)
@@ -523,7 +819,7 @@ def auto_pieces(spec, regs):
         sig = tuple(sorted(r["_path"] for r in rs))
         if sig in sigs: continue
         sigs.add(sig); f = os.path.basename(rs[0]["_path"]); label = lab.get(tail(rs[0])) or ""
-        stem = re.sub(r"(?i)([_\- ]?(rr|v|vel)?\d+[a-z]?|[_\-](l|r|p|pp|mp|mf|f|ff))+$", "", os.path.splitext(f)[0])
+        stem = re.sub(r"(?i)([_\- ]?(rr|v|vl|dl|vel)?\d+[a-z]?|[_\-](l|r|p|pp|mp|mf|f|ff))+$", "", os.path.splitext(f)[0])
         if not re.search(r"[a-z]", stem, re.I): stem = os.path.basename(os.path.dirname(rs[0]["_path"])) + " " + stem
         generic = spec.get("stem_names") or not label or re.fullmatch(r"(?i)(rr\d+|loop_mode.*|randomregion.*)", label) or len(keys_of.get(label, ())) > 1
         words = re.sub(r"[_\-]+", " ", re.sub(r"^(sp)?\d+[_\- ]", "", stem)).strip()
@@ -532,6 +828,9 @@ def auto_pieces(spec, regs):
         else: en = re.sub(r"[_\-]+", " ", stem).strip()
         if spec.get("stem_names") and re.match(r"\d", stem): en = "%s %s" % (spec["stem_names"], re.sub(r"[_\-]+", " ", stem))   # 文件名开头的数字是第几只鼓 / 镲
         else: en = re.sub(r"([a-z])([A-Z])", r"\1 \2", re.sub(r"^\d+[_\- ]+|[_\- ]+$", "", en)).strip() or en
+        if spec.get("aria_labels"):                                           # ARIA 的 master_label / group_label（kinwie 转的库）："Snare1 Sidestick"
+            en = " ".join(x for x in (rs[0].get("master_label"), rs[0].get("group_label")) if x and not re.fullmatch(r"(?i)v?\d+( one)?", x)) or en
+        if spec.get("strip"): en = re.sub(spec["strip"], "", en).strip()
         en = spec.get("rename", {}).get(k, en)
         nm = re.sub(r"[^a-z0-9]+", "_", en.lower()).strip("_") or "piece"
         if nm in used: nm = "%s_%d" % (nm, k)
@@ -545,22 +844,29 @@ def build_kit(name):
     regs = regions(os.path.join(d, spec["sfz"]), base)
     if spec.get("auto"): spec["pieces"] = auto_pieces(spec, regs)
     for r in regs:
-        if kit_skip(r): continue
+        if kit_skip(r, spec): continue
         k = keynum(r.get("pitch_keycenter", r.get("key", r.get("lokey", 60))))
         if k not in spec["pieces"] or (spec.get("keep") and not spec["keep"](r, k)): continue
-        by.setdefault(k, {}).setdefault((int(r.get("lovel", 0)), int(r.get("hivel", 127))), r)
+        v = (int(r.get("lovel", 0)), int(r.get("hivel", 127)))
+        if spec.get("mix"): by.setdefault(k, {}).setdefault(v, []).append(r)   # 多话筒的库：同一下的几路话筒加在一起（像库自己默认那样一起响）
+        else: by.setdefault(k, {}).setdefault(v, [r])
     work = tempfile.mkdtemp(); items = []; pieces = {}
     for k, (piece, zh) in sorted(spec["pieces"].items()):
         ls = by.get(k)
         if not ls: raise SystemExit("%s: no samples for key %d (%s)" % (name, k, piece))
         split = {v: r for v, r in ls.items() if v != (0, 127)} or ls
-        for (lo, hi), r in sorted(split.items()):
-            at = 0.8 if (lo, hi) == (0, 127) else round((lo + hi) / 2 / 127, 2); vt = float(r.get("amp_veltrack", 100)) / 100
-            g = float(r.get("volume", 0)) + 20 * np.log10(1 - vt + vt * at * at)
-            x = load_any(r["_path"], int(r.get("offset", 0)))[: 10 * 48000] * 10 ** (g / 20)
+        for (lo, hi), rs in sorted(split.items()):
+            at = 0.8 if (lo, hi) == (0, 127) else round((lo + hi) / 2 / 127, 2); x = np.zeros((0, 2))
+            for r in rs:
+                vt = float(r.get("amp_veltrack", 100)) / 100
+                g = float(r.get("volume", 0)) + 20 * np.log10(1 - vt + vt * at * at)
+                y = load_any(r["_path"], int(r.get("offset", 0)))[: 10 * 48000] * 10 ** (g / 20)
+                if len(y) > len(x): x = np.r_[x, np.zeros((len(y) - len(x), 2))]
+                x[: len(y)] += y
             items.append((k, piece, at, x))
         pieces[piece] = dict(key=k, zh=zh)
     top = max(np.abs(x).max() for *_, x in items)
+    items = [it for it in items if np.abs(it[3]).max() > top * 1e-3]   # 低于最响 60 dB 的力度层（veltrack 把最轻一层压没了）不要
     for k, piece, at, x in items: wavfile.write(os.path.join(work, "%d_%s_v%.2f.wav" % (k, piece, at)), 48000, (x / top * 0.9).astype(np.float32))
     json.dump({"name": spec["en"], "pieces": pieces}, open(os.path.join(work, "kit.json"), "w"), ensure_ascii=False, indent=1)
     out_dir = os.path.join(ROOT, "instruments", "kit", spec["owner"], name); os.makedirs(out_dir, exist_ok=True); out = os.path.join(out_dir, name + ".yinse.json")

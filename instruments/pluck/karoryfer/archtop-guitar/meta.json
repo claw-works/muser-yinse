@@ -1,0 +1,22 @@
+{
+  "name": "archtop-guitar",
+  "owner": "karoryfer",
+  "zh": "弓形面板吉他（话筒录的）",
+  "family": "pluck",
+  "description": "Archtop guitar, microphone (Shinyguitar): 68 recordings, 17 pitches (C#2-C6), 4 velocity layers. Notes stop when they end: the SFZ releases them in 0.25 s.",
+  "source": {
+    "title": "Shinyguitar (SFZ, acoustic_one.sfz, commit 57243cc)",
+    "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 68,
+    "compare_db": 1.42,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py archtop-guitar  # muser yinse extract --release 0.25",
+    "notes": "Keys and levels follow the library's SFZ (acoustic_one.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone C#2-C6, four dynamics, the microphone signal."
+  }
+}

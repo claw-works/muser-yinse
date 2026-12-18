@@ -1,0 +1,22 @@
+{
+  "name": "baglama",
+  "owner": "fcerim",
+  "zh": "巴格拉玛（短颈萨兹，土耳其长颈鲁特）",
+  "family": "pluck",
+  "description": "Baglama (short-neck saz, Turkish long-necked lute): 20 recordings, 20 pitches (G2-E4), one velocity layer.",
+  "source": {
+    "title": "Baglama Notes (Freesound pack 40093)",
+    "url": "https://freesound.org/people/fcerim/packs/40093/",
+    "author": "fcerim (Freesound)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 20,
+    "compare_db": 3.49,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py baglama  # muser yinse extract ",
+    "notes": "Keys and levels follow the library's SFZ (baglama.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. 18 samples carry a `tune` correction in the SFZ; it is applied. G2-E4, one take per fret, one dynamic; only the frets within 30 cents of equal temperament: the baglama's microtonal frets (the files named ...2 / ...3) are left out, so makam intervals need pitch bend. The library's files are MP3 (lossy)."
+  }
+}

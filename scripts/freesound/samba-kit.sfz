@@ -1,0 +1,24 @@
+// muser-yinse: samba percussion assembled from Freesound recordings (see sounds.json in each folder).
+// samba/cut/ holds single hits cut from longer recordings (scripts/freesound.py cut: onset to the next onset, 10 ms fade-out).
+<group> lovel=1 hivel=127
+<region> key=35 sample=samba/cut/surdo_muted_36127_t5.43.wav
+<region> key=36 sample=samba/cut/surdo_open_36127_t0.53.wav
+<region> key=37 sample=samba/caixa/531785__Caixa Rim Hit _ Side stick.wav
+<region> key=38 sample=samba/caixa/511274__Caixa Hit (combined).wav
+<region> key=40 sample=samba/caixa/531784__Samba Caixa Rimshot.wav
+<region> key=43 sample=samba/pandeiro/31331__Pd1_Bass.wav
+<region> key=44 sample=samba/pandeiro/31332__Pd1_Slap.wav
+<region> key=45 sample=samba/pandeiro/31333__Pd1_Tap.wav
+<region> key=46 sample=samba/pandeiro/182566__pandeiro_plat_01.wav
+<region> key=47 sample=samba/pandeiro/182565__pandeiro_plat_02.wav
+<region> key=48 sample=samba/pandeiro/182570__pandeiro_plat_03.wav
+<region> key=49 sample=samba/pandeiro/182567__pandeiro_low.wav
+<region> key=50 sample=samba/pandeiro/182569__pandeiro_trill.wav
+<region> key=51 sample=samba/cut/tamborim_open_844754_t55.82.wav
+<region> key=52 sample=samba/cut/tamborim_muted_844754_t83.42.wav
+<region> key=67 sample=samba/agogo/524022__Agogo High1.wav
+<region> key=68 sample=samba/agogo/524019__Agogo Low1.wav
+<region> key=70 sample=samba/chocalho/556070__Samba Chocalho de Platinela - Forward 1.wav
+<region> key=82 sample=samba/chocalho/556069__Samba Chocalho de Platinela - Back 1.wav
+<region> key=78 sample=samba/cut/cuica_high_21722_t2.69.wav
+<region> key=79 sample=samba/cut/cuica_low_21715_t0.79.wav

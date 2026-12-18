@@ -1,0 +1,18 @@
+// muser-yinse: Music box in D (folkman). The file names count octaves of the box from its lowest D (D5): "D 1" is D5, "C# 1" the C#6 just below "D 2". tune from measured pitch where it was measured cleanly.
+<group> lovel=1 hivel=127
+<region> key=78 tune=0 sample=musicbox-folkman/70173__MUSIC BOX  F# 1.wav
+<region> key=79 tune=-1 sample=musicbox-folkman/70174__MUSIC BOX  G 1.wav
+<region> key=81 tune=3 sample=musicbox-folkman/70175__MUSIC BOX A 1.wav
+<region> key=93 tune=3 sample=musicbox-folkman/70176__MUSIC BOX A 2.wav
+<region> key=83 tune=2 sample=musicbox-folkman/70177__MUSIC BOX B 1.wav
+<region> key=95 tune=4 sample=musicbox-folkman/70178__MUSIC BOX B 2.wav
+<region> key=85 tune=3 sample=musicbox-folkman/70179__MUSIC BOX C# 1.wav
+<region> key=97 tune=5 sample=musicbox-folkman/70180__MUSIC BOX C# 2.wav
+<region> key=74 tune=-4 sample=musicbox-folkman/70181__MUSIC BOX D 1.wav
+<region> key=86 tune=-3 sample=musicbox-folkman/70182__MUSIC BOX D 2.wav
+<region> key=98 tune=6 sample=musicbox-folkman/70183__MUSIC BOX D 3.wav
+<region> key=76 tune=-3 sample=musicbox-folkman/70184__MUSIC BOX E 1.wav
+<region> key=88 tune=-6 sample=musicbox-folkman/70185__MUSIC BOX E 2.wav
+<region> key=100 tune=0 sample=musicbox-folkman/70186__MUSIC BOX E 3.wav
+<region> key=90 tune=-1 sample=musicbox-folkman/70187__MUSIC BOX F# 2.wav
+<region> key=91 tune=0 sample=musicbox-folkman/70188__MUSIC BOX G 2.wav

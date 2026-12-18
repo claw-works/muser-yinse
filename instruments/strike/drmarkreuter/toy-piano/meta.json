@@ -1,0 +1,22 @@
+{
+  "name": "toy-piano",
+  "owner": "drmarkreuter",
+  "zh": "玩具钢琴",
+  "family": "strike",
+  "description": "Toy piano: 18 recordings, 18 pitches (C4-F5), one velocity layer. Notes stop when they end: the SFZ releases them in 2 s.",
+  "source": {
+    "title": "abominableInstruments, Toy Piano (SFZ_toy piano.sfz, commit b39275e)",
+    "url": "https://github.com/drmarkreuter/abominableInstruments",
+    "author": "Dr Mark Reuter (abominableInstruments)",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 18,
+    "compare_db": 2.81,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py toy-piano  # muser yinse extract --release 2",
+    "notes": "Keys and levels follow the library's SFZ (SFZ_toy piano.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every semitone C4-F5, one take each. The struck rods are inharmonic, so muser's harmonic partials only approximate them. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

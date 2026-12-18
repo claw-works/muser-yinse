@@ -1,0 +1,22 @@
+{
+  "name": "ocarina",
+  "owner": "freepats",
+  "zh": "陶笛",
+  "family": "blow",
+  "description": "Ocarina: sustained notes, 12 sampled pitches (F#4-E6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "Ocarina (FreePats, SFZ 2024-10-02, commit 241bdfd)",
+    "url": "https://github.com/freepats/ocarina1",
+    "author": "FreePats project (played by Xavimart)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 24,
+    "compare_db": 1.98,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py ocarina  # muser yinse extract --held --glide 0.04",
+    "notes": "Keys and levels follow the library's SFZ (Ocarina 20241002.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. The samples are short (1.4-2 s) and loop while the key is held: their loops are played out to 4 s, as the sampler does, before measuring. Twelve notes F#4-E6, one dynamic; the rest muser's."
+  }
+}

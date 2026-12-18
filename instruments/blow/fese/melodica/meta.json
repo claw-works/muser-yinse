@@ -1,0 +1,22 @@
+{
+  "name": "melodica",
+  "owner": "fese",
+  "zh": "口风琴（Hohner）",
+  "family": "blow",
+  "description": "Melodica (a Hohner): sustained notes, 9 sampled pitches (C4-C6); a solo instrument: overlapping notes are slurred (`\"solo\": 0` in instrument_params for chords). Plays straight by default (`vibrato_depth` adds vibrato).",
+  "source": {
+    "title": "melodica (Freesound pack 1425)",
+    "url": "https://freesound.org/people/fese/packs/1425/",
+    "author": "fese (Freesound)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 18,
+    "compare_db": 2.25,
+    "table_version": 1,
+    "command": "python3 scripts/sfzlib.py melodica  # muser yinse extract --held --glide 0.03",
+    "notes": "Keys and levels follow the library's SFZ (melodica.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the bottom and the top of its velocity layer. Four notes per octave C4-C6 (C E G Bb), one dynamic; the rest muser's. The file names are an octave below the sound and use the German b (B flat). Credit: \"Melodica by fese (freesound.org), CC BY 4.0\"."
+  }
+}

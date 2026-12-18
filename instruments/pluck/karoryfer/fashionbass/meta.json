@@ -1,0 +1,22 @@
+{
+  "name": "fashionbass",
+  "owner": "karoryfer",
+  "zh": "电贝斯（五度定弦，Killer KB-Simmony）",
+  "family": "pluck",
+  "description": "Electric bass in fifths (a Killer KB-Simmony): 85 recordings, 17 pitches (C1-A4), 5 velocity layers. Notes stop when they end: the SFZ releases them in 0.15 s.",
+  "source": {
+    "title": "Fashionbass (SFZ, fashionbass_clean.sfz, commit 0703973)",
+    "url": "https://github.com/sfzinstruments/karoryfer.fashionbass",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 85,
+    "compare_db": 1.56,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py fashionbass  # muser yinse extract --release 0.15",
+    "notes": "Keys and levels follow the library's SFZ (fashionbass_clean.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every third semitone C1-A4, five dynamics, recorded direct, neck pickup; the low string tuned down to F#0 and A0 and the noises are not used."
+  }
+}

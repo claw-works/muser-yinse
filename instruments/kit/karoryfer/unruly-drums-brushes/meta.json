@@ -1,0 +1,22 @@
+{
+  "name": "unruly-drums-brushes",
+  "owner": "karoryfer",
+  "zh": "鼓组（鼓刷）",
+  "family": "kit",
+  "description": "Drum kit played with brushes (Unruly Drums): 46 pieces, one stroke per key, on the library's own keys (25-83). The key table is in the README beside this file.",
+  "source": {
+    "title": "Unruly Drums (SFZ, 02-kit-brushes.sfz, commit 9bf75c2)",
+    "url": "https://github.com/sfzinstruments/karoryfer.unruly-drums",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 177,
+    "compare_db": 2.55,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py unruly-drums-brushes  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (02-kit-brushes.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. A jazz kit with brushes: three snares (22, 14, 13 inch), kicks, toms, hi-hat, crash, ride, woodblocks and rim clicks, on the library's own keys. All of the library's microphones mixed as it plays them by default. Brush stirs (loops) are not made."
+  }
+}

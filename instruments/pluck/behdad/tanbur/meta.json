@@ -1,0 +1,22 @@
+{
+  "name": "tanbur",
+  "owner": "behdad",
+  "zh": "坦布尔（库尔德长颈鲁特）",
+  "family": "pluck",
+  "description": "Tanbur (Kurdish long-necked lute): 13 recordings, 13 pitches (C3-C4), one velocity layer. Notes stop when they end: the SFZ releases them in 0.4 s.",
+  "source": {
+    "title": "Tanbur-Multisample-for-Serum-2 (SFZ, commit 9523e66)",
+    "url": "https://github.com/behdad-bahadivand-chegini/Tanbur-Multisample-for-Serum-2",
+    "author": "Behdad Bahadivand Chegini",
+    "license": "unknown"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 13,
+    "compare_db": 3.43,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py tanbur  # muser yinse extract --release 0.4",
+    "notes": "Keys and levels follow the library's SFZ (tanbour.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Single notes C3-C4, one per semitone, one dynamic; the library's two-note samples above them are not single notes and are not used. The open drone string rings through every recording; it is lost here, since only the played note's partials are kept. The README names a LICENSE file that is not in the repository. The source states no license: taken in by the maintainer's decision, removed if the author objects (see LICENSE.txt)."
+  }
+}

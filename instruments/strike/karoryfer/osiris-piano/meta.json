@@ -1,0 +1,22 @@
+{
+  "name": "osiris-piano",
+  "owner": "karoryfer",
+  "zh": "三角钢琴（Osiris）",
+  "family": "strike",
+  "description": "Grand piano (Osiris Piano): 103 recordings, 52 pitches (A0-C8), 2 velocity layers. Notes stop when they end: the SFZ releases them in 0.375 s.",
+  "source": {
+    "title": "Osiris Piano (SFZ, 01-natural.sfz, commit 18c6afc)",
+    "url": "https://github.com/sfzinstruments/Osiris_Piano",
+    "author": "Versilian Studios and Karoryfer Samples",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 103,
+    "compare_db": 2.78,
+    "table_version": 2,
+    "command": "python3 scripts/sfzlib.py osiris-piano  # muser yinse extract --release 0.375",
+    "notes": "Keys and levels follow the library's SFZ (01-natural.sfz): the first round robin of every key and velocity layer; its `volume` (0.0 to 0.0 dB) and velocity squared applied, each sample entered at the middle of its velocity layer. Every other key or so (52 notes A0-C8), the first microphone only, sustain pedal up, two dynamics; the library's pedal-down, sympathetic-resonance and noise samples are not used."
+  }
+}

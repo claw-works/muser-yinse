@@ -1,0 +1,22 @@
+{
+  "name": "drs-kit",
+  "owner": "drumgizmo",
+  "zh": "摇滚鼓组（DRSKit）",
+  "family": "kit",
+  "description": "Rock drum kit (DRSKit): 35 pieces, one stroke per key, on the library's own keys (35-76). The key table is in the README beside this file.",
+  "source": {
+    "title": "DRSKit v1.0 (SFZ, Stereo/DrumGizmo DRSKit.sfz, commit b014489)",
+    "url": "https://github.com/sfzinstruments/DrumGizmo.DRSKit",
+    "author": "the DrumGizmo team and Jes Eiler (DRSDrums)",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 153,
+    "compare_db": 4.95,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py drs-kit  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its stereo mix of the microphones. Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gogodze-drums",
+  "owner": "karoryfer",
+  "zh": "七十年代风格的鼓组（Gogodze Phu Vol II）",
+  "family": "kit",
+  "description": "1970s-style drum kit (Gogodze Phu Vol II): 10 pieces, one stroke per key, on the library's own keys (36-46). The key table is in the README beside this file.",
+  "source": {
+    "title": "Gogodze Phu Vol II (SFZ, Kit.sfz, commit 69a0274)",
+    "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii",
+    "author": "Karoryfer Samples (D. Smolken)",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 49,
+    "compare_db": 3.19,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py gogodze-drums  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (Kit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Kick, snare, three toms and hi-hat, \"vaguely trying to sound like the drums on Kim Jung Mi's Now (1973)\"; on the library's own keys, all microphones mixed."
+  }
+}

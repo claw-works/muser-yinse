@@ -1,0 +1,173 @@
+{
+ "name": "demo: double-bass-pizz",
+ "tempo": 90,
+ "master_gain_db": -3,
+ "tracks": [
+  {
+   "name": "double-bass-pizz",
+   "instrument": "yinse:pluck/dsmolken/double-bass-pizz",
+   "clips": [
+    {
+     "start": 0,
+     "length": 15.5,
+     "notes": [
+      {
+       "pitch": 24,
+       "start": 0.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 27,
+       "start": 0.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 31,
+       "start": 1.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 34,
+       "start": 1.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 38,
+       "start": 2.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 41,
+       "start": 2.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 45,
+       "start": 3.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 48,
+       "start": 3.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 52,
+       "start": 4.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 55,
+       "start": 4.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 57,
+       "start": 5.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 55,
+       "start": 5.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 52,
+       "start": 6.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 48,
+       "start": 6.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 45,
+       "start": 7.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 41,
+       "start": 7.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 38,
+       "start": 8.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 34,
+       "start": 8.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 31,
+       "start": 9.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 27,
+       "start": 9.5,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 24,
+       "start": 10.0,
+       "length": 0.475,
+       "velocity": 0.75
+      },
+      {
+       "pitch": 41,
+       "start": 10.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 45,
+       "start": 10.5,
+       "length": 3,
+       "velocity": 0.8
+      },
+      {
+       "pitch": 48,
+       "start": 10.5,
+       "length": 3,
+       "velocity": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "master_effects": [
+  {
+   "type": "reverb",
+   "mix": 0.18
+  },
+  {
+   "type": "limiter",
+   "ceiling_db": -1.0
+  }
+ ]
+}

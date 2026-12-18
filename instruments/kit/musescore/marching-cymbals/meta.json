@@ -1,0 +1,22 @@
+{
+  "name": "marching-cymbals",
+  "owner": "musescore",
+  "zh": "行进镲组（对镲、闷镲、嘶嘶声、吊镲）",
+  "family": "kit",
+  "description": "Marching cymbal line (crash pairs, chokes, sizzles, suspended cymbal): 30 pieces, one stroke per key, on the library's own keys (36-99). The key table is in the README beside this file.",
+  "source": {
+    "title": "MuseScore Drumline 1.3 (MDL_CymbalLine.sfz, commit b01159c)",
+    "url": "https://github.com/musescore/mdl",
+    "author": "S. Christian Collins (programming); recorded by Amir Oosman and S. Christian Collins",
+    "license": "CC0-1.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-15",
+    "recordings": 79,
+    "compare_db": 6.01,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py marching-cymbals  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (MDL_CymbalLine.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. Strokes the library keeps on several keys are made once. The whale call (a looped scrape) is not made. The samples are Ogg Vorbis (lossy) in the library. Known: cymbals compare high (6.0 dB): the 64-partial limit makes crashes thinner than recorded (as in `kit/vcsl/orchestral-percussion`; in TODO.md)."
+  }
+}

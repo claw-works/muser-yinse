@@ -1,0 +1,22 @@
+{
+  "name": "naked-drums",
+  "owner": "wilkinsonaudio",
+  "zh": "鼓组（Naked Drums）",
+  "family": "kit",
+  "description": "Drum kit (Naked Drums): 24 pieces, one stroke per key, on the library's own keys (36-59). The key table is in the README beside this file.",
+  "source": {
+    "title": "Naked Drums (SFZ by kinwie, Stereo/Naked Drums.sfz, commit 407732a)",
+    "url": "https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums",
+    "author": "Wilkinson Audio; SFZ by kinwie",
+    "license": "CC-BY-4.0"
+  },
+  "extracted": {
+    "muser": "0.9.0-dev",
+    "date": "2026-12-18",
+    "recordings": 66,
+    "compare_db": 3.28,
+    "kit_version": 1,
+    "command": "python3 scripts/sfzlib.py naked-drums  # muser yinse extract --kit",
+    "notes": "Keys and levels follow the library's SFZ (Naked Drums.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its microphones mixed as it plays them by default. Credit: \"Naked Drums by Wilkinson Audio, CC BY 4.0\"."
+  }
+}

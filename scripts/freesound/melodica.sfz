@@ -1,0 +1,11 @@
+// muser-yinse: Hohner melodica (fese, Freesound pack 1425). The file names are an octave below the sound and use the German b (= B flat): melodica-c3 sounds C4 (261 Hz), melodica-b3 sounds Bb4 (467 Hz).
+<group> lovel=1 hivel=127
+<region> key=60 sample=melodica/23033__melodica-c3.wav
+<region> key=64 sample=melodica/23036__melodica-e3.wav
+<region> key=67 sample=melodica/23038__melodica-g3.wav
+<region> key=70 sample=melodica/23031__melodica-b3.wav
+<region> key=72 sample=melodica/23034__melodica-c4.wav
+<region> key=76 sample=melodica/23037__melodica-e4.wav
+<region> key=79 sample=melodica/23039__melodica-g4.wav
+<region> key=82 sample=melodica/23032__melodica-b4.wav
+<region> key=84 sample=melodica/23035__melodica-c5.wav
