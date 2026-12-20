@@ -1,0 +1,23 @@
+{
+  "name": "chaos-lead",
+  "owner": "cloudbeer",
+  "zh": "混沌主音",
+  "family": "synth",
+  "description": "Chaos lead: it reads the bifurcation table. At rest it is an orderly saw; push it (the macro, the modulation wheel, a hard key) and its harmonics split into two camps, then four - and then it is over the edge, in the chaos of the logistic map, a different spectrum at every step. Every note falls back out of chaos into order as it starts. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The bifurcation table is the point; another table with very different frames gives another journey."
+  },
+  "macros": {
+    "chaos": "from order (0) through the period doublings into chaos (1)"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

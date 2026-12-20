@@ -1,0 +1,114 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "glide-lead",
+ "zh": "滑音锯齿主音",
+ "description": "Glide lead: three saws - two a few cents apart and one an octave below - through a 24 dB low-pass with a slow envelope, sliding from note to note, with a vibrato that comes in on held notes; the modulation wheel opens the filter. The singing mono lead of progressive rock and fusion solos",
+ "kind": "lead",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "random_phase": 0.3
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.55,
+   "fine": 7,
+   "random_phase": 0.3
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.4,
+   "octave": -1,
+   "random_phase": 0.3
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1500,
+  "resonance": 0.3,
+  "drive_db": 4,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.006,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.12
+  },
+  "env2": {
+   "attack": 0.01,
+   "decay": 0.5,
+   "sustain": 0.3,
+   "release": 0.2
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.4,
+   "delay": 0.35,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  },
+  {
+   "name": "bark",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.12
+  },
+  {
+   "source": "wheel",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.2
+  },
+  {
+   "source": "bark",
+   "target": "filter.resonance",
+   "amount": 0.4
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.09
+ },
+ "level_db": -1.3
+}

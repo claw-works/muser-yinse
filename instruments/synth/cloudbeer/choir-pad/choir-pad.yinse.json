@@ -1,0 +1,126 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "choir-pad",
+ "zh": "合唱铺底",
+ "description": "Choir pad: vowel-shaped waves, seven voices wide, drifting slowly between 'ah' and 'oh', with a little breath. Synthetic choirs behind a chorus, hymn-like chords",
+ "kind": "pad",
+ "range": [
+  41,
+  88
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/vowels"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.1,
+     "level": 0.7,
+     "unison": {
+      "voices": 7,
+      "detune": 0.17,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.3,
+     "level": 0.3,
+     "octave": 1,
+     "unison": {
+      "voices": 3,
+      "detune": 0.12,
+      "blend": 0.8,
+      "spread": 0.8
+     }
+    }
+   ],
+   "noise": {
+    "level": 0.02,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2800,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.45,
+     "decay": 0.8,
+     "sustain": 0.9,
+     "release": 1.3,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.09,
+     "retrigger": false
+    },
+    {
+     "shape": "triangle",
+     "rate": 0.13,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "vowel",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.12
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.position",
+     "amount": 0.15
+    },
+    {
+     "source": "vowel",
+     "target": "osc1.position",
+     "amount": 0.8
+    },
+    {
+     "source": "vowel",
+     "target": "osc2.position",
+     "amount": 0.6
+    }
+   ],
+   "effects": [
+    {
+     "type": "chorus",
+     "rate_hz": 0.4,
+     "depth_ms": 5,
+     "mix": 0.3,
+     "voices": 4
+    }
+   ],
+   "send": 0.35,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.2,
+   "size": 0.8,
+   "damping": 0.45
+  }
+ ],
+ "level_db": -2.0
+}

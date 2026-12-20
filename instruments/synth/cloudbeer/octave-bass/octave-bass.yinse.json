@@ -1,0 +1,90 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "octave-bass",
+ "zh": "八度贝斯",
+ "description": "Octave bass: a saw and a narrow pulse an octave above it under a low-pass that closes fast; made for lines that jump between a note and its octave. Disco, italo, synthwave",
+ "kind": "bass",
+ "range": [
+  24,
+  64
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.75,
+   "random_phase": 0.0,
+   "unison": {
+    "voices": 2,
+    "detune": 0.05,
+    "blend": 1.0,
+    "spread": 0.3
+   }
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.4,
+   "octave": 1,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.35
+   },
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 520,
+  "resonance": 0.28,
+  "drive_db": 3,
+  "keytrack": 0.45
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.35,
+   "sustain": 0.55,
+   "release": 0.08,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.2,
+   "sustain": 0.1,
+   "release": 0.12,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 2.3
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.2
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 2.8
+}

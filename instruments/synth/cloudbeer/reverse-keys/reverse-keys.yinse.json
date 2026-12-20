@@ -1,0 +1,103 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "reverse-keys",
+ "zh": "倒着的琴",
+ "description": "Reverse keys: every note plays backwards - it swells out of nothing, brighter and brighter, and stops dead at its peak, half a second after the key goes down (so play ahead of the beat, or let it drag). Chords that breathe in, a melody heard in a mirror",
+ "kind": "keys",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/saw-open"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "unison": {
+    "voices": 3,
+    "detune": 0.08,
+    "blend": 0.6,
+    "spread": 0.8
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.3,
+   "octave": 1,
+   "fine": 4
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 350,
+  "resonance": 0.12,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.5,
+   "decay": 0.03,
+   "sustain": 0.0,
+   "release": 0.03,
+   "curve": 1
+  },
+  "env2": {
+   "attack": 0.5,
+   "decay": 0.03,
+   "sustain": 0.0,
+   "release": 0.03,
+   "curve": 1
+  }
+ },
+ "macros": [
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 4.0
+  },
+  {
+   "source": "env2",
+   "target": "osc1.position",
+   "amount": 0.8
+  },
+  {
+   "source": "env2",
+   "target": "osc2.position",
+   "amount": 0.6
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  },
+  {
+   "source": "length",
+   "target": "filter.cutoff",
+   "amount": -1.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.12,
+   "decay_seconds": 0.9,
+   "size": 0.4,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 0.8
+}

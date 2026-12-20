@@ -1,0 +1,95 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "downer",
+ "zh": "下降",
+ "description": "Downer: strike a key and a detuned saw falls two octaves over two seconds through a closing filter, with a tail of reverb. The drop after the peak, the end of a phrase, something powering down",
+ "kind": "fx",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.7,
+   "unison": {
+    "voices": 5,
+    "detune": 0.3,
+    "blend": 0.9,
+    "spread": 1.0
+   }
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.3,
+   "octave": -1
+  }
+ ],
+ "noise": {
+  "level": 0.1,
+  "color": "pink"
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 300,
+  "resonance": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.005,
+   "decay": 2.2,
+   "sustain": 0.0,
+   "release": 2.2,
+   "curve": 1.5
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 2.0,
+   "sustain": 0.0,
+   "release": 2.0,
+   "curve": 1.5
+  }
+ },
+ "macros": [
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 24.0
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 4.5
+  },
+  {
+   "source": "length",
+   "target": "filter.cutoff",
+   "amount": 0.5
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.25,
+   "decay_seconds": 2.5,
+   "size": 0.8,
+   "damping": 0.4
+  }
+ ],
+ "voice": {
+  "polyphony": 2
+ },
+ "level_db": 7.4
+}

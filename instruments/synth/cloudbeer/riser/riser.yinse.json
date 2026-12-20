@@ -1,0 +1,94 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "riser",
+ "zh": "上升",
+ "description": "Riser: hold a key for four to eight beats - noise through a band-pass and a saw both climb two octaves while they get louder and brighter. Let go on the downbeat. The lift before a drop",
+ "kind": "fx",
+ "range": [
+  36,
+  72
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.4,
+   "unison": {
+    "voices": 5,
+    "detune": 0.3,
+    "blend": 0.9,
+    "spread": 1.0
+   }
+  }
+ ],
+ "noise": {
+  "level": 0.5,
+  "color": "white"
+ },
+ "filter": {
+  "model": "bp12",
+  "cutoff": 500,
+  "resonance": 0.45
+ },
+ "env": {
+  "amp": {
+   "attack": 3.5,
+   "decay": 0.1,
+   "sustain": 1.0,
+   "release": 0.05,
+   "curve": 0.6
+  },
+  "env2": {
+   "attack": 4.0,
+   "decay": 0.1,
+   "sustain": 1.0,
+   "release": 0.05,
+   "curve": 1
+  }
+ },
+ "macros": [
+  {
+   "name": "noise",
+   "value": 0.4
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 24.0
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 3.5
+  },
+  {
+   "source": "noise",
+   "target": "noise.level",
+   "amount": 0.5
+  },
+  {
+   "source": "noise",
+   "target": "osc1.level",
+   "amount": -0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 1.5,
+   "size": 0.6,
+   "damping": 0.4
+  }
+ ],
+ "voice": {
+  "polyphony": 2
+ },
+ "level_db": 8.9
+}

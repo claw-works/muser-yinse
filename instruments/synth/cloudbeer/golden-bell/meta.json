@@ -1,0 +1,23 @@
+{
+  "name": "golden-bell",
+  "owner": "cloudbeer",
+  "zh": "黄金比的钟",
+  "family": "synth",
+  "description": "Golden bell: four sines at 1, φ, φ² and φ³ times the note (φ = 1.618…, the golden ratio). No two of them ever line up - φ is the number hardest to approximate by a fraction - and yet their sums and differences fall back on themselves (φ² = φ + 1), so it is inharmonic and of a piece. The higher ones die away sooner. A bell from no foundry: single strokes, slow melodies",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Sines: the tuning of the four oscillators is the instrument."
+  },
+  "macros": {
+    "shine": "more of the two upper partials"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

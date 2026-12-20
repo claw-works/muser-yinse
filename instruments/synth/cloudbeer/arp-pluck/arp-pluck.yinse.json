@@ -1,0 +1,99 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "arp-pluck",
+ "zh": "琶音短拨弦",
+ "description": "Arp pluck: five detuned saws, gone in a sixth of a second, bright and wide. Made to be played fast - sixteenth-note arpeggios of trance and progressive house; an echo fills the gaps",
+ "kind": "pluck",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.7,
+   "unison": {
+    "voices": 5,
+    "detune": 0.2,
+    "blend": 0.85,
+    "spread": 1.0
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.3,
+   "octave": 1,
+   "unison": {
+    "voices": 3,
+    "detune": 0.22,
+    "blend": 0.85,
+    "spread": 1.0
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 450,
+  "resonance": 0.22,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.3,
+   "sustain": 0.0,
+   "release": 0.16,
+   "curve": 3
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.13,
+   "sustain": 0.0,
+   "release": 0.12,
+   "curve": 3.5
+  }
+ },
+ "macros": [
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 4.0
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  },
+  {
+   "source": "length",
+   "target": "filter.cutoff",
+   "amount": 2.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.42,
+   "mix": 0.22,
+   "tone_hz": 4000,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 12
+ },
+ "level_db": 12.5
+}

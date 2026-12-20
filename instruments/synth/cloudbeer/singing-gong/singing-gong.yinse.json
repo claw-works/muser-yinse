@@ -1,0 +1,237 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "singing-gong",
+ "zh": "会唱歌的锣",
+ "description": "Singing gong: struck, it is a gong (two sines multiplied, one of them sagging into tune after the strike, with an inharmonic clang on top); held, the gong sinks and a row of vowels rises out of it and goes on singing the note - a different vowel on every note, and the modulation wheel moves it from 'ah' towards 'ee'. Let go and a few small pieces of it drift upward. Hit harder for more metal; it is fairly dry - turn `space` for a hall. Slow melodies with long notes, a chord held under a scene, one note at the end of a piece",
+ "kind": "bell",
+ "range": [
+  36,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic",
+    "v": "yinse:wavetable/cloudbeer/vowels"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.15,
+     "ring": 0.85,
+     "fm": 0.03,
+     "by": 2,
+     "octave": 1,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.2,
+     "fm": 0.02,
+     "by": 4,
+     "octave": 1,
+     "semi": 7,
+     "fine": 1.96,
+     "random_phase": 0.0
+    },
+    {
+     "table": "v",
+     "position": 0.2,
+     "level": 0.0,
+     "unison": {
+      "voices": 5,
+      "detune": 0.14,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 2,
+     "semi": 5,
+     "fine": 22.75,
+     "random_phase": 0.0
+    }
+   ],
+   "sub": {
+    "wave": "sine",
+    "level": 0.0,
+    "octave": 0
+   },
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2600,
+    "resonance": 0.1,
+    "keytrack": 0.35
+   },
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 3.0,
+     "sustain": 0.75,
+     "release": 2.6,
+     "curve": 2
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 2.4,
+     "sustain": 0.0,
+     "release": 1.5,
+     "curve": 2.2
+    },
+    "env3": {
+     "attack": 1.6,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 2.2,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.07,
+     "retrigger": false
+    },
+    {
+     "shape": "sine",
+     "rate": 4.6,
+     "delay": 1.5,
+     "rise": 1.5
+    }
+   ],
+   "macros": [
+    {
+     "name": "voice",
+     "value": 0.0
+    },
+    {
+     "name": "metal",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.level",
+     "amount": 1.3
+    },
+    {
+     "source": "env2",
+     "target": "osc2.pitch",
+     "amount": 0.7
+    },
+    {
+     "source": "env2",
+     "target": "osc2.level",
+     "amount": 0.25
+    },
+    {
+     "source": "env2",
+     "target": "osc2.fm",
+     "amount": 0.2
+    },
+    {
+     "source": "metal",
+     "target": "osc2.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "osc2.fm",
+     "amount": 0.25
+    },
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.08
+    },
+    {
+     "source": "env3",
+     "target": "osc3.level",
+     "amount": 0.4
+    },
+    {
+     "source": "voice",
+     "target": "osc3.level",
+     "amount": 0.4
+    },
+    {
+     "source": "env3",
+     "target": "sub.level",
+     "amount": 0.3
+    },
+    {
+     "source": "voice",
+     "target": "sub.level",
+     "amount": 0.3
+    },
+    {
+     "source": "env3",
+     "target": "noise.level",
+     "amount": 0.02
+    },
+    {
+     "source": "env3",
+     "target": "filter.cutoff",
+     "amount": 0.8
+    },
+    {
+     "source": "random",
+     "target": "osc3.position",
+     "amount": 0.55
+    },
+    {
+     "source": "lfo1",
+     "target": "osc3.position",
+     "amount": 0.15
+    },
+    {
+     "source": "wheel",
+     "target": "osc3.position",
+     "amount": 0.6
+    },
+    {
+     "source": "lfo2",
+     "target": "osc3.pitch",
+     "amount": 0.1
+    }
+   ],
+   "effects": [
+    {
+     "type": "granular_delay",
+     "position_ms": 420,
+     "spray_ms": 260,
+     "grain_ms": 110,
+     "density_hz": 14,
+     "pitch_semitones": 7,
+     "pitch_spray": 5,
+     "mix": 0.14
+    }
+   ],
+   "send": 0.12,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.5,
+   "size": 0.75,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 3.5
+}

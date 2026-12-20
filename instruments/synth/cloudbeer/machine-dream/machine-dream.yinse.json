@@ -1,0 +1,176 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "machine-dream",
+ "zh": "机器的梦",
+ "description": "Machine dream: four sines in a ring, each driven by the next (1 ← 2 ← 3 ← 4 ← 1). Driven lightly it is a clean tone; driven harder, what goes round the ring comes back and feeds itself - first harmonics, then splitting tones, then noise: disorder from a formula with nothing random in it. The macro and the modulation wheel set how deep; hard playing goes deeper. A lead that can lose its mind and find it again. Mono",
+ "kind": "lead",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.7,
+   "fm": 0.03,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.25,
+   "fm": 0.03,
+   "octave": 1,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "fm": 0.03,
+   "octave": 1,
+   "semi": 7,
+   "fine": 1.96,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.15,
+   "fm": 0.03,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 7000,
+  "resonance": 0.0,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.005,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.15
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.5,
+   "sustain": 0.2,
+   "release": 0.3
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.17,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "dream",
+   "value": 0.12
+  }
+ ],
+ "mod": [
+  {
+   "source": "dream",
+   "target": "osc1.fm",
+   "amount": 1.6
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.fm",
+   "amount": 1.2
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.fm",
+   "amount": 0.1
+  },
+  {
+   "source": "dream",
+   "target": "osc2.fm",
+   "amount": 1.6
+  },
+  {
+   "source": "wheel",
+   "target": "osc2.fm",
+   "amount": 1.2
+  },
+  {
+   "source": "velocity",
+   "target": "osc2.fm",
+   "amount": 0.1
+  },
+  {
+   "source": "dream",
+   "target": "osc3.fm",
+   "amount": 1.6
+  },
+  {
+   "source": "wheel",
+   "target": "osc3.fm",
+   "amount": 1.2
+  },
+  {
+   "source": "velocity",
+   "target": "osc3.fm",
+   "amount": 0.1
+  },
+  {
+   "source": "dream",
+   "target": "osc4.fm",
+   "amount": 1.6
+  },
+  {
+   "source": "wheel",
+   "target": "osc4.fm",
+   "amount": 1.2
+  },
+  {
+   "source": "velocity",
+   "target": "osc4.fm",
+   "amount": 0.1
+  },
+  {
+   "source": "env2",
+   "target": "osc1.fm",
+   "amount": 0.06
+  },
+  {
+   "source": "lfo1",
+   "target": "osc3.fm",
+   "amount": 0.04
+  },
+  {
+   "source": "random",
+   "target": "osc2.fm",
+   "amount": 0.04
+  },
+  {
+   "source": "dream",
+   "target": "level",
+   "amount": 1.0
+  },
+  {
+   "source": "wheel",
+   "target": "level",
+   "amount": 0.8
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.04
+ },
+ "level_db": -0.9
+}

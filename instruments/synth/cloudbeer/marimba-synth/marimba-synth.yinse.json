@@ -1,0 +1,93 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "marimba-synth",
+ "zh": "合成马林巴",
+ "description": "Synth marimba: a sine with a woody knock - driven for a few hundredths of a second by a sine two octaves up, where a marimba bar's second partial is - and a short, round fall. Mallet patterns, minimal-music ostinatos",
+ "kind": "bell",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.9,
+     "fm": 0.03,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.06,
+     "octave": 2,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.001,
+     "decay": 0.7,
+     "sustain": 0.0,
+     "release": 0.25,
+     "curve": 3.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.05,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "wood",
+     "value": 0.4
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.35
+    },
+    {
+     "source": "wood",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "env2",
+     "target": "osc2.level",
+     "amount": 0.15
+    }
+   ],
+   "send": 0.15,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.2,
+   "size": 0.5,
+   "damping": 0.6
+  }
+ ],
+ "level_db": 3.3
+}

@@ -1,0 +1,113 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "fractal-pad",
+ "zh": "分形铺底",
+ "description": "Fractal pad: a wave made only of its own octaves (the Weierstrass function), seven voices wide, slowly getting rougher and smoother again. It has no thirds or fifths inside it at all, so it takes any chord without clouding it: vast, cold, clean. Long chords, wide intervals",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "f": "yinse:wavetable/cloudbeer/fractal"
+   },
+   "osc": [
+    {
+     "table": "f",
+     "position": 0.25,
+     "level": 0.6,
+     "unison": {
+      "voices": 7,
+      "detune": 0.15,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    },
+    {
+     "table": "f",
+     "position": 0.1,
+     "level": 0.3,
+     "octave": -1,
+     "unison": {
+      "voices": 3,
+      "detune": 0.1,
+      "blend": 0.8,
+      "spread": 0.7
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 5000,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.7,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.8,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.06,
+     "retrigger": false
+    },
+    {
+     "shape": "triangle",
+     "rate": 0.09,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "rough",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.25
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.position",
+     "amount": 0.2
+    },
+    {
+     "source": "rough",
+     "target": "osc1.position",
+     "amount": 0.6
+    },
+    {
+     "source": "rough",
+     "target": "osc2.position",
+     "amount": 0.5
+    }
+   ],
+   "send": 0.25,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.0,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -3.3
+}

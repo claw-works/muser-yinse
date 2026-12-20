@@ -1,0 +1,23 @@
+{
+  "name": "synth-organ",
+  "owner": "cloudbeer",
+  "zh": "合成风琴",
+  "family": "synth",
+  "description": "Synth organ: four sines as four drawbars - the sub-octave, the note, the octave and the twelfth - with a key click, through a rotating speaker. Gospel and rock organ chords, reggae skanks",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Sines: each oscillator is one drawbar."
+  },
+  "macros": {
+    "upper": "pulls out the two upper drawbars"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

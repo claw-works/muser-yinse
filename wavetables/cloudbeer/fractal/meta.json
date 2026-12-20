@@ -1,0 +1,19 @@
+{
+  "name": "fractal",
+  "owner": "cloudbeer",
+  "zh": "分形",
+  "family": "wavetable",
+  "description": "The Weierstrass function Σ a^k·cos(2^k·x) - continuous everywhere, smooth nowhere - as a wave: its harmonics are only the octaves (1, 2, 4, 8 … 512), and a (0.3 at position 0 to 0.9 at 1) is how rough it gets. Looked at closely the wave looks the same at every scale; heard, it is a note made only of its own octaves",
+  "frames": 6,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Six frames, a = 0.3, 0.45, 0.6, 0.72, 0.82, 0.9; ten terms each."
+  }
+}

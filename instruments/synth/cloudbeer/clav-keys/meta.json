@@ -1,0 +1,23 @@
+{
+  "name": "clav-keys",
+  "owner": "cloudbeer",
+  "zh": "Clav 键盘",
+  "family": "synth",
+  "description": "Clav keys: a narrow pulse through a band-pass that snaps, short and wiry, brighter when hit harder. The percussive keyboard of funk riffs; play it with both hands like a drum",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "A pulse or a saw; the band-pass makes it wiry."
+  },
+  "macros": {
+    "bite": "moves the band-pass up: thinner and more biting"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

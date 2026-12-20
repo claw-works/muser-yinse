@@ -1,0 +1,91 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "string-machine",
+ "zh": "弦乐机",
+ "description": "String machine: two stacks of saws an octave apart, a soft start, through a thick three-phase-like chorus. The string ensemble keyboards of the seventies: disco pads, ballads, anything that needs strings that are obviously a synthesizer",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "unison": {
+    "voices": 3,
+    "detune": 0.12,
+    "blend": 0.8,
+    "spread": 0.9
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.4,
+   "octave": 1,
+   "unison": {
+    "voices": 3,
+    "detune": 0.15,
+    "blend": 0.8,
+    "spread": 1.0
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3600,
+  "resonance": 0.05,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.18,
+   "decay": 0.5,
+   "sustain": 0.9,
+   "release": 0.55,
+   "curve": 1
+  }
+ },
+ "macros": [
+  {
+   "name": "bow",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.5
+  },
+  {
+   "source": "bow",
+   "target": "filter.cutoff",
+   "amount": -0.6
+  }
+ ],
+ "effects": [
+  {
+   "type": "eq",
+   "shape": "highpass",
+   "frequency": 140
+  },
+  {
+   "type": "chorus",
+   "rate_hz": 0.7,
+   "depth_ms": 5,
+   "mix": 0.6,
+   "voices": 6
+  }
+ ],
+ "voice": {
+  "polyphony": 12
+ },
+ "level_db": 6.1
+}

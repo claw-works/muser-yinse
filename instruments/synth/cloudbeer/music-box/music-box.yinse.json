@@ -1,0 +1,97 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "music-box",
+ "zh": "音乐盒",
+ "description": "Music box: high, tiny and bright - a sine an octave up with a short metallic ping from a sine seven times higher, and a little of the written note under it, falling quickly. Lullabies, wind-up melodies, the innocent tune in a dark scene",
+ "kind": "bell",
+ "range": [
+  48,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.8,
+     "octave": 1,
+     "fm": 0.04,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.05,
+     "octave": 3,
+     "semi": 10,
+     "fine": -31.17,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.25,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.001,
+     "decay": 1.3,
+     "sustain": 0.0,
+     "release": 0.5,
+     "curve": 3
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.25,
+     "sustain": 0.0,
+     "release": 0.2,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "ping",
+     "value": 0.4
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.22
+    },
+    {
+     "source": "ping",
+     "target": "osc1.fm",
+     "amount": 0.25
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.15
+    }
+   ],
+   "send": 0.22,
+   "voice": {
+    "polyphony": 14
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.4
+  }
+ ],
+ "level_db": 0.4
+}

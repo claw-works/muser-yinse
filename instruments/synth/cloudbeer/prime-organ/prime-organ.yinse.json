@@ -1,0 +1,110 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "prime-organ",
+ "zh": "质数风琴",
+ "description": "Prime organ: its pipes sound only the prime-numbered harmonics - 2, 3, 5, 7, 11, 13 … - and none of the others. Hollow and a little nasal, like an organ stop that was never built; the stops are drawn slowly, from the first primes to the ninety-seventh. Chords and slow lines",
+ "kind": "keys",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "p": "yinse:wavetable/cloudbeer/primes"
+   },
+   "osc": [
+    {
+     "table": "p",
+     "position": 0.3,
+     "level": 0.7,
+     "unison": {
+      "voices": 2,
+      "detune": 0.04,
+      "blend": 0.6,
+      "spread": 0.6
+     }
+    },
+    {
+     "table": "p",
+     "position": 0.15,
+     "level": 0.35,
+     "octave": -1
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 6500,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.04,
+     "decay": 0.3,
+     "sustain": 0.95,
+     "release": 0.25
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.08,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "primes",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.15
+    },
+    {
+     "source": "primes",
+     "target": "osc1.position",
+     "amount": 0.7
+    },
+    {
+     "source": "primes",
+     "target": "osc2.position",
+     "amount": 0.5
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.position",
+     "amount": 0.15
+    }
+   ],
+   "effects": [
+    {
+     "type": "chorus",
+     "rate_hz": 0.3,
+     "depth_ms": 3,
+     "mix": 0.2,
+     "voices": 2
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.0,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -5.8
+}

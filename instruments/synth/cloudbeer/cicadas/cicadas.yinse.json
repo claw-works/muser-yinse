@@ -1,0 +1,137 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "cicadas",
+ "zh": "蝉",
+ "description": "Cicadas: a summer afternoon. A full buzz - a high rasp over a body in the middle - chopped seventy-odd times a second into the rasp of a cicada, swelling and sinking slowly. Every key is one insect, each a little different; hold several for a tree full of them. Heat, a courtyard, the long pause before something happens",
+ "kind": "fx",
+ "range": [
+  60,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.5,
+   "octave": 2,
+   "random_phase": 1.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.35,
+   "octave": 2,
+   "semi": 1,
+   "fine": 30,
+   "random_phase": 1.0
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.5,
+   "random_phase": 1.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.4,
+   "octave": 1,
+   "fine": -20,
+   "random_phase": 1.0
+  }
+ ],
+ "noise": {
+  "level": 0.08,
+  "color": "white"
+ },
+ "filter": {
+  "model": "hp12",
+  "cutoff": 450,
+  "resonance": 0.1,
+  "keytrack": 0.25
+ },
+ "env": {
+  "amp": {
+   "attack": 0.8,
+   "decay": 0.5,
+   "sustain": 1.0,
+   "release": 1.4,
+   "curve": 1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "rate": 74.0,
+   "bipolar": false
+  },
+  {
+   "shape": "sine",
+   "rate": 0.14,
+   "retrigger": false
+  },
+  {
+   "shape": "sine",
+   "rate": 0.37,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "near",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "level",
+   "amount": -0.85
+  },
+  {
+   "source": "lfo2",
+   "target": "level",
+   "amount": 0.35
+  },
+  {
+   "source": "lfo3",
+   "target": "filter.cutoff",
+   "amount": 0.2
+  },
+  {
+   "source": "random",
+   "target": "pitch",
+   "amount": 3.0
+  },
+  {
+   "source": "random",
+   "target": "osc3.level",
+   "amount": 0.2
+  },
+  {
+   "source": "near",
+   "target": "osc3.level",
+   "amount": 0.4
+  },
+  {
+   "source": "near",
+   "target": "osc4.level",
+   "amount": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "widener",
+   "width": 1.5,
+   "bass_mono_hz": 200
+  }
+ ],
+ "voice": {
+  "polyphony": 8
+ },
+ "level_db": -2.9
+}

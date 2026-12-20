@@ -1,0 +1,84 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "clav-keys",
+ "zh": "Clav 键盘",
+ "description": "Clav keys: a narrow pulse through a band-pass that snaps, short and wiry, brighter when hit harder. The percussive keyboard of funk riffs; play it with both hands like a drum",
+ "kind": "keys",
+ "range": [
+  36,
+  90
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.8,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.55
+   },
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.25,
+   "octave": 1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "bp12",
+  "cutoff": 1100,
+  "resonance": 0.35,
+  "keytrack": 0.7
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 0.55,
+   "sustain": 0.0,
+   "release": 0.06,
+   "curve": 2.5
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.06,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "bite",
+   "value": 0.3
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.8
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.4
+  },
+  {
+   "source": "bite",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "velocity": 0.9,
+ "level_db": 13.5
+}

@@ -1,0 +1,104 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "warm-pad",
+ "zh": "暖的慢铺底",
+ "description": "Warm pad: three saws a few cents apart under a dark 24 dB low-pass that breathes slowly, a slow swell in and a long tail. The pad that sits under everything without being noticed",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.5,
+   "unison": {
+    "voices": 3,
+    "detune": 0.14,
+    "blend": 0.8,
+    "spread": 0.9
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.45,
+   "fine": -8,
+   "unison": {
+    "voices": 2,
+    "detune": 0.1,
+    "blend": 0.8,
+    "spread": 0.7
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.3333333333333333,
+   "level": 0.4,
+   "octave": -1
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 850,
+  "resonance": 0.12,
+  "keytrack": 0.35
+ },
+ "env": {
+  "amp": {
+   "attack": 0.9,
+   "decay": 1.2,
+   "sustain": 0.85,
+   "release": 2.2,
+   "curve": 1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.12,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 0.5
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.5
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  }
+ ],
+ "effects": [
+  {
+   "type": "chorus",
+   "rate_hz": 0.3,
+   "depth_ms": 4,
+   "mix": 0.35,
+   "voices": 3
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 3.3
+}

@@ -1,0 +1,99 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "soft-keys",
+ "zh": "柔和的键盘",
+ "description": "Soft keys: a triangle with a sine under it, a soft hammer of a start and a long fall, barely any brightness. A felt-piano-like keyboard for quiet chords and lullabies",
+ "kind": "keys",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.3333333333333333,
+     "level": 0.8,
+     "unison": {
+      "voices": 2,
+      "detune": 0.04,
+      "blend": 0.5,
+      "spread": 0.4
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.45,
+     "octave": -1,
+     "random_phase": 0.0
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 1400,
+    "resonance": 0.0,
+    "keytrack": 0.6
+   },
+   "env": {
+    "amp": {
+     "attack": 0.006,
+     "decay": 2.2,
+     "sustain": 0.0,
+     "release": 0.5,
+     "curve": 2
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.4,
+     "sustain": 0.0,
+     "release": 0.3,
+     "curve": 2
+    }
+   },
+   "macros": [
+    {
+     "name": "felt",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "filter.cutoff",
+     "amount": 1.2
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.6
+    },
+    {
+     "source": "felt",
+     "target": "filter.cutoff",
+     "amount": -1.2
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 12
+   },
+   "velocity": 0.9
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.6,
+   "size": 0.5,
+   "damping": 0.6
+  }
+ ],
+ "level_db": 0.6
+}

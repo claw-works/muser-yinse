@@ -1,0 +1,23 @@
+{
+  "name": "hollow-lead",
+  "owner": "cloudbeer",
+  "zh": "空心主音",
+  "family": "synth",
+  "description": "Hollow lead: a wave of odd harmonics only - woody and hollow like a clarinet - under a soft low-pass, with breath-like vibrato. Mellow solos, new-age and game melodies. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "A table of odd harmonics (a square, a triangle): even harmonics fill the hollow in."
+  },
+  "macros": {
+    "reed": "from a triangle towards a square: brighter, reedier"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

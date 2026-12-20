@@ -1,0 +1,23 @@
+{
+  "name": "hailstone",
+  "owner": "cloudbeer",
+  "zh": "冰雹音序",
+  "family": "synth",
+  "description": "Hailstone sequence: hold one key and it plays the 3n+1 problem - start at 27; halve an even number, triple an odd one and add one - which wanders up to 9232 and comes down to 1 after 111 steps (that it always comes down, from any number, has never been proved). Every number is a note of a pentatonic scale on the key you hold, the odd steps accented; then it starts again. A melody nobody wrote: under a pad, or alone",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any soft pluck: the sequence is in the arpeggiator's steps."
+  },
+  "macros": {
+    "glass": "brighter, more bell-like notes"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

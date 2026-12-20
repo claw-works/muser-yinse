@@ -1,0 +1,94 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "kalimba",
+ "zh": "卡林巴味的",
+ "description": "Kalimba-like: a sine with a short, inharmonic clank at the start (a second sine about five and a half times higher drives it for a few hundredths of a second) and a quick, soft fall. Thumb-piano patterns, gentle ostinatos",
+ "kind": "bell",
+ "range": [
+  48,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.9,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 2,
+     "semi": 5,
+     "fine": 29.14,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.001,
+     "decay": 0.9,
+     "sustain": 0.0,
+     "release": 0.3,
+     "curve": 3
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.06,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "clank",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "clank",
+     "target": "osc1.fm",
+     "amount": 0.1
+    },
+    {
+     "source": "env2",
+     "target": "osc2.level",
+     "amount": 0.12
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.2
+    }
+   ],
+   "send": 0.18,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.4,
+   "size": 0.5,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 2.8
+}

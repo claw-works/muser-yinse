@@ -1,0 +1,23 @@
+{
+  "name": "music-box",
+  "owner": "cloudbeer",
+  "zh": "音乐盒",
+  "family": "synth",
+  "description": "Music box: high, tiny and bright - a sine an octave up with a short metallic ping from a sine seven times higher, and a little of the written note under it, falling quickly. Lullabies, wind-up melodies, the innocent tune in a dark scene",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the tables sines (or nearly): frequency modulation of richer waves turns to noise quickly."
+  },
+  "macros": {
+    "ping": "more of the metallic ping"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

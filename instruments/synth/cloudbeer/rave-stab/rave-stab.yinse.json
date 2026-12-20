@@ -1,0 +1,120 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "rave-stab",
+ "zh": "Rave 和弦刺音",
+ "description": "Rave stab: one key plays a whole minor chord - three saws at the root, the minor third and the fifth - short, bright and hard. The sampled-chord stab of early nineties rave, house and hardcore: one finger, parallel chords",
+ "kind": "keys",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "unison": {
+    "voices": 3,
+    "detune": 0.12,
+    "blend": 0.9,
+    "spread": 0.8
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.55,
+   "semi": 3,
+   "unison": {
+    "voices": 3,
+    "detune": 0.12,
+    "blend": 0.9,
+    "spread": 0.9
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.55,
+   "semi": 7,
+   "unison": {
+    "voices": 3,
+    "detune": 0.12,
+    "blend": 0.9,
+    "spread": 1.0
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 2600,
+  "resonance": 0.15,
+  "drive_db": 5,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.3,
+   "sustain": 0.0,
+   "release": 0.12,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.2,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2
+  }
+ },
+ "macros": [
+  {
+   "name": "major",
+   "value": 0.0
+  },
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.6
+  },
+  {
+   "source": "major",
+   "target": "osc2.pitch",
+   "amount": 1.0
+  },
+  {
+   "source": "length",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.14,
+   "decay_seconds": 1.2,
+   "size": 0.5,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 6
+ },
+ "level_db": 5.5
+}

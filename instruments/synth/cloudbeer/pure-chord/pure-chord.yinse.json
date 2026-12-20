@@ -1,0 +1,116 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "pure-chord",
+ "zh": "纯律和弦",
+ "description": "Pure chord: one key sounds harmonics 4, 5, 6 and 7 of a note two octaves below - a major chord tuned in whole-number ratios, with the 'natural seventh' (7/4, a third of a semitone flatter than the piano's) on top. The four lock together without a single beat: a chord a keyboard in equal temperament cannot play. Hold one key at a time; move it slowly",
+ "kind": "pad",
+ "range": [
+  36,
+  72
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.6,
+     "random_phase": 0.0,
+     "pan": -0.3
+    },
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.5,
+     "semi": 4,
+     "fine": -13.69,
+     "random_phase": 0.0,
+     "pan": 0.3
+    },
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.5,
+     "semi": 7,
+     "fine": 1.96,
+     "random_phase": 0.0,
+     "pan": -0.15
+    },
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.2,
+     "semi": 10,
+     "fine": -31.17,
+     "random_phase": 0.0,
+     "pan": 0.15
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2400,
+    "resonance": 0.0,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.6,
+     "decay": 0.8,
+     "sustain": 0.9,
+     "release": 1.5,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "seventh",
+     "value": 0.5
+    },
+    {
+     "name": "open",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "seventh",
+     "target": "osc4.level",
+     "amount": 0.45
+    },
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "open",
+     "target": "osc1.position",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    }
+   ],
+   "send": 0.25,
+   "voice": {
+    "polyphony": 6
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.5,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 0.2
+}

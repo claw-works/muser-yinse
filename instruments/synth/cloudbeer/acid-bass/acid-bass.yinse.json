@@ -1,0 +1,84 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "acid-bass",
+ "zh": "酸性贝斯",
+ "description": "Acid bass: one saw into a resonant 24 dB low-pass that an envelope snaps open and shut on every note; accented (hard) notes open it further, overlapping notes slide. The squelching line of acid house and techno. Mono",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.9,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 260,
+  "resonance": 0.78,
+  "drive_db": 8,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.25,
+   "sustain": 0.75,
+   "release": 0.05
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.18,
+   "sustain": 0.0,
+   "release": 0.12,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "squelch",
+   "value": 0.3
+  },
+  {
+   "name": "square",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 2.6
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.8
+  },
+  {
+   "source": "squelch",
+   "target": "filter.cutoff",
+   "amount": 2.4
+  },
+  {
+   "source": "square",
+   "target": "osc1.position",
+   "amount": 0.333
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.07
+ },
+ "velocity": 0.5,
+ "level_db": -1.1
+}

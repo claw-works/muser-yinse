@@ -1,0 +1,99 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "wind",
+ "zh": "风",
+ "description": "Wind: pink noise through a band-pass with resonance that two slow LFOs move unevenly up and down, louder as it rises. Hold a key (higher keys, a higher wind): a storm under a scene, an empty street, the air before the beat comes in",
+ "kind": "fx",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0
+  }
+ ],
+ "noise": {
+  "level": 0.9,
+  "color": "pink"
+ },
+ "filter": {
+  "model": "bp12",
+  "cutoff": 700,
+  "resonance": 0.45,
+  "keytrack": 1.0
+ },
+ "env": {
+  "amp": {
+   "attack": 1.2,
+   "decay": 0.5,
+   "sustain": 1.0,
+   "release": 2.0,
+   "curve": 1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.13,
+   "retrigger": false
+  },
+  {
+   "shape": "triangle",
+   "rate": 0.31,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "howl",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 1.1
+  },
+  {
+   "source": "lfo2",
+   "target": "filter.cutoff",
+   "amount": 0.5
+  },
+  {
+   "source": "lfo1",
+   "target": "level",
+   "amount": 0.4
+  },
+  {
+   "source": "howl",
+   "target": "filter.resonance",
+   "amount": 0.45
+  }
+ ],
+ "effects": [
+  {
+   "type": "widener",
+   "width": 1.5,
+   "bass_mono_hz": 120
+  },
+  {
+   "type": "reverb",
+   "mix": 0.2,
+   "decay_seconds": 2.0,
+   "size": 0.7,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "polyphony": 3
+ },
+ "level_db": 0.1
+}

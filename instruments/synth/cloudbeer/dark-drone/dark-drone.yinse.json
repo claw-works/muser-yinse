@@ -1,0 +1,119 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "dark-drone",
+ "zh": "黑暗的低音铺底",
+ "description": "Dark drone: low saws and a sub under a nearly closed filter with some resonance that moves very slowly, a bed of noise, a long swell and a long tail. Tension under a scene, intros, the floor of an ambient track",
+ "kind": "pad",
+ "range": [
+  24,
+  72
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.6,
+     "unison": {
+      "voices": 3,
+      "detune": 0.2,
+      "blend": 0.9,
+      "spread": 0.8
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.45,
+     "octave": -1,
+     "fine": 5,
+     "unison": {
+      "voices": 2,
+      "detune": 0.12,
+      "blend": 0.9,
+      "spread": 0.5
+     }
+    }
+   ],
+   "sub": {
+    "wave": "sine",
+    "level": 0.4,
+    "octave": -1
+   },
+   "noise": {
+    "level": 0.04,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp24",
+    "cutoff": 280,
+    "resonance": 0.4,
+    "drive_db": 6,
+    "keytrack": 0.2
+   },
+   "env": {
+    "amp": {
+     "attack": 1.8,
+     "decay": 1.5,
+     "sustain": 0.9,
+     "release": 3.5,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.05,
+     "retrigger": false
+    },
+    {
+     "shape": "triangle",
+     "rate": 0.08,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "filter.cutoff",
+     "amount": 0.9
+    },
+    {
+     "source": "lfo2",
+     "target": "osc1.detune",
+     "amount": 0.15
+    },
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.5
+    }
+   ],
+   "send": 0.3,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 5.0,
+   "size": 0.9,
+   "damping": 0.6
+  }
+ ],
+ "level_db": -11.5
+}

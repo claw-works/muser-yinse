@@ -1,0 +1,176 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "short-wave",
+ "zh": "短波",
+ "description": "Short wave: hold a key and you are turning the dial of an old radio - vowels multiplied by a sine that drifts (voices in no language, whistles), the signal fading in and out, a little crushed (turn `hiss` for static). The modulation wheel is the tuning dial; every key lands on another station. Under an intro, between two songs, a lost transmission",
+ "kind": "fx",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "v": "yinse:wavetable/cloudbeer/vowels",
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "v",
+   "position": 0.2,
+   "level": 0.8,
+   "ring": 0.75,
+   "by": 2,
+   "unison": {
+    "voices": 2,
+    "detune": 0.05,
+    "blend": 0.8,
+    "spread": 0.6
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "semi": 5,
+   "random_phase": 0.0
+  }
+ ],
+ "noise": {
+  "level": 0.02,
+  "color": "pink"
+ },
+ "filter": {
+  "model": "bp12",
+  "cutoff": 1500,
+  "resonance": 0.35,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.3,
+   "decay": 0.4,
+   "sustain": 1.0,
+   "release": 0.6,
+   "curve": 1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 0.21,
+   "retrigger": false
+  },
+  {
+   "shape": [
+    [
+     0,
+     0.9
+    ],
+    [
+     0.12,
+     0.2
+    ],
+    [
+     0.2,
+     1.0
+    ],
+    [
+     0.38,
+     0.7
+    ],
+    [
+     0.5,
+     0.05
+    ],
+    [
+     0.63,
+     0.8
+    ],
+    [
+     0.8,
+     0.4
+    ],
+    [
+     0.9,
+     1.0
+    ],
+    [
+     1,
+     0.9
+    ]
+   ],
+   "rate": 0.37,
+   "retrigger": false,
+   "bipolar": false
+  },
+  {
+   "shape": "triangle",
+   "rate": 1.7,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "dial",
+   "value": 0.0
+  },
+  {
+   "name": "hiss",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc2.pitch",
+   "amount": 7.0
+  },
+  {
+   "source": "random",
+   "target": "osc2.pitch",
+   "amount": 14.0
+  },
+  {
+   "source": "wheel",
+   "target": "osc2.pitch",
+   "amount": 19.0
+  },
+  {
+   "source": "dial",
+   "target": "osc2.pitch",
+   "amount": 19.0
+  },
+  {
+   "source": "lfo2",
+   "target": "osc1.level",
+   "amount": -0.75
+  },
+  {
+   "source": "lfo3",
+   "target": "osc1.position",
+   "amount": 0.45
+  },
+  {
+   "source": "lfo2",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  },
+  {
+   "source": "hiss",
+   "target": "noise.level",
+   "amount": 0.4
+  }
+ ],
+ "effects": [
+  {
+   "type": "bitcrusher",
+   "bits": 10,
+   "downsample": 4,
+   "mix": 0.35
+  }
+ ],
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 10.2
+}

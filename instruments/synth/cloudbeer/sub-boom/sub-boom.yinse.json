@@ -1,0 +1,101 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "sub-boom",
+ "zh": "低音轰响",
+ "description": "Sub boom: a sine that falls an octave and a half into a long, low ring, with a burst of noise at the start and a dark hall behind it. The impact under a hit point, a downbeat that the room feels",
+ "kind": "fx",
+ "range": [
+  24,
+  55
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/warm-sine"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.1,
+   "level": 1.0,
+   "random_phase": 0.0,
+   "phase": 0.0
+  }
+ ],
+ "noise": {
+  "level": 0.0,
+  "color": "white"
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 700,
+  "resonance": 0.0,
+  "drive_db": 8
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 3.5,
+   "sustain": 0.0,
+   "release": 1.5,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.12,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 3
+  },
+  "env3": {
+   "attack": 0.0,
+   "decay": 0.05,
+   "sustain": 0.0,
+   "release": 0.05,
+   "curve": 2
+  }
+ },
+ "macros": [
+  {
+   "name": "crack",
+   "value": 0.4
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 18.0
+  },
+  {
+   "source": "env3",
+   "target": "noise.level",
+   "amount": 0.5
+  },
+  {
+   "source": "crack",
+   "target": "filter.cutoff",
+   "amount": 1.6
+  },
+  {
+   "source": "env3",
+   "target": "filter.cutoff",
+   "amount": 3.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "reverb",
+   "mix": 0.25,
+   "decay_seconds": 3.5,
+   "size": 0.9,
+   "damping": 0.7
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.0
+ },
+ "velocity": 0.3,
+ "level_db": -1.0
+}

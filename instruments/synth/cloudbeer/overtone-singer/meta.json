@@ -1,0 +1,23 @@
+{
+  "name": "overtone-singer",
+  "owner": "cloudbeer",
+  "zh": "泛音歌手",
+  "family": "synth",
+  "description": "Overtone singer: a low drone, and above it a whistle that climbs from one of the drone's harmonics to the next - throat singing. The whistle is not a second note: it is the same saw through a very sharp band-pass that travels slowly; the modulation wheel moves it by hand. Low notes, held long; one voice or two a fifth apart",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "A saw (every harmonic present): the band-pass can only pick out what is there."
+  },
+  "macros": {
+    "climb": "moves the whistle up the harmonics by hand"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

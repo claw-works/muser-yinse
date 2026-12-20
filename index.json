@@ -9909,6 +9909,52 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/acid-bass",
+      "owner": "cloudbeer",
+      "name": "acid-bass",
+      "zh": "酸性贝斯",
+      "description": "Acid bass: one saw into a resonant 24 dB low-pass that an envelope snaps open and shut on every note; accented (hard) notes open it further, overlapping notes slide. The squelching line of acid house and techno. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "squelch",
+        "square"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/analog-brass",
+      "owner": "cloudbeer",
+      "name": "analog-brass",
+      "zh": "模拟铜管",
+      "description": "Analog brass: two saws a few cents apart under a 24 dB low-pass that opens a moment after the key goes down - the 'blat' of a horn section - and the pitch leans up into the note. Stabs and fanfares of eighties pop and funk",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        90
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "blow",
+        "swell"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/anthem-stack",
       "owner": "cloudbeer",
       "name": "anthem-stack",
@@ -9935,6 +9981,28 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/arp-pluck",
+      "owner": "cloudbeer",
+      "name": "arp-pluck",
+      "zh": "琶音短拨弦",
+      "description": "Arp pluck: five detuned saws, gone in a sixth of a second, bright and wide. Made to be played fast - sixteenth-note arpeggios of trance and progressive house; an echo fills the gaps",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/aurora-pad",
       "owner": "cloudbeer",
       "name": "aurora-pad",
@@ -9957,6 +10025,301 @@
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/bell-pad",
+      "owner": "cloudbeer",
+      "name": "bell-pad",
+      "zh": "钟声铺底",
+      "description": "Bell pad: every note starts with a glassy FM bell and turns into a slow warm pad under it. The digital-meets-analog pad of late eighties ballads and new age",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        "yinse:synth/cloudbeer/fm-bell",
+        "yinse:synth/cloudbeer/warm-pad"
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/bell-rain",
+      "owner": "cloudbeer",
+      "name": "bell-rain",
+      "zh": "钟声的雨",
+      "description": "Bell rain: hold a chord and its notes fall at random over three octaves as small FM bells, sixteenth notes with a long echo. Sparkle over a pad, the sound of a music box left running",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "metal"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/berlin-seq",
+      "owner": "cloudbeer",
+      "name": "berlin-seq",
+      "zh": "柏林学派音序",
+      "description": "Berlin sequence: hold one key and an eight-step line of saw plucks runs under it, with an echo on the dotted eighth that doubles its speed; hold another key and the line moves there. The hypnotic sequencer bass of seventies electronic music. Play long notes and change them slowly",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        72
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/bottle-choir",
+      "owner": "cloudbeer",
+      "name": "bottle-choir",
+      "zh": "吹瓶子",
+      "description": "Bottle choir: nothing sings here but air - noise through a very sharp band-pass tuned to the note, like blowing across a bottle; a puff at the start, a soft sine underneath to hold the pitch. Breathy melodies, pan-pipe-like chords, the quiet verse",
+      "license": "Apache-2.0",
+      "range": [
+        41,
+        88
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "air"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/bouncing-marble",
+      "owner": "cloudbeer",
+      "name": "bouncing-marble",
+      "zh": "弹珠",
+      "description": "Bouncing marble: one key, and a glass marble drops on stone - it bounces, each bounce sooner and softer than the last, and comes to rest in two seconds. Each bounce is a small FM ping, duller as they get softer. Hold the key through the bounces. Accents, endings, a playful answer to a phrase",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "bounce"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/chaos-lead",
+      "owner": "cloudbeer",
+      "name": "chaos-lead",
+      "zh": "混沌主音",
+      "description": "Chaos lead: it reads the bifurcation table. At rest it is an orderly saw; push it (the macro, the modulation wheel, a hard key) and its harmonics split into two camps, then four - and then it is over the edge, in the chaos of the logistic map, a different spectrum at every step. Every note falls back out of chaos into order as it starts. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/bifurcation",
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "chaos"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/chip-lead",
+      "owner": "cloudbeer",
+      "name": "chip-lead",
+      "zh": "芯片方波主音",
+      "description": "Chip lead: a bare square wave, no filter, a little vibrato after the note has been held a moment. The lead of eight-bit game music; fast arpeggios and trills suit it. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "thin"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/choir-pad",
+      "owner": "cloudbeer",
+      "name": "choir-pad",
+      "zh": "合唱铺底",
+      "description": "Choir pad: vowel-shaped waves, seven voices wide, drifting slowly between 'ah' and 'oh', with a little breath. Synthetic choirs behind a chorus, hymn-like chords",
+      "license": "Apache-2.0",
+      "range": [
+        41,
+        88
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "vowel"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/cicadas",
+      "owner": "cloudbeer",
+      "name": "cicadas",
+      "zh": "蝉",
+      "description": "Cicadas: a summer afternoon. A full buzz - a high rasp over a body in the middle - chopped seventy-odd times a second into the rasp of a cicada, swelling and sinking slowly. Every key is one insect, each a little different; hold several for a tree full of them. Heat, a courtyard, the long pause before something happens",
+      "license": "Apache-2.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "near"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/clav-keys",
+      "owner": "cloudbeer",
+      "name": "clav-keys",
+      "zh": "Clav 键盘",
+      "description": "Clav keys: a narrow pulse through a band-pass that snaps, short and wiry, brighter when hit harder. The percussive keyboard of funk riffs; play it with both hands like a drum",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        90
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "bite"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/crystal-bell",
+      "owner": "cloudbeer",
+      "name": "crystal-bell",
+      "zh": "水晶钟",
+      "description": "Crystal bell: two sines ring-modulated and a third driving them from far above - cold, glittering, long - with echoes that scatter upward. The shimmer over an intro, ice and starlight in a film cue",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        100
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "frost"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/dark-drone",
+      "owner": "cloudbeer",
+      "name": "dark-drone",
+      "zh": "黑暗的低音铺底",
+      "description": "Dark drone: low saws and a sub under a nearly closed filter with some resonance that moves very slowly, a bed of noise, a long swell and a long tail. Tension under a scene, intros, the floor of an ambient track",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        72
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/downer",
+      "owner": "cloudbeer",
+      "name": "downer",
+      "zh": "下降",
+      "description": "Downer: strike a key and a detuned saw falls two octaves over two seconds through a closing filter, with a tail of reverb. The drop after the peak, the end of a phrase, something powering down",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "kb": 1
     },
     {
       "spec": "yinse:synth/cloudbeer/dub-pluck",
@@ -9983,6 +10346,48 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/endless-fall",
+      "owner": "cloudbeer",
+      "name": "endless-fall",
+      "zh": "无尽下降",
+      "description": "Endless fall (a Shepard tone, downward): hold a key and the note sinks for as long as you hold it - and never gets any lower. Four voices slide down through four octaves, an octave apart; each fades out at the bottom and returns, unheard, at the top. Something that keeps falling; sleep; the end of a long piece",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [],
+      "macros": [],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/endless-rise",
+      "owner": "cloudbeer",
+      "name": "endless-rise",
+      "zh": "无尽上升",
+      "description": "Endless rise (a Shepard tone): hold a key and the note climbs for as long as you hold it - and never gets any higher. Four voices slide up through four octaves, an octave apart; each fades out at the top and comes back in, unheard, at the bottom. The key chooses the pitch class; a chord climbs as a chord. Tension that will not resolve, a staircase with no top",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [],
+      "macros": [],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
       "spec": "yinse:synth/cloudbeer/evolving-pad",
       "owner": "cloudbeer",
       "name": "evolving-pad",
@@ -10006,6 +10411,50 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/feedback-lead",
+      "owner": "cloudbeer",
+      "name": "feedback-lead",
+      "zh": "反馈主音",
+      "description": "Feedback lead: a sine that modulates itself - with no feedback it is a sine, with more it turns into a saw and then into a scream; the modulation wheel and hard playing push it. A lead that goes from flute-soft to tearing under the hand. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        43,
+        96
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "edge"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/fm-bass",
+      "owner": "cloudbeer",
+      "name": "fm-bass",
+      "zh": "调频贝斯",
+      "description": "FM bass: a sine whose phase is driven by a sine at the same pitch, itself driven by one a twelfth higher; the drive falls away within a fifth of a second, so every note starts with a hard, woody knock and ends round. The slap-like bass of eighties pop and nineties house",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "knock"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
       "spec": "yinse:synth/cloudbeer/fm-bell",
       "owner": "cloudbeer",
       "name": "fm-bell",
@@ -10025,6 +10474,74 @@
         "metal"
       ],
       "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/fm-epiano",
+      "owner": "cloudbeer",
+      "name": "fm-epiano",
+      "zh": "调频电钢",
+      "description": "FM electric piano: two pairs of sines - one pair makes the body (a sine driven by a sine at its own pitch), the other the tine (a sine driven by one fourteen times higher, gone in a tenth of a second). Played harder it gets brighter and barks. The electric piano of eighties ballads",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "tine",
+        "bark"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/fractal-pad",
+      "owner": "cloudbeer",
+      "name": "fractal-pad",
+      "zh": "分形铺底",
+      "description": "Fractal pad: a wave made only of its own octaves (the Weierstrass function), seven voices wide, slowly getting rougher and smoother again. It has no thirds or fifths inside it at all, so it takes any chord without clouding it: vast, cold, clean. Long chords, wide intervals",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "rough"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/funk-worm",
+      "owner": "cloudbeer",
+      "name": "funk-worm",
+      "zh": "放克蠕虫主音",
+      "description": "Funk worm: a high, thin saw-and-sine line that slides a long way between notes, with a slow wide vibrato. The whining lead that winds over west-coast hip-hop and P-funk. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        100
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "whine"
+      ],
+      "swap": "loose",
       "kb": 1
     },
     {
@@ -10052,6 +10569,52 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/glide-lead",
+      "owner": "cloudbeer",
+      "name": "glide-lead",
+      "zh": "滑音锯齿主音",
+      "description": "Glide lead: three saws - two a few cents apart and one an octave below - through a 24 dB low-pass with a slow envelope, sliding from note to note, with a vibrato that comes in on held notes; the modulation wheel opens the filter. The singing mono lead of progressive rock and fusion solos",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open",
+        "bark"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/golden-bell",
+      "owner": "cloudbeer",
+      "name": "golden-bell",
+      "zh": "黄金比的钟",
+      "description": "Golden bell: four sines at 1, φ, φ² and φ³ times the note (φ = 1.618…, the golden ratio). No two of them ever line up - φ is the number hardest to approximate by a fraction - and yet their sums and differences fall back on themselves (φ² = φ + 1), so it is inharmonic and of a piece. The higher ones die away sooner. A bell from no foundry: single strokes, slow melodies",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "shine"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/growl-bass",
       "owner": "cloudbeer",
       "name": "growl-bass",
@@ -10073,6 +10636,299 @@
       ],
       "swap": "tight",
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/hailstone",
+      "owner": "cloudbeer",
+      "name": "hailstone",
+      "zh": "冰雹音序",
+      "description": "Hailstone sequence: hold one key and it plays the 3n+1 problem - start at 27; halve an even number, triple an odd one and add one - which wanders up to 9232 and comes down to 1 after 111 steps (that it always comes down, from any number, has never been proved). Every number is a note of a pentatonic scale on the key you hold, the odd steps accented; then it starts again. A melody nobody wrote: under a pad, or alone",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        84
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [],
+      "macros": [
+        "glass"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 4
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/heartbeat",
+      "owner": "cloudbeer",
+      "name": "heartbeat",
+      "zh": "心跳",
+      "description": "Heartbeat: hold a low key and it beats in time - two thumps every two beats, the second softer, each falling in pitch. A pulse under a quiet scene; it follows the project's tempo, so slow the tempo and the heart slows",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        48
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/warm-sine"
+      ],
+      "macros": [
+        "beat"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/hollow-lead",
+      "owner": "cloudbeer",
+      "name": "hollow-lead",
+      "zh": "空心主音",
+      "description": "Hollow lead: a wave of odd harmonics only - woody and hollow like a clarinet - under a soft low-pass, with breath-like vibrato. Mellow solos, new-age and game melodies. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        43,
+        96
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/hollow"
+      ],
+      "macros": [
+        "reed"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/hoover",
+      "owner": "cloudbeer",
+      "name": "hoover",
+      "zh": "Hoover 主音",
+      "description": "Hoover: three stacks of detuned, pulse-width-modulated saws an octave apart, the pitch swooping up into every note, through a chorus. The roaring, vacuum-cleaner lead of early nineties rave and hardcore",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "roar",
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/kalimba",
+      "owner": "cloudbeer",
+      "name": "kalimba",
+      "zh": "卡林巴味的",
+      "description": "Kalimba-like: a sine with a short, inharmonic clank at the start (a second sine about five and a half times higher drives it for a few hundredths of a second) and a quick, soft fall. Thumb-piano patterns, gentle ostinatos",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "clank"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/laser",
+      "owner": "cloudbeer",
+      "name": "laser",
+      "zh": "激光",
+      "description": "Laser: the pitch falls three octaves in a seventh of a second - 'pew'. Game sound effects, disco toms' cousin, fills",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/machine-dream",
+      "owner": "cloudbeer",
+      "name": "machine-dream",
+      "zh": "机器的梦",
+      "description": "Machine dream: four sines in a ring, each driven by the next (1 ← 2 ← 3 ← 4 ← 1). Driven lightly it is a clean tone; driven harder, what goes round the ring comes back and feeds itself - first harmonics, then splitting tones, then noise: disorder from a formula with nothing random in it. The macro and the modulation wheel set how deep; hard playing goes deeper. A lead that can lose its mind and find it again. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "dream"
+      ],
+      "swap": "tight",
+      "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/marimba-synth",
+      "owner": "cloudbeer",
+      "name": "marimba-synth",
+      "zh": "合成马林巴",
+      "description": "Synth marimba: a sine with a woody knock - driven for a few hundredths of a second by a sine two octaves up, where a marimba bar's second partial is - and a short, round fall. Mallet patterns, minimal-music ostinatos",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "wood"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/music-box",
+      "owner": "cloudbeer",
+      "name": "music-box",
+      "zh": "音乐盒",
+      "description": "Music box: high, tiny and bright - a sine an octave up with a short metallic ping from a sine seven times higher, and a little of the written note under it, falling quickly. Lullabies, wind-up melodies, the innocent tune in a dark scene",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "ping"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/octave-arp-bass",
+      "owner": "cloudbeer",
+      "name": "octave-arp-bass",
+      "zh": "八度跳的贝斯",
+      "description": "Octave-jump bass: hold a key and it jumps between the note and its octave in sixteenth notes. The motor of eighties synth-pop and italo disco; change the held note with the chords",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        64
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/octave-bass",
+      "owner": "cloudbeer",
+      "name": "octave-bass",
+      "zh": "八度贝斯",
+      "description": "Octave bass: a saw and a narrow pulse an octave above it under a low-pass that closes fast; made for lines that jump between a note and its octave. Disco, italo, synthwave",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        64
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/organ-bass",
+      "owner": "cloudbeer",
+      "name": "organ-bass",
+      "zh": "风琴贝斯",
+      "description": "Organ bass: three sines - the note, its octave and the twelfth above - with a short click at the start, like a drawbar organ's lowest keys. The bouncing bass of nineties house and garage",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        64
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "upper"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/overtone-singer",
+      "owner": "cloudbeer",
+      "name": "overtone-singer",
+      "zh": "泛音歌手",
+      "description": "Overtone singer: a low drone, and above it a whistle that climbs from one of the drone's harmonics to the next - throat singing. The whistle is not a second note: it is the same saw through a very sharp band-pass that travels slowly; the modulation wheel moves it by hand. Low notes, held long; one voice or two a fifth apart",
+      "license": "Apache-2.0",
+      "range": [
+        31,
+        60
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "climb"
+      ],
+      "swap": "loose",
+      "layers": [
+        null,
+        null
+      ],
+      "kb": 3
     },
     {
       "spec": "yinse:synth/cloudbeer/pluck",
@@ -10097,6 +10953,76 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/poly-keys",
+      "owner": "cloudbeer",
+      "name": "poly-keys",
+      "zh": "八十年代复音键盘",
+      "description": "Poly keys: a saw and a pulse under a 24 dB low-pass with a plucked envelope that leaves some of the note ringing, through a chorus. The all-purpose keyboard sound of early eighties polysynths: comping chords, hooks",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open",
+        "ring"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/prime-organ",
+      "owner": "cloudbeer",
+      "name": "prime-organ",
+      "zh": "质数风琴",
+      "description": "Prime organ: its pipes sound only the prime-numbered harmonics - 2, 3, 5, 7, 11, 13 … - and none of the others. Hollow and a little nasal, like an organ stop that was never built; the stops are drawn slowly, from the first primes to the ninety-seventh. Chords and slow lines",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "primes"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/pure-chord",
+      "owner": "cloudbeer",
+      "name": "pure-chord",
+      "zh": "纯律和弦",
+      "description": "Pure chord: one key sounds harmonics 4, 5, 6 and 7 of a note two octaves below - a major chord tuned in whole-number ratios, with the 'natural seventh' (7/4, a third of a semitone flatter than the piano's) on top. The four lock together without a single beat: a chord a keyboard in equal temperament cannot play. Hold one key at a time; move it slowly",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        72
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "seventh",
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/pwm-keys",
       "owner": "cloudbeer",
       "name": "pwm-keys",
@@ -10114,6 +11040,51 @@
       ],
       "macros": [
         "squeeze"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/pwm-pad",
+      "owner": "cloudbeer",
+      "name": "pwm-pad",
+      "zh": "脉宽铺底",
+      "description": "PWM pad: three pulse waves whose widths are moved by three slow LFOs at different speeds - thick and always in motion without a chorus. The lush pad of early eighties polysynths",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/rave-stab",
+      "owner": "cloudbeer",
+      "name": "rave-stab",
+      "zh": "Rave 和弦刺音",
+      "description": "Rave stab: one key plays a whole minor chord - three saws at the root, the minor third and the fifth - short, bright and hard. The sampled-chord stab of early nineties rave, house and hardcore: one finger, parallel chords",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "major",
+        "length"
       ],
       "swap": "loose",
       "kb": 2
@@ -10141,6 +11112,28 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/reverse-keys",
+      "owner": "cloudbeer",
+      "name": "reverse-keys",
+      "zh": "倒着的琴",
+      "description": "Reverse keys: every note plays backwards - it swells out of nothing, brighter and brighter, and stops dead at its peak, half a second after the key goes down (so play ahead of the beat, or let it drag). Chords that breathe in, a melody heard in a mirror",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/saw-open"
+      ],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/ring-bell",
       "owner": "cloudbeer",
       "name": "ring-bell",
@@ -10163,6 +11156,209 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/riser",
+      "owner": "cloudbeer",
+      "name": "riser",
+      "zh": "上升",
+      "description": "Riser: hold a key for four to eight beats - noise through a band-pass and a saw both climb two octaves while they get louder and brighter. Let go on the downbeat. The lift before a drop",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        72
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "noise"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/round-bass",
+      "owner": "cloudbeer",
+      "name": "round-bass",
+      "zh": "圆润的模拟贝斯",
+      "description": "Round analog bass: three oscillators - two saws a few cents apart and a square an octave below - into a 24 dB low-pass that closes quickly after the attack. The fat mono bass of seventies funk and synth-pop. Mono with glide",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open",
+        "bite"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/rubber-bass",
+      "owner": "cloudbeer",
+      "name": "rubber-bass",
+      "zh": "橡皮贝斯",
+      "description": "Rubber bass: a square with a little saw under a low-pass with some resonance that an envelope pulls shut, and the pitch dips into every note - short, bouncy, round. Electro-funk and boogie lines. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "quack",
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/short-wave",
+      "owner": "cloudbeer",
+      "name": "short-wave",
+      "zh": "短波",
+      "description": "Short wave: hold a key and you are turning the dial of an old radio - vowels multiplied by a sine that drifts (voices in no language, whistles), the signal fading in and out, a little crushed (turn `hiss` for static). The modulation wheel is the tuning dial; every key lands on another station. Under an intro, between two songs, a lost transmission",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/vowels",
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "dial",
+        "hiss"
+      ],
+      "swap": "loose",
+      "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/singing-gong",
+      "owner": "cloudbeer",
+      "name": "singing-gong",
+      "zh": "会唱歌的锣",
+      "description": "Singing gong: struck, it is a gong (two sines multiplied, one of them sagging into tune after the strike, with an inharmonic clang on top); held, the gong sinks and a row of vowels rises out of it and goes on singing the note - a different vowel on every note, and the modulation wheel moves it from 'ah' towards 'ee'. Let go and a few small pieces of it drift upward. Hit harder for more metal; it is fairly dry - turn `space` for a hall. Slow melodies with long notes, a chord held under a scene, one note at the end of a piece",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "voice",
+        "metal"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 4
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/siren",
+      "owner": "cloudbeer",
+      "name": "siren",
+      "zh": "警报",
+      "description": "Siren: a saw that slides up and down a fourth and back, once every two beats, as long as the key is held, into a long echo. Dub sirens, rave signals, alarms",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/soft-keys",
+      "owner": "cloudbeer",
+      "name": "soft-keys",
+      "zh": "柔和的键盘",
+      "description": "Soft keys: a triangle with a sine under it, a soft hammer of a start and a long fall, barely any brightness. A felt-piano-like keyboard for quiet chords and lullabies",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "felt"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/string-machine",
+      "owner": "cloudbeer",
+      "name": "string-machine",
+      "zh": "弦乐机",
+      "description": "String machine: two stacks of saws an octave apart, a soft start, through a thick three-phase-like chorus. The string ensemble keyboards of the seventies: disco pads, ballads, anything that needs strings that are obviously a synthesizer",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "bow"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/sub-boom",
+      "owner": "cloudbeer",
+      "name": "sub-boom",
+      "zh": "低音轰响",
+      "description": "Sub boom: a sine that falls an octave and a half into a long, low ring, with a burst of noise at the start and a dark hall behind it. The impact under a hit point, a downbeat that the room feels",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        55
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/warm-sine"
+      ],
+      "macros": [
+        "crack"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/supersaw",
       "owner": "cloudbeer",
       "name": "supersaw",
@@ -10181,6 +11377,28 @@
       "macros": [
         "detune",
         "open"
+      ],
+      "swap": "loose",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/sweep-pad",
+      "owner": "cloudbeer",
+      "name": "sweep-pad",
+      "zh": "扫频铺底",
+      "description": "Sweep pad: saws under a resonant low-pass that a slow LFO opens and closes once every eight beats, through a phaser. The moving pad of seventies space music and of every build-up",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "depth"
       ],
       "swap": "loose",
       "kb": 1
@@ -10230,6 +11448,51 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/synth-harp",
+      "owner": "cloudbeer",
+      "name": "synth-harp",
+      "zh": "合成竖琴",
+      "description": "Synth harp: a pluck whose brightness falls away over a second, soft-edged, with an echo that answers from the other side. Glissandos, arpeggiated chords, the sparkle on top of a ballad",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [],
+      "macros": [
+        "length"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/synth-organ",
+      "owner": "cloudbeer",
+      "name": "synth-organ",
+      "zh": "合成风琴",
+      "description": "Synth organ: four sines as four drawbars - the sub-octave, the note, the octave and the twelfth - with a key click, through a rotating speaker. Gospel and rock organ chords, reggae skanks",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "upper"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/tape-keys",
       "owner": "cloudbeer",
       "name": "tape-keys",
@@ -10249,6 +11512,186 @@
         null,
         "yinse:synth/cloudbeer/fm-bell"
       ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/tin-birds",
+      "owner": "cloudbeer",
+      "name": "tin-birds",
+      "zh": "铁皮鸟",
+      "description": "Tin birds: hold a few keys and a flock of clockwork birds calls out of turn - every call is a sine that modulates itself, its pitch bent along a drawn curve, no two calls alike (pitch and edge are random per call). The keys you hold are where they sing. A dawn chorus for a toy shop, a strange forest, a break in a track",
+      "license": "Apache-2.0",
+      "range": [
+        60,
+        96
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "tin"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/trance-gate",
+      "owner": "cloudbeer",
+      "name": "trance-gate",
+      "zh": "Trance 门控铺底",
+      "description": "Trance gate: a wide supersaw chord chopped into sixteenth notes by an LFO in time with the beat. Hold a chord and it pumps; the build-up and breakdown pad of trance",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open",
+        "chop"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/tubular-bell",
+      "owner": "cloudbeer",
+      "name": "tubular-bell",
+      "zh": "管钟",
+      "description": "Tubular bell: a sine driven by a sine three and a half times higher - the ratio that gives the hollow, churchy clang of a struck tube - ringing for seconds. Chimes on the downbeat, endings, carol-like melodies",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "strike"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/vibes-synth",
+      "owner": "cloudbeer",
+      "name": "vibes-synth",
+      "zh": "合成颤音琴",
+      "description": "Synth vibes: a sine with a soft metallic start (a sine two octaves up drives it briefly) that rings for seconds, its level rising and falling slowly from side to side like a vibraphone's motor. Jazz chords, lounge, dreamy arpeggios",
+      "license": "Apache-2.0",
+      "range": [
+        41,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "mallet"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/warm-pad",
+      "owner": "cloudbeer",
+      "name": "warm-pad",
+      "zh": "暖的慢铺底",
+      "description": "Warm pad: three saws a few cents apart under a dark 24 dB low-pass that breathes slowly, a slow swell in and a long tail. The pad that sits under everything without being noticed",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/water-drops",
+      "owner": "cloudbeer",
+      "name": "water-drops",
+      "zh": "水滴",
+      "description": "Water drops: a sine whose pitch leaps up into the note in a thirtieth of a second - 'bloop'. No two drops quite alike; one echo answers. Play it like a mallet instrument: melodies in a cave, dripping patterns, raindrops on a pond",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        96
+      ],
+      "articulations": [],
+      "kind": "bell",
+      "tables": [],
+      "macros": [
+        "deep"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/whistle-lead",
+      "owner": "cloudbeer",
+      "name": "whistle-lead",
+      "zh": "口哨主音",
+      "description": "Whistle lead: a sine with a breath of filtered noise around it, a slow start and a gentle vibrato that comes in late. Spaghetti-western whistles, eerie film melodies, the solo voice of a quiet song. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        60,
+        108
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "breath"
+      ],
+      "swap": "tight",
+      "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/wind",
+      "owner": "cloudbeer",
+      "name": "wind",
+      "zh": "风",
+      "description": "Wind: pink noise through a band-pass with resonance that two slow LFOs move unevenly up and down, louder as it rises. Hold a key (higher keys, a higher wind): a storm under a scene, an empty street, the air before the beat comes in",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "howl"
+      ],
+      "swap": "loose",
       "kb": 2
     },
     {
@@ -11207,6 +12650,30 @@
       "kb": 16
     },
     {
+      "spec": "yinse:wavetable/cloudbeer/bifurcation",
+      "owner": "cloudbeer",
+      "name": "bifurcation",
+      "zh": "分岔",
+      "description": "The logistic map x → r·x·(1−x) as a spectrum: each frame takes one r and uses the numbers the map settles into as the strengths of 48 harmonics. Position 0 (r = 2.8, one value): every harmonic alike, a saw. Then two values alternate (odd and even harmonics part ways), four, eight - and past r = 3.57, chaos: a different, irregular spectrum in every frame, with the calm window at r = 3.83 on the way",
+      "frames": 12,
+      "frame": 2048,
+      "bright": "none",
+      "license": "Apache-2.0",
+      "kb": 48
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/fractal",
+      "owner": "cloudbeer",
+      "name": "fractal",
+      "zh": "分形",
+      "description": "The Weierstrass function Σ a^k·cos(2^k·x) - continuous everywhere, smooth nowhere - as a wave: its harmonics are only the octaves (1, 2, 4, 8 … 512), and a (0.3 at position 0 to 0.9 at 1) is how rough it gets. Looked at closely the wave looks the same at every scale; heard, it is a note made only of its own octaves",
+      "frames": 6,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 24
+    },
+    {
       "spec": "yinse:wavetable/cloudbeer/glass",
       "owner": "cloudbeer",
       "name": "glass",
@@ -11229,6 +12696,30 @@
       "bright": "up",
       "license": "Apache-2.0",
       "kb": 12
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/primes",
+      "owner": "cloudbeer",
+      "name": "primes",
+      "zh": "质数",
+      "description": "Only the fundamental and the prime-numbered harmonics (2, 3, 5, 7, 11 …), more of them frame by frame: up to the 2nd, 3rd, 5th, 7th, 13th, 23rd, 43rd, 97th. The composite harmonics (4, 6, 8, 9 …) are never there: hollow in a way no pipe or string is",
+      "frames": 8,
+      "frame": 2048,
+      "bright": "up",
+      "license": "Apache-2.0",
+      "kb": 32
+    },
+    {
+      "spec": "yinse:wavetable/cloudbeer/rise-window",
+      "owner": "cloudbeer",
+      "name": "rise-window",
+      "zh": "升起又落下的正弦",
+      "description": "A sine (with a little third harmonic) that is silent at position 0, full at 0.5 and silent again at 1 (a sin² window, 17 frames). Made for the endless rise: an oscillator whose pitch and position travel together is silent at both ends of its journey",
+      "frames": 17,
+      "frame": 2048,
+      "bright": "none",
+      "license": "Apache-2.0",
+      "kb": 68
     },
     {
       "spec": "yinse:wavetable/cloudbeer/saw-open",

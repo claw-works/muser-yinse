@@ -1,0 +1,93 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "fm-bass",
+ "zh": "调频贝斯",
+ "description": "FM bass: a sine whose phase is driven by a sine at the same pitch, itself driven by one a twelfth higher; the drive falls away within a fifth of a second, so every note starts with a hard, woody knock and ends round. The slap-like bass of eighties pop and nineties house",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.9,
+   "fm": 0.12,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "fm": 0.1,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "octave": 1,
+   "semi": 7,
+   "fine": 1.96,
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.3,
+  "octave": -1
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.9,
+   "sustain": 0.35,
+   "release": 0.1,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.2,
+   "sustain": 0.08,
+   "release": 0.1,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "knock",
+   "value": 0.4
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.fm",
+   "amount": 0.45
+  },
+  {
+   "source": "env2",
+   "target": "osc2.fm",
+   "amount": 0.35
+  },
+  {
+   "source": "knock",
+   "target": "osc1.fm",
+   "amount": 0.5
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.fm",
+   "amount": 0.35
+  }
+ ],
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 2.9
+}

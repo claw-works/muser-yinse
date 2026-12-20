@@ -1,0 +1,23 @@
+{
+  "name": "wind",
+  "owner": "cloudbeer",
+  "zh": "风",
+  "family": "synth",
+  "description": "Wind: pink noise through a band-pass with resonance that two slow LFOs move unevenly up and down, louder as it rises. Hold a key (higher keys, a higher wind): a storm under a scene, an empty street, the air before the beat comes in",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Not a table: it is noise through the filter."
+  },
+  "macros": {
+    "howl": "more resonance: from air to a whistle"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

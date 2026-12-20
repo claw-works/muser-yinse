@@ -1,0 +1,96 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "whistle-lead",
+ "zh": "口哨主音",
+ "description": "Whistle lead: a sine with a breath of filtered noise around it, a slow start and a gentle vibrato that comes in late. Spaghetti-western whistles, eerie film melodies, the solo voice of a quiet song. Mono",
+ "kind": "lead",
+ "range": [
+  60,
+  108
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.3333333333333333,
+   "level": 0.08,
+   "octave": 1,
+   "random_phase": 0.0
+  }
+ ],
+ "noise": {
+  "level": 0.05,
+  "color": "white"
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 1900,
+  "resonance": 0.3,
+  "keytrack": 1.0
+ },
+ "env": {
+  "amp": {
+   "attack": 0.06,
+   "decay": 0.2,
+   "sustain": 0.9,
+   "release": 0.18
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.12,
+   "sustain": 0.0,
+   "release": 0.1
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.2,
+   "delay": 0.4,
+   "rise": 0.6
+  }
+ ],
+ "macros": [
+  {
+   "name": "breath",
+   "value": 0.3
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.16
+  },
+  {
+   "source": "env2",
+   "target": "noise.level",
+   "amount": 0.2
+  },
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": -0.6
+  },
+  {
+   "source": "breath",
+   "target": "noise.level",
+   "amount": 0.25
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": 0.0
+}

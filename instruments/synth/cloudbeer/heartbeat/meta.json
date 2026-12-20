@@ -1,0 +1,23 @@
+{
+  "name": "heartbeat",
+  "owner": "cloudbeer",
+  "zh": "心跳",
+  "family": "synth",
+  "description": "Heartbeat: hold a low key and it beats in time - two thumps every two beats, the second softer, each falling in pitch. A pulse under a quiet scene; it follows the project's tempo, so slow the tempo and the heart slows",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "A sine."
+  },
+  "macros": {
+    "beat": "at 0 it does not beat: a low hum"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

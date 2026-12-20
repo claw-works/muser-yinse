@@ -1,0 +1,125 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "trance-gate",
+ "zh": "Trance 门控铺底",
+ "description": "Trance gate: a wide supersaw chord chopped into sixteenth notes by an LFO in time with the beat. Hold a chord and it pumps; the build-up and breakdown pad of trance",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "unison": {
+    "voices": 7,
+    "detune": 0.24,
+    "blend": 0.85,
+    "spread": 1.0
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.4,
+   "octave": 1,
+   "unison": {
+    "voices": 5,
+    "detune": 0.28,
+    "blend": 0.85,
+    "spread": 1.0
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3000,
+  "resonance": 0.12,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.01,
+   "decay": 0.4,
+   "sustain": 0.9,
+   "release": 0.4
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     1
+    ],
+    [
+     0.55,
+     1
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "beats": 0.25,
+   "retrigger": false,
+   "bipolar": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  },
+  {
+   "name": "chop",
+   "value": 1.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "level",
+   "amount": 1.0
+  },
+  {
+   "source": "chop",
+   "target": "level",
+   "amount": -1.0
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.0
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.35,
+   "mix": 0.2,
+   "tone_hz": 5000,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 8
+ },
+ "level_db": 3.5
+}

@@ -1,0 +1,23 @@
+{
+  "name": "funk-worm",
+  "owner": "cloudbeer",
+  "zh": "放克蠕虫主音",
+  "family": "synth",
+  "description": "Funk worm: a high, thin saw-and-sine line that slides a long way between notes, with a slow wide vibrato. The whining lead that winds over west-coast hip-hop and P-funk. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "A saw or a sine; brighter tables whine harder."
+  },
+  "macros": {
+    "whine": "from the sine towards the saw, and opens the filter"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

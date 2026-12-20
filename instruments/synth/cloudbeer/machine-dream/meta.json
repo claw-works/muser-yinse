@@ -1,0 +1,23 @@
+{
+  "name": "machine-dream",
+  "owner": "cloudbeer",
+  "zh": "机器的梦",
+  "family": "synth",
+  "description": "Machine dream: four sines in a ring, each driven by the next (1 ← 2 ← 3 ← 4 ← 1). Driven lightly it is a clean tone; driven harder, what goes round the ring comes back and feeds itself - first harmonics, then splitting tones, then noise: disorder from a formula with nothing random in it. The macro and the modulation wheel set how deep; hard playing goes deeper. A lead that can lose its mind and find it again. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Sines: the ring makes everything else."
+  },
+  "macros": {
+    "dream": "how hard the ring drives itself: from a tone to chaos"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

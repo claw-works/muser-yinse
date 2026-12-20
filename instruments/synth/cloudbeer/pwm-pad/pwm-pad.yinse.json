@@ -1,0 +1,123 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "pwm-pad",
+ "zh": "脉宽铺底",
+ "description": "PWM pad: three pulse waves whose widths are moved by three slow LFOs at different speeds - thick and always in motion without a chorus. The lush pad of early eighties polysynths",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.55,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.35
+   },
+   "pan": -0.35
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.55,
+   "fine": 6,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.4
+   },
+   "pan": 0.35
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.4,
+   "octave": -1,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.3
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 1700,
+  "resonance": 0.15,
+  "keytrack": 0.45
+ },
+ "env": {
+  "amp": {
+   "attack": 0.35,
+   "decay": 0.8,
+   "sustain": 0.9,
+   "release": 1.2,
+   "curve": 1
+  },
+  "env2": {
+   "attack": 0.5,
+   "decay": 1.0,
+   "sustain": 0.5,
+   "release": 1.0
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "rate": 0.31,
+   "retrigger": false
+  },
+  {
+   "shape": "triangle",
+   "rate": 0.23,
+   "retrigger": false
+  },
+  {
+   "shape": "sine",
+   "rate": 0.17,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc1.warp",
+   "amount": 0.3
+  },
+  {
+   "source": "lfo2",
+   "target": "osc2.warp",
+   "amount": 0.3
+  },
+  {
+   "source": "lfo3",
+   "target": "osc3.warp",
+   "amount": 0.25
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.2
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": -4.9
+}

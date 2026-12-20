@@ -1,0 +1,155 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "overtone-singer",
+ "zh": "泛音歌手",
+ "description": "Overtone singer: a low drone, and above it a whistle that climbs from one of the drone's harmonics to the next - throat singing. The whistle is not a second note: it is the same saw through a very sharp band-pass that travels slowly; the modulation wheel moves it by hand. Low notes, held long; one voice or two a fifth apart",
+ "kind": "pad",
+ "range": [
+  31,
+  60
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.6,
+     "random_phase": 0.3
+    },
+    {
+     "table": "a",
+     "position": 1.0,
+     "level": 0.3,
+     "octave": -1,
+     "random_phase": 0.3
+    }
+   ],
+   "noise": {
+    "level": 0.01,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 420,
+    "resonance": 0.15,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.35,
+     "decay": 0.6,
+     "sustain": 0.9,
+     "release": 0.8,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 4.3,
+     "delay": 1.0,
+     "rise": 2.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.08
+    }
+   ],
+   "voice": {
+    "polyphony": 4
+   },
+   "send": 0.5
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.8,
+     "random_phase": 0.3
+    }
+   ],
+   "filter": {
+    "model": "bp12",
+    "cutoff": 1050,
+    "resonance": 0.95,
+    "keytrack": 1.0
+   },
+   "env": {
+    "amp": {
+     "attack": 0.9,
+     "decay": 0.6,
+     "sustain": 1.0,
+     "release": 0.9,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.09,
+     "retrigger": false
+    },
+    {
+     "shape": "triangle",
+     "rate": 0.23,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "climb",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "filter.cutoff",
+     "amount": 0.9
+    },
+    {
+     "source": "lfo2",
+     "target": "filter.cutoff",
+     "amount": 0.3
+    },
+    {
+     "source": "wheel",
+     "target": "filter.cutoff",
+     "amount": 1.4
+    },
+    {
+     "source": "climb",
+     "target": "filter.cutoff",
+     "amount": 1.4
+    }
+   ],
+   "voice": {
+    "polyphony": 4
+   },
+   "gain_db": -6,
+   "send": 0.6
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.2,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 2.3
+}

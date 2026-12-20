@@ -1,0 +1,106 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "heartbeat",
+ "zh": "心跳",
+ "description": "Heartbeat: hold a low key and it beats in time - two thumps every two beats, the second softer, each falling in pitch. A pulse under a quiet scene; it follows the project's tempo, so slow the tempo and the heart slows",
+ "kind": "fx",
+ "range": [
+  24,
+  48
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/warm-sine"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.1,
+   "level": 1.0,
+   "random_phase": 0.0,
+   "phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 240,
+  "resonance": 0.0,
+  "drive_db": 6
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.1,
+   "sustain": 1.0,
+   "release": 0.15
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     1.0
+    ],
+    [
+     0.07,
+     0.0
+    ],
+    [
+     0.17,
+     0.0
+    ],
+    [
+     0.175,
+     0.7
+    ],
+    [
+     0.24,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "beats": 2,
+   "retrigger": true,
+   "bipolar": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "beat",
+   "value": 1.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "level",
+   "amount": 1.0
+  },
+  {
+   "source": "beat",
+   "target": "level",
+   "amount": -1.0
+  },
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 7.0
+  },
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.0
+ },
+ "velocity": 0.3,
+ "level_db": 7.4
+}

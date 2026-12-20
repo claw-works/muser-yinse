@@ -1,0 +1,120 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "crystal-bell",
+ "zh": "水晶钟",
+ "description": "Crystal bell: two sines ring-modulated and a third driving them from far above - cold, glittering, long - with echoes that scatter upward. The shimmer over an intro, ice and starlight in a film cue",
+ "kind": "bell",
+ "range": [
+  48,
+  100
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.8,
+     "ring": 0.5,
+     "fm": 0.03,
+     "by": 2,
+     "octave": 1,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.15,
+     "fm": 0.04,
+     "by": 3,
+     "octave": 1,
+     "semi": 6,
+     "fine": -42.4,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 3,
+     "semi": 2,
+     "fine": 23.04,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 3.5,
+     "sustain": 0.0,
+     "release": 2.2,
+     "curve": 3
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.8,
+     "sustain": 0.0,
+     "release": 0.6,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "frost",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc2.fm",
+     "amount": 0.25
+    },
+    {
+     "source": "frost",
+     "target": "osc2.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.1
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.1
+    }
+   ],
+   "effects": [
+    {
+     "type": "granular_delay",
+     "position_ms": 350,
+     "spray_ms": 200,
+     "grain_ms": 90,
+     "density_hz": 16,
+     "pitch_semitones": 12,
+     "mix": 0.3
+    }
+   ],
+   "send": 0.4,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 5.0,
+   "size": 0.9,
+   "damping": 0.3
+  }
+ ],
+ "level_db": 3.4
+}

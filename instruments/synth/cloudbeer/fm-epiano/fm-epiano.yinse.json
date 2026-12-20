@@ -1,0 +1,133 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "fm-epiano",
+ "zh": "调频电钢",
+ "description": "FM electric piano: two pairs of sines - one pair makes the body (a sine driven by a sine at its own pitch), the other the tine (a sine driven by one fourteen times higher, gone in a tenth of a second). Played harder it gets brighter and barks. The electric piano of eighties ballads",
+ "kind": "keys",
+ "range": [
+  36,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "fm": 0.06,
+   "by": 2,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.3,
+   "fm": 0.05,
+   "by": 4,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "octave": 3,
+   "semi": 10,
+   "fine": -31.17,
+   "random_phase": 0.0
+  }
+ ],
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 2.4,
+   "sustain": 0.0,
+   "release": 0.35,
+   "curve": 2.2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 1.2,
+   "sustain": 0.15,
+   "release": 0.3,
+   "curve": 2.5
+  },
+  "env3": {
+   "attack": 0.0,
+   "decay": 0.12,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "tine",
+   "value": 0.4
+  },
+  {
+   "name": "bark",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.fm",
+   "amount": 0.18
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.fm",
+   "amount": 0.22
+  },
+  {
+   "source": "bark",
+   "target": "osc1.fm",
+   "amount": 0.3
+  },
+  {
+   "source": "env3",
+   "target": "osc3.fm",
+   "amount": 0.3
+  },
+  {
+   "source": "tine",
+   "target": "osc3.level",
+   "amount": 0.3
+  },
+  {
+   "source": "velocity",
+   "target": "osc3.level",
+   "amount": 0.25
+  }
+ ],
+ "effects": [
+  {
+   "type": "tremolo",
+   "rate_hz": 4.8,
+   "depth": 0.22,
+   "stereo_phase": 0.5
+  },
+  {
+   "type": "chorus",
+   "rate_hz": 0.6,
+   "depth_ms": 3,
+   "mix": 0.25,
+   "voices": 2
+  }
+ ],
+ "voice": {
+  "polyphony": 12
+ },
+ "velocity": 0.9,
+ "level_db": 2.2
+}

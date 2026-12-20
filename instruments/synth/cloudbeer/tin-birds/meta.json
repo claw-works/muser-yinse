@@ -1,0 +1,23 @@
+{
+  "name": "tin-birds",
+  "owner": "cloudbeer",
+  "zh": "铁皮鸟",
+  "family": "synth",
+  "description": "Tin birds: hold a few keys and a flock of clockwork birds calls out of turn - every call is a sine that modulates itself, its pitch bent along a drawn curve, no two calls alike (pitch and edge are random per call). The keys you hold are where they sing. A dawn chorus for a toy shop, a strange forest, a break in a track",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "A sine: the feedback makes the edge."
+  },
+  "macros": {
+    "tin": "more feedback: from whistles to rasping metal"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

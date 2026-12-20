@@ -1,0 +1,19 @@
+{
+  "name": "rise-window",
+  "owner": "cloudbeer",
+  "zh": "升起又落下的正弦",
+  "family": "wavetable",
+  "description": "A sine (with a little third harmonic) that is silent at position 0, full at 0.5 and silent again at 1 (a sin² window, 17 frames). Made for the endless rise: an oscillator whose pitch and position travel together is silent at both ends of its journey",
+  "frames": 17,
+  "frame": 2048,
+  "bright": "none",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "sin(x) + 0.12·sin(3x), scaled by sin²(π·position); 17 frames."
+  }
+}

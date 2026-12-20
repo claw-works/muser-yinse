@@ -1,0 +1,88 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "laser",
+ "zh": "激光",
+ "description": "Laser: the pitch falls three octaves in a seventh of a second - 'pew'. Game sound effects, disco toms' cousin, fills",
+ "kind": "fx",
+ "range": [
+  48,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "sync": true,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.4,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 6000,
+  "resonance": 0.2
+ },
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 0.22,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.14,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2.5
+  }
+ },
+ "macros": [
+  {
+   "name": "length",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "pitch",
+   "amount": 36.0
+  },
+  {
+   "source": "env2",
+   "target": "osc1.pitch",
+   "amount": 12.0
+  },
+  {
+   "source": "length",
+   "target": "pitch",
+   "amount": 6.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.5,
+   "feedback": 0.3,
+   "mix": 0.15,
+   "tone_hz": 5000,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 12.5
+}

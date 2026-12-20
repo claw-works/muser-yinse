@@ -1,0 +1,123 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "bottle-choir",
+ "zh": "吹瓶子",
+ "description": "Bottle choir: nothing sings here but air - noise through a very sharp band-pass tuned to the note, like blowing across a bottle; a puff at the start, a soft sine underneath to hold the pitch. Breathy melodies, pan-pipe-like chords, the quiet verse",
+ "kind": "pad",
+ "range": [
+  41,
+  88
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.4,
+     "random_phase": 0.0
+    }
+   ],
+   "noise": {
+    "level": 0.4,
+    "color": "white"
+   },
+   "filter": {
+    "model": "bp12",
+    "cutoff": 261.63,
+    "resonance": 0.955,
+    "keytrack": 1.0
+   },
+   "env": {
+    "amp": {
+     "attack": 0.07,
+     "decay": 0.3,
+     "sustain": 0.9,
+     "release": 0.3,
+     "curve": 1
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.09,
+     "sustain": 0.0,
+     "release": 0.08,
+     "curve": 2
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.31,
+     "retrigger": false
+    },
+    {
+     "shape": "sine",
+     "rate": 4.8,
+     "delay": 0.8,
+     "rise": 1.0
+    }
+   ],
+   "macros": [
+    {
+     "name": "air",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "noise.level",
+     "amount": 0.25
+    },
+    {
+     "source": "env2",
+     "target": "filter.resonance",
+     "amount": -0.15
+    },
+    {
+     "source": "lfo1",
+     "target": "noise.level",
+     "amount": 0.06
+    },
+    {
+     "source": "lfo2",
+     "target": "level",
+     "amount": 0.08
+    },
+    {
+     "source": "air",
+     "target": "filter.resonance",
+     "amount": -0.35
+    },
+    {
+     "source": "air",
+     "target": "noise.level",
+     "amount": 0.4
+    },
+    {
+     "source": "velocity",
+     "target": "noise.level",
+     "amount": 0.15
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -16.8
+}

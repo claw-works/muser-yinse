@@ -1,0 +1,108 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "octave-arp-bass",
+ "zh": "八度跳的贝斯",
+ "description": "Octave-jump bass: hold a key and it jumps between the note and its octave in sixteenth notes. The motor of eighties synth-pop and italo disco; change the held note with the chords",
+ "kind": "bass",
+ "range": [
+  24,
+  64
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.75,
+   "random_phase": 0.0,
+   "unison": {
+    "voices": 2,
+    "detune": 0.05,
+    "blend": 1.0,
+    "spread": 0.3
+   }
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.35,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.3
+   },
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 600,
+  "resonance": 0.25,
+  "drive_db": 3,
+  "keytrack": 0.45
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.2,
+   "sustain": 0.3,
+   "release": 0.06,
+   "curve": 2
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.12,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 2.2
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.2
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.0
+  }
+ ],
+ "arp": {
+  "on": true,
+  "mode": "up",
+  "rate": 0.25,
+  "gate": 0.7,
+  "octaves": 1,
+  "steps": [
+   1,
+   0.7,
+   0.85,
+   0.7
+  ],
+  "transpose": [
+   0,
+   12,
+   0,
+   12
+  ]
+ },
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 5.0
+}

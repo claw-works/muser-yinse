@@ -1,0 +1,99 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "feedback-lead",
+ "zh": "反馈主音",
+ "description": "Feedback lead: a sine that modulates itself - with no feedback it is a sine, with more it turns into a saw and then into a scream; the modulation wheel and hard playing push it. A lead that goes from flute-soft to tearing under the hand. Mono",
+ "kind": "lead",
+ "range": [
+  43,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "fm": 0.05,
+   "by": 1,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.3,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 6000,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.005,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.12
+  },
+  "env2": {
+   "attack": 0.002,
+   "decay": 0.4,
+   "sustain": 0.3,
+   "release": 0.2
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.5,
+   "delay": 0.3,
+   "rise": 0.4
+  }
+ ],
+ "macros": [
+  {
+   "name": "edge",
+   "value": 0.35
+  }
+ ],
+ "mod": [
+  {
+   "source": "edge",
+   "target": "osc1.fm",
+   "amount": 0.22
+  },
+  {
+   "source": "env2",
+   "target": "osc1.fm",
+   "amount": 0.06
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.fm",
+   "amount": 0.12
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.fm",
+   "amount": 0.08
+  },
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.12
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": -0.6
+}

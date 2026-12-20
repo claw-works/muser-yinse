@@ -1,0 +1,23 @@
+{
+  "name": "organ-bass",
+  "owner": "cloudbeer",
+  "zh": "风琴贝斯",
+  "family": "synth",
+  "description": "Organ bass: three sines - the note, its octave and the twelfth above - with a short click at the start, like a drawbar organ's lowest keys. The bouncing bass of nineties house and garage",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Sines: it is an organ because the three oscillators are the first three drawbars."
+  },
+  "macros": {
+    "upper": "more of the octave and the twelfth"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

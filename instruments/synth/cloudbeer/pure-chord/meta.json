@@ -1,0 +1,24 @@
+{
+  "name": "pure-chord",
+  "owner": "cloudbeer",
+  "zh": "纯律和弦",
+  "family": "synth",
+  "description": "Pure chord: one key sounds harmonics 4, 5, 6 and 7 of a note two octaves below - a major chord tuned in whole-number ratios, with the 'natural seventh' (7/4, a third of a semitone flatter than the piano's) on top. The four lock together without a single beat: a chord a keyboard in equal temperament cannot play. Hold one key at a time; move it slowly",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "A soft table (a triangle, a sine): the beatless fit is easiest to hear with few harmonics."
+  },
+  "macros": {
+    "seventh": "how much of the natural seventh there is",
+    "open": "brighter"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

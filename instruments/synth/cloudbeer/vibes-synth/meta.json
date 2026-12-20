@@ -1,0 +1,23 @@
+{
+  "name": "vibes-synth",
+  "owner": "cloudbeer",
+  "zh": "合成颤音琴",
+  "family": "synth",
+  "description": "Synth vibes: a sine with a soft metallic start (a sine two octaves up drives it briefly) that rings for seconds, its level rising and falling slowly from side to side like a vibraphone's motor. Jazz chords, lounge, dreamy arpeggios",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the tables sines (or nearly): frequency modulation of richer waves turns to noise quickly."
+  },
+  "macros": {
+    "mallet": "a harder mallet"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

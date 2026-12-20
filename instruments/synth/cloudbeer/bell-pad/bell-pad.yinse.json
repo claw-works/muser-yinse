@@ -1,0 +1,34 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "bell-pad",
+ "zh": "钟声铺底",
+ "description": "Bell pad: every note starts with a glassy FM bell and turns into a slow warm pad under it. The digital-meets-analog pad of late eighties ballads and new age",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "base": "yinse:synth/cloudbeer/fm-bell",
+   "gain_db": -9,
+   "send": 0.5
+  },
+  {
+   "base": "yinse:synth/cloudbeer/warm-pad",
+   "gain_db": -2,
+   "send": 0.3
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.5,
+   "size": 0.85,
+   "damping": 0.45
+  }
+ ],
+ "level_db": 0.1
+}

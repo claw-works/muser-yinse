@@ -1,0 +1,153 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "endless-rise",
+ "zh": "无尽上升",
+ "description": "Endless rise (a Shepard tone): hold a key and the note climbs for as long as you hold it - and never gets any higher. Four voices slide up through four octaves, an octave apart; each fades out at the top and comes back in, unheard, at the bottom. The key chooses the pitch class; a chord climbs as a chord. Tension that will not resolve, a staircase with no top",
+ "kind": "fx",
+ "range": [
+  36,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "w": "yinse:wavetable/cloudbeer/rise-window"
+   },
+   "osc": [
+    {
+     "table": "w",
+     "position": 0.0,
+     "level": 0.7,
+     "octave": -2,
+     "random_phase": 1.0,
+     "pan": -0.5
+    },
+    {
+     "table": "w",
+     "position": 0.0,
+     "level": 0.7,
+     "octave": -2,
+     "random_phase": 1.0,
+     "pan": 0.2
+    },
+    {
+     "table": "w",
+     "position": 0.0,
+     "level": 0.7,
+     "octave": -2,
+     "random_phase": 1.0,
+     "pan": -0.2
+    },
+    {
+     "table": "w",
+     "position": 0.0,
+     "level": 0.7,
+     "octave": -2,
+     "random_phase": 1.0,
+     "pan": 0.5
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 6000,
+    "resonance": 0.0
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 0.5,
+     "sustain": 1.0,
+     "release": 0.8,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "saw_up",
+     "rate": 0.05,
+     "retrigger": false,
+     "bipolar": false,
+     "phase": 0.0
+    },
+    {
+     "shape": "saw_up",
+     "rate": 0.05,
+     "retrigger": false,
+     "bipolar": false,
+     "phase": 0.25
+    },
+    {
+     "shape": "saw_up",
+     "rate": 0.05,
+     "retrigger": false,
+     "bipolar": false,
+     "phase": 0.5
+    },
+    {
+     "shape": "saw_up",
+     "rate": 0.05,
+     "retrigger": false,
+     "bipolar": false,
+     "phase": 0.75
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.pitch",
+     "amount": 48.0
+    },
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.pitch",
+     "amount": 48.0
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.position",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo3",
+     "target": "osc3.pitch",
+     "amount": 48.0
+    },
+    {
+     "source": "lfo3",
+     "target": "osc3.position",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo4",
+     "target": "osc4.pitch",
+     "amount": 48.0
+    },
+    {
+     "source": "lfo4",
+     "target": "osc4.position",
+     "amount": 1.0
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 4
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.0,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -1.8
+}

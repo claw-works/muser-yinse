@@ -1,0 +1,117 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "bell-rain",
+ "zh": "钟声的雨",
+ "description": "Bell rain: hold a chord and its notes fall at random over three octaves as small FM bells, sixteenth notes with a long echo. Sparkle over a pad, the sound of a music box left running",
+ "kind": "bell",
+ "range": [
+  48,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.85,
+     "fm": 0.08,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 1,
+     "semi": 7,
+     "fine": 7.72,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 1.1,
+     "sustain": 0.0,
+     "release": 0.7,
+     "curve": 3
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.4,
+     "sustain": 0.0,
+     "release": 0.3,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "metal",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "metal",
+     "target": "osc1.fm",
+     "amount": 0.4
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.2
+    }
+   ],
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.75,
+     "feedback": 0.5,
+     "mix": 0.35,
+     "tone_hz": 5000,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.35,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 4.0,
+   "size": 0.9,
+   "damping": 0.35
+  }
+ ],
+ "level_db": 2.7,
+ "arp": {
+  "on": true,
+  "mode": "random",
+  "rate": 0.25,
+  "gate": 0.9,
+  "octaves": 3,
+  "steps": [
+   1,
+   0.6,
+   0,
+   0.8,
+   0.5,
+   0,
+   0.9,
+   0.6
+  ]
+ }
+}

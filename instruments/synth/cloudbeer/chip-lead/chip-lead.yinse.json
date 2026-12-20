@@ -1,0 +1,68 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "chip-lead",
+ "zh": "芯片方波主音",
+ "description": "Chip lead: a bare square wave, no filter, a little vibrato after the note has been held a moment. The lead of eight-bit game music; fast arpeggios and trills suit it. Mono",
+ "kind": "lead",
+ "range": [
+  48,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.8,
+   "warp": {
+    "mode": "squeeze",
+    "amount": 0.0
+   },
+   "random_phase": 0.0
+  }
+ ],
+ "env": {
+  "amp": {
+   "attack": 0.001,
+   "decay": 0.05,
+   "sustain": 0.9,
+   "release": 0.03
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "rate": 6.0,
+   "delay": 0.25,
+   "rise": 0.2
+  }
+ ],
+ "macros": [
+  {
+   "name": "thin",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.22
+  },
+  {
+   "source": "thin",
+   "target": "osc1.warp",
+   "amount": 0.7
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.0
+ },
+ "velocity": 0.3,
+ "level_db": -1.6
+}

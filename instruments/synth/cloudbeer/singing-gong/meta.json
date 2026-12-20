@@ -1,0 +1,24 @@
+{
+  "name": "singing-gong",
+  "owner": "cloudbeer",
+  "zh": "会唱歌的锣",
+  "family": "synth",
+  "description": "Singing gong: struck, it is a gong (two sines multiplied, one of them sagging into tune after the strike, with an inharmonic clang on top); held, the gong sinks and a row of vowels rises out of it and goes on singing the note - a different vowel on every note, and the modulation wheel moves it from 'ah' towards 'ee'. Let go and a few small pieces of it drift upward. Hit harder for more metal; it is fairly dry - turn `space` for a hall. Slow melodies with long notes, a chord held under a scene, one note at the end of a piece",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Oscillator 3's table is the voice: any table whose frames differ strongly (vowels) sings; the gong needs its sines."
+  },
+  "macros": {
+    "voice": "the voice is there from the strike on, instead of rising out of the gong",
+    "metal": "a harder, more clangorous strike"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.1 or later (more than two oscillators)."
+  }
+}

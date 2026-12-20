@@ -1,0 +1,116 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "berlin-seq",
+ "zh": "柏林学派音序",
+ "description": "Berlin sequence: hold one key and an eight-step line of saw plucks runs under it, with an echo on the dotted eighth that doubles its speed; hold another key and the line moves there. The hypnotic sequencer bass of seventies electronic music. Play long notes and change them slowly",
+ "kind": "bass",
+ "range": [
+  24,
+  72
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.75,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.35,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 420,
+  "resonance": 0.3,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.22,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2.5
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.12,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 3
+  }
+ },
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 2.8
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.5
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  }
+ ],
+ "arp": {
+  "on": true,
+  "mode": "up",
+  "rate": 0.25,
+  "gate": 0.6,
+  "octaves": 1,
+  "steps": [
+   1,
+   0.6,
+   0.8,
+   0.6,
+   1,
+   0.6,
+   0.9,
+   0.7
+  ],
+  "transpose": [
+   0,
+   0,
+   12,
+   0,
+   7,
+   0,
+   12,
+   10
+  ]
+ },
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.4,
+   "mix": 0.28,
+   "tone_hz": 2600,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 6
+ },
+ "level_db": 13.6
+}

@@ -1,0 +1,85 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "siren",
+ "zh": "警报",
+ "description": "Siren: a saw that slides up and down a fourth and back, once every two beats, as long as the key is held, into a long echo. Dub sirens, rave signals, alarms",
+ "kind": "fx",
+ "range": [
+  48,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.25,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 3000,
+  "resonance": 0.3,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.01,
+   "decay": 0.1,
+   "sustain": 1.0,
+   "release": 0.25
+  }
+ },
+ "lfo": [
+  {
+   "shape": "triangle",
+   "beats": 2,
+   "retrigger": true
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 2.5
+  },
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 0.6
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.55,
+   "mix": 0.35,
+   "tone_hz": 2500,
+   "ping_pong": 1.0
+  },
+  {
+   "type": "reverb",
+   "mix": 0.15,
+   "decay_seconds": 2.0,
+   "size": 0.7,
+   "damping": 0.5
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": false,
+  "glide": 0.0
+ },
+ "level_db": 4.6
+}

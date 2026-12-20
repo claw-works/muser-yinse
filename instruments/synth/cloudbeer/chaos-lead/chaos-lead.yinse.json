@@ -1,0 +1,105 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "chaos-lead",
+ "zh": "混沌主音",
+ "description": "Chaos lead: it reads the bifurcation table. At rest it is an orderly saw; push it (the macro, the modulation wheel, a hard key) and its harmonics split into two camps, then four - and then it is over the edge, in the chaos of the logistic map, a different spectrum at every step. Every note falls back out of chaos into order as it starts. Mono",
+ "kind": "lead",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "b": "yinse:wavetable/cloudbeer/bifurcation",
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "b",
+   "position": 0.02,
+   "level": 0.8,
+   "unison": {
+    "voices": 2,
+    "detune": 0.05,
+    "blend": 0.8,
+    "spread": 0.5
+   },
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.3,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp12",
+  "cutoff": 5200,
+  "resonance": 0.1,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.12
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.35,
+   "sustain": 0.0,
+   "release": 0.2,
+   "curve": 2
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.2,
+   "delay": 0.35,
+   "rise": 0.4
+  }
+ ],
+ "macros": [
+  {
+   "name": "chaos",
+   "value": 0.15
+  }
+ ],
+ "mod": [
+  {
+   "source": "chaos",
+   "target": "osc1.position",
+   "amount": 0.95
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.position",
+   "amount": 0.8
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.position",
+   "amount": 0.2
+  },
+  {
+   "source": "env2",
+   "target": "osc1.position",
+   "amount": 0.35
+  },
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.1
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": -0.2
+}

@@ -1,0 +1,134 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "golden-bell",
+ "zh": "黄金比的钟",
+ "description": "Golden bell: four sines at 1, φ, φ² and φ³ times the note (φ = 1.618…, the golden ratio). No two of them ever line up - φ is the number hardest to approximate by a fraction - and yet their sums and differences fall back on themselves (φ² = φ + 1), so it is inharmonic and of a piece. The higher ones die away sooner. A bell from no foundry: single strokes, slow melodies",
+ "kind": "bell",
+ "range": [
+  36,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.8,
+     "fm": 0.0,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.45,
+     "semi": 8,
+     "fine": 33.09,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 1,
+     "semi": 5,
+     "fine": -33.82,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 2,
+     "semi": 1,
+     "fine": -0.73,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 5.0,
+     "sustain": 0.0,
+     "release": 2.5,
+     "curve": 2.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 1.8,
+     "sustain": 0.0,
+     "release": 1.2,
+     "curve": 2.5
+    },
+    "env3": {
+     "attack": 0.0,
+     "decay": 0.6,
+     "sustain": 0.0,
+     "release": 0.5,
+     "curve": 2.5
+    }
+   },
+   "macros": [
+    {
+     "name": "shine",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc3.level",
+     "amount": 0.35
+    },
+    {
+     "source": "env3",
+     "target": "osc4.level",
+     "amount": 0.3
+    },
+    {
+     "source": "shine",
+     "target": "osc3.level",
+     "amount": 0.15
+    },
+    {
+     "source": "shine",
+     "target": "osc4.level",
+     "amount": 0.1
+    },
+    {
+     "source": "env3",
+     "target": "osc1.fm",
+     "amount": 0.12
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.1
+    },
+    {
+     "source": "velocity",
+     "target": "osc4.level",
+     "amount": 0.15
+    }
+   ],
+   "send": 0.22,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.4,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 3.0
+}

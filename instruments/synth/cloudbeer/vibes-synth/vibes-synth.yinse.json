@@ -1,0 +1,96 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "vibes-synth",
+ "zh": "合成颤音琴",
+ "description": "Synth vibes: a sine with a soft metallic start (a sine two octaves up drives it briefly) that rings for seconds, its level rising and falling slowly from side to side like a vibraphone's motor. Jazz chords, lounge, dreamy arpeggios",
+ "kind": "bell",
+ "range": [
+  41,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.85,
+     "fm": 0.02,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.04,
+     "octave": 2,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 3.2,
+     "sustain": 0.0,
+     "release": 0.9,
+     "curve": 2.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.2,
+     "sustain": 0.0,
+     "release": 0.2,
+     "curve": 3
+    }
+   },
+   "macros": [
+    {
+     "name": "mallet",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.2
+    },
+    {
+     "source": "mallet",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.2
+    }
+   ],
+   "effects": [
+    {
+     "type": "tremolo",
+     "rate_hz": 5.0,
+     "depth": 0.35,
+     "stereo_phase": 0.5
+    }
+   ],
+   "send": 0.25,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.0,
+   "size": 0.7,
+   "damping": 0.45
+  }
+ ],
+ "level_db": 0.0
+}

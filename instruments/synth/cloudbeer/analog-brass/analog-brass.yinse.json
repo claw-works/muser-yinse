@@ -1,0 +1,118 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "analog-brass",
+ "zh": "模拟铜管",
+ "description": "Analog brass: two saws a few cents apart under a 24 dB low-pass that opens a moment after the key goes down - the 'blat' of a horn section - and the pitch leans up into the note. Stabs and fanfares of eighties pop and funk",
+ "kind": "keys",
+ "range": [
+  36,
+  90
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "unison": {
+    "voices": 2,
+    "detune": 0.08,
+    "blend": 1.0,
+    "spread": 0.6
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.55,
+   "fine": -7,
+   "unison": {
+    "voices": 2,
+    "detune": 0.06,
+    "blend": 1.0,
+    "spread": 0.6
+   }
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 700,
+  "resonance": 0.12,
+  "drive_db": 3,
+  "keytrack": 0.5
+ },
+ "env": {
+  "amp": {
+   "attack": 0.02,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.18
+  },
+  "env2": {
+   "attack": 0.07,
+   "decay": 0.45,
+   "sustain": 0.55,
+   "release": 0.2,
+   "curve": 1
+  },
+  "env3": {
+   "attack": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.05
+  }
+ },
+ "macros": [
+  {
+   "name": "blow",
+   "value": 0.3
+  },
+  {
+   "name": "swell",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 2.4
+  },
+  {
+   "source": "env3",
+   "target": "pitch",
+   "amount": -0.35
+  },
+  {
+   "source": "blow",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  },
+  {
+   "source": "swell",
+   "target": "filter.cutoff",
+   "amount": -1.0
+  }
+ ],
+ "effects": [
+  {
+   "type": "chorus",
+   "rate_hz": 0.5,
+   "depth_ms": 3,
+   "mix": 0.2,
+   "voices": 2
+  }
+ ],
+ "voice": {
+  "polyphony": 10
+ },
+ "level_db": 1.4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "prime-organ",
+  "owner": "cloudbeer",
+  "zh": "质数风琴",
+  "family": "synth",
+  "description": "Prime organ: its pipes sound only the prime-numbered harmonics - 2, 3, 5, 7, 11, 13 … - and none of the others. Hollow and a little nasal, like an organ stop that was never built; the stops are drawn slowly, from the first primes to the ninety-seventh. Chords and slow lines",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "The primes table is the instrument."
+  },
+  "macros": {
+    "primes": "how far up the primes it goes"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

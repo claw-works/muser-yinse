@@ -1,0 +1,89 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "hollow-lead",
+ "zh": "空心主音",
+ "description": "Hollow lead: a wave of odd harmonics only - woody and hollow like a clarinet - under a soft low-pass, with breath-like vibrato. Mellow solos, new-age and game melodies. Mono",
+ "kind": "lead",
+ "range": [
+  43,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/hollow"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.25,
+   "level": 0.8,
+   "random_phase": 0.0
+  }
+ ],
+ "noise": {
+  "level": 0.012,
+  "color": "pink"
+ },
+ "filter": {
+  "model": "lp12",
+  "cutoff": 1900,
+  "resonance": 0.12,
+  "keytrack": 0.6
+ },
+ "env": {
+  "amp": {
+   "attack": 0.03,
+   "decay": 0.25,
+   "sustain": 0.85,
+   "release": 0.12
+  },
+  "env2": {
+   "attack": 0.02,
+   "decay": 0.3,
+   "sustain": 0.4,
+   "release": 0.15
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "rate": 5.0,
+   "delay": 0.3,
+   "rise": 0.5
+  }
+ ],
+ "macros": [
+  {
+   "name": "reed",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 0.14
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 0.9
+  },
+  {
+   "source": "reed",
+   "target": "osc1.position",
+   "amount": 0.5
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.9
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.04
+ },
+ "level_db": 0.0
+}

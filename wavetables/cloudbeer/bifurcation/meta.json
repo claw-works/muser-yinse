@@ -1,0 +1,19 @@
+{
+  "name": "bifurcation",
+  "owner": "cloudbeer",
+  "zh": "分岔",
+  "family": "wavetable",
+  "description": "The logistic map x → r·x·(1−x) as a spectrum: each frame takes one r and uses the numbers the map settles into as the strengths of 48 harmonics. Position 0 (r = 2.8, one value): every harmonic alike, a saw. Then two values alternate (odd and even harmonics part ways), four, eight - and past r = 3.57, chaos: a different, irregular spectrum in every frame, with the calm window at r = 3.83 on the way",
+  "frames": 12,
+  "frame": 2048,
+  "bright": "none",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Twelve frames for r = 2.8, 3.05, 3.3, 3.45, 3.5, 3.55, 3.6, 3.68, 3.76, 3.83, 3.9, 3.99: 600 iterations to settle, then 48 values as harmonic amplitudes over k^0.8."
+  }
+}

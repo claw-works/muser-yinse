@@ -1,0 +1,19 @@
+{
+  "name": "primes",
+  "owner": "cloudbeer",
+  "zh": "质数",
+  "family": "wavetable",
+  "description": "Only the fundamental and the prime-numbered harmonics (2, 3, 5, 7, 11 …), more of them frame by frame: up to the 2nd, 3rd, 5th, 7th, 13th, 23rd, 43rd, 97th. The composite harmonics (4, 6, 8, 9 …) are never there: hollow in a way no pipe or string is",
+  "frames": 8,
+  "frame": 2048,
+  "bright": "up",
+  "source": {
+    "title": "Written for muser: formulas and harmonic tables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "made": {
+    "date": "2026-12-14",
+    "notes": "Additive: harmonic k has amplitude k^-0.7 when k is 1 or a prime, 0 otherwise; eight frames."
+  }
+}

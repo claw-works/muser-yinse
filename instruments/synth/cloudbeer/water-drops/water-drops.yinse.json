@@ -1,0 +1,106 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "water-drops",
+ "zh": "水滴",
+ "description": "Water drops: a sine whose pitch leaps up into the note in a thirtieth of a second - 'bloop'. No two drops quite alike; one echo answers. Play it like a mallet instrument: melodies in a cave, dripping patterns, raindrops on a pond",
+ "kind": "bell",
+ "range": [
+  48,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.9,
+     "random_phase": 0.0
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3000,
+    "resonance": 0.3,
+    "keytrack": 0.8
+   },
+   "env": {
+    "amp": {
+     "attack": 0.001,
+     "decay": 0.22,
+     "sustain": 0.0,
+     "release": 0.15,
+     "curve": 2
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.035,
+     "sustain": 0.0,
+     "release": 0.03,
+     "curve": 1.5
+    }
+   },
+   "macros": [
+    {
+     "name": "deep",
+     "value": 0.0
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -13.0
+    },
+    {
+     "source": "random",
+     "target": "pitch",
+     "amount": 0.5
+    },
+    {
+     "source": "env2",
+     "target": "filter.cutoff",
+     "amount": -1.0
+    },
+    {
+     "source": "deep",
+     "target": "pitch",
+     "amount": -12.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.375,
+     "feedback": 0.22,
+     "mix": 0.2,
+     "tone_hz": 2500,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.15,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.4,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 10.6
+}

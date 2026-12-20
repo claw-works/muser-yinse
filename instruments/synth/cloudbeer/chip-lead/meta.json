@@ -1,0 +1,23 @@
+{
+  "name": "chip-lead",
+  "owner": "cloudbeer",
+  "zh": "芯片方波主音",
+  "family": "synth",
+  "description": "Chip lead: a bare square wave, no filter, a little vibrato after the note has been held a moment. The lead of eight-bit game music; fast arpeggios and trills suit it. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "A square (or a pulse: turn `thin`)."
+  },
+  "macros": {
+    "thin": "narrows the pulse: from a square to a nasal quarter and eighth pulse"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

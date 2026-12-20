@@ -1,0 +1,144 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "tin-birds",
+ "zh": "铁皮鸟",
+ "description": "Tin birds: hold a few keys and a flock of clockwork birds calls out of turn - every call is a sine that modulates itself, its pitch bent along a drawn curve, no two calls alike (pitch and edge are random per call). The keys you hold are where they sing. A dawn chorus for a toy shop, a strange forest, a break in a track",
+ "kind": "fx",
+ "range": [
+  60,
+  96
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "fm": 0.04,
+   "by": 1,
+   "random_phase": 0.0
+  }
+ ],
+ "env": {
+  "amp": {
+   "attack": 0.004,
+   "decay": 0.16,
+   "sustain": 0.0,
+   "release": 0.08,
+   "curve": 1.5
+  }
+ },
+ "lfo": [
+  {
+   "shape": [
+    [
+     0,
+     0.2
+    ],
+    [
+     0.25,
+     1.0
+    ],
+    [
+     0.5,
+     0.35
+    ],
+    [
+     0.8,
+     0.9
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "rate": 6.5,
+   "once": true,
+   "bipolar": false
+  },
+  {
+   "shape": "triangle",
+   "rate": 31.0
+  }
+ ],
+ "macros": [
+  {
+   "name": "tin",
+   "value": 0.3
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "pitch",
+   "amount": 7.0
+  },
+  {
+   "source": "random",
+   "target": "pitch",
+   "amount": 6.0
+  },
+  {
+   "source": "random",
+   "target": "osc1.fm",
+   "amount": 0.1
+  },
+  {
+   "source": "tin",
+   "target": "osc1.fm",
+   "amount": 0.2
+  },
+  {
+   "source": "lfo2",
+   "target": "pitch",
+   "amount": 0.4
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.fm",
+   "amount": 0.05
+  }
+ ],
+ "arp": {
+  "on": true,
+  "mode": "random",
+  "rate": 0.25,
+  "gate": 0.8,
+  "octaves": 2,
+  "steps": [
+   1,
+   0,
+   0.7,
+   0.9,
+   0,
+   0,
+   0.8,
+   0.5,
+   0,
+   1,
+   0,
+   0.6,
+   0,
+   0,
+   0.9,
+   0.4
+  ]
+ },
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.375,
+   "feedback": 0.25,
+   "mix": 0.12,
+   "tone_hz": 6000,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 8
+ },
+ "level_db": 10.5
+}

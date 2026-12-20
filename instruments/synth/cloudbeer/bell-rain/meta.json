@@ -1,0 +1,23 @@
+{
+  "name": "bell-rain",
+  "owner": "cloudbeer",
+  "zh": "钟声的雨",
+  "family": "synth",
+  "description": "Bell rain: hold a chord and its notes fall at random over three octaves as small FM bells, sixteenth notes with a long echo. Sparkle over a pad, the sound of a music box left running",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the tables sines (or nearly): frequency modulation of richer waves turns to noise quickly."
+  },
+  "macros": {
+    "metal": "brighter, harder bells"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

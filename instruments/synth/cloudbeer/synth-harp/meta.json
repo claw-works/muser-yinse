@@ -1,0 +1,23 @@
+{
+  "name": "synth-harp",
+  "owner": "cloudbeer",
+  "zh": "合成竖琴",
+  "family": "synth",
+  "description": "Synth harp: a pluck whose brightness falls away over a second, soft-edged, with an echo that answers from the other side. Glissandos, arpeggiated chords, the sparkle on top of a ballad",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Wants a table that is bright at position 1 and dull at 0."
+  },
+  "macros": {
+    "length": "lets it ring longer"
+  },
+  "made": {
+    "date": "2026-12-19",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+  }
+}

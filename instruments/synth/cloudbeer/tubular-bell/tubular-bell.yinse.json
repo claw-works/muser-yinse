@@ -1,0 +1,90 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 1,
+ "name": "tubular-bell",
+ "zh": "管钟",
+ "description": "Tubular bell: a sine driven by a sine three and a half times higher - the ratio that gives the hollow, churchy clang of a struck tube - ringing for seconds. Chimes on the downbeat, endings, carol-like melodies",
+ "kind": "bell",
+ "range": [
+  48,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.85,
+     "fm": 0.1,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.12,
+     "octave": 1,
+     "semi": 10,
+     "fine": -31.17,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 4.5,
+     "sustain": 0.0,
+     "release": 2.0,
+     "curve": 2.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 2.5,
+     "sustain": 0.0,
+     "release": 1.5,
+     "curve": 2.5
+    }
+   },
+   "macros": [
+    {
+     "name": "strike",
+     "value": 0.4
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc1.fm",
+     "amount": 0.28
+    },
+    {
+     "source": "strike",
+     "target": "osc1.fm",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.25
+    }
+   ],
+   "send": 0.3,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.0,
+   "size": 0.85,
+   "damping": 0.4
+  }
+ ],
+ "level_db": -4.5
+}

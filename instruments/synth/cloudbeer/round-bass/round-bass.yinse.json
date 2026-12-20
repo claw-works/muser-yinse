@@ -1,0 +1,97 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 2,
+ "name": "round-bass",
+ "zh": "圆润的模拟贝斯",
+ "description": "Round analog bass: three oscillators - two saws a few cents apart and a square an octave below - into a 24 dB low-pass that closes quickly after the attack. The fat mono bass of seventies funk and synth-pop. Mono with glide",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "fine": 8,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.5,
+   "octave": -1,
+   "random_phase": 0.0
+  }
+ ],
+ "filter": {
+  "model": "lp24",
+  "cutoff": 380,
+  "resonance": 0.22,
+  "drive_db": 5,
+  "keytrack": 0.35
+ },
+ "env": {
+  "amp": {
+   "attack": 0.003,
+   "decay": 0.3,
+   "sustain": 0.85,
+   "release": 0.09
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.22,
+   "sustain": 0.15,
+   "release": 0.15,
+   "curve": 2.5
+  }
+ },
+ "macros": [
+  {
+   "name": "open",
+   "value": 0.0
+  },
+  {
+   "name": "bite",
+   "value": 0.4
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.4
+  },
+  {
+   "source": "bite",
+   "target": "filter.resonance",
+   "amount": 0.45
+  },
+  {
+   "source": "open",
+   "target": "filter.cutoff",
+   "amount": 2.5
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": 1.1
+}
