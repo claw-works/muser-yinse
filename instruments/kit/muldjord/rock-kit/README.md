@@ -6,7 +6,7 @@ Rock and metal drum kit: two kick drums, snare (two strokes) and side stick, fou
 
 `"instrument": "yinse:kit/muldjord/rock-kit"` · source: MuldjordKit 3 (FreePats version 2020-10-18, the stereo mix of the DrumGizmo kit) (Lars Muldjord (DrumGizmo.org); FreePats version by roberto@zenvoid.org) · license: CC-BY-4.0
 
-Attribution required by the source: "Drum samples provided by DrumGizmo.org" in the credits of music made with it. Three of each piece's 3 to 56 hits were used; the velocity of each layer follows how much quieter that hit is than the loudest (4 velocity steps a dB). Drums are close to the recordings (kick 1.3 dB, snare 1.0 dB, toms 2 to 4 dB); the cymbals are not (hi-hats 3.5 dB, china 5 dB, crashes 5 to 9 dB): a cymbal here is some dozens of resonances and band noise. For a finished song play the library's own samples for the cymbals.
+Attribution required by the source: "Drum samples provided by DrumGizmo.org" in the credits of music made with it. Three of each piece's 3 to 56 hits were used; the velocity of each layer follows how much quieter that hit is than the loudest (4 velocity steps a dB). Drums are close to the recordings (kick 1.3 dB, snare 1.0 dB, toms 2 to 4 dB); closed hi-hat 3.5 dB. Open hi-hat 2.2 dB, china 3.0 dB, crashes 3.5 and 4.4 dB. The open hi-hat, crashes and china were measured again on 2026-12-22, band by band (shimmer, kit version 2), with `python3 scripts/cymbals.py rock-kit`; the other pieces are as first extracted.
 
 Keys this kit does not have are played by the built-in `drums.acoustic`.
 
@@ -20,12 +20,12 @@ Keys this kit does not have are played by the built-in `drums.acoustic`.
 | 41 | `tom_floor` | 落地通鼓 | 0.835, 0.921, 0.945 |
 | 42 | `closed_hat` | 闭镲 | 0.402, 0.685, 0.945 |
 | 45 | `tom_mid` | 中通鼓 | 0.724, 0.882, 0.945 |
-| 46 | `open_hat` | 开镲 | 0.535, 0.819, 0.945 |
+| 46 | `open_hat` | 开镲 | 0.54, 0.82, 0.94 |
 | 48 | `tom_mid_high` | 中高通鼓 | 0.803, 0.874, 0.945 |
-| 49 | `crash` | 吊镲（左） | 0.378, 0.717, 0.945 |
+| 49 | `crash` | 吊镲（左） | 0.38, 0.72, 0.94 |
 | 50 | `tom_high` | 高通鼓 | 0.685, 0.756, 0.945 |
 | 51 | `ride` | 叮叮镲 | 0.717, 0.843, 0.945 |
-| 52 | `china` | 中国镲 | 0.646, 0.898, 0.945 |
+| 52 | `china` | 中国镲 | 0.65, 0.9, 0.94 |
 | 53 | `ride_bell` | 叮叮镲钟面 | 0.827, 0.866, 0.945 |
-| 57 | `crash2` | 吊镲（右） | 0.488, 0.803, 0.945 |
+| 57 | `crash2` | 吊镲（右） | 0.49, 0.8, 0.94 |
 | 59 | `ride2` | 叮叮镲（右） | 0.661, 0.913, 0.945 |

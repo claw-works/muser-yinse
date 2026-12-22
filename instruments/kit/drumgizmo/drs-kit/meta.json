@@ -11,12 +11,12 @@
     "license": "CC-BY-4.0"
   },
   "extracted": {
-    "muser": "0.9.0-dev",
-    "date": "2026-12-18",
-    "recordings": 153,
-    "compare_db": 4.95,
-    "kit_version": 1,
+    "muser": "0.10.2-dev",
+    "date": "2026-12-22",
+    "recordings": 136,
+    "compare_db": 4.21,
+    "kit_version": 2,
     "command": "python3 scripts/sfzlib.py drs-kit  # muser yinse extract --kit",
-    "notes": "Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its stereo mix of the microphones. Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."
+    "notes": "Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its stereo mix of the microphones (panned as the library pans them, bleed off as it is by default). Open hi-hats and crashes are measured band by band (shimmer, kit version 2). Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."
   }
 }

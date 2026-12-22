@@ -158,7 +158,7 @@ muser yinse compare my-kit.yinse.json ~/recordings/my-kit
 `--fallback drums.acoustic`: keys the kit lacks are played by a built-in kit. `--from sfz:… --keys 35-84 --velocities 0.2,0.6,0.95 --hold 6`: let muser hit an SFZ kit.
 Mind that `--from` plays short notes and the sampler fades the sound after the key is released: **pieces that ring long (cymbals, gongs) must be extracted from the sample files**, or they last one second.
 
-Drums and short percussion come out close (1-3 dB); cymbals and gongs are a few dozen resonances plus band noise, 4-9 dB off.
+Drums and short percussion come out close (1-3 dB). Open hi-hats, crashes, chinas and splashes (by name; `"shimmer": true / false` for a piece in `kit.json` decides otherwise) are measured band by band and follow the recording's level from moment to moment, 2-6 dB off; rides and gongs are a few dozen resonances plus band noise, 4-9 dB off.
 Sounds that are not one hit (rolls, shakes, scrapes, crescendos, bowed) cannot be done: leave them to `--fallback`, or play them as repeated hits.
 
 ## Checking: compare

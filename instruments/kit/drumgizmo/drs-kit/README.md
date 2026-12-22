@@ -6,7 +6,7 @@ Rock drum kit (DRSKit): 35 pieces, one stroke per key, on the library's own keys
 
 `"instrument": "yinse:kit/drumgizmo/drs-kit"` · source: DRSKit v1.0 (SFZ, Stereo/DrumGizmo DRSKit.sfz, commit b014489) (the DrumGizmo team and Jes Eiler (DRSDrums)) · license: CC-BY-4.0
 
-Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its stereo mix of the microphones. Credit: "DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0".
+Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys, its stereo mix of the microphones (panned as the library pans them, bleed off as it is by default). Open hi-hats and crashes are measured band by band (shimmer, kit version 2). Credit: "DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0".
 
 | key | piece | 中文 | velocity layers |
 |---|---|---|---|
@@ -14,15 +14,15 @@ Keys and levels follow the library's SFZ (DrumGizmo DRSKit.sfz): the first round
 | 36 | `kdrum_with_contact` | Kdrum_with_contact | 0.25, 0.58, 0.92 |
 | 37 | `snare_rim` | Snare_rim | 0.3, 0.5, 0.9 |
 | 38 | `snare` | Snare | 0.19, 0.56, 0.94 |
-| 40 | `snare_rest` | Snare_rest | 0.37, 0.63, 0.9 |
-| 41 | `tom3` | Tom3 | 0.25, 0.58, 0.92 |
+| 40 | `snare_rest` | Snare_rest | 0.37, 0.63, 0.88 |
+| 41 | `tom3` | Tom3 | 0.09, 0.58, 0.92 |
 | 42 | `hihat_closed_shank` | Hihat_closed_shank | 0.3, 0.5, 0.9 |
 | 43 | `tom2` | Tom2 | 0.25, 0.58, 0.92 |
 | 44 | `hihat_foot` | Hihat_foot | 0.3, 0.5, 0.9 |
 | 46 | `hihat_semi_open` | Hihat_semi_open | 0.3, 0.5, 0.9 |
 | 47 | `tom1` | Tom1 | 0.25, 0.58, 0.92 |
 | 49 | `crash_left_shank` | Crash_left_shank | 0.37, 0.63, 0.88 |
-| 51 | `ride_tip` | Ride_tip | 0.3, 0.63, 0.9 |
+| 51 | `ride_tip` | Ride_tip | 0.3, 0.5, 0.9 |
 | 53 | `ride_shank_bell` | Ride_shank_bell | 0.3, 0.5, 0.9 |
 | 54 | `crash_left_tip` | Crash_left_tip | 0.3, 0.5, 0.9 |
 | 55 | `crash_right_tip` | Crash_right_tip | 0.3, 0.5, 0.9 |

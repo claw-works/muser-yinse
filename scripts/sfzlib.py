@@ -11,7 +11,7 @@
   - 敲、拨的 ampeg_release 不超过 2 秒就 `--release` 它；
   - `shift`：SFZ 把采样放在比实际低几个八度的键上（靠它自己的"八度"控制器挪回来）时，这里放回实际的音高（量谐波定的，不信文件名），写在 meta 里；
   - CC 条件按默认值判断（<control> 的 set_ccN，没写的是 0）；`cc`：替库定几个 CC 的默认值（选话筒之类）；
-  - 套件（KITS）：`auto` 自动取键和名字；`cc_defaults` CC 条件按默认值判断而不是一律不要；`mics_on` 把当门用的话筒音量 CC 全开；
+  - 套件（KITS）：`auto` 自动取键和名字；`cc_defaults` CC 条件按默认值判断而不是一律不要；`mics_on` 把当门用的话筒音量 CC 全开；`hdcc` 门照 set_hdccN 的默认值开关（DRSKit：串音默认关着，用 `mics_on` 会把它们全打开）；`pans` 照库里的声像摆各路单声道的话筒；`switches` 只要键位开关默认的那种打法；`hat_chokes` 合上的踩镲掐断每一个开着的；
     `mix` 同一下的几路话筒加在一起；`aria_labels` 用 master_label / group_label 当名字；`strip` 名字里去掉的部分（正则）；`rename` {键: 名字}。
 Freesound 的录音（scripts 外的 local/fs.py 下载、local/fs_sfz.py 按量出的音高写成 SFZ，放在 $SAMPLES/freesound 下）也走这里，每条的 url 是 Freesound 的页面。"""
 import datetime, json, os, re, shutil, subprocess, sys, tempfile, warnings
@@ -327,102 +327,102 @@ LIBS = {
         en="Melodica (a Hohner)", zh="口风琴（Hohner）",
         title="melodica (Freesound pack 1425)", url="https://freesound.org/people/fese/packs/1425/", author="fese (Freesound)", license="CC-BY-4.0",
         note=" Four notes per octave C4-C6 (C E G Bb), one dynamic; the rest muser's. The file names are an octave below the sound and use the German b (B flat). Credit: \"Melodica by fese (freesound.org), CC BY 4.0\"."),
-    "choir-soprano-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_ah.sfz", mode="held", opts=["--poly"],
+    "choir-soprano-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_ah.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, soprano section, singing \"ah\"", zh="合唱：女高音声部，唱\"ah\"（啊）",
                      title="epic-choir v1.0 (S_ah.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-soprano-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_oh.sfz", mode="held", opts=["--poly"],
+    "choir-soprano-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_oh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, soprano section, singing \"oh\"", zh="合唱：女高音声部，唱\"oh\"（哦）",
                      title="epic-choir v1.0 (S_oh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-soprano-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_oo.sfz", mode="held", opts=["--poly"],
+    "choir-soprano-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_oo.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, soprano section, singing \"oo\"", zh="合唱：女高音声部，唱\"oo\"（乌）",
                      title="epic-choir v1.0 (S_oo.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-soprano-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_ee.sfz", mode="held", opts=["--poly"],
+    "choir-soprano-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_ee.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, soprano section, singing \"ee\"", zh="合唱：女高音声部，唱\"ee\"（衣）",
                      title="epic-choir v1.0 (S_ee.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-soprano-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_eh.sfz", mode="held", opts=["--poly"],
+    "choir-soprano-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="S_eh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, soprano section, singing \"eh\"", zh="合唱：女高音声部，唱\"eh\"（诶）",
                      title="epic-choir v1.0 (S_eh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-alto-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_ah.sfz", mode="held", opts=["--poly"],
+    "choir-alto-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_ah.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, alto section, singing \"ah\"", zh="合唱：女低音声部，唱\"ah\"（啊）",
                      title="epic-choir v1.0 (A_ah.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-alto-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_oh.sfz", mode="held", opts=["--poly"],
+    "choir-alto-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_oh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, alto section, singing \"oh\"", zh="合唱：女低音声部，唱\"oh\"（哦）",
                      title="epic-choir v1.0 (A_oh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-alto-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_oo.sfz", mode="held", opts=["--poly"],
+    "choir-alto-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_oo.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, alto section, singing \"oo\"", zh="合唱：女低音声部，唱\"oo\"（乌）",
                      title="epic-choir v1.0 (A_oo.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-alto-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_ee.sfz", mode="held", opts=["--poly"],
+    "choir-alto-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_ee.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, alto section, singing \"ee\"", zh="合唱：女低音声部，唱\"ee\"（衣）",
                      title="epic-choir v1.0 (A_ee.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-alto-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_eh.sfz", mode="held", opts=["--poly"],
+    "choir-alto-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="A_eh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, alto section, singing \"eh\"", zh="合唱：女低音声部，唱\"eh\"（诶）",
                      title="epic-choir v1.0 (A_eh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-tenor-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_ah.sfz", mode="held", opts=["--poly"],
+    "choir-tenor-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_ah.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, tenor section, singing \"ah\"", zh="合唱：男高音声部，唱\"ah\"（啊）",
                      title="epic-choir v1.0 (T_ah.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-tenor-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_oh.sfz", mode="held", opts=["--poly"],
+    "choir-tenor-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_oh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, tenor section, singing \"oh\"", zh="合唱：男高音声部，唱\"oh\"（哦）",
                      title="epic-choir v1.0 (T_oh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-tenor-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_oo.sfz", mode="held", opts=["--poly"],
+    "choir-tenor-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_oo.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, tenor section, singing \"oo\"", zh="合唱：男高音声部，唱\"oo\"（乌）",
                      title="epic-choir v1.0 (T_oo.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-tenor-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_ee.sfz", mode="held", opts=["--poly"],
+    "choir-tenor-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_ee.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, tenor section, singing \"ee\"", zh="合唱：男高音声部，唱\"ee\"（衣）",
                      title="epic-choir v1.0 (T_ee.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-tenor-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_eh.sfz", mode="held", opts=["--poly"],
+    "choir-tenor-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="T_eh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, tenor section, singing \"eh\"", zh="合唱：男高音声部，唱\"eh\"（诶）",
                      title="epic-choir v1.0 (T_eh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-bass-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_ah.sfz", mode="held", opts=["--poly"],
+    "choir-bass-ah": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_ah.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, bass section, singing \"ah\"", zh="合唱：男低音声部，唱\"ah\"（啊）",
                      title="epic-choir v1.0 (B_ah.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-bass-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_oh.sfz", mode="held", opts=["--poly"],
+    "choir-bass-oh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_oh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, bass section, singing \"oh\"", zh="合唱：男低音声部，唱\"oh\"（哦）",
                      title="epic-choir v1.0 (B_oh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-bass-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_oo.sfz", mode="held", opts=["--poly"],
+    "choir-bass-oo": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_oo.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, bass section, singing \"oo\"", zh="合唱：男低音声部，唱\"oo\"（乌）",
                      title="epic-choir v1.0 (B_oo.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-bass-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_ee.sfz", mode="held", opts=["--poly"],
+    "choir-bass-ee": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_ee.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, bass section, singing \"ee\"", zh="合唱：男低音声部，唱\"ee\"（衣）",
                      title="epic-choir v1.0 (B_ee.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
                      note=" Every sample is 3-10 real singers of the VocalSet dataset, each placed in a simulated hall and summed (a section, not one voice copied); one sample per whole tone, the library repitched them by up to 1 semitone. Three dynamics (p, mf, f; the library crossfades them on CC1, here they are velocity layers). Wordless vowels only. Credit: \"Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513, epic-choir by thepok\"."),
-    "choir-bass-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_eh.sfz", mode="held", opts=["--poly"],
+    "choir-bass-eh": dict(fam="blow", owner="thepok", dir="epic-choir", sfz="B_eh.sfz", mode="held", opts=["--ensemble", "5"],
                      en="Choir, bass section, singing \"eh\"", zh="合唱：男低音声部，唱\"eh\"（诶）",
                      title="epic-choir v1.0 (B_eh.sfz, commit 38df98f)", url="https://github.com/thepok/epic-choir",
                      author="thepok (epic-choir), from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018, https://doi.org/10.5281/zenodo.1442513)", license="CC-BY-4.0",
@@ -489,6 +489,7 @@ def regions(sfz, base):
         if cur == "region":
             r = {**ctx["global"], **ctx["master"], **ctx["group"], **ops}
             r["_cc"] = {int(k[6:]): float(v) for k, v in ctx["control"].items() if k.startswith("set_cc") and k[6:].isdigit()}
+            r["_hdcc"] = {int(k[8:]): float(v) for k, v in ctx["control"].items() if k.startswith("set_hdcc") and k[8:].isdigit()}   # 0 … 1 的写法
             if r.get("sample", "").startswith("*"): continue
             r["_path"] = ci_path(os.path.normpath(os.path.join(base, (ctx["control"].get("default_path", "") + r["sample"]).replace("\\", "/").lstrip("/")))); 
             if not os.path.exists(r["_path"]):                                # 改过目录的版本（Floe 的竖琴：default_path 没跟着改）：采样直接在 base 下
@@ -504,9 +505,28 @@ def cc_ok(r, over=None):
     for k, v in r.items():
         m = re.fullmatch(r"(lo|hi)cc(\d+)", k)
         if not m or m[2] == "1": continue
-        x = {**r["_cc"], **(over or {})}.get(int(m[2]), 0)
+        x = {**r["_cc"], **{n: 127 * y for n, y in r["_hdcc"].items()}, **(over or {})}.get(int(m[2]), 0) if r.get("_use_hdcc") else {**r["_cc"], **(over or {})}.get(int(m[2]), 0)
         if (m[1] == "lo" and x < float(v)) or (m[1] == "hi" and x > float(v)): return False
     return True
+
+
+def switched_off(r):
+    """键位开关（keyswitch）停在默认的那个键时，这个 region 不响：同一个键上的另一种打法（DRSKit 的细棒），不能和默认的叠在一起。"""
+    if "sw_default" not in r: return False
+    x = keynum(r["sw_default"])
+    if "sw_last" in r and keynum(r["sw_last"]) != x: return True
+    return ("sw_lolast" in r and x < keynum(r["sw_lolast"])) or ("sw_hilast" in r and x > keynum(r["sw_hilast"]))
+
+
+def pan_of(r):
+    """这个 region 默认摆在哪儿（-1 左 … 1 右）：`pan` 加上各个 CC（在默认值上）推的 `pan_onccN`；曲线 1 是 -1 … 1，别的当 0 … 1。"""
+    p = float(r.get("pan", 0))
+    for k, v in r.items():
+        m = re.fullmatch(r"pan_(?:on)?cc(\d+)", k)
+        if not m: continue
+        n = int(m[1]); x = r["_hdcc"].get(n, r["_cc"].get(n, 0) / 127)
+        p += float(v) * (2 * x - 1 if r.get("pan_curvecc%d" % n) == "1" else x)
+    return max(-1.0, min(1.0, p / 100))
 
 
 def layered(spec, sfz, edges):
@@ -656,11 +676,11 @@ KITS = {
         en="Oversized hi-hat made of two ride cymbals (The Hat With The Phat)", zh="巨型踩镲（两片叮叮镲做的）",
         title="The Hat With The Phat (SFZ, 02-basic.sfz, commit afa76f2)", url="https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat", **KAR,
         note=" Its strokes on the library's own keys; all microphones mixed."),
-    "drs-kit": dict(owner="drumgizmo", dir="DrumGizmo.DRSKit", sfz="DrumGizmo/DRSKit/Stereo/DrumGizmo DRSKit.sfz", base="DrumGizmo/DRSKit/Stereo", auto=True, cc_defaults=True, mix=True, aria_labels=True, mics_on=True,
+    "drs-kit": dict(owner="drumgizmo", dir="DrumGizmo.DRSKit", sfz="DrumGizmo/DRSKit/Stereo/DrumGizmo DRSKit.sfz", base="DrumGizmo/DRSKit/Stereo", auto=True, cc_defaults=True, mix=True, aria_labels=True, hdcc=True, pans=True, switches=True, hat_chokes=True,
         en="Rock drum kit (DRSKit)", zh="摇滚鼓组（DRSKit）",
         title="DRSKit v1.0 (SFZ, Stereo/DrumGizmo DRSKit.sfz, commit b014489)", url="https://github.com/sfzinstruments/DrumGizmo.DRSKit",
         author="the DrumGizmo team and Jes Eiler (DRSDrums)", license="CC-BY-4.0",
-        note=" On the library's own keys, its stereo mix of the microphones. Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."),
+        note=" On the library's own keys, its stereo mix of the microphones (panned as the library pans them, bleed off as it is by default). Open hi-hats and crashes are measured band by band (shimmer, kit version 2). Credit: \"DRSKit by the DrumGizmo team and Jes Eiler (DRSDrums), CC BY 4.0\"."),
     "naked-drums": dict(owner="wilkinsonaudio", dir="WilkinsonAudio.NakedDrums", sfz="Wilkinson Audio/Naked Drums/Stereo/Naked Drums.sfz", base="Wilkinson Audio/Naked Drums/Stereo", auto=True, cc_defaults=True, mix=True, aria_labels=True, mics_on=True,
         en="Drum kit (Naked Drums)", zh="鼓组（Naked Drums）",
         title="Naked Drums (SFZ by kinwie, Stereo/Naked Drums.sfz, commit 407732a)", url="https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums",
@@ -791,8 +811,9 @@ def kit_skip(r, spec=None):
     spec 有 cc_defaults 时：CC 条件按默认值判断（cc_ok，话筒音量、踏板之类的 CC 都在默认位置时响的就要），不是一律不要。"""
     if r.get("trigger") in ("release", "release_key") or int(r.get("seq_position", 1)) != 1 or float(r.get("lorand", 0)) > 0: return True
     if r.get("loop_mode", "") in ("loop_continuous", "loop_sustain"): return True
+    if spec and spec.get("switches") and switched_off(r): return True
     if spec and spec.get("cc_defaults"):
-        over = dict(spec.get("cc") or {})
+        over = dict(spec.get("cc") or {}); r["_use_hdcc"] = bool(spec.get("hdcc"))
         if spec.get("mics_on"):                                               # 话筒音量 CC 当门用的库（locc=1：音量大于 0 才响），GUI 才把它们推上去：这里全开
             over.update({int(k[4:]): 127 for k, v in r.items() if re.fullmatch(r"locc\d+", k) and float(v) <= 1 and k != "locc1" and int(k[4:]) not in over})
         return any(k.startswith(("on_locc", "on_hicc")) for k in r) or not cc_ok(r, over)
@@ -861,10 +882,15 @@ def build_kit(name):
                 vt = float(r.get("amp_veltrack", 100)) / 100
                 g = float(r.get("volume", 0)) + 20 * np.log10(1 - vt + vt * at * at)
                 y = load_any(r["_path"], int(r.get("offset", 0)))[: 10 * 48000] * 10 ** (g / 20)
+                if spec.get("pans"): a = (pan_of(r) + 1) * np.pi / 4; y = y * [2 ** 0.5 * np.cos(a), 2 ** 0.5 * np.sin(a)]   # 单声道的话筒照库里的声像摆
                 if len(y) > len(x): x = np.r_[x, np.zeros((len(y) - len(x), 2))]
                 x[: len(y)] += y
             items.append((k, piece, at, x))
         pieces[piece] = dict(key=k, zh=zh)
+    if spec.get("hat_chokes"):                                                # 合上的踩镲掐断所有开着的（不只是 46 键那一个）
+        opened = [p["key"] for n, p in pieces.items() if "hat" in n and "open" in n]
+        for n, p in pieces.items():
+            if "hat" in n and re.search(r"closed|foot", n): p["chokes"] = opened
     top = max(np.abs(x).max() for *_, x in items)
     items = [it for it in items if np.abs(it[3]).max() > top * 1e-3]   # 低于最响 60 dB 的力度层（veltrack 把最轻一层压没了）不要
     for k, piece, at, x in items: wavfile.write(os.path.join(work, "%d_%s_v%.2f.wav" % (k, piece, at)), 48000, (x / top * 0.9).astype(np.float32))

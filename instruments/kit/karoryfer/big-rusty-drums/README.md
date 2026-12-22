@@ -6,7 +6,7 @@ Drum kit (Big Rusty Drums): 20 pieces, one stroke per key, on the library's own 
 
 `"instrument": "yinse:kit/karoryfer/big-rusty-drums"` · source: Big Rusty Drums (SFZ, 02-basic.sfz, commit f07ce00) (Karoryfer Samples (D. Smolken)) · license: CC0-1.0
 
-Keys and levels follow the library's SFZ (02-basic.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys; all microphones mixed as the library plays them by default.
+Keys and levels follow the library's SFZ (02-basic.sfz): the first round robin of every key and velocity layer; its `volume` and velocity squared applied, each sample entered at the middle of its velocity layer; at most the first 10 s of a sample. On the library's own keys; all microphones mixed as the library plays them by default. The open hi-hat, crashes and china were measured again on 2026-12-22, band by band (shimmer, kit version 2), with `python3 scripts/cymbals.py big-rusty-drums`; the other pieces are as first extracted.
 
 | key | piece | 中文 | velocity layers |
 |---|---|---|---|

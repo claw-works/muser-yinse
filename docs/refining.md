@@ -130,6 +130,8 @@ What came up making VSCO, by what was heard. Most are fixed in the extractor and
 | A double stop sounds like one note | Both notes start their vibrato together at the same rate and fuse | Notes sounding together each have their own vibrato |
 | Short notes have no vibrato, a dead level | A fixed "wait, then fade in" vibrato; the recordings vibrate from the first instant | How the vibrato begins is measured |
 | A click at a note change | A note starting over the tail of the last one switched its stereo split and level at once | Moved over tens of milliseconds |
+| A cymbal hisses, knocks like iron at the start, has no rattle or shimmer after it | A few dozen decaying sines all at full level from the first instant, the rest smooth noise. A real crash swells for 50-150 ms after the stroke; the two hi-hat cymbals keep hitting each other | Measured band by band: the level follows the recording, noise first, partials rising out of it (`shimmer`) |
+| A whole kit is mono; a stroke sounds doubled | The library's pans and keyswitches were not read | `pans`, `switches` in `scripts/sfzlib.py` |
 | A cymbal lasts one second | `--from` played a short note and the sampler faded it | Extract from the sample files |
 | Staccato and dead notes very quiet, or ringing | Very short sounds are a few frames long and the decay is measured badly | After extracting, check against the recordings: correct the level, shorten the tail |
 
@@ -170,5 +172,5 @@ Taking a note apart helps too: the pitched part (what repeats every period) and 
 
 - What is particular to one sample: how its first stroke was played, the odd attack of one note. What is extracted is the rule (the median over the instrument), not each sample.
 - Timbres that were not recorded (harmonics, mutes other than those sampled); a true shift-of-position slide; key-release sounds.
-- The timbre of cymbals and gongs (4-9 dB).
+- The timbre of rides and gongs (4-9 dB).
 - Tremolo and sections read high frame by frame (random fluctuation does not line up): only listening tells.

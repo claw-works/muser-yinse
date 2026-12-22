@@ -562,7 +562,7 @@
         0.81,
         1.0
       ],
-      "kb": 96
+      "kb": 94
     },
     {
       "spec": "yinse:blow/thepok/choir-alto-ee",
@@ -584,7 +584,7 @@
         0.81,
         1.0
       ],
-      "kb": 82
+      "kb": 81
     },
     {
       "spec": "yinse:blow/thepok/choir-alto-eh",
@@ -606,7 +606,7 @@
         0.81,
         1.0
       ],
-      "kb": 96
+      "kb": 95
     },
     {
       "spec": "yinse:blow/thepok/choir-alto-oh",
@@ -628,7 +628,7 @@
         0.81,
         1.0
       ],
-      "kb": 93
+      "kb": 91
     },
     {
       "spec": "yinse:blow/thepok/choir-alto-oo",
@@ -650,7 +650,7 @@
         0.81,
         1.0
       ],
-      "kb": 75
+      "kb": 74
     },
     {
       "spec": "yinse:blow/thepok/choir-bass-ah",
@@ -672,7 +672,7 @@
         0.81,
         1.0
       ],
-      "kb": 131
+      "kb": 129
     },
     {
       "spec": "yinse:blow/thepok/choir-bass-ee",
@@ -716,7 +716,7 @@
         0.81,
         1.0
       ],
-      "kb": 133
+      "kb": 130
     },
     {
       "spec": "yinse:blow/thepok/choir-bass-oh",
@@ -738,7 +738,7 @@
         0.81,
         1.0
       ],
-      "kb": 122
+      "kb": 121
     },
     {
       "spec": "yinse:blow/thepok/choir-bass-oo",
@@ -760,7 +760,7 @@
         0.81,
         1.0
       ],
-      "kb": 124
+      "kb": 122
     },
     {
       "spec": "yinse:blow/thepok/choir-soprano-ah",
@@ -782,7 +782,7 @@
         0.81,
         1.0
       ],
-      "kb": 88
+      "kb": 87
     },
     {
       "spec": "yinse:blow/thepok/choir-soprano-ee",
@@ -804,7 +804,7 @@
         0.81,
         1.0
       ],
-      "kb": 80
+      "kb": 79
     },
     {
       "spec": "yinse:blow/thepok/choir-soprano-eh",
@@ -826,7 +826,7 @@
         0.81,
         1.0
       ],
-      "kb": 89
+      "kb": 88
     },
     {
       "spec": "yinse:blow/thepok/choir-soprano-oh",
@@ -848,7 +848,7 @@
         0.81,
         1.0
       ],
-      "kb": 82
+      "kb": 81
     },
     {
       "spec": "yinse:blow/thepok/choir-soprano-oo",
@@ -870,7 +870,7 @@
         0.81,
         1.0
       ],
-      "kb": 75
+      "kb": 74
     },
     {
       "spec": "yinse:blow/thepok/choir-tenor-ah",
@@ -892,7 +892,7 @@
         0.81,
         1.0
       ],
-      "kb": 123
+      "kb": 122
     },
     {
       "spec": "yinse:blow/thepok/choir-tenor-ee",
@@ -914,7 +914,7 @@
         0.81,
         1.0
       ],
-      "kb": 125
+      "kb": 123
     },
     {
       "spec": "yinse:blow/thepok/choir-tenor-eh",
@@ -936,7 +936,7 @@
         0.81,
         1.0
       ],
-      "kb": 126
+      "kb": 125
     },
     {
       "spec": "yinse:blow/thepok/choir-tenor-oh",
@@ -958,7 +958,7 @@
         0.81,
         1.0
       ],
-      "kb": 115
+      "kb": 114
     },
     {
       "spec": "yinse:blow/thepok/choir-tenor-oo",
@@ -980,7 +980,7 @@
         0.81,
         1.0
       ],
-      "kb": 118
+      "kb": 116
     },
     {
       "spec": "yinse:blow/triyop/low-whistle",
@@ -3662,7 +3662,7 @@
           "Tom3_whisker"
         ]
       ],
-      "kb": 244
+      "kb": 1100
     },
     {
       "spec": "yinse:kit/freepats/world-percussion",
@@ -4005,7 +4005,7 @@
           "hi-hat foot splash"
         ]
       ],
-      "kb": 119
+      "kb": 338
     },
     {
       "spec": "yinse:kit/karoryfer/bobobo",
@@ -5176,7 +5176,7 @@
           "叮叮镲（右）"
         ]
       ],
-      "kb": 111
+      "kb": 457
     },
     {
       "spec": "yinse:kit/musescore/marching-bass-line",

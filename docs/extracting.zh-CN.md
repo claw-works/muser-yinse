@@ -155,7 +155,7 @@ muser yinse compare my-kit.yinse.json ~/recordings/my-kit
 `--fallback drums.acoustic`：这一套没有的键由内置的鼓组来敲。`--from sfz:… --keys 35-84 --velocities 0.2,0.6,0.95 --hold 6`：让 muser 自己敲一个 SFZ 鼓组。
 注意 `--from` 敲的是短音，采样器松键以后会把声音收掉：**余音长的（镲、锣）要直接用采样文件提取**，不然提取出来只有一秒。
 
-鼓和短的打击乐提取出来很接近（1–3 dB）；镲、锣是几十个共振加分频带的噪声，差 4–9 dB。
+鼓和短的打击乐很接近（1–3 dB）。开镲、吊镲、中国镲、水镲（看名字认；`kit.json` 里给一件写 `"shimmer": true / false` 说了算）按频带量，音量时时刻刻跟着录音走，差 2–6 dB；叮叮镲、锣还是几十个共振加分频带的噪声，差 4–9 dB。
 不是"一下"的声音（滚奏、摇、刮、渐强、弓拉的）做不了：不要收，留给 `--fallback`，或者演奏时用单击连打。
 
 ## 检查：compare
