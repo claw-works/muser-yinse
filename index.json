@@ -10031,7 +10031,7 @@
       "owner": "cloudbeer",
       "name": "bel-canto-altos",
       "zh": "美声合唱：女低音",
-      "description": "The altos of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. The warm middle, under the sopranos.",
+      "description": "The altos of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. The warm middle, under the sopranos.",
       "license": "Apache-2.0",
       "range": [
         53,
@@ -10041,10 +10041,10 @@
       "kind": "pad",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
@@ -10053,14 +10053,14 @@
         null,
         null
       ],
-      "kb": 31
+      "kb": 25
     },
     {
       "spec": "yinse:synth/cloudbeer/bel-canto-basses",
       "owner": "cloudbeer",
       "name": "bel-canto-basses",
       "zh": "美声合唱：男低音",
-      "description": "The basses of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.",
+      "description": "The basses of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.",
       "license": "Apache-2.0",
       "range": [
         38,
@@ -10070,10 +10070,10 @@
       "kind": "pad",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
@@ -10082,14 +10082,14 @@
         null,
         null
       ],
-      "kb": 31
+      "kb": 25
     },
     {
       "spec": "yinse:synth/cloudbeer/bel-canto-man",
       "owner": "cloudbeer",
       "name": "bel-canto-man",
       "zh": "美声男声独唱",
-      "description": "A tenor singing bel canto on \"ah\" (or, with `vowel`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Strongest from C4 to A4. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
+      "description": "A tenor singing bel canto on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Strongest from C4 to A4. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
       "license": "Apache-2.0",
       "range": [
         45,
@@ -10099,23 +10099,23 @@
       "kind": "lead",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
         null
       ],
-      "kb": 8
+      "kb": 7
     },
     {
       "spec": "yinse:synth/cloudbeer/bel-canto-sopranos",
       "owner": "cloudbeer",
       "name": "bel-canto-sopranos",
       "zh": "美声合唱：女高音",
-      "description": "The sopranos of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. The top line of a mixed choir, or both upper parts of a women's choir.",
+      "description": "The sopranos of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. The top line of a mixed choir, or both upper parts of a women's choir.",
       "license": "Apache-2.0",
       "range": [
         60,
@@ -10125,10 +10125,10 @@
       "kind": "pad",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
@@ -10137,14 +10137,14 @@
         null,
         null
       ],
-      "kb": 31
+      "kb": 25
     },
     {
       "spec": "yinse:synth/cloudbeer/bel-canto-tenors",
       "owner": "cloudbeer",
       "name": "bel-canto-tenors",
       "zh": "美声合唱：男高音",
-      "description": "The tenors of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. They shine from E4 up.",
+      "description": "The tenors of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. They shine from E4 up.",
       "license": "Apache-2.0",
       "range": [
         48,
@@ -10154,10 +10154,10 @@
       "kind": "pad",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
@@ -10166,14 +10166,14 @@
         null,
         null
       ],
-      "kb": 31
+      "kb": 25
     },
     {
       "spec": "yinse:synth/cloudbeer/bel-canto-woman",
       "owner": "cloudbeer",
       "name": "bel-canto-woman",
       "zh": "美声女声独唱",
-      "description": "A woman singing bel canto on \"ah\" (or, with `vowel`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Above F5 the vowel fades, as it does in every soprano. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
+      "description": "A woman singing bel canto on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Above F5 the vowel fades, as it does in every soprano. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
       "license": "Apache-2.0",
       "range": [
         57,
@@ -10183,16 +10183,16 @@
       "kind": "lead",
       "tables": [],
       "macros": [
-        "vowel",
+        "open",
+        "front",
         "opera",
-        "breath",
-        "vibrato"
+        "breath"
       ],
       "swap": "tight",
       "layers": [
         null
       ],
-      "kb": 8
+      "kb": 7
     },
     {
       "spec": "yinse:synth/cloudbeer/bell-pad",

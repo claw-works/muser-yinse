@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""美声的人声（默认唱"啊"，`vowel` 换元音）：独唱两件（女、男），合唱四件（女高、女低、男高、男低）。全是振荡器，没有采样，Apache-2.0。文件是 "version": 3。
+"""美声的人声（默认唱"啊"，`open` 和 `front` 换元音）：独唱两件（女、男），合唱四件（女高、女低、男高、男低）。全是振荡器，没有采样，Apache-2.0。文件是 "version": 3。
 一个人 = 声带（锯齿波，加一点气）→ 用力大小（低通）→ 口腔（五个串联的低通，每个的共振是一个共振峰，频率不跟着音高走）→ 歌手共振峰（3 千赫上下提一把）。
-`vowel` 是一条路：0 乌 · 0.25 哦 · 0.5 啊 · 0.75 诶 · 1 衣，五套共振峰，中间连着过去（每个共振峰是旋钮的一条四次曲线，由几条调制加起来）；各元音的响度按共振峰算出来补平。
+元音是两个动作：`open` 嘴张多大（管第一共振峰）、`front` 舌头多靠前（管第二共振峰）。两个都是直线，所以哪个元音到哪个元音都走直路，中间不会冒出别的元音
+（试过一个旋钮排成乌哦啊诶衣一条路：从哦到诶要绕过啊，听着像哇音踏板）。各元音的响度按共振峰算出来补平。揉音的深浅用每件合成器都有的 `motion`（-1 是直声）。
 `opera` 从平常的嗓子拧到美声：共振峰挪过去、上面三个挤到一起、那一把提起来。一个声部是四个人：嗓子大小、揉音快慢、开口早晚、音准、站的位置都不一样。
 
   uv run python scripts/voices.py                    写出全部（音量用 scripts/classics.levels.json 里量好的）
@@ -22,25 +23,13 @@ LOWER = lambda f, by: ([round(x * by) for x in f[0]], f[1])
 OPERA = {"woman": ([780, 1180, 2850, 3250, 3800], [100, 110, 85, 95, 140]), "man": ([600, 1000, 2500, 2850, 3250], [75, 85, 75, 80, 110]),
          "soprano": ([780, 1180, 2850, 3250, 3800], [170, 150, 85, 95, 140]), "alto": ([700, 1100, 2700, 3100, 3650], [120, 120, 90, 100, 140]),
          "tenor": ([600, 1000, 2500, 2850, 3250], [75, 85, 75, 80, 110]), "bass": ([560, 930, 2350, 2700, 3050], [75, 85, 80, 85, 120])}
-# 美声的五个元音（乌 哦 啊 诶 衣）的头三个共振峰；"啊"用 OPERA 里的
-VOWEL = {"woman": ([390, 540, None, 540, 350], [750, 880, None, 1950, 2350], [2800, 2820, None, 2900, 3000]), "alto": ([360, 500, None, 500, 325], [710, 830, None, 1880, 2200], [2650, 2670, None, 2750, 2850]),
-         "man": ([320, 460, None, 450, 295], [680, 800, None, 1650, 2050], [2420, 2450, None, 2550, 2650]), "bass": ([300, 430, None, 420, 275], [640, 750, None, 1580, 1900], [2280, 2310, None, 2400, 2500])}
-MACROS = {"vowel": "the vowel, all the way round the mouth: 0 oo, 0.25 oh, 0.5 ah, 0.75 eh, 1 ee, gliding in between: automate it to open a held chord from oo to ah",
-          "opera": "from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra", "breath": "how much air there is in the voice", "vibrato": "how wide the vibrato is; 0 is a straight tone"}
+# 嘴闭着（open 0）时：第一共振峰；第二、第三共振峰在舌头靠后（乌）和靠前（衣）时各是多少。张到头（open 1, front AH）就是 OPERA 里的"啊"
+MOUTH = {"woman": (370, (750, 2350), (2780, 3000)), "alto": (345, (710, 2200), (2640, 2850)), "man": (305, (680, 2050), (2420, 2650)), "bass": (285, (640, 1900), (2280, 2500))}
+AH = 0.06
+VOWELS = {"oo": (0, 0), "oh": (0.45, 0), "ah": (1, AH), "eh": (0.45, 0.65), "ee": (0, 1)}
+MACROS = {"open": "how wide the mouth is. With `front` it makes the vowel (open, front): oo 0, 0 - oh 0.45, 0 - ah 1, 0.06 - eh 0.45, 0.65 - ee 0, 1. Automate both, a fifth of a second from vowel to vowel",
+          "front": "how far forward the tongue is: 0 oo and oh, 1 ee", "opera": "from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra", "breath": "how much air there is in the voice"}
 
-def through(ys):
-    """过 (0, 0.25, 0.5, 0.75, 1) 这五点的四次曲线：[常数, x, x², x³, x⁴ 的系数]。"""
-    out = [0.0] * 5
-    for i, y in enumerate(ys):
-        poly, down = [1.0], 1.0
-        for j in range(5):
-            if j != i: poly = [a - j / 4 * b for a, b in zip([0.0] + poly, poly + [0.0])]; down *= (i - j) / 4
-        out = [a + y * b / down for a, b in zip(out, poly)]
-    return out
-def by_vowel(target, ys, digits=1, via=None):
-    """旋钮 `vowel` 怎么推 `target`：（vowel = 0 时的值, 几条调制）。调制的 `curve` c 是 x 的 8^c 次方。"""
-    k = through(ys)
-    return round(k[0], digits), [{**M("vowel", target, round(a, digits)), **({"curve": round(math.log(n, 8), 5)} if n > 1 else {}), **({"via": via} if via else {})} for n, a in enumerate(k[1:], 1)]
 def heard(fs, qs, ring, key):
     """这个元音在离 C4 `key` 个八度的音上有多响（锯齿波过五个共振，照 LUFS 的加权：1.5 千赫以上重 4 dB，揉音上下半个音里平均）。"""
     total = 0.0
@@ -53,24 +42,36 @@ def heard(fs, qs, ring, key):
             total += a * a
     return math.sqrt(total)
 
-def singer(plain, form, ring, vib, rate, scoop, vowels, keys, *, loud=0.0, size=1.0, late=0.0, fine=0, pan=0.0, i=0, choir=False):
+def least(rows):
+    """最小二乘：rows 是（一行系数, 右边）；正规方程加消元。"""
+    n = len(rows[0][0]); m = [[sum(a[i] * a[j] for a, _ in rows) + (1e-3 if i == j else 0) for j in range(n)] + [sum(a[i] * b for a, b in rows)] for i in range(n)]
+    for i in range(n):
+        top = max(range(i, n), key=lambda r: abs(m[r][i])); m[i], m[top] = m[top], m[i]
+        for r in range(n):
+            if r != i: q = m[r][i] / m[i][i]; m[r] = [x - q * y for x, y in zip(m[r], m[i])]
+    return [round(m[i][n] / m[i][i], 3) for i in range(n)]
+
+def singer(plain, form, ring, vib, rate, scoop, mouth, keys, *, loud=0.0, size=1.0, late=0.0, fine=0, pan=0.0, i=0, choir=False):
     """`ring`：(歌手共振峰的频率, 提多少 dB)；`loud`：每高一个八度响多少（女声唱高了基频正落在第一共振峰上，不压就突然响十几 dB）。"""
     (f0, b0), (f1, b1) = plain, form
     q0, q1 = [f / b for f, b in zip(f0, b0)], [f / b for f, b in zip(f1, b1)]
     fx = [{"type": "eq", "shape": "lowpass", "frequency": round(f * size, 1), "q": round(q, 2)} for f, q in zip(f0, q0)]
     fx += [{"type": "eq", "shape": "highpass", "frequency": 60 if choir else 90, "q": 0.7}, {"type": "eq", "shape": "peak", "frequency": round(ring[0] * size), "q": 1.8, "gain_db": 0}]
-    # 元音：头三个共振峰的路；第一共振峰低的元音（乌、衣）共振也宽一点
-    paths = [[y or f1[n] for y in ys] for n, ys in enumerate(vowels)] + [[f] * 5 for f in f1[3:]]
-    narrow = [min(q1[0], q) for q in (5, 6, 99, 6, 5)]; vowel = []
-    for n in range(3):
-        fx[n]["frequency"], more = by_vowel("effects%d.frequency" % (n + 1), [(y - f1[n] + f0[n]) * size for y in paths[n]]); vowel += more
-    fx[0]["q"], more = by_vowel("effects1.q", [q - q1[0] + q0[0] for q in narrow], 2); vowel += more
-    # 响度：每个元音在音域两头各差"啊"多少，配成"常数 + 随音高"，再连成旋钮的曲线
-    ends = [(k - 60) / 12 for k in keys]; gap = []
-    for v in range(5):
-        need = [(1.2 + loud * k) * (min(5.0, heard(f1, q1, ring, k) / heard([p[v] for p in paths], [narrow[v], *q1[1:]], ring, k)) - 1) for k in ends]
-        slope = (need[1] - need[0]) / (ends[1] - ends[0]); gap.append((need[0] - slope * ends[0], slope))
-    (flat, a), (tilt, b) = by_vowel("level", [g[0] for g in gap], 3), by_vowel("level", [g[1] for g in gap], 3, via="key"); vowel += a + b
+    # 头三个共振峰 = 闭嘴靠后的值 + open 的一份 + front 的一份；嘴闭着的时候第一共振峰也宽一点
+    low = [(mouth[0], 0.0), *((back, ahead - back) for back, ahead in mouth[1:])]; wide = min(3.5, q1[0]); vowel = []
+    low = [(b, f1[n] - b - AH * t, t) for n, (b, t) in enumerate(low)]
+    for n, (b, o, t) in enumerate(low):
+        fx[n]["frequency"] = round((b + f0[n] - f1[n]) * size, 1); vowel += [M(k, "effects%d.frequency" % (n + 1), round(a * size, 1)) for k, a in (("open", o), ("front", t)) if a]
+    fx[0]["q"] = round(wide + q0[0] - q1[0], 2); vowel.append(M("open", "effects1.q", round(q1[0] - wide, 2)))
+    # 响度：五个元音、半路上两处、音域里四个音一起配（最小二乘），配成 1、open、front、open²、front²、open×front 和 音高 ×（1、open、front）的和
+    rows = []
+    for k in [(keys[0] + (keys[1] - keys[0]) * i / 3 - 60) / 12 for i in range(4)]:
+        ah = heard(f1, q1, ring, k)
+        for o, t in [*VOWELS.values(), (0.45, 0.33), (0, 0.5)]:          # 后两个是半路上：不然转的时候中间会塌下去
+            r = heard([b + o * x + t * y for b, x, y in low] + f1[3:], [wide + o * (q1[0] - wide), *q1[1:]], ring, k) / ah
+            w = (5 if (o, t) == VOWELS["ah"] else 1) / (1.2 + loud * k)          # "啊"是默认的，要最准
+            rows.append(([w * r * v for v in (1, o, t, o * o, o * t, k, k * o, k * t, t * t)], w * (1.2 + loud * k) * (1 - r)))
+    g = least(rows); vowel += [M("open", "level", g[1]), M("front", "level", g[2]), VIA("open", "level", g[3], "open"), VIA("open", "level", g[4], "front"), VIA("key", "level", g[6], "open"), VIA("key", "level", g[7], "front"), VIA("front", "level", g[8], "front")]
     morph = [M("opera", "effects%d.frequency" % (n + 1), round((b - a) * size, 1)) for n, (a, b) in enumerate(zip(f0, f1))] + [M("opera", "effects%d.q" % (n + 1), round(b - a, 2)) for n, (a, b) in enumerate(zip(q0, q1))]
     lfo = [{"shape": "sine", "rate": rate, "delay": round(0.12 + 0.06 * i, 2), "rise": 0.4, "phase": round(0.23 * i, 2)}, {"shape": "sine", "rate": round(rate * 0.87, 2), "delay": 0.3, "rise": 0.6, "phase": round(0.37 * i, 2)},
            *[{"shape": "wander", "rate": round(r + s * i, 2), "retrigger": False} for r, s in ((1.3, 0.17), (7, 0.9), (3.1, 0.3))]]
@@ -78,29 +79,29 @@ def singer(plain, form, ring, vib, rate, scoop, vowels, keys, *, loud=0.0, size=
             "filter": F("lp12", 3200, 0.0, keytrack=0.3),
             "env": {"amp": ENV(round((0.13 if choir else 0.095) + late, 3), 0.4, 0.93, 0.2 if choir else 0.14, curve=1.5), "env2": ENV(0.0, round(0.16 + late, 3), 0.0, 0.05, curve=2), "env3": ENV(0.02, 0.12, 0.0, 0.05, curve=2),
                     "env4": ENV(round(0.16 + late, 3), 0.1, 1.0, 0.15, curve=1), "env5": ENV(1.4, 0.1, 1.0, 0.3, curve=0), "env6": ENV(0.0, 0.0, 1.0, 20.0, curve=0)},
-            "lfo": lfo, "macros": [{"name": "vowel", "value": 0.5}, {"name": "opera", "value": 1.0}, {"name": "breath", "value": 0.2}, {"name": "vibrato", "value": 0.5}],
-            "mod": [VIA("lfo1", "pitch", round(vib * 2, 3), "vibrato"), VIA("lfo2", "pitch", round(vib * 0.4, 3), "vibrato"), M("lfo3", "pitch", 0.07), M("lfo4", "pitch", 0.05), M("env2", "pitch", -scoop), VIA("env2", "pitch", round(scoop * 0.7, 3), "random"),
+            "lfo": lfo, "macros": [{"name": "open", "value": 1.0}, {"name": "front", "value": AH}, {"name": "opera", "value": 1.0}, {"name": "breath", "value": 0.2}],
+            "mod": [M("lfo1", "pitch", vib), M("lfo2", "pitch", round(vib * 0.2, 3)), M("lfo3", "pitch", 0.07), M("lfo4", "pitch", 0.05), M("env2", "pitch", -scoop), VIA("env2", "pitch", round(scoop * 0.7, 3), "random"),
                     M("breath", "noise.level", 0.015), VIA("env3", "noise.level", 0.06, "breath"), M("env4", "filter.cutoff", 1.3), M("velocity", "filter.cutoff", 1.0), M("lfo5", "filter.cutoff", 0.25), M("lfo5", "level", 0.08),
-                    M("env5", "level", 0.2), M("env5", "filter.cutoff", 0.5), M("opera", "filter.cutoff", 0.4), M("env6", "level", flat), M("key", "level", round(loud + tilt, 3)), *morph, *vowel, M("opera", "effects7.gain_db", ring[1])],
+                    M("env5", "level", 0.2), M("env5", "filter.cutoff", 0.5), M("opera", "filter.cutoff", 0.4), M("env6", "level", g[0]), M("key", "level", round(loud + g[5], 3)), *morph, *vowel, M("opera", "effects7.gain_db", ring[1])],
             "voice": {"polyphony": 6} if choir else {"mono": True, "legato": True, "glide": 0.07}, "effects": fx, "send": 0.42 if choir else 0.3, **({"gain_db": -6} if choir else {})}
 
 # 四个人：嗓子大小、揉音快慢、开口晚多少、音差（音分）、站的位置
 PEOPLE = [(1, 5.6, 0, 0, -0.3), (1.04, 5.95, 0.035, 6, 0.1), (0.965, 5.25, 0.06, -7, 0.3), (1.015, 5.45, 0.02, 3, -0.1)]
-def section(plain, form, ring, vib, at, vowels, keys, **k):
-    return [singer(plain, form, ring, round(vib * (1 + 0.12 * (i - 1.5)), 3), rate, 0.4 + 0.2 * i, vowels, keys, size=size, late=late, fine=fine, pan=round(at + p, 2), i=i, choir=True, **k) for i, (size, rate, late, fine, p) in enumerate(PEOPLE)]
+def section(plain, form, ring, vib, at, mouth, keys, **k):
+    return [singer(plain, form, ring, round(vib * (1 + 0.12 * (i - 1.5)), 3), rate, 0.4 + 0.2 * i, mouth, keys, size=size, late=late, fine=fine, pan=round(at + p, 2), i=i, choir=True, **k) for i, (size, rate, late, fine, p) in enumerate(PEOPLE)]
 
 FIT = TIGHT("Keep the saw: the vocal folds. The vowel is made by the resonances after it, so another wave changes the throat, not the word.")
-SOLO = lambda who, more: ("%s singing bel canto on \"ah\" (or, with `vowel`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; "
+SOLO = lambda who, more: ("%s singing bel canto on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; "
                           "after a gap the voice starts afresh, from a little below the note. Long notes swell. %s One note at a time. For the other sounds of a choir use the `bel-canto-` sections" % (who, more))
-GROUP = lambda who, more: ("%s of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. %s" % (who, more))
+GROUP = lambda who, more: ("%s of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. %s" % (who, more))
 synth = lambda *a, **k: c.synth(*a, version=3, date="2026-12-25", **k)
-synth("bel-canto-woman", "美声女声独唱", "lead", SOLO("A woman", "Above F5 the vowel fades, as it does in every soprano."), [57, 84], FIT, MACROS, layers=[singer(WOMAN, OPERA["woman"], (3200, 11), 0.62, 6.0, 0.7, VOWEL["woman"], (62, 81), loud=-0.38)], aux=[HALL(2.6, 0.85, 0.5)])
-synth("bel-canto-man", "美声男声独唱", "lead", SOLO("A tenor", "Strongest from C4 to A4."), [45, 72], FIT, MACROS, layers=[singer(MAN, OPERA["man"], (2850, 15), 0.58, 5.6, 0.7, VOWEL["man"], (48, 69))], aux=[HALL(2.6, 0.85, 0.5)])
+synth("bel-canto-woman", "美声女声独唱", "lead", SOLO("A woman", "Above F5 the vowel fades, as it does in every soprano."), [57, 84], FIT, MACROS, layers=[singer(WOMAN, OPERA["woman"], (3200, 11), 0.62, 6.0, 0.7, MOUTH["woman"], (62, 81), loud=-0.38)], aux=[HALL(2.6, 0.85, 0.5)])
+synth("bel-canto-man", "美声男声独唱", "lead", SOLO("A tenor", "Strongest from C4 to A4."), [45, 72], FIT, MACROS, layers=[singer(MAN, OPERA["man"], (2850, 15), 0.58, 5.6, 0.7, MOUTH["man"], (48, 69))], aux=[HALL(2.6, 0.85, 0.5)])
 CHOIR = dict(aux=[HALL(3.2, 0.9, 0.5)])
-synth("bel-canto-sopranos", "美声合唱：女高音", "pad", GROUP("The sopranos", "The top line of a mixed choir, or both upper parts of a women's choir."), [60, 84], FIT, MACROS, layers=section(WOMAN, OPERA["soprano"], (3200, 8), 0.42, -0.45, VOWEL["woman"], (62, 81), loud=-0.38), **CHOIR)
-synth("bel-canto-altos", "美声合唱：女低音", "pad", GROUP("The altos", "The warm middle, under the sopranos."), [53, 76], FIT, MACROS, layers=section(LOWER(WOMAN, 0.93), OPERA["alto"], (3000, 9), 0.38, 0.4, VOWEL["alto"], (55, 74), loud=-0.15), **CHOIR)
-synth("bel-canto-tenors", "美声合唱：男高音", "pad", GROUP("The tenors", "They shine from E4 up."), [48, 72], FIT, MACROS, layers=section(MAN, OPERA["tenor"], (2850, 11), 0.4, -0.15, VOWEL["man"], (50, 69)), **CHOIR)
-synth("bel-canto-basses", "美声合唱：男低音", "pad", GROUP("The basses", "Down to D2; single notes or open fifths at the bottom, chords only above C3."), [38, 64], FIT, MACROS, layers=section(LOWER(MAN, 0.92), OPERA["bass"], (2550, 11), 0.36, 0.2, VOWEL["bass"], (40, 62)), **CHOIR)
+synth("bel-canto-sopranos", "美声合唱：女高音", "pad", GROUP("The sopranos", "The top line of a mixed choir, or both upper parts of a women's choir."), [60, 84], FIT, MACROS, layers=section(WOMAN, OPERA["soprano"], (3200, 8), 0.42, -0.45, MOUTH["woman"], (62, 81), loud=-0.38), **CHOIR)
+synth("bel-canto-altos", "美声合唱：女低音", "pad", GROUP("The altos", "The warm middle, under the sopranos."), [53, 76], FIT, MACROS, layers=section(LOWER(WOMAN, 0.93), OPERA["alto"], (3000, 9), 0.38, 0.4, MOUTH["alto"], (55, 74), loud=-0.15), **CHOIR)
+synth("bel-canto-tenors", "美声合唱：男高音", "pad", GROUP("The tenors", "They shine from E4 up."), [48, 72], FIT, MACROS, layers=section(MAN, OPERA["tenor"], (2850, 11), 0.4, -0.15, MOUTH["man"], (50, 69)), **CHOIR)
+synth("bel-canto-basses", "美声合唱：男低音", "pad", GROUP("The basses", "Down to D2; single notes or open fifths at the bottom, chords only above C3."), [38, 64], FIT, MACROS, layers=section(LOWER(MAN, 0.92), OPERA["bass"], (2550, 11), 0.36, 0.2, MOUTH["bass"], (40, 62)), **CHOIR)
 
 MINE = c.ALL[FIRST:]
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 # bel-canto-basses · 美声合唱：男低音
 
-The basses of an opera chorus on "ah" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.
+The basses of an opera chorus on "ah" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.
 
 `"instrument": "yinse:synth/cloudbeer/bel-canto-basses"` · source: Written for muser: recipes over formula wavetables, no samples (cloudbeer) · license: Apache-2.0
 
@@ -21,10 +21,10 @@ Another wavetable: **tight**. Keep the saw: the vocal folds. The vowel is made b
 
 | macro | what it does |
 |---|---|
-| `vowel` | the vowel, all the way round the mouth: 0 oo, 0.25 oh, 0.5 ah, 0.75 eh, 1 ee, gliding in between: automate it to open a held chord from oo to ah |
+| `open` | how wide the mouth is. With `front` it makes the vowel (open, front): oo 0, 0 - oh 0.45, 0 - ah 1, 0.06 - eh 0.45, 0.65 - ee 0, 1. Automate both, a fifth of a second from vowel to vowel |
+| `front` | how far forward the tongue is: 0 oo and oh, 1 ee |
 | `opera` | from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra |
 | `breath` | how much air there is in the voice |
-| `vibrato` | how wide the vibrato is; 0 is a straight tone |
 
 Write them in `instrument_params`, or automate them. A macro reaches every layer that has it; `2.<macro>` reaches the second layer only.
 
