@@ -195,7 +195,7 @@ scripts/index.py     检查 meta.json，生成 index.json
 scripts/vsco.py      从 VSCO 2 CE 做出 instruments/*/vsco/ 的全部乐器
 scripts/cello.py     从 Karoryfer x bigcat cello 做出 bow/karoryfer/cello、cello-staccato
 scripts/alive.py     做“会自己动”的那批合成器音色
-scripts/voices.py    用振荡器做美声的人声（独唱两件，合唱四个声部）
+scripts/voices.py    用振荡器做美声的人声（独唱两件，合唱四个声部）和呼麦
 index.json           全部乐器和效果器数据的清单
 local/               中间的录音、处理记录（不进仓库）
 ```

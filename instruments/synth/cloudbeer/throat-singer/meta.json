@@ -1,0 +1,26 @@
+{
+  "name": "throat-singer",
+  "owner": "cloudbeer",
+  "zh": "呼麦",
+  "family": "synth",
+  "description": "Throat singer: one person, two notes. The key is the drone, a tight throat; above it a whistle, which is no second note but one harmonic of the drone picked out by a very sharp resonance - so it is always in tune with the key, and its melody is played with `tone`, not with the keys. Styles of Tuva: khoomei (`whistle` 0.3), sygyt (1), kargyraa (`deep` 1, `whistle` 0 - 0.3), borbangnadyr (`roll` 1), ezengileer (the modulation wheel up: the gait of a horse, one stride a beat). Hold one key for a whole phrase, C3 - F3. One note at a time",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the saw: every harmonic has to be there to be picked."
+  },
+  "macros": {
+    "tone": "which harmonic of the key whistles: 6 = 0.29, 7 = 0.40, 8 = 0.50, 9 = 0.58, 10 = 0.66, 11 = 0.73, 12 = 0.79, 13 = 0.85, 14 = 0.90, 16 = 1.00. 6 8 9 10 12 are a pentatonic scale. Automate it in steps with a slide of about a tenth of a beat; with `deep` it moves the vowel as well",
+    "whistle": "how loud the whistle is; the drone steps back as it grows",
+    "deep": "from the drone to a growl an octave below it",
+    "roll": "the harmonics roll like a stream, twice a beat"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

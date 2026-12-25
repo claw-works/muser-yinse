@@ -11946,6 +11946,33 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/throat-singer",
+      "owner": "cloudbeer",
+      "name": "throat-singer",
+      "zh": "呼麦",
+      "description": "Throat singer: one person, two notes. The key is the drone, a tight throat; above it a whistle, which is no second note but one harmonic of the drone picked out by a very sharp resonance - so it is always in tune with the key, and its melody is played with `tone`, not with the keys. Styles of Tuva: khoomei (`whistle` 0.3), sygyt (1), kargyraa (`deep` 1, `whistle` 0 - 0.3), borbangnadyr (`roll` 1), ezengileer (the modulation wheel up: the gait of a horse, one stride a beat). Hold one key for a whole phrase, C3 - F3. One note at a time",
+      "license": "Apache-2.0",
+      "range": [
+        41,
+        57
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [],
+      "macros": [
+        "tone",
+        "whistle",
+        "deep",
+        "roll"
+      ],
+      "swap": "tight",
+      "layers": [
+        null,
+        null
+      ],
+      "kb": 10
+    },
+    {
       "spec": "yinse:synth/cloudbeer/tin-birds",
       "owner": "cloudbeer",
       "name": "tin-birds",

@@ -5,6 +5,8 @@
 （试过一个旋钮排成乌哦啊诶衣一条路：从哦到诶要绕过啊，听着像哇音踏板）。各元音的响度按共振峰算出来补平。揉音的深浅用每件合成器都有的 `motion`（-1 是直声）。
 `opera` 从平常的嗓子拧到美声：共振峰挪过去、上面三个挤到一起、那一把提起来。一个声部是四个人：嗓子大小、揉音快慢、开口早晚、音准、站的位置都不一样。
 
+最后一件是呼麦（`throat-singer`）：两层，低音（压紧的嗓子）和哨音（一个极尖、跟着音高走的共振，从低音自己的泛音里挑一个）。各唱法的泛音高低照真人演唱的录音量过再调的（只量数，没有用录音）。
+
   uv run python scripts/voices.py                    写出全部（音量用 scripts/classics.levels.json 里量好的）
   zsh -c 'source ~/.env; uv run python scripts/voices.py --calibrate'          每件唱一段，量响度，记进 levels.json；再跑一遍上面那句写进文件
   zsh -c 'source ~/.env; uv run python scripts/voices.py --audition <文件夹>'   每件出一段试听
@@ -103,6 +105,33 @@ synth("bel-canto-altos", "美声合唱：女低音", "pad", GROUP("The altos", "
 synth("bel-canto-tenors", "美声合唱：男高音", "pad", GROUP("The tenors", "They shine from E4 up."), [48, 72], FIT, MACROS, layers=section(MAN, OPERA["tenor"], (2850, 11), 0.4, -0.15, MOUTH["man"], (50, 72)), **CHOIR)
 synth("bel-canto-basses", "美声合唱：男低音", "pad", GROUP("The basses", "Down to D2; single notes or open fifths at the bottom, chords only above C3."), [38, 64], FIT, MACROS, layers=section(LOWER(MAN, 0.92), OPERA["bass"], (2550, 11), 0.36, 0.2, MOUTH["bass"], (40, 64)), **CHOIR)
 
+# ================================================================ 呼麦
+def throat():
+    gallop = {"shape": [[0, 0.7], [0.06, 1], [0.3, 0.3], [0.42, 0.4], [0.5, 0.95], [0.62, 0.45], [0.75, 0.8], [0.88, 0.25], [1, 0.7]], "beats": 1, "bipolar": False, "retrigger": False}
+    roll = {"shape": [[0, 1], [0.18, 0.85], [0.42, 0.1], [0.55, 0.05], [0.8, 0.75], [1, 1]], "beats": 0.5, "bipolar": False, "retrigger": False}
+    wander = lambda rate: {"shape": "wander", "rate": rate, "retrigger": False}
+    eq = lambda shape, f, q, g=None: {"type": "eq", "shape": shape, "frequency": f, "q": q, **({} if g is None else {"gain_db": g})}
+    # 两层是同一个嗓子：音高的动静一样；`deep` 从本音换到低八度（假声带隔一下才合一次）
+    both = [M("lfo1", "pitch", 0.09), M("lfo2", "pitch", 0.05), M("lfo3", "pitch", 0.035), M("env2", "pitch", -0.8), M("deep", "osc1.level", -0.45), M("deep", "osc2.level", 0.5)]
+    layer = lambda **k: {"tables": {"a": BASIC}, "osc": [O(SAW, 0.5, random_phase=0.0), O(SAW, 0.0, octave=-1, random_phase=0.0)], "lfo": [{"shape": "sine", "rate": 5.0, "delay": 0.8, "rise": 1.2}, wander(1.1), wander(6.5), gallop, roll, wander(3.3)],
+                         "macros": [{"name": n, "value": v} for n, v in (("tone", 0.5), ("whistle", 0.8), ("deep", 0.0), ("roll", 0.0))], "voice": {"mono": True, "legato": True, "glide": 0.09}, **k}
+    sway = lambda target, source, by, deep, up: [VIA(source, target, deep, by), M(by, target, up - deep)]          # LFO 是 0…1：在 1 的时候比平时响 up，在 0 的时候轻 deep - up
+    drone = layer(noise={"level": 0.0008, "color": "pink"}, filter=F("lp12", 4600, 0.0, keytrack=0.2, drive_db=4), env={"amp": ENV(0.07, 0.3, 0.92, 0.16, curve=1), "env2": ENV(0.0, 0.14, 0.0, 0.05, curve=2)}, send=0.12,
+        effects=[eq("lowpass", 420, 11), eq("lowpass", 1050, 3), eq("lowpass", 2800, 14), eq("lowpass", 3250, 26), eq("lowpass", 3900, 12), eq("highpass", 280, 0.7), eq("peak", 1300, 0.6, 0)],
+        mod=[*both, M("whistle", "level", -0.8), M("deep", "level", 0.3), M("lfo3", "level", 0.08), M("lfo6", "level", 0.12), *sway("level", "lfo4", "wheel", 0.9, 0.25), *sway("effects7.gain_db", "lfo5", "roll", 17, 4), M("whistle", "effects6.frequency", -110),
+             # 低沉喉音：两个共振差一个八度，跟着 tone 走
+             M("deep", "effects1.frequency", 72), VIA("tone", "effects1.frequency", 200, "deep"), M("deep", "effects1.q", 5), M("deep", "effects2.frequency", -110), VIA("tone", "effects2.frequency", 500, "deep"), M("deep", "effects2.q", 19)])
+    whistle = layer(filter=F("bp12", 1046.5, 0.98, keytrack=1.0), env={"amp": ENV(0.3, 0.3, 1.0, 0.12, curve=1), "env2": ENV(0.0, 0.14, 0.0, 0.05, curve=2), "env3": ENV(0.0, 0.0, 1.0, 20.0, curve=0)}, send=0.16, gain_db=-2,
+        effects=[eq("highpass", 350, 0.7), eq("peak", 3200, 2, 6), eq("peak", 1500, 0.3, 0), eq("peak", 1500, 0.3, 0)],
+        mod=[*both, M("tone", "filter.cutoff", 2.0), M("env3", "level", -1.0), M("whistle", "level", 3.0), VIA("tone", "level", 1.5, "whistle"), M("lfo6", "level", 0.25), *sway("effects3.gain_db", "lfo5", "roll", 20, 5), *sway("effects4.gain_db", "lfo4", "wheel", 32, 6)])
+    return [drone, whistle]
+TONE = ", ".join("%d = %.2f" % (n, (math.log2(n) - 2) / 2) for n in (6, 7, 8, 9, 10, 11, 12, 13, 14, 16))
+synth("throat-singer", "呼麦", "lead", "Throat singer: one person, two notes. The key is the drone, a tight throat; above it a whistle, which is no second note but one harmonic of the drone picked out by a very sharp resonance - so it is always in tune with the key, and its melody is played with `tone`, "
+      "not with the keys. Styles of Tuva: khoomei (`whistle` 0.3), sygyt (1), kargyraa (`deep` 1, `whistle` 0 - 0.3), borbangnadyr (`roll` 1), ezengileer (the modulation wheel up: the gait of a horse, one stride a beat). Hold one key for a whole phrase, C3 - F3. One note at a time", [41, 57],
+      TIGHT("Keep the saw: every harmonic has to be there to be picked."),
+      {"tone": "which harmonic of the key whistles: " + TONE + ". 6 8 9 10 12 are a pentatonic scale. Automate it in steps with a slide of about a tenth of a beat; with `deep` it moves the vowel as well", "whistle": "how loud the whistle is; the drone steps back as it grows", "deep": "from the drone to a growl an octave below it", "roll": "the harmonics roll like a stream, twice a beat"},
+      layers=throat(), aux=[HALL(1.6, 0.6, 0.5)])
+
 MINE = c.ALL[FIRST:]
 if __name__ == "__main__":
     print(len(MINE), "instrument(s) written:", ", ".join(a[0] for a in MINE))
@@ -113,11 +142,16 @@ if __name__ == "__main__":
     PHRASES = {"bel-canto-woman": (solo(12), 66, 33), "bel-canto-man": (solo(0), 66, 33),
                "bel-canto-sopranos": (chords([62, 69], [67, 71], [71, 74], [74, 79], [73, 81], [74, 78]), 60, 25), "bel-canto-altos": (chords([54, 62], [59, 62], [62, 67], [67, 71], [64, 73], [66, 74]), 60, 25),
                "bel-canto-tenors": (chords([50, 57], [55, 59], [59, 62], [62, 67], [61, 69], [62, 66]), 60, 25), "bel-canto-basses": (chords([38, 45], [43, 50], [47, 54], [52, 59], [45, 52], [38, 50]), 60, 25)}
+    steps, at, tune = [], 0, []
+    for n, l in ((9, 4), (10, 1), (12, 3), (10, 1), (9, 1), (8, 2), (9, 4), (12, 2), (13, 1), (12, 1), (10, 2), (9, 1), (10, 1), (8, 2), (9, 1), (8, 1), (6, 4)):
+        x = (math.log2(n) - 2) / 2; steps += [[at - 0.04, steps[-1][1]], [at + 0.05, x]] if steps else [[0, x]]; at += l
+    PHRASES["throat-singer"] = ([N(52, 0, 15.6), N(52, 16, 15.6)], 84, 33, {"tone": steps, "whistle": [[0, 0.1], [2.5, 1], [32, 1]]})
     def render(name, out):
-        notes, tempo, beats = PHRASES[name]
+        notes, tempo, beats, *auto = PHRASES[name]
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "p.muser.json")
-            json.dump({"schema_version": 1, "name": name, "tempo": tempo, "tracks": [{"name": name, "instrument": "yinse:synth/%s/%s" % (c.OWNER, name), "clips": [{"start": 0, "length": beats, "notes": notes}]}]}, open(p, "w"))
+            json.dump({"schema_version": 1, "name": name, "tempo": tempo, "tracks": [{"name": name, "instrument": "yinse:synth/%s/%s" % (c.OWNER, name), "clips": [{"start": 0, "length": beats, "notes": notes}],
+                       "automation": [{"target": "instrument", "param": k, "shape": "points", "points": pts} for k, pts in (auto[0] if auto else {}).items()]}]}, open(p, "w"))
             r = subprocess.run([os.environ.get("MUSER", "muser"), "render", p, "-o", out, "--tail", "4"], capture_output=True, text=True, env={**os.environ, "MUSER_YINSE_PATH": c.ROOT})
             if r.returncode or "could not be loaded" in r.stdout + r.stderr: raise SystemExit("%s: %s" % (name, (r.stdout + r.stderr)[-900:]))
         err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", out, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
