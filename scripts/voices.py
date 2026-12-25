@@ -63,15 +63,15 @@ def singer(plain, form, ring, vib, rate, scoop, mouth, keys, *, loud=0.0, size=1
     for n, (b, o, t) in enumerate(low):
         fx[n]["frequency"] = round((b + f0[n] - f1[n]) * size, 1); vowel += [M(k, "effects%d.frequency" % (n + 1), round(a * size, 1)) for k, a in (("open", o), ("front", t)) if a]
     fx[0]["q"] = round(wide + q0[0] - q1[0], 2); vowel.append(M("open", "effects1.q", round(q1[0] - wide, 2)))
-    # 响度：五个元音、半路上两处、音域里四个音一起配（最小二乘），配成 1、open、front、open²、front²、open×front 和 音高 ×（1、open、front）的和
+    # 响度：五个元音、半路上和角落里几处、音域里六个音一起配（最小二乘），配成 1、open、front、open²、front²、open×front 和 音高 ×（1、open、front、音高）的和
     rows = []
-    for k in [(keys[0] + (keys[1] - keys[0]) * i / 3 - 60) / 12 for i in range(4)]:
+    for k in [(keys[0] + (keys[1] - keys[0]) * i / 5 - 60) / 12 for i in range(6)]:
         ah = heard(f1, q1, ring, k)
-        for o, t in [*VOWELS.values(), (0.45, 0.33), (0, 0.5)]:          # 后两个是半路上：不然转的时候中间会塌下去
+        for o, t in [*VOWELS.values(), (0.45, 0.33), (0, 0.5), (1, 0.5), (1, 1), (0.45, 1)]:          # 后面几个是半路上和角落里：不配的话转的时候会塌下去，甚至没声
             r = heard([b + o * x + t * y for b, x, y in low] + f1[3:], [wide + o * (q1[0] - wide), *q1[1:]], ring, k) / ah
-            w = (5 if (o, t) == VOWELS["ah"] else 1) / (1.2 + loud * k)          # "啊"是默认的，要最准
-            rows.append(([w * r * v for v in (1, o, t, o * o, o * t, k, k * o, k * t, t * t)], w * (1.2 + loud * k) * (1 - r)))
-    g = least(rows); vowel += [M("open", "level", g[1]), M("front", "level", g[2]), VIA("open", "level", g[3], "open"), VIA("open", "level", g[4], "front"), VIA("key", "level", g[6], "open"), VIA("key", "level", g[7], "front"), VIA("front", "level", g[8], "front")]
+            w = (5 if (o, t) == VOWELS["ah"] else 1 if (o, t) in VOWELS.values() else 0.5) / (1.2 + loud * k)          # "啊"是默认的，要最准
+            rows.append(([w * r * v for v in (1, o, t, o * o, o * t, k, k * o, k * t, t * t, k * k)], w * (1.2 + loud * k) * (1 - r)))
+    g = least(rows); vowel += [M("open", "level", g[1]), M("front", "level", g[2]), VIA("open", "level", g[3], "open"), VIA("open", "level", g[4], "front"), VIA("key", "level", g[6], "open"), VIA("key", "level", g[7], "front"), VIA("front", "level", g[8], "front"), VIA("key", "level", g[9], "key")]
     morph = [M("opera", "effects%d.frequency" % (n + 1), round((b - a) * size, 1)) for n, (a, b) in enumerate(zip(f0, f1))] + [M("opera", "effects%d.q" % (n + 1), round(b - a, 2)) for n, (a, b) in enumerate(zip(q0, q1))]
     lfo = [{"shape": "sine", "rate": rate, "delay": round(0.12 + 0.06 * i, 2), "rise": 0.4, "phase": round(0.23 * i, 2)}, {"shape": "sine", "rate": round(rate * 0.87, 2), "delay": 0.3, "rise": 0.6, "phase": round(0.37 * i, 2)},
            *[{"shape": "wander", "rate": round(r + s * i, 2), "retrigger": False} for r, s in ((1.3, 0.17), (7, 0.9), (3.1, 0.3))]]
@@ -95,13 +95,13 @@ SOLO = lambda who, more: ("%s singing bel canto on \"ah\" (or, with `open` and `
                           "after a gap the voice starts afresh, from a little below the note. Long notes swell. %s One note at a time. For the other sounds of a choir use the `bel-canto-` sections" % (who, more))
 GROUP = lambda who, more: ("%s of an opera chorus on \"ah\" (or, with `open` and `front`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. %s" % (who, more))
 synth = lambda *a, **k: c.synth(*a, version=3, date="2026-12-25", **k)
-synth("bel-canto-woman", "美声女声独唱", "lead", SOLO("A woman", "Above F5 the vowel fades, as it does in every soprano."), [57, 84], FIT, MACROS, layers=[singer(WOMAN, OPERA["woman"], (3200, 11), 0.62, 6.0, 0.7, MOUTH["woman"], (62, 81), loud=-0.38)], aux=[HALL(2.6, 0.85, 0.5)])
-synth("bel-canto-man", "美声男声独唱", "lead", SOLO("A tenor", "Strongest from C4 to A4."), [45, 72], FIT, MACROS, layers=[singer(MAN, OPERA["man"], (2850, 15), 0.58, 5.6, 0.7, MOUTH["man"], (48, 69))], aux=[HALL(2.6, 0.85, 0.5)])
+synth("bel-canto-woman", "美声女声独唱", "lead", SOLO("A woman", "Above F5 the vowel fades, as it does in every soprano."), [57, 84], FIT, MACROS, layers=[singer(WOMAN, OPERA["woman"], (3200, 11), 0.62, 6.0, 0.7, MOUTH["woman"], (60, 84), loud=-0.38)], aux=[HALL(2.6, 0.85, 0.5)])
+synth("bel-canto-man", "美声男声独唱", "lead", SOLO("A tenor", "Strongest from C4 to A4."), [45, 72], FIT, MACROS, layers=[singer(MAN, OPERA["man"], (2850, 15), 0.58, 5.6, 0.7, MOUTH["man"], (48, 72))], aux=[HALL(2.6, 0.85, 0.5)])
 CHOIR = dict(aux=[HALL(3.2, 0.9, 0.5)])
-synth("bel-canto-sopranos", "美声合唱：女高音", "pad", GROUP("The sopranos", "The top line of a mixed choir, or both upper parts of a women's choir."), [60, 84], FIT, MACROS, layers=section(WOMAN, OPERA["soprano"], (3200, 8), 0.42, -0.45, MOUTH["woman"], (62, 81), loud=-0.38), **CHOIR)
-synth("bel-canto-altos", "美声合唱：女低音", "pad", GROUP("The altos", "The warm middle, under the sopranos."), [53, 76], FIT, MACROS, layers=section(LOWER(WOMAN, 0.93), OPERA["alto"], (3000, 9), 0.38, 0.4, MOUTH["alto"], (55, 74), loud=-0.15), **CHOIR)
-synth("bel-canto-tenors", "美声合唱：男高音", "pad", GROUP("The tenors", "They shine from E4 up."), [48, 72], FIT, MACROS, layers=section(MAN, OPERA["tenor"], (2850, 11), 0.4, -0.15, MOUTH["man"], (50, 69)), **CHOIR)
-synth("bel-canto-basses", "美声合唱：男低音", "pad", GROUP("The basses", "Down to D2; single notes or open fifths at the bottom, chords only above C3."), [38, 64], FIT, MACROS, layers=section(LOWER(MAN, 0.92), OPERA["bass"], (2550, 11), 0.36, 0.2, MOUTH["bass"], (40, 62)), **CHOIR)
+synth("bel-canto-sopranos", "美声合唱：女高音", "pad", GROUP("The sopranos", "The top line of a mixed choir, or both upper parts of a women's choir."), [60, 84], FIT, MACROS, layers=section(WOMAN, OPERA["soprano"], (3200, 8), 0.42, -0.45, MOUTH["woman"], (60, 84), loud=-0.38), **CHOIR)
+synth("bel-canto-altos", "美声合唱：女低音", "pad", GROUP("The altos", "The warm middle, under the sopranos."), [53, 76], FIT, MACROS, layers=section(LOWER(WOMAN, 0.93), OPERA["alto"], (3000, 9), 0.38, 0.4, MOUTH["alto"], (55, 76), loud=-0.15), **CHOIR)
+synth("bel-canto-tenors", "美声合唱：男高音", "pad", GROUP("The tenors", "They shine from E4 up."), [48, 72], FIT, MACROS, layers=section(MAN, OPERA["tenor"], (2850, 11), 0.4, -0.15, MOUTH["man"], (50, 72)), **CHOIR)
+synth("bel-canto-basses", "美声合唱：男低音", "pad", GROUP("The basses", "Down to D2; single notes or open fifths at the bottom, chords only above C3."), [38, 64], FIT, MACROS, layers=section(LOWER(MAN, 0.92), OPERA["bass"], (2550, 11), 0.36, 0.2, MOUTH["bass"], (40, 64)), **CHOIR)
 
 MINE = c.ALL[FIRST:]
 if __name__ == "__main__":

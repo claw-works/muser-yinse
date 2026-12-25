@@ -208,12 +208,12 @@
     {
      "source": "env6",
      "target": "level",
-     "amount": 0.618
+     "amount": 0.981
     },
     {
      "source": "key",
      "target": "level",
-     "amount": 0.117
+     "amount": -0.611
     },
     {
      "source": "opera",
@@ -298,42 +298,48 @@
     {
      "source": "open",
      "target": "level",
-     "amount": -2.701
+     "amount": -1.488
     },
     {
      "source": "front",
      "target": "level",
-     "amount": 3.256
+     "amount": -0.68
     },
     {
      "source": "open",
      "target": "level",
-     "amount": 1.967,
+     "amount": 0.527,
      "via": "open"
     },
     {
      "source": "open",
      "target": "level",
-     "amount": -0.987,
+     "amount": 0.142,
      "via": "front"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.492,
+     "amount": 0.216,
      "via": "open"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.127,
+     "amount": 0.343,
      "via": "front"
     },
     {
      "source": "front",
      "target": "level",
-     "amount": -4.265,
+     "amount": -0.563,
      "via": "front"
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": 0.002,
+     "via": "key"
     },
     {
      "source": "opera",
@@ -590,12 +596,12 @@
     {
      "source": "env6",
      "target": "level",
-     "amount": 0.618
+     "amount": 0.981
     },
     {
      "source": "key",
      "target": "level",
-     "amount": 0.117
+     "amount": -0.611
     },
     {
      "source": "opera",
@@ -680,42 +686,48 @@
     {
      "source": "open",
      "target": "level",
-     "amount": -2.701
+     "amount": -1.488
     },
     {
      "source": "front",
      "target": "level",
-     "amount": 3.256
+     "amount": -0.68
     },
     {
      "source": "open",
      "target": "level",
-     "amount": 1.967,
+     "amount": 0.527,
      "via": "open"
     },
     {
      "source": "open",
      "target": "level",
-     "amount": -0.987,
+     "amount": 0.142,
      "via": "front"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.492,
+     "amount": 0.216,
      "via": "open"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.127,
+     "amount": 0.343,
      "via": "front"
     },
     {
      "source": "front",
      "target": "level",
-     "amount": -4.265,
+     "amount": -0.563,
      "via": "front"
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": 0.002,
+     "via": "key"
     },
     {
      "source": "opera",
@@ -972,12 +984,12 @@
     {
      "source": "env6",
      "target": "level",
-     "amount": 0.618
+     "amount": 0.981
     },
     {
      "source": "key",
      "target": "level",
-     "amount": 0.117
+     "amount": -0.611
     },
     {
      "source": "opera",
@@ -1062,42 +1074,48 @@
     {
      "source": "open",
      "target": "level",
-     "amount": -2.701
+     "amount": -1.488
     },
     {
      "source": "front",
      "target": "level",
-     "amount": 3.256
+     "amount": -0.68
     },
     {
      "source": "open",
      "target": "level",
-     "amount": 1.967,
+     "amount": 0.527,
      "via": "open"
     },
     {
      "source": "open",
      "target": "level",
-     "amount": -0.987,
+     "amount": 0.142,
      "via": "front"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.492,
+     "amount": 0.216,
      "via": "open"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.127,
+     "amount": 0.343,
      "via": "front"
     },
     {
      "source": "front",
      "target": "level",
-     "amount": -4.265,
+     "amount": -0.563,
      "via": "front"
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": 0.002,
+     "via": "key"
     },
     {
      "source": "opera",
@@ -1354,12 +1372,12 @@
     {
      "source": "env6",
      "target": "level",
-     "amount": 0.618
+     "amount": 0.981
     },
     {
      "source": "key",
      "target": "level",
-     "amount": 0.117
+     "amount": -0.611
     },
     {
      "source": "opera",
@@ -1444,42 +1462,48 @@
     {
      "source": "open",
      "target": "level",
-     "amount": -2.701
+     "amount": -1.488
     },
     {
      "source": "front",
      "target": "level",
-     "amount": 3.256
+     "amount": -0.68
     },
     {
      "source": "open",
      "target": "level",
-     "amount": 1.967,
+     "amount": 0.527,
      "via": "open"
     },
     {
      "source": "open",
      "target": "level",
-     "amount": -0.987,
+     "amount": 0.142,
      "via": "front"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.492,
+     "amount": 0.216,
      "via": "open"
     },
     {
      "source": "key",
      "target": "level",
-     "amount": -0.127,
+     "amount": 0.343,
      "via": "front"
     },
     {
      "source": "front",
      "target": "level",
-     "amount": -4.265,
+     "amount": -0.563,
      "via": "front"
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": 0.002,
+     "via": "key"
     },
     {
      "source": "opera",
