@@ -73,6 +73,20 @@ a file path works too. `muser instruments yinse:strike/grand-piano` shows its ra
 
 The full list with articulations is in [index.json](index.json).
 
+### Synthesizer sounds
+
+Wavetable synth instruments written by hand, no samples (`yinse:synth/cloudbeer/…`): all of them are in [`instruments/synth/cloudbeer/`](instruments/synth/cloudbeer/). To change one, open it in `muser yinse edit` and press "Make a copy".
+
+The ones below each show one way for a sound to move by itself or under the hand, and are meant to be copied and changed. They need muser 0.10.2 or later:
+
+- Random notes on a scale (`step` + `snap`): [`wandering-tune`](instruments/synth/cloudbeer/wandering-tune/), [`two-voices`](instruments/synth/cloudbeer/two-voices/), [`radio-robot`](instruments/synth/cloudbeer/radio-robot/)
+- Never the same twice (`wander`, `chaos`): [`living-pad`](instruments/synth/cloudbeer/living-pad/), [`restless-bass`](instruments/synth/cloudbeer/restless-bass/)
+- One oscillator drifting between several wavetables (`drift`): [`drifting-crowd`](instruments/synth/cloudbeer/drifting-crowd/), [`ripple-glass`](instruments/synth/cloudbeer/ripple-glass/)
+- Two waves made into one (`join`): [`folded-bass`](instruments/synth/cloudbeer/folded-bass/), [`interlocked-reeds`](instruments/synth/cloudbeer/interlocked-reeds/)
+- Aftertouch; the pitch wheel turning the tone: [`press-deeper`](instruments/synth/cloudbeer/press-deeper/), [`bend-the-color`](instruments/synth/cloudbeer/bend-the-color/)
+- Six envelopes; left and right phase: [`unfolding-flower`](instruments/synth/cloudbeer/unfolding-flower/), [`turning-room`](instruments/synth/cloudbeer/turning-room/)
+- Four sounds in the corners (`vector`): [`four-weathers`](instruments/synth/cloudbeer/four-weathers/), [`corner-steps`](instruments/synth/cloudbeer/corner-steps/)
+
 ### Versilian Community Sample Library
 
 84 instruments extracted from the [Versilian Community Sample Library](https://github.com/sgossner/VCSL) (CC0), all under the owner `vcsl`, made by one command, [`scripts/vcsl.py`](scripts/vcsl.py). The `marimba`, `xylophone`, `glockenspiel`, `timpani` and `concert-harp` here come from the same recording sessions as `strike/vsco/marimba`, `xylophone`, `glockenspiel`, `timpani` and `pluck/vsco/harp`, with more of them: marimba 30 samples (all 10 of the VSCO one among them), xylophone 16 (all 8) plus soft and hard mallets, glockenspiel 18 (all 6), timpani 15 (8 of the 14), concert harp 45 in two velocity layers (20 of the 23). Both are kept; the VSCO ones are unchanged:
@@ -180,6 +194,7 @@ docs/                extracting, refining
 scripts/index.py     checks every meta.json, writes index.json
 scripts/vsco.py      makes everything under instruments/*/vsco/ from VSCO 2 CE
 scripts/cello.py     makes bow/karoryfer/cello and cello-staccato from Karoryfer x bigcat cello
+scripts/alive.py     makes the synthesizer sounds that move by themselves
 index.json           the list of all instruments
 local/               intermediate recordings, working notes (not committed)
 ```

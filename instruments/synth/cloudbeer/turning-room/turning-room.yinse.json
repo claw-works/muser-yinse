@@ -1,0 +1,129 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "turning-room",
+ "zh": "房间在转",
+ "description": "Turning room: the left and right ear hear the same wave a little apart, and the distance slowly turns - the sound revolves around your head without getting louder or softer. A second copy slides through the first and carves moving hollows. Best on headphones",
+ "kind": "pad",
+ "range": [
+  36,
+  90
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/saw-open"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6,
+     "level": 0.5,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.6,
+     "level": 0.0,
+     "random_phase": 0.0
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2200,
+    "resonance": 0.05,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.2,
+     "retrigger": false
+    },
+    {
+     "shape": "triangle",
+     "rate": 0.11,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 0.3,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "turn",
+     "value": 0.7
+    },
+    {
+     "name": "hollow",
+     "value": 0.7
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.stereo",
+     "amount": 0.25,
+     "via": "turn"
+    },
+    {
+     "source": "lfo1",
+     "target": "osc1.pan",
+     "amount": 0.4,
+     "via": "turn"
+    },
+    {
+     "source": "lfo1",
+     "target": "osc2.stereo",
+     "amount": -0.2,
+     "via": "turn"
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.phase",
+     "amount": 0.5
+    },
+    {
+     "source": "hollow",
+     "target": "osc2.level",
+     "amount": 0.45
+    },
+    {
+     "source": "lfo3",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.8,
+   "size": 0.8,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -3.3
+}

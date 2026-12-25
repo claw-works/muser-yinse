@@ -1,0 +1,261 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "four-weathers",
+ "zh": "四种天气",
+ "description": "Four weathers: a sound in each corner - warm strings, a choir, glass, a dark hollow wind pipe - and a point that circles among them once every eight beats, so a held chord is never one thing. The modulation wheel shortens the round trip to a standstill in the middle: all four at once",
+ "kind": "pad",
+ "range": [
+  36,
+  90
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.6,
+     "unison": {
+      "voices": 5,
+      "detune": 0.16,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 1500,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    },
+    {
+     "source": "wheel",
+     "target": "vector.depth",
+     "amount": -1.0
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.28,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/akwf/hvoice"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.3,
+     "level": 0.6,
+     "unison": {
+      "voices": 5,
+      "detune": 0.14,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2400,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.28,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/glass"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6,
+     "level": 0.6,
+     "unison": {
+      "voices": 3,
+      "detune": 0.1,
+      "blend": 0.85,
+      "spread": 1.0
+     },
+     "octave": 1
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 4200,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.28,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/hollow"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.5,
+     "level": 0.6,
+     "unison": {
+      "voices": 3,
+      "detune": 0.1,
+      "blend": 0.85,
+      "spread": 0.8
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 1300,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.4,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.28,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "vector": {
+  "path": "circle",
+  "beats": 8,
+  "x": 0.5,
+  "y": 0.5,
+  "depth": 1
+ },
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.2,
+   "size": 0.85,
+   "damping": 0.45
+  }
+ ],
+ "level_db": -0.4
+}

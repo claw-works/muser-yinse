@@ -31,7 +31,7 @@ HALL = lambda s, size=0.8, damp=0.5, mix=1.0: {"type": "reverb", "mix": mix, "de
 ECHO = lambda beats=0.75, fb=0.4, mix=0.25, tone=3500, pp=1.0: {"type": "delay", "time_beats": beats, "feedback": fb, "mix": mix, "tone_hz": tone, "ping_pong": pp}
 CHORUS = lambda mix=0.4, voices=3, rate=0.5, depth=4: {"type": "chorus", "rate_hz": rate, "depth_ms": depth, "mix": mix, "voices": voices}
 
-def synth(name, zh, kind, desc, rng, fit, macros_doc, **body):
+def synth(name, zh, kind, desc, rng, fit, macros_doc, *, version=None, date=DATE, **body):
     d = os.path.join(ROOT, "instruments", "synth", OWNER, name); os.makedirs(d, exist_ok=True)
     oscs = body.get("osc", [])
     v2 = len(oscs) > 2 or any("by" in o for o in oscs) or len(body.get("arp", {}).get("steps", [])) > 64
@@ -40,12 +40,12 @@ def synth(name, zh, kind, desc, rng, fit, macros_doc, **body):
         # 带辅助效果器（发送）的：文件里要写成"一层 + 旁边一路"——这一层就是整件音色，它的效果器、发送跟着它；琶音器、总音量在外面
         outer = {k: body.pop(k) for k in ("aux", "level_db", "arp") if k in body}
         body = {"layers": [body], **outer}
-    p = {"format": "muser-yinse-synth", "version": 2 if v2 else 1, "name": name, "zh": zh, "description": desc, "kind": kind, "range": rng, **body}
+    p = {"format": "muser-yinse-synth", "version": version or (2 if v2 else 1), "name": name, "zh": zh, "description": desc, "kind": kind, "range": rng, **body}
     json.dump(p, open(os.path.join(d, name + ".yinse.json"), "w"), ensure_ascii=False, indent=1)
     meta = {"name": name, "owner": OWNER, "zh": zh, "family": "synth", "description": desc, "source": SRC,
             "swap": {"fit": fit[0], "note": fit[1]}, "macros": macros_doc,
-            "made": {"date": DATE, "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
-                     + (" Needs muser 0.10.1 or later (more than two oscillators)." if v2 else "")}}
+            "made": {"date": date, "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS."
+                     + (" Needs muser 0.10.2 or later." if version == 3 else " Needs muser 0.10.1 or later (more than two oscillators)." if v2 else "")}}
     json.dump(meta, open(os.path.join(d, "meta.json"), "w"), ensure_ascii=False, indent=2)
     ALL.append((name, kind, rng, bool(body.get("arp")), body.get("voice", {}).get("mono", False)))
 LOOSE = lambda note="Any table rich in harmonics.": ("loose", note)

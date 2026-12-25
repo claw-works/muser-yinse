@@ -1,0 +1,109 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "restless-bass",
+ "zh": "坐不住的低音",
+ "description": "Restless bass: a saw and a square through a resonant filter that a chaotic motion pulls about - it circles for a while, then suddenly swings to the other side. The bottom stays put (a sine under it); the growl on top never repeats. Mono",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.6,
+   "random_phase": 0.0
+  },
+  {
+   "table": "a",
+   "position": 1.0,
+   "level": 0.4,
+   "fine": 7,
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.45,
+  "octave": 0
+ },
+ "filter": {
+  "model": "lp24",
+  "cutoff": 420,
+  "resonance": 0.35,
+  "drive_db": 8,
+  "keytrack": 0.4
+ },
+ "env": {
+  "amp": {
+   "attack": 0.003,
+   "decay": 0.3,
+   "sustain": 0.9,
+   "release": 0.08
+  },
+  "env2": {
+   "attack": 0.001,
+   "decay": 0.2,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2.5
+  }
+ },
+ "lfo": [
+  {
+   "shape": "chaos",
+   "rate": 3.0,
+   "retrigger": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "temper",
+   "value": 0.6
+  },
+  {
+   "name": "bite",
+   "value": 0.3
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "filter.cutoff",
+   "amount": 3.4,
+   "via": "temper"
+  },
+  {
+   "source": "lfo1",
+   "target": "osc1.position",
+   "amount": -0.5,
+   "via": "temper"
+  },
+  {
+   "source": "env2",
+   "target": "filter.cutoff",
+   "amount": 1.2
+  },
+  {
+   "source": "bite",
+   "target": "filter.resonance",
+   "amount": 0.6
+  },
+  {
+   "source": "velocity",
+   "target": "filter.cutoff",
+   "amount": 0.8
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": -4.6
+}

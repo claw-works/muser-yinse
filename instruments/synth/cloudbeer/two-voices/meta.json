@@ -1,0 +1,24 @@
+{
+  "name": "two-voices",
+  "owner": "cloudbeer",
+  "zh": "自己写的二重奏",
+  "family": "synth",
+  "description": "Two voices: hold one key and two players improvise around it - a quick one above in half beats, a slow one an octave below in steps of two beats, both in the natural minor of the key you hold. Change the key when the harmony changes. For another scale, edit `snap` of oscillators 1 and 2",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Oscillator 1's table is the quick voice, 2's the slow one."
+  },
+  "macros": {
+    "above": "how loud the quick voice is",
+    "below": "how loud the slow voice is"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

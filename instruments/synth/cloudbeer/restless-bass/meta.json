@@ -1,0 +1,24 @@
+{
+  "name": "restless-bass",
+  "owner": "cloudbeer",
+  "zh": "坐不住的低音",
+  "family": "synth",
+  "description": "Restless bass: a saw and a square through a resonant filter that a chaotic motion pulls about - it circles for a while, then suddenly swings to the other side. The bottom stays put (a sine under it); the growl on top never repeats. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Any table rich in harmonics."
+  },
+  "macros": {
+    "temper": "how violently the filter is thrown about",
+    "bite": "more resonance"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

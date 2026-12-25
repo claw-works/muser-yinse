@@ -1,0 +1,236 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "two-voices",
+ "zh": "自己写的二重奏",
+ "description": "Two voices: hold one key and two players improvise around it - a quick one above in half beats, a slow one an octave below in steps of two beats, both in the natural minor of the key you hold. Change the key when the harmony changes. For another scale, edit `snap` of oscillators 1 and 2",
+ "kind": "keys",
+ "range": [
+  48,
+  76
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic",
+    "h": "yinse:wavetable/cloudbeer/hollow"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.3333333333333333,
+     "level": 0.0,
+     "octave": 1,
+     "random_phase": 0.0,
+     "pan": 0.35,
+     "snap": {
+      "notes": [
+       0,
+       2,
+       3,
+       5,
+       7,
+       8,
+       10
+      ]
+     }
+    },
+    {
+     "table": "h",
+     "position": 0.2,
+     "level": 0.0,
+     "octave": -1,
+     "random_phase": 0.0,
+     "pan": -0.3,
+     "snap": {
+      "notes": [
+       0,
+       3,
+       5,
+       7
+      ]
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2600,
+    "resonance": 0.1,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.004,
+     "decay": 0.3,
+     "sustain": 1.0,
+     "release": 0.6
+    }
+   },
+   "lfo": [
+    {
+     "shape": "step",
+     "beats": 0.5
+    },
+    {
+     "shape": "step",
+     "beats": 2
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.03,
+       1
+      ],
+      [
+       0.35,
+       0.45
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "beats": 0.5,
+     "bipolar": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.02,
+       1
+      ],
+      [
+       0.5,
+       0.6
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "beats": 2,
+     "bipolar": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.124,
+       0
+      ],
+      [
+       0.125,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "beats": 4,
+     "once": true,
+     "bipolar": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.249,
+       0
+      ],
+      [
+       0.25,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "beats": 8,
+     "once": true,
+     "bipolar": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "above",
+     "value": 0.5
+    },
+    {
+     "name": "below",
+     "value": 0.6
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.pitch",
+     "amount": 9.0,
+     "via": "lfo5"
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.pitch",
+     "amount": 8.0,
+     "via": "lfo6"
+    },
+    {
+     "source": "lfo3",
+     "target": "osc1.level",
+     "amount": 0.9,
+     "via": "above"
+    },
+    {
+     "source": "lfo4",
+     "target": "osc2.level",
+     "amount": 1.1,
+     "via": "below"
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.8
+    }
+   ],
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.75,
+     "feedback": 0.3,
+     "mix": 0.15,
+     "tone_hz": 4000,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.18,
+   "voice": {
+    "polyphony": 6
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.2,
+   "size": 0.7,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 7.1
+}

@@ -73,6 +73,20 @@ muser yinse install strike/grand-piano   # 装一件到本机的 yinse 音色库
 
 带演奏法的完整清单在 [index.json](index.json)。
 
+### 合成器音色
+
+手写的波表合成器音色，没有采样（`yinse:synth/cloudbeer/…`），全部在 [`instruments/synth/cloudbeer/`](instruments/synth/cloudbeer/)。想改哪一件，在 `muser yinse edit` 里打开它，点“制作副本”。
+
+下面这些各演示一种让声音自己动、或者跟着手动的办法，就是给人复制了改的。要 muser 0.10.2 以上：
+
+- 随机落在音阶上（`step` + `snap`）：按住一个键它自己弹：[`wandering-tune`](instruments/synth/cloudbeer/wandering-tune/) 自己走的旋律、[`two-voices`](instruments/synth/cloudbeer/two-voices/) 自己写的二重奏、[`radio-robot`](instruments/synth/cloudbeer/radio-robot/) 收音机里的机器人
+- 不重复的动静（`wander`、`chaos`）：[`living-pad`](instruments/synth/cloudbeer/living-pad/) 活着的铺底、[`restless-bass`](instruments/synth/cloudbeer/restless-bass/) 坐不住的低音
+- 一个振荡器在几张波表之间飘（`drift`）：[`drifting-crowd`](instruments/synth/cloudbeer/drifting-crowd/) 飘着的人群、[`ripple-glass`](instruments/synth/cloudbeer/ripple-glass/) 一圈圈的涟漪
+- 两个波合成一个（`join`）：[`folded-bass`](instruments/synth/cloudbeer/folded-bass/) 折叠低音、[`interlocked-reeds`](instruments/synth/cloudbeer/interlocked-reeds/) 咬在一起的簧片
+- 按压；弯音轮弯音色：[`press-deeper`](instruments/synth/cloudbeer/press-deeper/) 越按越深、[`bend-the-color`](instruments/synth/cloudbeer/bend-the-color/) 弯的是音色
+- 六个包络；左右相位：[`unfolding-flower`](instruments/synth/cloudbeer/unfolding-flower/) 一瓣一瓣打开、[`turning-room`](instruments/synth/cloudbeer/turning-room/) 房间在转
+- 四角各一件声音（`vector`）：[`four-weathers`](instruments/synth/cloudbeer/four-weathers/) 四种天气、[`corner-steps`](instruments/synth/cloudbeer/corner-steps/) 四角跳格子
+
 ### Versilian Community Sample Library
 
 从 [Versilian Community Sample Library](https://github.com/sgossner/VCSL)（CC0）提取的 84 件乐器，owner 都是 `vcsl`，由一条命令做出来：[`scripts/vcsl.py`](scripts/vcsl.py)。其中 `marimba`、`xylophone`、`glockenspiel`、`timpani`、`concert-harp` 和 `strike/vsco/marimba`、`xylophone`、`glockenspiel`、`timpani`、`pluck/vsco/harp` 是同一批录音，用得更多：马林巴 30 个采样（VSCO 那件的 10 个都在里面），木琴 16 个（8 个都在）另有软槌、硬槌，钟琴 18 个（6 个都在），定音鼓 15 个（14 个里有 8 个），竖琴 45 个、两层力度（23 个里有 20 个）。两边都保留，VSCO 那几件不变。
@@ -180,6 +194,7 @@ docs/                提取、精修、效果器数据的格式
 scripts/index.py     检查 meta.json，生成 index.json
 scripts/vsco.py      从 VSCO 2 CE 做出 instruments/*/vsco/ 的全部乐器
 scripts/cello.py     从 Karoryfer x bigcat cello 做出 bow/karoryfer/cello、cello-staccato
+scripts/alive.py     做“会自己动”的那批合成器音色
 index.json           全部乐器和效果器数据的清单
 local/               中间的录音、处理记录（不进仓库）
 ```

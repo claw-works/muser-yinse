@@ -1,0 +1,24 @@
+{
+  "name": "folded-bass",
+  "owner": "cloudbeer",
+  "zh": "折叠低音",
+  "family": "synth",
+  "description": "Folded bass: two sines added, and whatever is too big folded back in - no filter at all, yet it opens and shuts like one with a vowel in it. Each note starts folded tight and relaxes; the modulation wheel folds it by hand. Mono",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Sines (or nearly): the fold makes the harmonics."
+  },
+  "macros": {
+    "fold": "how deep it stays folded",
+    "pulse": "the fold breathes on the half beat"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

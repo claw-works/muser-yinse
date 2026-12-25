@@ -1,0 +1,105 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "folded-bass",
+ "zh": "折叠低音",
+ "description": "Folded bass: two sines added, and whatever is too big folded back in - no filter at all, yet it opens and shuts like one with a vowel in it. Each note starts folded tight and relaxes; the modulation wheel folds it by hand. Mono",
+ "kind": "bass",
+ "range": [
+  24,
+  60
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.8,
+   "random_phase": 0.0,
+   "join": {
+    "mode": "fold",
+    "amount": 0.1
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.0,
+   "level": 0.0,
+   "octave": 1,
+   "random_phase": 0.0
+  }
+ ],
+ "sub": {
+  "wave": "sine",
+  "level": 0.25,
+  "octave": 0
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.4,
+   "sustain": 0.8,
+   "release": 0.08
+  },
+  "env2": {
+   "attack": 0.0,
+   "decay": 0.35,
+   "sustain": 0.0,
+   "release": 0.1,
+   "curve": 2.5
+  }
+ },
+ "lfo": [
+  {
+   "shape": "sine",
+   "beats": 0.5,
+   "retrigger": true
+  }
+ ],
+ "macros": [
+  {
+   "name": "fold",
+   "value": 0.25
+  },
+  {
+   "name": "pulse",
+   "value": 0.0
+  }
+ ],
+ "mod": [
+  {
+   "source": "env2",
+   "target": "osc1.join",
+   "amount": 0.45
+  },
+  {
+   "source": "fold",
+   "target": "osc1.join",
+   "amount": 0.6
+  },
+  {
+   "source": "lfo1",
+   "target": "osc1.join",
+   "amount": 0.3,
+   "via": "pulse"
+  },
+  {
+   "source": "wheel",
+   "target": "osc1.join",
+   "amount": 0.5
+  },
+  {
+   "source": "velocity",
+   "target": "osc1.join",
+   "amount": 0.15
+  }
+ ],
+ "voice": {
+  "mono": true,
+  "legato": true,
+  "glide": 0.05
+ },
+ "level_db": 0.4
+}

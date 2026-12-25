@@ -1,0 +1,24 @@
+{
+  "name": "unfolding-flower",
+  "owner": "cloudbeer",
+  "zh": "一瓣一瓣打开",
+  "family": "synth",
+  "description": "Unfolding flower: hold a note and it opens petal by petal - first a hum, after a second its octave, then a fifth above that, then a bright third high up, and last the filter lets the light in. Six seconds to full bloom; let go and it folds up. Each petal has its own envelope (`env2` … `env6`): change the attacks to change the order",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Something with harmonics: the filter opens on them."
+  },
+  "macros": {
+    "bloom": "how loud the late petals are",
+    "light": "how bright it is when open"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

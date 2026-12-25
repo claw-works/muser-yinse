@@ -1,0 +1,270 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "corner-steps",
+ "zh": "四角跳格子",
+ "description": "Corner steps: hold a chord and it becomes a rhythm - four sounds (a saw, a pulse, a vowel, glass an octave up), and on every quarter beat only one of them is heard. It stays on the song's grid whenever you press. A sequencer of colors instead of notes",
+ "kind": "pad",
+ "range": [
+  40,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.6,
+     "unison": {
+      "voices": 5,
+      "detune": 0.16,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 1100,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.01,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.15,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 1.0,
+     "level": 0.6,
+     "unison": {
+      "voices": 2,
+      "detune": 0.06,
+      "blend": 0.9,
+      "spread": 0.6
+     },
+     "warp": {
+      "mode": "squeeze",
+      "amount": 0.35
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2400,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.01,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.15,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/vowels"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.6,
+     "unison": {
+      "voices": 3,
+      "detune": 0.1,
+      "blend": 0.85,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3200,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.01,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.15,
+   "voice": {
+    "polyphony": 8
+   }
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/glass"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.7,
+     "level": 0.6,
+     "unison": {
+      "voices": 2,
+      "detune": 0.06,
+      "blend": 0.9,
+      "spread": 1.0
+     },
+     "octave": 1
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 5000,
+    "resonance": 0.08,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.01,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "macros": [
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "gain_db": 0.0,
+   "send": 0.15,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "vector": {
+  "path": "step",
+  "beats": 1,
+  "x": 0.5,
+  "y": 0.5,
+  "depth": 1
+ },
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.75,
+   "feedback": 0.3,
+   "mix": 0.16,
+   "tone_hz": 4500,
+   "ping_pong": 1.0
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.8,
+   "size": 0.7,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 0.7
+}

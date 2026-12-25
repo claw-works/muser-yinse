@@ -1,0 +1,119 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "ripple-glass",
+ "zh": "一圈圈的涟漪",
+ "description": "Ripple glass: the harmonics of each note drift one after another, low to high, between a sine, glass and a saw - a ripple running up through the sound as it rings. A keyboard for slow broken chords; long notes show it best",
+ "kind": "keys",
+ "range": [
+  42,
+  90
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.75,
+     "unison": {
+      "voices": 3,
+      "detune": 0.06,
+      "blend": 0.8,
+      "spread": 0.9
+     },
+     "drift": {
+      "tables": [
+       "yinse:wavetable/cloudbeer/glass",
+       "yinse:wavetable/cloudbeer/saw-open"
+      ],
+      "mode": "ripple",
+      "layer": 0.35,
+      "depth": 0.7,
+      "rate": 0.4,
+      "spread": 0.6
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.2,
+     "octave": 1,
+     "random_phase": 0.0
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3800,
+    "resonance": 0.05,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.004,
+     "decay": 3.5,
+     "sustain": 0.35,
+     "release": 1.6,
+     "curve": 2
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 0.9,
+     "retrigger": true
+    }
+   ],
+   "macros": [
+    {
+     "name": "sway",
+     "value": 0.0
+    },
+    {
+     "name": "glass",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.layer",
+     "amount": 0.9,
+     "via": "sway"
+    },
+    {
+     "source": "glass",
+     "target": "osc1.layer",
+     "amount": 0.7
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.layer",
+     "amount": 0.15
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.8
+    }
+   ],
+   "send": 0.25,
+   "voice": {
+    "polyphony": 12
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.2,
+   "size": 0.8,
+   "damping": 0.4
+  }
+ ],
+ "level_db": -3.7
+}

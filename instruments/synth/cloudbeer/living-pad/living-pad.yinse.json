@@ -1,0 +1,160 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "living-pad",
+ "zh": "活着的铺底",
+ "description": "Living pad: three saws whose tuning, brightness and place each drift at random, every note its own way, like an old analog synthesizer warming up. No two chords are alike and nothing repeats. The plain pad to reach for when `warm-pad` is too still",
+ "kind": "pad",
+ "range": [
+  36,
+  96
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.45,
+     "unison": {
+      "voices": 3,
+      "detune": 0.08,
+      "blend": 0.8,
+      "spread": 0.9
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.45,
+     "fine": 5
+    },
+    {
+     "table": "a",
+     "position": 1.0,
+     "level": 0.25,
+     "octave": -1
+    }
+   ],
+   "filter": {
+    "model": "lp24",
+    "cutoff": 900,
+    "resonance": 0.15,
+    "drive_db": 3,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.6,
+     "decay": 1.0,
+     "sustain": 0.85,
+     "release": 1.6,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "wander",
+     "rate": 0.5
+    },
+    {
+     "shape": "wander",
+     "rate": 0.37
+    },
+    {
+     "shape": "wander",
+     "rate": 0.29
+    },
+    {
+     "shape": "wander",
+     "rate": 0.45
+    },
+    {
+     "shape": "wander",
+     "rate": 0.2
+    }
+   ],
+   "macros": [
+    {
+     "name": "age",
+     "value": 0.35
+    },
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.pitch",
+     "amount": 0.35,
+     "via": "age"
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.pitch",
+     "amount": 0.35,
+     "via": "age"
+    },
+    {
+     "source": "lfo3",
+     "target": "osc3.pitch",
+     "amount": 0.25,
+     "via": "age"
+    },
+    {
+     "source": "lfo4",
+     "target": "filter.cutoff",
+     "amount": 0.7
+    },
+    {
+     "source": "lfo5",
+     "target": "osc1.pan",
+     "amount": 0.5
+    },
+    {
+     "source": "lfo2",
+     "target": "osc2.pan",
+     "amount": -0.5
+    },
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.5
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.8
+    }
+   ],
+   "effects": [
+    {
+     "type": "chorus",
+     "rate_hz": 0.5,
+     "depth_ms": 4,
+     "mix": 0.3,
+     "voices": 3
+    }
+   ],
+   "send": 0.25,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.0,
+   "size": 0.8,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 0.6
+}

@@ -1,0 +1,119 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "bend-the-color",
+ "zh": "弯的是音色",
+ "description": "Bend the color: the pitch wheel does not bend the pitch - it bends the sound. Pushed up, the tone climbs through glass to a bright saw; pulled down, it closes into a vowel and a hum. In a song a note's `bend` does it (2 = all the way up, -2 = all the way down), so a held note can change its face in the middle and stay in tune",
+ "kind": "lead",
+ "range": [
+  45,
+  88
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/warm-sine"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.2,
+     "level": 0.75,
+     "unison": {
+      "voices": 3,
+      "detune": 0.07,
+      "blend": 0.8,
+      "spread": 0.8
+     },
+     "drift": {
+      "tables": [
+       "yinse:wavetable/cloudbeer/vowels",
+       "yinse:wavetable/cloudbeer/hollow",
+       "yinse:wavetable/cloudbeer/glass",
+       "yinse:wavetable/cloudbeer/saw-open"
+      ],
+      "mode": "none",
+      "layer": 0.5,
+      "depth": 0.0,
+      "rate": 0.5,
+      "spread": 0.0
+     }
+    }
+   ],
+   "pitch_bend": 0.0,
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2400,
+    "resonance": 0.1,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.01,
+     "decay": 0.3,
+     "sustain": 0.9,
+     "release": 0.25
+    }
+   },
+   "lfo": [
+    {
+     "shape": "wander",
+     "rate": 2.5
+    }
+   ],
+   "macros": [
+    {
+     "name": "shimmer",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "bend",
+     "target": "osc1.layer",
+     "amount": 0.5
+    },
+    {
+     "source": "bend",
+     "target": "filter.cutoff",
+     "amount": 2.2
+    },
+    {
+     "source": "lfo1",
+     "target": "osc1.layer",
+     "amount": 0.5,
+     "via": "shimmer"
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.8
+    }
+   ],
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.75,
+     "feedback": 0.3,
+     "mix": 0.15,
+     "tone_hz": 4000,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.4,
+   "size": 0.7,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 0.6
+}

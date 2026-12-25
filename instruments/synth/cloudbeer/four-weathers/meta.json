@@ -1,0 +1,23 @@
+{
+  "name": "four-weathers",
+  "owner": "cloudbeer",
+  "zh": "四种天气",
+  "family": "synth",
+  "description": "Four weathers: a sound in each corner - warm strings, a choir, glass, a dark hollow wind pipe - and a point that circles among them once every eight beats, so a held chord is never one thing. The modulation wheel shortens the round trip to a standstill in the middle: all four at once",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Layer 1's table: the strings' corner."
+  },
+  "macros": {
+    "open": "opens the filter of all four"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

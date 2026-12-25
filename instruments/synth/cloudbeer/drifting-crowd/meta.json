@@ -1,0 +1,24 @@
+{
+  "name": "drifting-crowd",
+  "owner": "cloudbeer",
+  "zh": "飘着的人群",
+  "family": "synth",
+  "description": "Drifting crowd: every note is five voices, and each voice drifts on its own through five wavetables - a sine, vowels, a saw, glass, a hollow pipe. A crowd in fog: now it sings, now it shimmers, now it hums. Slow chords, long scenes",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "loose",
+    "note": "Layer 1 of the stack; the four above it are in `osc1.drift.tables`."
+  },
+  "macros": {
+    "stray": "how far from the middle of the stack the voices stray",
+    "open": "opens the filter"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

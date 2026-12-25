@@ -10074,6 +10074,29 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/bend-the-color",
+      "owner": "cloudbeer",
+      "name": "bend-the-color",
+      "zh": "弯的是音色",
+      "description": "Bend the color: the pitch wheel does not bend the pitch - it bends the sound. Pushed up, the tone climbs through glass to a bright saw; pulled down, it closes into a vowel and a hum. In a song a note's `bend` does it (2 = all the way up, -2 = all the way down), so a held note can change its face in the middle and stay in tune",
+      "license": "Apache-2.0",
+      "range": [
+        45,
+        88
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [],
+      "macros": [
+        "shimmer"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/berlin-seq",
       "owner": "cloudbeer",
       "name": "berlin-seq",
@@ -10254,6 +10277,32 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/corner-steps",
+      "owner": "cloudbeer",
+      "name": "corner-steps",
+      "zh": "四角跳格子",
+      "description": "Corner steps: hold a chord and it becomes a rhythm - four sounds (a saw, a pulse, a vowel, glass an octave up), and on every quarter beat only one of them is heard. It stays on the song's grid whenever you press. A sequencer of colors instead of notes",
+      "license": "Apache-2.0",
+      "range": [
+        40,
+        84
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "kb": 4
+    },
+    {
       "spec": "yinse:synth/cloudbeer/crystal-bell",
       "owner": "cloudbeer",
       "name": "crystal-bell",
@@ -10320,6 +10369,30 @@
       ],
       "swap": "loose",
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/drifting-crowd",
+      "owner": "cloudbeer",
+      "name": "drifting-crowd",
+      "zh": "飘着的人群",
+      "description": "Drifting crowd: every note is five voices, and each voice drifts on its own through five wavetables - a sine, vowels, a saw, glass, a hollow pipe. A crowd in fog: now it sings, now it shimmers, now it hums. Slow chords, long scenes",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        90
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "stray",
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/dub-pluck",
@@ -10498,6 +10571,55 @@
       ],
       "swap": "tight",
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/folded-bass",
+      "owner": "cloudbeer",
+      "name": "folded-bass",
+      "zh": "折叠低音",
+      "description": "Folded bass: two sines added, and whatever is too big folded back in - no filter at all, yet it opens and shuts like one with a vowel in it. Each note starts folded tight and relaxes; the modulation wheel folds it by hand. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "fold",
+        "pulse"
+      ],
+      "swap": "tight",
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/four-weathers",
+      "owner": "cloudbeer",
+      "name": "four-weathers",
+      "zh": "四种天气",
+      "description": "Four weathers: a sound in each corner - warm strings, a choir, glass, a dark hollow wind pipe - and a point that circles among them once every eight beats, so a held chord is never one thing. The modulation wheel shortens the round trip to a standstill in the middle: all four at once",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        90
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "kb": 4
     },
     {
       "spec": "yinse:synth/cloudbeer/fractal-pad",
@@ -10728,6 +10850,30 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/interlocked-reeds",
+      "owner": "cloudbeer",
+      "name": "interlocked-reeds",
+      "zh": "咬在一起的簧片",
+      "description": "Interlocked reeds: at every moment only the higher of two waves is heard, a saw and one a twelfth above it - they interlock into one reedy tone between an accordion and a clarinet, beating slowly. Plays chords; the wheel changes how tightly they bite",
+      "license": "Apache-2.0",
+      "range": [
+        40,
+        88
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "bite",
+        "air"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/kalimba",
       "owner": "cloudbeer",
       "name": "kalimba",
@@ -10771,6 +10917,30 @@
       ],
       "swap": "loose",
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/living-pad",
+      "owner": "cloudbeer",
+      "name": "living-pad",
+      "zh": "活着的铺底",
+      "description": "Living pad: three saws whose tuning, brightness and place each drift at random, every note its own way, like an old analog synthesizer warming up. No two chords are alike and nothing repeats. The plain pad to reach for when `warm-pad` is too still",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        96
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "age",
+        "open"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 3
     },
     {
       "spec": "yinse:synth/cloudbeer/machine-dream",
@@ -10976,6 +11146,29 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/press-deeper",
+      "owner": "cloudbeer",
+      "name": "press-deeper",
+      "zh": "越按越深",
+      "description": "Press deeper: a soft, round lead that waits for you. Press on into the key (aftertouch) and it opens, folds into a cry and starts to shake; let up and it calms down. In a song draw `pressure` on the long notes. On a keyboard without aftertouch the modulation wheel does the same. Mono, slides when notes overlap",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        88
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [],
+      "macros": [
+        "cry"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
       "spec": "yinse:synth/cloudbeer/prime-organ",
       "owner": "cloudbeer",
       "name": "prime-organ",
@@ -11067,6 +11260,29 @@
       "kb": 2
     },
     {
+      "spec": "yinse:synth/cloudbeer/radio-robot",
+      "owner": "cloudbeer",
+      "name": "radio-robot",
+      "zh": "收音机里的机器人",
+      "description": "Radio robot: two waves compared bit by bit (xor), the second one jumping over a whole-tone scale every quarter beat - a machine reading out numbers. Hold a key for the message; short notes are single beeps",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        84
+      ],
+      "articulations": [],
+      "kind": "fx",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "digits",
+        "tuning"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/rave-stab",
       "owner": "cloudbeer",
       "name": "rave-stab",
@@ -11112,6 +11328,29 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/restless-bass",
+      "owner": "cloudbeer",
+      "name": "restless-bass",
+      "zh": "坐不住的低音",
+      "description": "Restless bass: a saw and a square through a resonant filter that a chaotic motion pulls about - it circles for a while, then suddenly swings to the other side. The bottom stays put (a sine under it); the growl on top never repeats. Mono",
+      "license": "Apache-2.0",
+      "range": [
+        24,
+        60
+      ],
+      "articulations": [],
+      "kind": "bass",
+      "tables": [
+        "yinse:wavetable/cloudbeer/basic"
+      ],
+      "macros": [
+        "temper",
+        "bite"
+      ],
+      "swap": "loose",
+      "kb": 2
+    },
+    {
       "spec": "yinse:synth/cloudbeer/reverse-keys",
       "owner": "cloudbeer",
       "name": "reverse-keys",
@@ -11154,6 +11393,30 @@
       ],
       "swap": "tight",
       "kb": 1
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/ripple-glass",
+      "owner": "cloudbeer",
+      "name": "ripple-glass",
+      "zh": "一圈圈的涟漪",
+      "description": "Ripple glass: the harmonics of each note drift one after another, low to high, between a sine, glass and a saw - a ripple running up through the sound as it rings. A keyboard for slow broken chords; long notes show it best",
+      "license": "Apache-2.0",
+      "range": [
+        42,
+        90
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "sway",
+        "glass"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
     },
     {
       "spec": "yinse:synth/cloudbeer/riser",
@@ -11583,6 +11846,78 @@
       "kb": 1
     },
     {
+      "spec": "yinse:synth/cloudbeer/turning-room",
+      "owner": "cloudbeer",
+      "name": "turning-room",
+      "zh": "房间在转",
+      "description": "Turning room: the left and right ear hear the same wave a little apart, and the distance slowly turns - the sound revolves around your head without getting louder or softer. A second copy slides through the first and carves moving hollows. Best on headphones",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        90
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "turn",
+        "hollow"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/two-voices",
+      "owner": "cloudbeer",
+      "name": "two-voices",
+      "zh": "自己写的二重奏",
+      "description": "Two voices: hold one key and two players improvise around it - a quick one above in half beats, a slow one an octave below in steps of two beats, both in the natural minor of the key you hold. Change the key when the harmony changes. For another scale, edit `snap` of oscillators 1 and 2",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        76
+      ],
+      "articulations": [],
+      "kind": "keys",
+      "tables": [],
+      "macros": [
+        "above",
+        "below"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/unfolding-flower",
+      "owner": "cloudbeer",
+      "name": "unfolding-flower",
+      "zh": "一瓣一瓣打开",
+      "description": "Unfolding flower: hold a note and it opens petal by petal - first a hum, after a second its octave, then a fifth above that, then a bright third high up, and last the filter lets the light in. Six seconds to full bloom; let go and it folds up. Each petal has its own envelope (`env2` … `env6`): change the attacks to change the order",
+      "license": "Apache-2.0",
+      "range": [
+        36,
+        79
+      ],
+      "articulations": [],
+      "kind": "pad",
+      "tables": [],
+      "macros": [
+        "bloom",
+        "light"
+      ],
+      "swap": "loose",
+      "layers": [
+        null
+      ],
+      "kb": 3
+    },
+    {
       "spec": "yinse:synth/cloudbeer/vibes-synth",
       "owner": "cloudbeer",
       "name": "vibes-synth",
@@ -11604,6 +11939,30 @@
         null
       ],
       "kb": 2
+    },
+    {
+      "spec": "yinse:synth/cloudbeer/wandering-tune",
+      "owner": "cloudbeer",
+      "name": "wandering-tune",
+      "zh": "自己走的旋律",
+      "description": "Wandering tune: hold one key and it plays a melody of its own - the note you pressed first, then every half beat another note of the minor pentatonic scale above or below it, never the same twice. Hold two keys and two melodies talk to each other. For a scene that must not repeat, or to find a tune you would not have written",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        84
+      ],
+      "articulations": [],
+      "kind": "pluck",
+      "tables": [],
+      "macros": [
+        "ground",
+        "glass"
+      ],
+      "swap": "tight",
+      "layers": [
+        null
+      ],
+      "kb": 3
     },
     {
       "spec": "yinse:synth/cloudbeer/warm-pad",

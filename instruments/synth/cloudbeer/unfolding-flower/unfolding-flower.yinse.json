@@ -1,0 +1,191 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "unfolding-flower",
+ "zh": "一瓣一瓣打开",
+ "description": "Unfolding flower: hold a note and it opens petal by petal - first a hum, after a second its octave, then a fifth above that, then a bright third high up, and last the filter lets the light in. Six seconds to full bloom; let go and it folds up. Each petal has its own envelope (`env2` … `env6`): change the attacks to change the order",
+ "kind": "pad",
+ "range": [
+  36,
+  79
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic",
+    "g": "yinse:wavetable/cloudbeer/glass"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.5,
+     "level": 0.5,
+     "unison": {
+      "voices": 2,
+      "detune": 0.05,
+      "blend": 0.9,
+      "spread": 0.6
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.5,
+     "level": 0.0,
+     "octave": 1,
+     "pan": -0.4
+    },
+    {
+     "table": "a",
+     "position": 0.3333333333333333,
+     "level": 0.0,
+     "octave": 1,
+     "semi": 7,
+     "fine": 2,
+     "pan": 0.4
+    },
+    {
+     "table": "g",
+     "position": 0.3,
+     "level": 0.0,
+     "octave": 2,
+     "semi": 4,
+     "fine": -14
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 450,
+    "resonance": 0.05,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.3,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 2.4,
+     "curve": 1
+    },
+    "env2": {
+     "attack": 2.0,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 2.0,
+     "curve": 1
+    },
+    "env3": {
+     "attack": 3.6,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 1.7,
+     "curve": 1
+    },
+    "env4": {
+     "attack": 5.2,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 1.4,
+     "curve": 1
+    },
+    "env5": {
+     "attack": 6.5,
+     "decay": 1.0,
+     "sustain": 1.0,
+     "release": 1.1,
+     "curve": 1
+    },
+    "env6": {
+     "attack": 0.01,
+     "decay": 0.6,
+     "sustain": 0.0,
+     "release": 0.3,
+     "curve": 2
+    }
+   },
+   "lfo": [
+    {
+     "shape": "wander",
+     "rate": 0.3
+    },
+    {
+     "shape": "wander",
+     "rate": 0.23
+    }
+   ],
+   "macros": [
+    {
+     "name": "bloom",
+     "value": 0.6
+    },
+    {
+     "name": "light",
+     "value": 0.5
+    }
+   ],
+   "mod": [
+    {
+     "source": "env2",
+     "target": "osc2.level",
+     "amount": 0.7,
+     "via": "bloom",
+     "curve": 0.7
+    },
+    {
+     "source": "env3",
+     "target": "osc3.level",
+     "amount": 0.7,
+     "via": "bloom",
+     "curve": 0.7
+    },
+    {
+     "source": "env4",
+     "target": "osc4.level",
+     "amount": 0.6,
+     "via": "bloom",
+     "curve": 0.7
+    },
+    {
+     "source": "env5",
+     "target": "filter.cutoff",
+     "amount": 6.0,
+     "via": "light",
+     "curve": 0.7
+    },
+    {
+     "source": "env6",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo1",
+     "target": "osc2.pan",
+     "amount": 0.3
+    },
+    {
+     "source": "lfo2",
+     "target": "osc3.pan",
+     "amount": 0.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    }
+   ],
+   "send": 0.3,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 4.0,
+   "size": 0.85,
+   "damping": 0.4
+  }
+ ],
+ "level_db": -0.4
+}

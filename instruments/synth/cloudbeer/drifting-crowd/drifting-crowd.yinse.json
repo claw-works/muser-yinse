@@ -1,0 +1,112 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "drifting-crowd",
+ "zh": "飘着的人群",
+ "description": "Drifting crowd: every note is five voices, and each voice drifts on its own through five wavetables - a sine, vowels, a saw, glass, a hollow pipe. A crowd in fog: now it sings, now it shimmers, now it hums. Slow chords, long scenes",
+ "kind": "pad",
+ "range": [
+  36,
+  90
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/warm-sine"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.3,
+     "level": 0.7,
+     "unison": {
+      "voices": 5,
+      "detune": 0.12,
+      "blend": 0.9,
+      "spread": 1.0
+     },
+     "drift": {
+      "tables": [
+       "yinse:wavetable/cloudbeer/vowels",
+       "yinse:wavetable/akwf/hvoice",
+       "yinse:wavetable/cloudbeer/glass",
+       "yinse:wavetable/cloudbeer/hollow"
+      ],
+      "mode": "wander",
+      "layer": 0.5,
+      "depth": 0.3,
+      "rate": 0.35,
+      "spread": 1.0
+     }
+    }
+   ],
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2600,
+    "resonance": 0.05,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.8,
+     "decay": 1.0,
+     "sustain": 0.9,
+     "release": 2.2,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "wander",
+     "rate": 0.25
+    }
+   ],
+   "macros": [
+    {
+     "name": "stray",
+     "value": 0.7
+    },
+    {
+     "name": "open",
+     "value": 0.2
+    }
+   ],
+   "mod": [
+    {
+     "source": "stray",
+     "target": "osc1.drift",
+     "amount": 0.7
+    },
+    {
+     "source": "lfo1",
+     "target": "osc1.position",
+     "amount": 0.3
+    },
+    {
+     "source": "open",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.6
+    }
+   ],
+   "send": 0.32,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 4.5,
+   "size": 0.9,
+   "damping": 0.4
+  }
+ ],
+ "level_db": -3.2
+}

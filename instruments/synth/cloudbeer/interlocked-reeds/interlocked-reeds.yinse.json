@@ -1,0 +1,149 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "interlocked-reeds",
+ "zh": "咬在一起的簧片",
+ "description": "Interlocked reeds: at every moment only the higher of two waves is heard, a saw and one a twelfth above it - they interlock into one reedy tone between an accordion and a clarinet, beating slowly. Plays chords; the wheel changes how tightly they bite",
+ "kind": "keys",
+ "range": [
+  40,
+  88
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.55,
+     "pan": -0.25,
+     "join": {
+      "mode": "compare",
+      "amount": 0.4
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.3333333333333333,
+     "level": 0.0,
+     "octave": 1,
+     "semi": 7,
+     "fine": 3
+    },
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.4,
+     "fine": 6,
+     "pan": 0.25,
+     "by": 4,
+     "join": {
+      "mode": "compare",
+      "amount": 0.4
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.3333333333333333,
+     "level": 0.0,
+     "octave": 1,
+     "fine": -3
+    }
+   ],
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 2800,
+    "resonance": 0.05,
+    "keytrack": 0.4
+   },
+   "env": {
+    "amp": {
+     "attack": 0.03,
+     "decay": 0.4,
+     "sustain": 0.9,
+     "release": 0.15,
+     "curve": 1
+    }
+   },
+   "lfo": [
+    {
+     "shape": "wander",
+     "rate": 0.6
+    }
+   ],
+   "macros": [
+    {
+     "name": "bite",
+     "value": 0.5
+    },
+    {
+     "name": "air",
+     "value": 0.05
+    }
+   ],
+   "mod": [
+    {
+     "source": "bite",
+     "target": "osc1.join",
+     "amount": 0.5
+    },
+    {
+     "source": "bite",
+     "target": "osc3.join",
+     "amount": 0.5
+    },
+    {
+     "source": "lfo1",
+     "target": "osc1.join",
+     "amount": 0.15
+    },
+    {
+     "source": "lfo1",
+     "target": "osc3.join",
+     "amount": -0.15
+    },
+    {
+     "source": "wheel",
+     "target": "osc1.join",
+     "amount": -0.6
+    },
+    {
+     "source": "wheel",
+     "target": "osc3.join",
+     "amount": -0.6
+    },
+    {
+     "source": "air",
+     "target": "noise.level",
+     "amount": 0.2
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    }
+   ],
+   "send": 0.15,
+   "voice": {
+    "polyphony": 10
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 1.8,
+   "size": 0.6,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -0.7
+}

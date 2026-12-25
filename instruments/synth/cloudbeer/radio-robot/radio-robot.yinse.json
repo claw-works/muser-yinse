@@ -1,0 +1,146 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "radio-robot",
+ "zh": "收音机里的机器人",
+ "description": "Radio robot: two waves compared bit by bit (xor), the second one jumping over a whole-tone scale every quarter beat - a machine reading out numbers. Hold a key for the message; short notes are single beeps",
+ "kind": "fx",
+ "range": [
+  36,
+  84
+ ],
+ "tables": {
+  "a": "yinse:wavetable/cloudbeer/basic"
+ },
+ "osc": [
+  {
+   "table": "a",
+   "position": 0.3333333333333333,
+   "level": 0.7,
+   "random_phase": 0.0,
+   "join": {
+    "mode": "xor",
+    "amount": 0.3
+   }
+  },
+  {
+   "table": "a",
+   "position": 0.6666666666666666,
+   "level": 0.0,
+   "random_phase": 0.0,
+   "octave": 1,
+   "snap": {
+    "notes": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   }
+  }
+ ],
+ "filter": {
+  "model": "bp12",
+  "cutoff": 1300,
+  "resonance": 0.15,
+  "keytrack": 0.3
+ },
+ "env": {
+  "amp": {
+   "attack": 0.002,
+   "decay": 0.1,
+   "sustain": 0.9,
+   "release": 0.05
+  }
+ },
+ "lfo": [
+  {
+   "shape": "step",
+   "beats": 0.25
+  },
+  {
+   "shape": "step",
+   "beats": 0.5
+  },
+  {
+   "shape": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7,
+     0
+    ],
+    [
+     0.8,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "beats": 0.25,
+   "bipolar": false
+  }
+ ],
+ "macros": [
+  {
+   "name": "digits",
+   "value": 0.5
+  },
+  {
+   "name": "tuning",
+   "value": 0.2
+  }
+ ],
+ "mod": [
+  {
+   "source": "lfo1",
+   "target": "osc2.pitch",
+   "amount": 12.0
+  },
+  {
+   "source": "lfo2",
+   "target": "filter.cutoff",
+   "amount": 0.9
+  },
+  {
+   "source": "digits",
+   "target": "osc1.join",
+   "amount": 0.6
+  },
+  {
+   "source": "tuning",
+   "target": "filter.cutoff",
+   "amount": 1.5
+  },
+  {
+   "source": "tuning",
+   "target": "filter.resonance",
+   "amount": -0.15
+  },
+  {
+   "source": "lfo3",
+   "target": "level",
+   "amount": -0.9
+  }
+ ],
+ "effects": [
+  {
+   "type": "delay",
+   "time_beats": 0.5,
+   "feedback": 0.25,
+   "mix": 0.12,
+   "tone_hz": 3000,
+   "ping_pong": 1.0
+  }
+ ],
+ "voice": {
+  "polyphony": 4
+ },
+ "level_db": 11.5
+}

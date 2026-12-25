@@ -1,0 +1,182 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "wandering-tune",
+ "zh": "自己走的旋律",
+ "description": "Wandering tune: hold one key and it plays a melody of its own - the note you pressed first, then every half beat another note of the minor pentatonic scale above or below it, never the same twice. Hold two keys and two melodies talk to each other. For a scene that must not repeat, or to find a tune you would not have written",
+ "kind": "pluck",
+ "range": [
+  48,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "fm": 0.02,
+     "random_phase": 0.0,
+     "snap": {
+      "notes": [
+       0,
+       3,
+       5,
+       7,
+       10
+      ]
+     }
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": 1,
+     "semi": 7,
+     "fine": 1.96,
+     "random_phase": 0.0
+    },
+    {
+     "table": "a",
+     "position": 0.0,
+     "level": 0.0,
+     "octave": -1,
+     "fine": 3,
+     "random_phase": 0.0
+    }
+   ],
+   "env": {
+    "amp": {
+     "attack": 0.002,
+     "decay": 0.3,
+     "sustain": 1.0,
+     "release": 0.5,
+     "curve": 2
+    }
+   },
+   "lfo": [
+    {
+     "shape": "step",
+     "beats": 0.5
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.03,
+       1
+      ],
+      [
+       0.35,
+       0.45
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "beats": 0.5,
+     "bipolar": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       0.124,
+       0
+      ],
+      [
+       0.125,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "beats": 4,
+     "once": true,
+     "bipolar": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "ground",
+     "value": 0.2
+    },
+    {
+     "name": "glass",
+     "value": 0.3
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "osc1.pitch",
+     "amount": 13.0,
+     "via": "lfo3"
+    },
+    {
+     "source": "lfo2",
+     "target": "osc1.level",
+     "amount": 0.8
+    },
+    {
+     "source": "ground",
+     "target": "osc3.level",
+     "amount": 0.5
+    },
+    {
+     "source": "lfo2",
+     "target": "osc1.fm",
+     "amount": 0.12
+    },
+    {
+     "source": "lfo2",
+     "target": "osc1.fm",
+     "amount": 0.3,
+     "via": "glass"
+    },
+    {
+     "source": "velocity",
+     "target": "osc1.fm",
+     "amount": 0.1
+    }
+   ],
+   "effects": [
+    {
+     "type": "delay",
+     "time_beats": 0.75,
+     "feedback": 0.35,
+     "mix": 0.22,
+     "tone_hz": 4500,
+     "ping_pong": 1.0
+    }
+   ],
+   "send": 0.2,
+   "voice": {
+    "polyphony": 8
+   }
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.8,
+   "size": 0.8,
+   "damping": 0.4
+  }
+ ],
+ "level_db": 6.8
+}
