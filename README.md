@@ -195,6 +195,7 @@ scripts/index.py     checks every meta.json, writes index.json
 scripts/vsco.py      makes everything under instruments/*/vsco/ from VSCO 2 CE
 scripts/cello.py     makes bow/karoryfer/cello and cello-staccato from Karoryfer x bigcat cello
 scripts/alive.py     makes the synthesizer sounds that move by themselves
+scripts/voices.py    makes the bel canto voices (two soloists, four choir sections) out of oscillators
 index.json           the list of all instruments
 local/               intermediate recordings, working notes (not committed)
 ```

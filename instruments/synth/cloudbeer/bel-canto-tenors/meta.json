@@ -1,0 +1,25 @@
+{
+  "name": "bel-canto-tenors",
+  "owner": "cloudbeer",
+  "zh": "美声合唱：男高音（啊）",
+  "family": "synth",
+  "description": "The tenors of an opera chorus on \"ah\": four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. They shine from E4 up.",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the saw: the vocal folds. The vowel is made by the resonances after it, so another wave changes the throat, not the word."
+  },
+  "macros": {
+    "opera": "from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra",
+    "breath": "how much air there is in the voice",
+    "vibrato": "how wide the vibrato is; 0 is a straight tone"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

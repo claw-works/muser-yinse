@@ -1,0 +1,1216 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "bel-canto-sopranos",
+ "zh": "美声合唱：女高音（啊）",
+ "description": "The sopranos of an opera chorus on \"ah\": four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. The top line of a mixed choir, or both upper parts of a women's choir.",
+ "kind": "pad",
+ "range": [
+  60,
+  84
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 1.0,
+     "fine": 0,
+     "pan": -0.75
+    }
+   ],
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3200,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.13,
+     "decay": 0.4,
+     "sustain": 0.93,
+     "release": 0.2,
+     "curve": 1.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.16,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env3": {
+     "attack": 0.02,
+     "decay": 0.12,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env4": {
+     "attack": 0.16,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.15,
+     "curve": 1
+    },
+    "env5": {
+     "attack": 1.4,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.3,
+     "curve": 0
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.6,
+     "delay": 0.12,
+     "rise": 0.4,
+     "phase": 0.0
+    },
+    {
+     "shape": "sine",
+     "rate": 4.87,
+     "delay": 0.3,
+     "rise": 0.6,
+     "phase": 0.0
+    },
+    {
+     "shape": "wander",
+     "rate": 1.3,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 7.0,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 3.1,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "opera",
+     "value": 1.0
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    },
+    {
+     "name": "vibrato",
+     "value": 0.5
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.688,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.138,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.07
+    },
+    {
+     "source": "lfo4",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -0.4
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": 0.28,
+     "via": "random"
+    },
+    {
+     "source": "breath",
+     "target": "noise.level",
+     "amount": 0.015
+    },
+    {
+     "source": "env3",
+     "target": "noise.level",
+     "amount": 0.06,
+     "via": "breath"
+    },
+    {
+     "source": "env4",
+     "target": "filter.cutoff",
+     "amount": 1.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo5",
+     "target": "filter.cutoff",
+     "amount": 0.25
+    },
+    {
+     "source": "lfo5",
+     "target": "level",
+     "amount": 0.08
+    },
+    {
+     "source": "env5",
+     "target": "level",
+     "amount": 0.2
+    },
+    {
+     "source": "env5",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    },
+    {
+     "source": "opera",
+     "target": "filter.cutoff",
+     "amount": 0.4
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.38
+    },
+    {
+     "source": "opera",
+     "target": "effects1.frequency",
+     "amount": -100
+    },
+    {
+     "source": "opera",
+     "target": "effects2.frequency",
+     "amount": -150
+    },
+    {
+     "source": "opera",
+     "target": "effects3.frequency",
+     "amount": -300
+    },
+    {
+     "source": "opera",
+     "target": "effects4.frequency",
+     "amount": -500
+    },
+    {
+     "source": "opera",
+     "target": "effects5.frequency",
+     "amount": -1100
+    },
+    {
+     "source": "opera",
+     "target": "effects1.q",
+     "amount": -4.21
+    },
+    {
+     "source": "opera",
+     "target": "effects2.q",
+     "amount": -3.22
+    },
+    {
+     "source": "opera",
+     "target": "effects3.q",
+     "amount": 0.37
+    },
+    {
+     "source": "opera",
+     "target": "effects4.q",
+     "amount": 2.96
+    },
+    {
+     "source": "opera",
+     "target": "effects5.q",
+     "amount": 7.54
+    },
+    {
+     "source": "opera",
+     "target": "effects7.gain_db",
+     "amount": 8
+    }
+   ],
+   "voice": {
+    "polyphony": 6
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 880,
+     "q": 8.8
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 1330,
+     "q": 11.08
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3150,
+     "q": 33.16
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3750,
+     "q": 31.25
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 4900,
+     "q": 19.6
+    },
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 60,
+     "q": 0.7
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 3200,
+     "q": 1.8,
+     "gain_db": 0
+    }
+   ],
+   "send": 0.42,
+   "gain_db": -6
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 1.0,
+     "fine": 6,
+     "pan": -0.35
+    }
+   ],
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3200,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.165,
+     "decay": 0.4,
+     "sustain": 0.93,
+     "release": 0.2,
+     "curve": 1.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.195,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env3": {
+     "attack": 0.02,
+     "decay": 0.12,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env4": {
+     "attack": 0.195,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.15,
+     "curve": 1
+    },
+    "env5": {
+     "attack": 1.4,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.3,
+     "curve": 0
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.95,
+     "delay": 0.18,
+     "rise": 0.4,
+     "phase": 0.23
+    },
+    {
+     "shape": "sine",
+     "rate": 5.18,
+     "delay": 0.3,
+     "rise": 0.6,
+     "phase": 0.37
+    },
+    {
+     "shape": "wander",
+     "rate": 1.47,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 7.9,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 3.4,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "opera",
+     "value": 1.0
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    },
+    {
+     "name": "vibrato",
+     "value": 0.5
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.79,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.158,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.07
+    },
+    {
+     "source": "lfo4",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -0.6000000000000001
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": 0.42,
+     "via": "random"
+    },
+    {
+     "source": "breath",
+     "target": "noise.level",
+     "amount": 0.015
+    },
+    {
+     "source": "env3",
+     "target": "noise.level",
+     "amount": 0.06,
+     "via": "breath"
+    },
+    {
+     "source": "env4",
+     "target": "filter.cutoff",
+     "amount": 1.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo5",
+     "target": "filter.cutoff",
+     "amount": 0.25
+    },
+    {
+     "source": "lfo5",
+     "target": "level",
+     "amount": 0.08
+    },
+    {
+     "source": "env5",
+     "target": "level",
+     "amount": 0.2
+    },
+    {
+     "source": "env5",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    },
+    {
+     "source": "opera",
+     "target": "filter.cutoff",
+     "amount": 0.4
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.38
+    },
+    {
+     "source": "opera",
+     "target": "effects1.frequency",
+     "amount": -104.0
+    },
+    {
+     "source": "opera",
+     "target": "effects2.frequency",
+     "amount": -156.0
+    },
+    {
+     "source": "opera",
+     "target": "effects3.frequency",
+     "amount": -312.0
+    },
+    {
+     "source": "opera",
+     "target": "effects4.frequency",
+     "amount": -520.0
+    },
+    {
+     "source": "opera",
+     "target": "effects5.frequency",
+     "amount": -1144.0
+    },
+    {
+     "source": "opera",
+     "target": "effects1.q",
+     "amount": -4.21
+    },
+    {
+     "source": "opera",
+     "target": "effects2.q",
+     "amount": -3.22
+    },
+    {
+     "source": "opera",
+     "target": "effects3.q",
+     "amount": 0.37
+    },
+    {
+     "source": "opera",
+     "target": "effects4.q",
+     "amount": 2.96
+    },
+    {
+     "source": "opera",
+     "target": "effects5.q",
+     "amount": 7.54
+    },
+    {
+     "source": "opera",
+     "target": "effects7.gain_db",
+     "amount": 8
+    }
+   ],
+   "voice": {
+    "polyphony": 6
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 915.2,
+     "q": 8.8
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 1383.2,
+     "q": 11.08
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3276.0,
+     "q": 33.16
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3900.0,
+     "q": 31.25
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 5096.0,
+     "q": 19.6
+    },
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 60,
+     "q": 0.7
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 3328,
+     "q": 1.8,
+     "gain_db": 0
+    }
+   ],
+   "send": 0.42,
+   "gain_db": -6
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 1.0,
+     "fine": -7,
+     "pan": -0.15
+    }
+   ],
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3200,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.19,
+     "decay": 0.4,
+     "sustain": 0.93,
+     "release": 0.2,
+     "curve": 1.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.22,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env3": {
+     "attack": 0.02,
+     "decay": 0.12,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env4": {
+     "attack": 0.22,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.15,
+     "curve": 1
+    },
+    "env5": {
+     "attack": 1.4,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.3,
+     "curve": 0
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.25,
+     "delay": 0.24,
+     "rise": 0.4,
+     "phase": 0.46
+    },
+    {
+     "shape": "sine",
+     "rate": 4.57,
+     "delay": 0.3,
+     "rise": 0.6,
+     "phase": 0.74
+    },
+    {
+     "shape": "wander",
+     "rate": 1.64,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 8.8,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 3.7,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "opera",
+     "value": 1.0
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    },
+    {
+     "name": "vibrato",
+     "value": 0.5
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.89,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.178,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.07
+    },
+    {
+     "source": "lfo4",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -0.8
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": 0.56,
+     "via": "random"
+    },
+    {
+     "source": "breath",
+     "target": "noise.level",
+     "amount": 0.015
+    },
+    {
+     "source": "env3",
+     "target": "noise.level",
+     "amount": 0.06,
+     "via": "breath"
+    },
+    {
+     "source": "env4",
+     "target": "filter.cutoff",
+     "amount": 1.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo5",
+     "target": "filter.cutoff",
+     "amount": 0.25
+    },
+    {
+     "source": "lfo5",
+     "target": "level",
+     "amount": 0.08
+    },
+    {
+     "source": "env5",
+     "target": "level",
+     "amount": 0.2
+    },
+    {
+     "source": "env5",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    },
+    {
+     "source": "opera",
+     "target": "filter.cutoff",
+     "amount": 0.4
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.38
+    },
+    {
+     "source": "opera",
+     "target": "effects1.frequency",
+     "amount": -96.5
+    },
+    {
+     "source": "opera",
+     "target": "effects2.frequency",
+     "amount": -144.8
+    },
+    {
+     "source": "opera",
+     "target": "effects3.frequency",
+     "amount": -289.5
+    },
+    {
+     "source": "opera",
+     "target": "effects4.frequency",
+     "amount": -482.5
+    },
+    {
+     "source": "opera",
+     "target": "effects5.frequency",
+     "amount": -1061.5
+    },
+    {
+     "source": "opera",
+     "target": "effects1.q",
+     "amount": -4.21
+    },
+    {
+     "source": "opera",
+     "target": "effects2.q",
+     "amount": -3.22
+    },
+    {
+     "source": "opera",
+     "target": "effects3.q",
+     "amount": 0.37
+    },
+    {
+     "source": "opera",
+     "target": "effects4.q",
+     "amount": 2.96
+    },
+    {
+     "source": "opera",
+     "target": "effects5.q",
+     "amount": 7.54
+    },
+    {
+     "source": "opera",
+     "target": "effects7.gain_db",
+     "amount": 8
+    }
+   ],
+   "voice": {
+    "polyphony": 6
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 849.2,
+     "q": 8.8
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 1283.5,
+     "q": 11.08
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3039.8,
+     "q": 33.16
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3618.8,
+     "q": 31.25
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 4728.5,
+     "q": 19.6
+    },
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 60,
+     "q": 0.7
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 3088,
+     "q": 1.8,
+     "gain_db": 0
+    }
+   ],
+   "send": 0.42,
+   "gain_db": -6
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 1.0,
+     "fine": 3,
+     "pan": -0.55
+    }
+   ],
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 3200,
+    "resonance": 0.0,
+    "keytrack": 0.3
+   },
+   "env": {
+    "amp": {
+     "attack": 0.15,
+     "decay": 0.4,
+     "sustain": 0.93,
+     "release": 0.2,
+     "curve": 1.5
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.18,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env3": {
+     "attack": 0.02,
+     "decay": 0.12,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env4": {
+     "attack": 0.18,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.15,
+     "curve": 1
+    },
+    "env5": {
+     "attack": 1.4,
+     "decay": 0.1,
+     "sustain": 1.0,
+     "release": 0.3,
+     "curve": 0
+    }
+   },
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.45,
+     "delay": 0.3,
+     "rise": 0.4,
+     "phase": 0.69
+    },
+    {
+     "shape": "sine",
+     "rate": 4.74,
+     "delay": 0.3,
+     "rise": 0.6,
+     "phase": 1.11
+    },
+    {
+     "shape": "wander",
+     "rate": 1.81,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 9.7,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 4.0,
+     "retrigger": false
+    }
+   ],
+   "macros": [
+    {
+     "name": "opera",
+     "value": 1.0
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    },
+    {
+     "name": "vibrato",
+     "value": 0.5
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.992,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.198,
+     "via": "vibrato"
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.07
+    },
+    {
+     "source": "lfo4",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -1.0
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": 0.7,
+     "via": "random"
+    },
+    {
+     "source": "breath",
+     "target": "noise.level",
+     "amount": 0.015
+    },
+    {
+     "source": "env3",
+     "target": "noise.level",
+     "amount": 0.06,
+     "via": "breath"
+    },
+    {
+     "source": "env4",
+     "target": "filter.cutoff",
+     "amount": 1.3
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 1.0
+    },
+    {
+     "source": "lfo5",
+     "target": "filter.cutoff",
+     "amount": 0.25
+    },
+    {
+     "source": "lfo5",
+     "target": "level",
+     "amount": 0.08
+    },
+    {
+     "source": "env5",
+     "target": "level",
+     "amount": 0.2
+    },
+    {
+     "source": "env5",
+     "target": "filter.cutoff",
+     "amount": 0.5
+    },
+    {
+     "source": "opera",
+     "target": "filter.cutoff",
+     "amount": 0.4
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.38
+    },
+    {
+     "source": "opera",
+     "target": "effects1.frequency",
+     "amount": -101.5
+    },
+    {
+     "source": "opera",
+     "target": "effects2.frequency",
+     "amount": -152.2
+    },
+    {
+     "source": "opera",
+     "target": "effects3.frequency",
+     "amount": -304.5
+    },
+    {
+     "source": "opera",
+     "target": "effects4.frequency",
+     "amount": -507.5
+    },
+    {
+     "source": "opera",
+     "target": "effects5.frequency",
+     "amount": -1116.5
+    },
+    {
+     "source": "opera",
+     "target": "effects1.q",
+     "amount": -4.21
+    },
+    {
+     "source": "opera",
+     "target": "effects2.q",
+     "amount": -3.22
+    },
+    {
+     "source": "opera",
+     "target": "effects3.q",
+     "amount": 0.37
+    },
+    {
+     "source": "opera",
+     "target": "effects4.q",
+     "amount": 2.96
+    },
+    {
+     "source": "opera",
+     "target": "effects5.q",
+     "amount": 7.54
+    },
+    {
+     "source": "opera",
+     "target": "effects7.gain_db",
+     "amount": 8
+    }
+   ],
+   "voice": {
+    "polyphony": 6
+   },
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 893.2,
+     "q": 8.8
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 1349.9,
+     "q": 11.08
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3197.2,
+     "q": 33.16
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3806.2,
+     "q": 31.25
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 4973.5,
+     "q": 19.6
+    },
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 60,
+     "q": 0.7
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 3248,
+     "q": 1.8,
+     "gain_db": 0
+    }
+   ],
+   "send": 0.42,
+   "gain_db": -6
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 3.2,
+   "size": 0.9,
+   "damping": 0.5
+  }
+ ],
+ "level_db": -8.1
+}
