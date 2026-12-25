@@ -2,8 +2,8 @@
  "format": "muser-yinse-synth",
  "version": 3,
  "name": "bel-canto-basses",
- "zh": "美声合唱：男低音（啊）",
- "description": "The basses of an opera chorus on \"ah\": four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.",
+ "zh": "美声合唱：男低音",
+ "description": "The basses of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. Down to D2; single notes or open fifths at the bottom, chords only above C3.",
  "kind": "pad",
  "range": [
   38,
@@ -69,6 +69,13 @@
      "sustain": 1.0,
      "release": 0.3,
      "curve": 0
+    },
+    "env6": {
+     "attack": 0.0,
+     "decay": 0.0,
+     "sustain": 1.0,
+     "release": 20.0,
+     "curve": 0
     }
    },
    "lfo": [
@@ -103,6 +110,10 @@
     }
    ],
    "macros": [
+    {
+     "name": "vowel",
+     "value": 0.5
+    },
     {
      "name": "opera",
      "value": 1.0
@@ -197,6 +208,16 @@
      "amount": 0.4
     },
     {
+     "source": "env6",
+     "target": "level",
+     "amount": 0.101
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.219
+    },
+    {
      "source": "opera",
      "target": "effects1.frequency",
      "amount": -66
@@ -247,6 +268,148 @@
      "amount": 6.48
     },
     {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -375.0
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 6083.3,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -11440.0,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 5706.7,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 2033.3
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -11440.0,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 23466.7,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -12800.0,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 60.0
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 373.3,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": -640.0,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 426.7,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -8.27
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 80.8,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -145.07,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 72.53,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 24.762
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -113.163,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 164.539,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -76.137,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 15.579,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -67.363,
+     "curve": 0.33333,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 96.204,
+     "curve": 0.52832,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -44.085,
+     "curve": 0.66667,
+     "via": "key"
+    },
+    {
      "source": "opera",
      "target": "effects7.gain_db",
      "amount": 11
@@ -259,19 +422,19 @@
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 626,
-     "q": 7.83
+     "frequency": 366.0,
+     "q": 5.36
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 1030,
+     "frequency": 740.0,
      "q": 10.84
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 2438,
+     "frequency": 2368.0,
      "q": 25.66
     },
     {
@@ -362,6 +525,13 @@
      "sustain": 1.0,
      "release": 0.3,
      "curve": 0
+    },
+    "env6": {
+     "attack": 0.0,
+     "decay": 0.0,
+     "sustain": 1.0,
+     "release": 20.0,
+     "curve": 0
     }
    },
    "lfo": [
@@ -396,6 +566,10 @@
     }
    ],
    "macros": [
+    {
+     "name": "vowel",
+     "value": 0.5
+    },
     {
      "name": "opera",
      "value": 1.0
@@ -490,6 +664,16 @@
      "amount": 0.4
     },
     {
+     "source": "env6",
+     "target": "level",
+     "amount": 0.101
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.219
+    },
+    {
      "source": "opera",
      "target": "effects1.frequency",
      "amount": -68.6
@@ -540,6 +724,148 @@
      "amount": 6.48
     },
     {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -390.0
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 6326.7,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -11897.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 5934.9,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 2114.7
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -11897.6,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 24405.3,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -13312.0,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 62.4
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 388.3,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": -665.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 443.7,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -8.27
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 80.8,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -145.07,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 72.53,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 24.762
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -113.163,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 164.539,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -76.137,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 15.579,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -67.363,
+     "curve": 0.33333,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 96.204,
+     "curve": 0.52832,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -44.085,
+     "curve": 0.66667,
+     "via": "key"
+    },
+    {
      "source": "opera",
      "target": "effects7.gain_db",
      "amount": 11
@@ -552,19 +878,19 @@
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 651.0,
-     "q": 7.83
+     "frequency": 380.6,
+     "q": 5.36
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 1071.2,
+     "frequency": 769.6,
      "q": 10.84
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 2535.5,
+     "frequency": 2462.7,
      "q": 25.66
     },
     {
@@ -655,6 +981,13 @@
      "sustain": 1.0,
      "release": 0.3,
      "curve": 0
+    },
+    "env6": {
+     "attack": 0.0,
+     "decay": 0.0,
+     "sustain": 1.0,
+     "release": 20.0,
+     "curve": 0
     }
    },
    "lfo": [
@@ -689,6 +1022,10 @@
     }
    ],
    "macros": [
+    {
+     "name": "vowel",
+     "value": 0.5
+    },
     {
      "name": "opera",
      "value": 1.0
@@ -783,6 +1120,16 @@
      "amount": 0.4
     },
     {
+     "source": "env6",
+     "target": "level",
+     "amount": 0.101
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.219
+    },
+    {
      "source": "opera",
      "target": "effects1.frequency",
      "amount": -63.7
@@ -833,6 +1180,148 @@
      "amount": 6.48
     },
     {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -361.9
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 5870.4,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -11039.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 5506.9,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 1962.2
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -11039.6,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 22645.3,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -12352.0,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 57.9
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 360.3,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": -617.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 411.7,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -8.27
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 80.8,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -145.07,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 72.53,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 24.762
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -113.163,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 164.539,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -76.137,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 15.579,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -67.363,
+     "curve": 0.33333,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 96.204,
+     "curve": 0.52832,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -44.085,
+     "curve": 0.66667,
+     "via": "key"
+    },
+    {
      "source": "opera",
      "target": "effects7.gain_db",
      "amount": 11
@@ -845,19 +1334,19 @@
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 604.1,
-     "q": 7.83
+     "frequency": 353.2,
+     "q": 5.36
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 993.9,
+     "frequency": 714.1,
      "q": 10.84
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 2352.7,
+     "frequency": 2285.1,
      "q": 25.66
     },
     {
@@ -948,6 +1437,13 @@
      "sustain": 1.0,
      "release": 0.3,
      "curve": 0
+    },
+    "env6": {
+     "attack": 0.0,
+     "decay": 0.0,
+     "sustain": 1.0,
+     "release": 20.0,
+     "curve": 0
     }
    },
    "lfo": [
@@ -982,6 +1478,10 @@
     }
    ],
    "macros": [
+    {
+     "name": "vowel",
+     "value": 0.5
+    },
     {
      "name": "opera",
      "value": 1.0
@@ -1076,6 +1576,16 @@
      "amount": 0.4
     },
     {
+     "source": "env6",
+     "target": "level",
+     "amount": 0.101
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.219
+    },
+    {
      "source": "opera",
      "target": "effects1.frequency",
      "amount": -67.0
@@ -1126,6 +1636,148 @@
      "amount": 6.48
     },
     {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -380.6
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 6174.6,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": -11611.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.frequency",
+     "amount": 5792.3,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 2063.8
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -11611.6,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": 23818.7,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects2.frequency",
+     "amount": -12992.0,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 60.9
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 378.9,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": -649.6,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects3.frequency",
+     "amount": 433.1,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -8.27
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 80.8,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": -145.07,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "effects1.q",
+     "amount": 72.53,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 24.762
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -113.163,
+     "curve": 0.33333
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 164.539,
+     "curve": 0.52832
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -76.137,
+     "curve": 0.66667
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 15.579,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -67.363,
+     "curve": 0.33333,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": 96.204,
+     "curve": 0.52832,
+     "via": "key"
+    },
+    {
+     "source": "vowel",
+     "target": "level",
+     "amount": -44.085,
+     "curve": 0.66667,
+     "via": "key"
+    },
+    {
      "source": "opera",
      "target": "effects7.gain_db",
      "amount": 11
@@ -1138,19 +1790,19 @@
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 635.4,
-     "q": 7.83
+     "frequency": 371.5,
+     "q": 5.36
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 1045.4,
+     "frequency": 751.1,
      "q": 10.84
     },
     {
      "type": "eq",
      "shape": "lowpass",
-     "frequency": 2474.6,
+     "frequency": 2403.5,
      "q": 25.66
     },
     {

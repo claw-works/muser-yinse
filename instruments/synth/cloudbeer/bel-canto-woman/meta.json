@@ -1,9 +1,9 @@
 {
   "name": "bel-canto-woman",
   "owner": "cloudbeer",
-  "zh": "美声女声独唱（啊）",
+  "zh": "美声女声独唱",
   "family": "synth",
-  "description": "A woman singing \"ah\", bel canto: a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Above F5 the vowel fades, as it does in every soprano. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
+  "description": "A woman singing bel canto on \"ah\" (or, with `vowel`, oo, oh, eh, ee): a saw through five resonances that stay where they are while the pitch moves - vocal folds and a mouth, no recording. Overlapping notes are sung on one breath and slide into each other; after a gap the voice starts afresh, from a little below the note. Long notes swell. Above F5 the vowel fades, as it does in every soprano. One note at a time. For the other sounds of a choir use the `bel-canto-` sections",
   "source": {
     "title": "Written for muser: recipes over formula wavetables, no samples",
     "author": "cloudbeer",
@@ -14,6 +14,7 @@
     "note": "Keep the saw: the vocal folds. The vowel is made by the resonances after it, so another wave changes the throat, not the word."
   },
   "macros": {
+    "vowel": "the vowel, all the way round the mouth: 0 oo, 0.25 oh, 0.5 ah, 0.75 eh, 1 ee, gliding in between: automate it to open a held chord from oo to ah",
     "opera": "from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra",
     "breath": "how much air there is in the voice",
     "vibrato": "how wide the vibrato is; 0 is a straight tone"

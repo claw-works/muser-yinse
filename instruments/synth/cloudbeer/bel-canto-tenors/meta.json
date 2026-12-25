@@ -1,9 +1,9 @@
 {
   "name": "bel-canto-tenors",
   "owner": "cloudbeer",
-  "zh": "美声合唱：男高音（啊）",
+  "zh": "美声合唱：男高音",
   "family": "synth",
-  "description": "The tenors of an opera chorus on \"ah\": four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. They shine from E4 up.",
+  "description": "The tenors of an opera chorus on \"ah\" (or, with `vowel`, oo, oh, eh, ee): four singers on every note, each with a throat, a vibrato, a moment of entering and a place on the stage of their own; oscillators, no recording. Play chords. They shine from E4 up.",
   "source": {
     "title": "Written for muser: recipes over formula wavetables, no samples",
     "author": "cloudbeer",
@@ -14,6 +14,7 @@
     "note": "Keep the saw: the vocal folds. The vowel is made by the resonances after it, so another wave changes the throat, not the word."
   },
   "macros": {
+    "vowel": "the vowel, all the way round the mouth: 0 oo, 0.25 oh, 0.5 ah, 0.75 eh, 1 ee, gliding in between: automate it to open a held chord from oo to ah",
     "opera": "from an everyday voice (0) to an operatic one (1): darker vowel, and the ring around 3 kHz that carries over an orchestra",
     "breath": "how much air there is in the voice",
     "vibrato": "how wide the vibrato is; 0 is a straight tone"
