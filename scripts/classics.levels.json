@@ -50,6 +50,7 @@
  "octave-bass": 2.8,
  "organ-bass": -0.2,
  "overtone-singer": 2.3,
+ "overtone-singer-clear": 1.6,
  "poly-keys": 8.0,
  "press-deeper": 2.0,
  "prime-organ": -5.8,

@@ -1,0 +1,470 @@
+{
+ "format": "muser-yinse-synth",
+ "version": 3,
+ "name": "overtone-singer-clear",
+ "zh": "泛音歌手·清唱",
+ "description": "Overtone singer, clear voice: one relaxed, clean voice singing two melodies at once - the keys sing the lower one, `climb` the upper one, a glassy whistle that is always one harmonic of the key. Left alone it climbs by itself, a step every few beats. To write both lines set `wander` to 0 and automate `climb`: hold the key and climb the harmonics; or hold the upper note while the key moves (G6 is harmonic 8 of G3, 6 of C4, 5 of E-flat 4, 4 of G4); or move them in opposite directions. Overlapping notes are sung on one breath. G3 - G4 is home. One note at a time. For a dark drone use `overtone-singer`, for a pressed throat and a piercing whistle `throat-singer`",
+ "kind": "lead",
+ "range": [
+  48,
+  67
+ ],
+ "layers": [
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 0.0
+    }
+   ],
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.3,
+     "delay": 0.4,
+     "rise": 1.0
+    },
+    {
+     "shape": "wander",
+     "rate": 0.9,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 5.5,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 2.7,
+     "retrigger": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.1656,
+       0.0
+      ],
+      [
+       0.1875,
+       0.161
+      ],
+      [
+       0.2906,
+       0.161
+      ],
+      [
+       0.3125,
+       0.2925
+      ],
+      [
+       0.4781,
+       0.2925
+      ],
+      [
+       0.5,
+       0.161
+      ],
+      [
+       0.6031,
+       0.161
+      ],
+      [
+       0.625,
+       0.5
+      ],
+      [
+       0.7906,
+       0.5
+      ],
+      [
+       0.8125,
+       0.2925
+      ],
+      [
+       0.9156,
+       0.2925
+      ],
+      [
+       0.9375,
+       0.161
+      ],
+      [
+       0.9781,
+       0.161
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "beats": 16,
+     "bipolar": false,
+     "retrigger": true
+    }
+   ],
+   "macros": [
+    {
+     "name": "climb",
+     "value": 0.0
+    },
+    {
+     "name": "wander",
+     "value": 1.0
+    },
+    {
+     "name": "whistle",
+     "value": 0.7
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    }
+   ],
+   "voice": {
+    "mono": true,
+    "legato": true,
+    "glide": 0.14
+   },
+   "noise": {
+    "level": 0.0,
+    "color": "pink"
+   },
+   "filter": {
+    "model": "lp12",
+    "cutoff": 340,
+    "resonance": 0.0,
+    "keytrack": 1.0
+   },
+   "env": {
+    "amp": {
+     "attack": 0.16,
+     "decay": 0.4,
+     "sustain": 0.95,
+     "release": 0.3,
+     "curve": 1
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.2,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    }
+   },
+   "send": 0.3,
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 90,
+     "q": 0.7
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.17
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.025
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -0.35
+    },
+    {
+     "source": "breath",
+     "target": "noise.level",
+     "amount": 0.05
+    },
+    {
+     "source": "velocity",
+     "target": "filter.cutoff",
+     "amount": 0.35
+    },
+    {
+     "source": "lfo4",
+     "target": "level",
+     "amount": 0.1
+    }
+   ]
+  },
+  {
+   "tables": {
+    "a": "yinse:wavetable/cloudbeer/basic"
+   },
+   "osc": [
+    {
+     "table": "a",
+     "position": 0.6666666666666666,
+     "level": 0.5,
+     "random_phase": 0.0
+    }
+   ],
+   "lfo": [
+    {
+     "shape": "sine",
+     "rate": 5.3,
+     "delay": 0.4,
+     "rise": 1.0
+    },
+    {
+     "shape": "wander",
+     "rate": 0.9,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 5.5,
+     "retrigger": false
+    },
+    {
+     "shape": "wander",
+     "rate": 2.7,
+     "retrigger": false
+    },
+    {
+     "shape": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.1656,
+       0.0
+      ],
+      [
+       0.1875,
+       0.161
+      ],
+      [
+       0.2906,
+       0.161
+      ],
+      [
+       0.3125,
+       0.2925
+      ],
+      [
+       0.4781,
+       0.2925
+      ],
+      [
+       0.5,
+       0.161
+      ],
+      [
+       0.6031,
+       0.161
+      ],
+      [
+       0.625,
+       0.5
+      ],
+      [
+       0.7906,
+       0.5
+      ],
+      [
+       0.8125,
+       0.2925
+      ],
+      [
+       0.9156,
+       0.2925
+      ],
+      [
+       0.9375,
+       0.161
+      ],
+      [
+       0.9781,
+       0.161
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "beats": 16,
+     "bipolar": false,
+     "retrigger": true
+    }
+   ],
+   "macros": [
+    {
+     "name": "climb",
+     "value": 0.0
+    },
+    {
+     "name": "wander",
+     "value": 1.0
+    },
+    {
+     "name": "whistle",
+     "value": 0.7
+    },
+    {
+     "name": "breath",
+     "value": 0.2
+    }
+   ],
+   "voice": {
+    "mono": true,
+    "legato": true,
+    "glide": 0.14
+   },
+   "filter": {
+    "model": "bp12",
+    "cutoff": 1046.5,
+    "resonance": 0.98,
+    "keytrack": 1.0
+   },
+   "env": {
+    "amp": {
+     "attack": 0.45,
+     "decay": 0.3,
+     "sustain": 1.0,
+     "release": 0.3,
+     "curve": 1
+    },
+    "env2": {
+     "attack": 0.0,
+     "decay": 0.2,
+     "sustain": 0.0,
+     "release": 0.05,
+     "curve": 2
+    },
+    "env3": {
+     "attack": 0.0,
+     "decay": 0.0,
+     "sustain": 1.0,
+     "release": 20.0,
+     "curve": 0
+    }
+   },
+   "send": 0.36,
+   "gain_db": -5,
+   "effects": [
+    {
+     "type": "eq",
+     "shape": "highpass",
+     "frequency": 500,
+     "q": 0.7
+    },
+    {
+     "type": "eq",
+     "shape": "peak",
+     "frequency": 3450,
+     "q": 5,
+     "gain_db": 11
+    },
+    {
+     "type": "eq",
+     "shape": "lowpass",
+     "frequency": 3000,
+     "q": 0.8
+    }
+   ],
+   "mod": [
+    {
+     "source": "lfo1",
+     "target": "pitch",
+     "amount": 0.17
+    },
+    {
+     "source": "lfo2",
+     "target": "pitch",
+     "amount": 0.05
+    },
+    {
+     "source": "lfo3",
+     "target": "pitch",
+     "amount": 0.025
+    },
+    {
+     "source": "env2",
+     "target": "pitch",
+     "amount": -0.35
+    },
+    {
+     "source": "env3",
+     "target": "level",
+     "amount": -1.0
+    },
+    {
+     "source": "whistle",
+     "target": "level",
+     "amount": 1.5
+    },
+    {
+     "source": "climb",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "wheel",
+     "target": "filter.cutoff",
+     "amount": 2.0
+    },
+    {
+     "source": "lfo5",
+     "target": "filter.cutoff",
+     "amount": 2.0,
+     "via": "wander"
+    },
+    {
+     "source": "climb",
+     "target": "level",
+     "amount": 3.4,
+     "via": "whistle"
+    },
+    {
+     "source": "lfo5",
+     "target": "level",
+     "amount": 2.38,
+     "via": "wander"
+    },
+    {
+     "source": "key",
+     "target": "level",
+     "amount": -0.5
+    },
+    {
+     "source": "lfo4",
+     "target": "level",
+     "amount": 0.15
+    }
+   ]
+  }
+ ],
+ "aux": [
+  {
+   "type": "reverb",
+   "mix": 1.0,
+   "decay_seconds": 2.6,
+   "size": 0.85,
+   "damping": 0.5
+  }
+ ],
+ "level_db": 1.6
+}

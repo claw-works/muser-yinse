@@ -1,0 +1,26 @@
+{
+  "name": "overtone-singer-clear",
+  "owner": "cloudbeer",
+  "zh": "泛音歌手·清唱",
+  "family": "synth",
+  "description": "Overtone singer, clear voice: one relaxed, clean voice singing two melodies at once - the keys sing the lower one, `climb` the upper one, a glassy whistle that is always one harmonic of the key. Left alone it climbs by itself, a step every few beats. To write both lines set `wander` to 0 and automate `climb`: hold the key and climb the harmonics; or hold the upper note while the key moves (G6 is harmonic 8 of G3, 6 of C4, 5 of E-flat 4, 4 of G4); or move them in opposite directions. Overlapping notes are sung on one breath. G3 - G4 is home. One note at a time. For a dark drone use `overtone-singer`, for a pressed throat and a piercing whistle `throat-singer`",
+  "source": {
+    "title": "Written for muser: recipes over formula wavetables, no samples",
+    "author": "cloudbeer",
+    "license": "Apache-2.0"
+  },
+  "swap": {
+    "fit": "tight",
+    "note": "Keep the saw: every harmonic has to be there to be picked."
+  },
+  "macros": {
+    "climb": "which harmonic of the key whistles: 4 = 0.00, 5 = 0.16, 6 = 0.29, 7 = 0.40, 8 = 0.50, 9 = 0.58, 10 = 0.66. Automate it in steps with a slide of about 0.15 s, with `wander` at 0",
+    "wander": "how much the whistle climbs by itself; 0 leaves it to `climb`",
+    "whistle": "how loud the whistle is",
+    "breath": "how much air there is in the voice"
+  },
+  "made": {
+    "date": "2026-12-25",
+    "notes": "Written by hand as a muser-yinse-synth file, after the usual way such a sound is built on a synthesizer; levelled so that a phrase at velocity 0.8 sits near -19 LUFS. Needs muser 0.10.2 or later."
+  }
+}

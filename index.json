@@ -11269,6 +11269,33 @@
       "kb": 3
     },
     {
+      "spec": "yinse:synth/cloudbeer/overtone-singer-clear",
+      "owner": "cloudbeer",
+      "name": "overtone-singer-clear",
+      "zh": "泛音歌手·清唱",
+      "description": "Overtone singer, clear voice: one relaxed, clean voice singing two melodies at once - the keys sing the lower one, `climb` the upper one, a glassy whistle that is always one harmonic of the key. Left alone it climbs by itself, a step every few beats. To write both lines set `wander` to 0 and automate `climb`: hold the key and climb the harmonics; or hold the upper note while the key moves (G6 is harmonic 8 of G3, 6 of C4, 5 of E-flat 4, 4 of G4); or move them in opposite directions. Overlapping notes are sung on one breath. G3 - G4 is home. One note at a time. For a dark drone use `overtone-singer`, for a pressed throat and a piercing whistle `throat-singer`",
+      "license": "Apache-2.0",
+      "range": [
+        48,
+        67
+      ],
+      "articulations": [],
+      "kind": "lead",
+      "tables": [],
+      "macros": [
+        "climb",
+        "wander",
+        "whistle",
+        "breath"
+      ],
+      "swap": "tight",
+      "layers": [
+        null,
+        null
+      ],
+      "kb": 7
+    },
+    {
       "spec": "yinse:synth/cloudbeer/pluck",
       "owner": "cloudbeer",
       "name": "pluck",

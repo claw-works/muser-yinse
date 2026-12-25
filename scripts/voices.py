@@ -5,7 +5,7 @@
 （试过一个旋钮排成乌哦啊诶衣一条路：从哦到诶要绕过啊，听着像哇音踏板）。各元音的响度按共振峰算出来补平。揉音的深浅用每件合成器都有的 `motion`（-1 是直声）。
 `opera` 从平常的嗓子拧到美声：共振峰挪过去、上面三个挤到一起、那一把提起来。一个声部是四个人：嗓子大小、揉音快慢、开口早晚、音准、站的位置都不一样。
 
-最后一件是呼麦（`throat-singer`）：两层，低音（压紧的嗓子）和哨音（一个极尖、跟着音高走的共振，从低音自己的泛音里挑一个）。各唱法的泛音高低照真人演唱的录音量过再调的（只量数，没有用录音）。
+还有呼麦（`throat-singer`）：两层，低音（压紧的嗓子）和哨音（一个极尖、跟着音高走的共振，从低音自己的泛音里挑一个）。各唱法的泛音高低照真人演唱的录音量过再调的（只量数，没有用录音）。泛音歌手·清唱（`overtone-singer-clear`）也是这样两层，嗓子是松的。
 
   uv run python scripts/voices.py                    写出全部（音量用 scripts/classics.levels.json 里量好的）
   zsh -c 'source ~/.env; uv run python scripts/voices.py --calibrate'          每件唱一段，量响度，记进 levels.json；再跑一遍上面那句写进文件
@@ -132,6 +132,32 @@ synth("throat-singer", "呼麦", "lead", "Throat singer: one person, two notes. 
       {"tone": "which harmonic of the key whistles: " + TONE + ". 6 8 9 10 12 are a pentatonic scale. Automate it in steps with a slide of about a tenth of a beat; with `deep` it moves the vowel as well", "whistle": "how loud the whistle is; the drone steps back as it grows", "deep": "from the drone to a growl an octave below it", "roll": "the harmonics roll like a stream, twice a beat"},
       layers=throat(), aux=[HALL(1.6, 0.6, 0.5)])
 
+# ================================================================ 泛音歌手·清唱
+def clear():
+    """当代欧洲那种复调泛音唱法：嗓子松、干净，基音和泛音各唱一条旋律。和呼麦一样是两层同一个嗓子，数是照真人的示范量的：泛音比基音响 5…9 dB、晚 0.2…0.3 秒出来，换音滑 0.15 秒，揉音 5.3 Hz。"""
+    walk, points = [(0, 4), (3, 5), (5, 6), (8, 5), (10, 8), (13, 6), (15, 5), (16, 4)], [[0, 0.0]]          # 自己爬的路：第几拍到第几个泛音，每一级都停住
+    for (_, a), (at, b) in zip(walk, walk[1:]): points += [[round((at - 0.35) / 16, 4), round(math.log2(a / 4) / 2, 4)], [round(at / 16, 4), round(math.log2(b / 4) / 2, 4)]]
+    eq = lambda shape, f, q, g=None: {"type": "eq", "shape": shape, "frequency": f, "q": q, **({} if g is None else {"gain_db": g})}
+    both = [M("lfo1", "pitch", 0.17), M("lfo2", "pitch", 0.05), M("lfo3", "pitch", 0.025), M("env2", "pitch", -0.35)]
+    layer = lambda **k: {"tables": {"a": BASIC}, "osc": [O(SAW, 0.5, random_phase=0.0)],
+                         "lfo": [{"shape": "sine", "rate": 5.3, "delay": 0.4, "rise": 1.0}, *[{"shape": "wander", "rate": r, "retrigger": False} for r in (0.9, 5.5, 2.7)], {"shape": points, "beats": 16, "bipolar": False, "retrigger": True}],
+                         "macros": [{"name": n, "value": v} for n, v in (("climb", 0.0), ("wander", 1.0), ("whistle", 0.7), ("breath", 0.2))], "voice": {"mono": True, "legato": True, "glide": 0.14}, **k}
+    scoop = ENV(0.0, 0.2, 0.0, 0.05, curve=2)
+    voice = layer(noise={"level": 0.0, "color": "pink"}, filter=F("lp12", 340, 0.0, keytrack=1.0), env={"amp": ENV(0.16, 0.4, 0.95, 0.3, curve=1), "env2": scoop}, send=0.3, effects=[eq("highpass", 90, 0.7)],
+        mod=[*both, M("breath", "noise.level", 0.05), M("velocity", "filter.cutoff", 0.35), M("lfo4", "level", 0.1)])
+    # 越高的泛音在锯齿波里越弱：`climb` 一边往上挑一边补响
+    whistle = layer(filter=F("bp12", 1046.5, 0.98, keytrack=1.0), env={"amp": ENV(0.45, 0.3, 1.0, 0.3, curve=1), "env2": scoop, "env3": ENV(0.0, 0.0, 1.0, 20.0, curve=0)}, send=0.36, gain_db=-5,
+        effects=[eq("highpass", 500, 0.7), eq("peak", 3450, 5, 11), eq("lowpass", 3000, 0.8)],
+        mod=[*both, M("env3", "level", -1.0), M("whistle", "level", 1.5), M("climb", "filter.cutoff", 2.0), M("wheel", "filter.cutoff", 2.0), VIA("lfo5", "filter.cutoff", 2.0, "wander"), VIA("climb", "level", 3.4, "whistle"), VIA("lfo5", "level", 2.38, "wander"), M("key", "level", -0.5), M("lfo4", "level", 0.15)])
+    return [voice, whistle]
+CLIMB = ", ".join("%d = %.2f" % (n, (math.log2(n) - 2) / 2) for n in (4, 5, 6, 7, 8, 9, 10))
+synth("overtone-singer-clear", "泛音歌手·清唱", "lead", "Overtone singer, clear voice: one relaxed, clean voice singing two melodies at once - the keys sing the lower one, `climb` the upper one, a glassy whistle that is always one harmonic of the key. Left alone it climbs by itself, a step every few beats. "
+      "To write both lines set `wander` to 0 and automate `climb`: hold the key and climb the harmonics; or hold the upper note while the key moves (G6 is harmonic 8 of G3, 6 of C4, 5 of E-flat 4, 4 of G4); or move them in opposite directions. Overlapping notes are sung on one breath. "
+      "G3 - G4 is home. One note at a time. For a dark drone use `overtone-singer`, for a pressed throat and a piercing whistle `throat-singer`", [48, 67],
+      TIGHT("Keep the saw: every harmonic has to be there to be picked."),
+      {"climb": "which harmonic of the key whistles: " + CLIMB + ". Automate it in steps with a slide of about 0.15 s, with `wander` at 0", "wander": "how much the whistle climbs by itself; 0 leaves it to `climb`", "whistle": "how loud the whistle is", "breath": "how much air there is in the voice"},
+      layers=clear(), aux=[HALL(2.6, 0.85, 0.5)])
+
 MINE = c.ALL[FIRST:]
 if __name__ == "__main__":
     print(len(MINE), "instrument(s) written:", ", ".join(a[0] for a in MINE))
@@ -146,6 +172,13 @@ if __name__ == "__main__":
     for n, l in ((9, 4), (10, 1), (12, 3), (10, 1), (9, 1), (8, 2), (9, 4), (12, 2), (13, 1), (12, 1), (10, 2), (9, 1), (10, 1), (8, 2), (9, 1), (8, 1), (6, 4)):
         x = (math.log2(n) - 2) / 2; steps += [[at - 0.04, steps[-1][1]], [at + 0.05, x]] if steps else [[0, x]]; at += l
     PHRASES["throat-singer"] = ([N(52, 0, 15.6), N(52, 16, 15.6)], 84, 33, {"tone": steps, "whistle": [[0, 0.1], [2.5, 1], [32, 1]]})
+    steps, at, tune = [], 0, []
+    for p, n, l in ((60, 4, 2), (60, 5, 1), (60, 6, 3), (60, 5, 1), (60, 8, 2), (60, 6, 1), (60, 5, 2), (60, 4, 4), (60, 6, 3), (63, 5, 3), (60, 6, 2), (55, 8, 4), (60, 6, 4), (60, 4, 2), (58, 5, 2), (56, 6, 2), (55, 8, 3), (55, 9, 1), (55, 8, 1), (55, 6, 1), (55, 5, 2), (60, 4, 2), (60, 5, 1), (60, 6, 5)):
+        x = (math.log2(n) - 2) / 2; steps += [[at - 0.03, steps[-1][1]], [at + 0.1, x]] if steps else [[0, x]]
+        if tune and tune[-1][0] == p: tune[-1][2] += l
+        else: tune.append([p, at, l])
+        at += l
+    PHRASES["overtone-singer-clear"] = ([N(p, s, l + 0.05, 0.72) for p, s, l in tune], 66, at + 1, {"climb": steps, "wander": [[0, 0]]})
     def render(name, out):
         notes, tempo, beats, *auto = PHRASES[name]
         with tempfile.TemporaryDirectory() as d:
